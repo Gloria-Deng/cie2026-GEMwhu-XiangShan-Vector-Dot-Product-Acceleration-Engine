@@ -1,6 +1,7 @@
 """Standard RVV and unchanged custom-vdot GEMM comparison (Linux/WSL)."""
 import argparse
 import csv
+import gzip
 import hashlib
 from pathlib import Path
 import re
@@ -41,7 +42,10 @@ def generate(args):
     for name in ('gcc','objcopy','nm','objdump'): benchmark.tool(args.prefix,name)
     args.out.mkdir(parents=True,exist_ok=False)
     rows=[]
-    for m,n,k in CASES:
+    good_trap = getattr(args, "exit_on_result", False)
+    finish = ('__asm__ volatile("li a0,0\\n\\tjr %0" :: "r"(LANDING_BASE+(delta/8)*4) : "a0");'
+              if good_trap else '((void (*)(void))(LANDING_BASE+(delta/8)*4))();')
+    for m,n,k in (getattr(args, "shape", None) or CASES):
         a=[((i*17+11)%256)-128 for i in range(m*k)]
         b=[((i*13+97)%256)-128 for i in range(k*n)]
         expected=[sum(a[i*k+q]*b[q*n+j] for q in range(k)) for i in range(m) for j in range(n)]
@@ -68,12 +72,13 @@ void run(void) {{
     uint64_t delta=ticks()-start;
     if (status || delta >= 65536ULL*8) BAD();
     for (size_t i=0;i<M*N;i++) if (c[i]!=expected[i]) BAD();
-    ((void (*)(void))(LANDING_BASE+(delta/8)*4))();
+    {finish}
 }}
 '''
                 path=args.out/(name+'.c'); path.write_text(source,encoding='utf-8')
                 rows.append(dict(name=name,M=m,N=n,K=k,impl=method,packed=1,scope=scope,
-                                 source=path.name,content=api.digest(path),cycle_grid=8,max_cycles=500000))
+                                 source=path.name,content=api.digest(path),cycle_grid=8,max_cycles=500000,
+                                 terminal="HIT GOOD TRAP" if good_trap else "EXCEEDING CYCLE/INSTR LIMIT"))
     benchmark.write_rows(args.out/'programs.csv',rows)
     benchmark.build(argparse.Namespace(programs=args.out,prefix=args.prefix))
     for row in api.read_rows(args.out/'compiled.csv'):
@@ -89,7 +94,7 @@ void run(void) {{
     path.write_text(source,encoding='utf-8')
     benchmark.write_rows(validation/'programs.csv',[dict(name='rvv_validation',source=path.name,content=api.digest(path))])
     benchmark.build(argparse.Namespace(programs=validation,prefix=args.prefix))
-    print('T4_PROGRAMS_PASS timed=24 validation=1')
+    print(f'T4_PROGRAMS_PASS timed={len(rows)} validation=1')
 
 
 def functional(args):
@@ -125,12 +130,13 @@ def analyze(results,out,repeat,programs):
     compiled=api.read_rows(programs/'compiled.csv')
     benchmark.validate_programs(programs,compiled)
     by_name={r['name']:r for r in compiled}
-    expected_names={f't4_{m}x{n}x{k}_{label}_{scope}' for m,n,k in CASES for label in METHODS for scope in ('compute','pack_compute')}
+    shapes = sorted({(int(r['M']), int(r['N']), int(r['K'])) for r in compiled})
+    expected_names={f't4_{m}x{n}x{k}_{label}_{scope}' for m,n,k in shapes for label in METHODS for scope in ('compute','pack_compute')}
     if set(by_name)!=expected_names or {r['name'] for r in rows}!=expected_names: raise ValueError('unexpected program set')
-    if len(rows)!=24*repeat: raise ValueError('expected exactly 24*repeat measurements')
+    if len(rows)!=len(expected_names)*repeat: raise ValueError('unexpected number of repetitions')
     out.mkdir(parents=True,exist_ok=False)
     summary=[]
-    for m,n,k in CASES:
+    for m,n,k in shapes:
         for method,label in enumerate(METHODS):
             for scope in ('compute','pack_compute'):
                 selected=[r for r in rows if (int(r['M']),int(r['N']),int(r['K']),int(r['method']),r['scope'])==(m,n,k,method,scope)]
@@ -138,33 +144,38 @@ def analyze(results,out,repeat,programs):
                 values=[]
                 for row in selected:
                     path=results/row['output']
-                    if api.digest(path)!=row['output_content']: raise ValueError('execution output changed')
-                    # Terminal PC is re-read from actual simulator output, rather than trusted from the CSV.
-                    text=path.read_text(encoding='utf-8',errors='replace')
+                    compressed = path.with_name(path.name + '.gz')
+                    output = path.read_bytes() if path.is_file() else gzip.decompress(compressed.read_bytes())
+                    if hashlib.sha256(output).hexdigest() != row['output_content']:
+                        raise ValueError('execution output changed: ' + str(path))
+                    text = output.decode('utf-8', errors='replace').replace('\r\n', '\n')
                     original=by_name[row['name']]
                     if (original['M'],original['N'],original['K'],original['impl'],original['scope'])!=(row['M'],row['N'],row['K'],row['method'],row['scope']): raise ValueError('program identity mismatch')
                     if original['image_content']!=row['image_content']: raise ValueError('image mismatch')
                     pc=int(row['terminal_pc'],0); cycles=int(row['cycles_lower']); base=int(original['LANDING_BASE'],0)
-                    valid,decoded=benchmark.valid_execution(text,int(row['exit_code']),base)
+                    terminal = original.get('terminal') or 'EXCEEDING CYCLE/INSTR LIMIT'
+                    valid,decoded=benchmark.valid_execution(text,int(row['exit_code']),base,terminal)
                     if row['status']!='PASS' or not valid or decoded!=pc or cycles!=((pc-base)//4)*8 or int(row['cycle_grid'])!=8: raise ValueError('invalid differential execution')
                     values.append(cycles)
                 summary.append(dict(M=m,N=n,K=k,method=method,implementation=label,scope=scope,samples=len(values),minimum=min(values),median=statistics.median(values),maximum=max(values),cycle_grid=8))
     benchmark.write_rows(out/'summary.csv',summary)
     comparison=[]
-    for m,n,k in CASES:
+    for m,n,k in shapes:
         for scope in ('compute','pack_compute'):
             values={r['method']:r['median'] for r in summary if (r['M'],r['N'],r['K'],r['scope'])==(m,n,k,scope)}
             best_rvv=min(values[0],values[1]); best_vdot=min(values[2],values[3])
             if best_vdot<=0: raise ValueError('zero cycle count')
             comparison.append(dict(M=m,N=n,K=k,scope=scope,rvv_dot=values[0],rvv_outer=values[1],vdot_movx=values[2],vdot_unroll4=values[3],best_rvv_over_best_vdot=best_rvv/best_vdot))
     benchmark.write_rows(out/'comparison.csv',comparison)
-    print('T4_ANALYSIS_PASS groups=24 comparisons=6')
+    print(f'T4_ANALYSIS_PASS groups={len(summary)} comparisons={len(comparison)}')
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     modes=parser.add_subparsers(dest='mode',required=True)
     gen=modes.add_parser('generate'); gen.add_argument('--out',type=Path,required=True); gen.add_argument('--prefix',default='riscv64-unknown-elf-')
+    gen.add_argument('--shape', type=int, nargs=3, action='append', metavar=('M', 'N', 'K'))
+    gen.add_argument('--exit-on-result', action='store_true', help='Stop at the encoded cycle result')
     fun=modes.add_parser('functional')
     fun.add_argument('--programs',type=Path,required=True); fun.add_argument('--out',type=Path,required=True)
     fun.add_argument('--library',type=Path,required=True); fun.add_argument('--layout',type=Path,required=True); fun.add_argument('--cc',default='gcc')

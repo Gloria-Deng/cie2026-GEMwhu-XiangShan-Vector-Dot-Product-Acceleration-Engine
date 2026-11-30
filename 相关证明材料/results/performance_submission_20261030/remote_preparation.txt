@@ -1,0 +1,14 @@
+/home/chensiyuan/kaggle-venv/bin/python3 3.9.4
+python3: /home/chensiyuan/kaggle-venv/bin/python3
+gcc: /usr/bin/gcc
+g++: /usr/bin/g++
+make: /usr/bin/make
+git: /usr/bin/git
+bash: /usr/bin/bash
+java: /usr/bin/java
+mill: /project/chensiyuan/vdot/tools/bin/mill
+verilator: /project/chensiyuan/vdot/tools/verilator/bin/verilator
+firtool: /project/chensiyuan/vdot/tools/firtool/bin/firtool LLVM (http://llvm.org/):
+SOURCES READY
+XiangShan: /project/chensiyuan/vdot/upstream_20261012/XiangShan-42f87803d10bc21bbc5df2807a2fc07db6c9dc89
+NEMU: /project/chensiyuan/vdot/upstream_20261012/NEMU-3d9f9fb8c05095ba84b6f9b4125234140b3de035

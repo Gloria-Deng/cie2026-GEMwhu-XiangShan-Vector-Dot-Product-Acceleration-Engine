@@ -61,9 +61,9 @@ def execution_order(rows, repeats):
             yield repeat, 'forward' if repeat%2 == 0 else 'reverse', row
 
 
-def valid_execution(text, returncode, base):
+def valid_execution(text, returncode, base, terminal='EXCEEDING CYCLE/INSTR LIMIT'):
     text = re.sub(r'\x1b\[[0-?]*[ -/]*[@-~]','',text)
-    values = re.findall(r'Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = (0x[0-9a-fA-F]+)',text)
+    values = re.findall(r'Core 0: '+re.escape(terminal)+r' at pc = (0x[0-9a-fA-F]+)',text)
     pc = int(values[0],16) if len(values) == 1 else -1
     valid = returncode == 0 and base <= pc < base+65536*4 and (pc-base)%4 == 0 and 'Difftest enabled' in text and not re.search(r'\bABORT\b|different at pc|Segmentation fault|AddressSanitizer|HIT BAD TRAP',text,re.I)
     return bool(valid), pc
@@ -116,7 +116,8 @@ def build(args):
             local_source = work/source.name
             shutil.copyfile(source,local_source)
             elf = work/(row['name']+'.elf')
-            command([gcc,*FLAGS,'-T',work/'link_landing.ld','-e','_start','-o',elf,work/'start.S',work/'landing.S',local_source])
+            landing_flags = ['-DEXIT_ON_LANDING'] if row.get('terminal') == 'HIT GOOD TRAP' else []
+            command([gcc,*FLAGS,*landing_flags,'-T',work/'link_landing.ld','-e','_start','-o',elf,work/'start.S',work/'landing.S',local_source])
             command([objcopy,'-O','binary',elf,elf.with_suffix('.bin')])
             symbols = command([nm,'-n',elf])
             for key in ['LANDING_BASE','BAD']:

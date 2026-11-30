@@ -52,7 +52,8 @@ def main():
         if not patch:
             raise RuntimeError('generated patch is empty')
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(patch, encoding='utf-8', newline='\n')
+        with args.out.open('w', encoding='utf-8', newline='\n') as output:
+            output.write(patch)
     print('PATCH_REBUILD_PASS', args.out)
 
 

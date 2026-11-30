@@ -1,0 +1,2 @@
+method,tokens,rows,columns,pack_cycles,first_project_cycles,first_total_cycles,repeat_cycles,matched_fp32,terminal_pc
+rvv_ready,4,768,288,0,453164,453164,403471,6144,0x80000114

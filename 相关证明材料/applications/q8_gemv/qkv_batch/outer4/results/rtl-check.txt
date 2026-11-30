@@ -1,0 +1,5 @@
+OUTER4_RTL_PASS instructions=34 grouped_int32=128 legacy=2
+- /tmp02/chensiyuan/gemwhu-outer4-07-20261127/hw/outer4_tb.sv:85: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 376ps; walltime 0.000 s; speed 2.856 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 3 MB

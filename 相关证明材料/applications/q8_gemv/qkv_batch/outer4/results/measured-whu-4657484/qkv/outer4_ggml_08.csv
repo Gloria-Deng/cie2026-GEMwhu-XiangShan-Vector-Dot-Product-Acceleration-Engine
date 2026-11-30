@@ -1,0 +1,2 @@
+method,tokens,rows,columns,pack_cycles,first_project_cycles,first_total_cycles,repeat_cycles,matched_fp32,terminal_pc
+outer4_ggml,8,864,288,0,327913,327913,317658,13824,0x80000114

@@ -1,0 +1,11 @@
+﻿name,dispatch_cycle,rob_flag,rob_index,pdest,cancelled,cancel_cycle
+trace_acc8,4243,0,23,54,False,
+trace_acc16,4247,0,31,56,True,4305
+trace_acc16,4342,0,31,56,False,
+trace_base8,4251,0,38,58,True,4305
+trace_base8,4346,0,38,58,True,4354
+trace_base8,4380,0,38,58,False,
+trace_acc_alias,4254,0,45,60,True,4305
+trace_acc_alias,4349,0,45,60,True,4354
+trace_acc_alias,4383,0,45,60,True,4392
+trace_acc_alias,4413,0,45,60,False,

@@ -1,0 +1,3 @@
+method,token_cycles,cycles_saved,reduction_percent,speedup,next_token,next_piece,job,host_elapsed,simulator_threads
+rvv,15957527,0,0.000000,1.000000,9038,▁Once,1147918,01:07:59,16
+all_dot16,8604797,7352730,46.076876,1.854492,9038,▁Once,1147918,00:38:12,16

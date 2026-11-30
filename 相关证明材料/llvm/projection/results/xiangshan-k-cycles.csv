@@ -1,0 +1,3 @@
+rows,columns,tokens,rvv_cycles,automatic_cycles,fp32_matches,job
+32,255,4,30976,17886,128,4654369
+32,256,4,31806,14942,128,4654490

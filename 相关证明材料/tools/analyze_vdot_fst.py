@@ -55,10 +55,43 @@ def group_names(mapping, prefix, parts):
     for g in groups: require(all(g+'.'+p in mapping for p in parts),'incomplete mapping group: '+g)
     return groups
 
+def export_vcd(path, sig, widths, timescale_exp, start, end):
+    units = ('s', 'ms', 'us', 'ns', 'ps', 'fs')
+    unit = (-timescale_exp + 2) // 3
+    require(0 <= unit < len(units) and timescale_exp <= 0, 'FST timescale is outside VCD units')
+    scale = 10 ** (timescale_exp + 3 * unit)
+    roles = ['clock', 'cycle'] + [r for r in widths if r.startswith(('in.', 'out.'))]
+    codes = {role: f's{i}' for i, role in enumerate(roles)}
+
+    def encode(role, value):
+        if widths[role] == 1:
+            return f'{value}{codes[role]}'
+        return f'b{value:0{widths[role]}b} {codes[role]}'
+
+    declarations = [f'$var wire {widths[r]} {codes[r]} {r.replace(".", "_")} $end' for r in roles]
+    events = sorted(((t, r, value) for r in roles for t, value in sig.series[r] if start < t <= end),
+                    key=lambda event: event[0])
+    with path.open('w', encoding='ascii') as vcd:
+        vcd.write(f'$timescale {scale}{units[unit]} $end\n$scope module recorded_vdot $end\n')
+        vcd.write('\n'.join(declarations) + '\n$upscope $end\n$enddefinitions $end\n')
+        vcd.write(f'#{start}\n$dumpvars\n')
+        vcd.write('\n'.join(encode(r, sig.v(r, start)) for r in roles) + '\n$end\n')
+        time = start
+        for t, role, value in events:
+            if t != time:
+                vcd.write(f'#{t}\n')
+                time = t
+            vcd.write(encode(role, value) + '\n')
+        if time != end:
+            vcd.write(f'#{end}\n')
+
 def analyze(sig, mapping, expected, fuop, out, expected_latency):
     v=sig.v
+    has_accumulate=any(r.get('accumulate') == '1' for r in expected)
     required=['clock','cycle']+['in.'+p for p in ('valid','ready','op','rob','flag','pdest','src0','src1')]
     required+=['out.'+p for p in ('valid','ready','rob','flag','pdest','data')]
+    if has_accumulate:
+        required.append('in.src2')
     require(sig.has(*required),'missing mandatory roles: '+','.join(r for r in required if not sig.has(r)))
     dispatch=group_names(mapping,'dispatch',('valid','ready','pc','instruction','rob','flag','pdest','psrc0','psrc1'))
     commit=group_names(mapping,'commit',('valid','enable','pc','instruction','rob','flag','pdest'))
@@ -98,7 +131,7 @@ def analyze(sig, mapping, expected, fuop, out, expected_latency):
                 committed.append((t,g,row))
     require(len(committed)==len(expected),'target commit count differs from expected.csv')
     require(len({r['pc'] for t,g,r in committed})==len(expected),'target PC committed more than once')
-    rows=[];attempts=[]
+    rows=[];attempts=[];windows=[]
     for tc,cg,target in committed:
         identity=tag(cg,tc)
         dispatched=[(t,g) for t in samples if t<=tc for g in dispatch
@@ -112,8 +145,12 @@ def analyze(sig, mapping, expected, fuop, out, expected_latency):
                                  cancel_cycle=v('cycle',flushed[0]) if flushed else ''))
             if not flushed:surviving.append((t,g))
         td,dg=one(surviving,target['name']+' surviving dispatch')
-        ti=one([t for t in samples if td<=t<=tc and fire('in',t) and v('in.op',t)==fuop
+        op = int(target['fuop'], 0) if target.get('fuop') else fuop
+        lanes = int(target.get('lanes') or 8)
+        accumulates = target.get('accumulate') == '1'
+        ti=one([t for t in samples if td<=t<=tc and fire('in',t) and v('in.op',t)==op
                 and tag('in',t)==identity],target['name']+' execution input')
+        windows.append((ti, tc))
         transfer=one([t for t in samples if ti<=t<=tc and fire('out',t) and tag('out',t)==identity],target['name']+' execution result transfer')
         valid_times=[t for t in samples if ti<=t<=transfer and v('out.valid',t) and tag('out',t)==identity]
         require(bool(valid_times),'output never became valid')
@@ -122,9 +159,16 @@ def analyze(sig, mapping, expected, fuop, out, expected_latency):
         actual=v('out.data',to)
         require(actual==want,target['name']+' full 128-bit result mismatch')
         require(v('out.data',transfer)==want,target['name']+' result changed before successful transfer')
-        def signed_byte(x):return x if x<128 else x-256
+        def signed_byte(x):
+            return x if x < 128 else x - 256
+
         a,b=v('in.src0',ti),v('in.src1',ti)
-        dot=sum(signed_byte((a>>(8*k))&255)*signed_byte((b>>(8*k))&255) for k in range(8))&0xffffffff
+        old_dest = v('in.src2', ti) if accumulates else 0
+        dot = sum(
+            signed_byte((a >> (8*k)) & 255) * signed_byte((b >> (8*k)) & 255)
+            for k in range(lanes)
+        )
+        dot = (dot + old_dest) & 0xffffffff
         require(actual==dot,target['name']+' result differs from the actual source dot product')
         wt=[]
         for part in range(4):
@@ -147,6 +191,9 @@ def analyze(sig, mapping, expected, fuop, out, expected_latency):
                          execution_latency=latency,issue_to_commit=v('cycle',tc)-v('cycle',ti),
                          source0=f'0x{a:032x}',source1=f'0x{b:032x}',expected=target['expected'],
                          actual=f'0x{actual:032x}',match=True))
+        if has_accumulate:
+            rows[-1].update(fuop=hex(op), lanes=lanes,
+                            old_destination=f'0x{old_dest:032x}' if accumulates else '')
     rows.sort(key=lambda r:r['issue_cycle'])
     write_csv(out/'dispatch_attempts.csv',attempts)
     write_csv(out/'vdot_executions.csv',rows)
@@ -165,6 +212,7 @@ def analyze(sig, mapping, expected, fuop, out, expected_latency):
                         issue_to_commit=r['issue_to_commit']) for r in rows]
     write_csv(out/'vadd_vdot_comparison.csv',comparison)
     print('VDOT_FST_PASS executions='+str(len(rows)))
+    return min(start for start, _ in windows), max(end for _, end in windows)
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -172,9 +220,10 @@ def main():
     ap.add_argument('--fst',type=Path,default=ROOT/'waveforms/vadd.fst')
     ap.add_argument('--library',type=Path,default=ROOT/'tools/fsttool'/('fstapi.dll' if os.name=='nt' else 'libfstapi.so'))
     ap.add_argument('--mapping',type=Path,help='CSV role,path,width; paths must come from this FST')
-    ap.add_argument('--expected',type=Path,help='expected.csv produced by build_vdot_wave.py')
-    ap.add_argument('--fuop',type=lambda x:int(x,0),help='actual VdotType operation value from this build')
+    ap.add_argument('--expected',type=Path,help='Expected instructions and register results for this image')
+    ap.add_argument('--fuop',type=lambda x:int(x,0),help='Default VdotType operation if omitted from expected.csv')
     ap.add_argument('--expected-latency',type=int,default=2)
+    ap.add_argument('--export-vcd',action='store_true',help='Export sampled dot execution ports and clock as VCD')
     ap.add_argument('--out',type=Path)
     args=ap.parse_args()
     out=(args.out or ROOT/'results'/('vdot_wave_analysis_'+datetime.now().strftime('%Y%m%d_%H%M%S_%f'))).resolve()
@@ -217,7 +266,10 @@ def main():
             (out/'discovery.txt').write_text(f'variables={len(variables)}\nvdot_named_signals={count}\n',encoding='ascii')
             print(f'FST_DISCOVERY_PASS variables={len(variables)} vdot_named_signals={count}')
             return 0
-        require(args.mapping and args.expected and args.fuop is not None,'analyze requires --mapping, --expected and --fuop')
+        require(args.mapping and args.expected,'analyze requires --mapping and --expected')
+        expected = read_csv(args.expected)
+        require(args.fuop is not None or all(r.get('fuop') for r in expected),
+                'supply --fuop or an operation value for each expected instruction')
         rows=read_csv(args.mapping)
         require(all(r['role'] and r['path'] and r['width'] for r in rows),'mapping still has empty entries')
         mapping={r['role']:r for r in rows}
@@ -233,13 +285,16 @@ def main():
         for t,h,bits in changes:
             for role in byhandle[h]:selected.append(dict(time=t,role=role,value=bits))
         write_csv(out/'selected_changes.csv',selected)
-        # GTKWave names are copied from real declarations. Nothing is inferred from instance spelling.
         gtkw=['[*] Selected signals from actual hierarchy','[dumpfile] "'+str(args.fst.resolve())+'"']
         for section in ('clock','cycle','timer','fetch.','decode.','dispatch.','in.','out.','wb.','commit.'):
             gtkw+=['- '+section]
             gtkw += [r['path'] for role,r in mapping.items() if role==section or role.startswith(section)]
         (out/'vdot.gtkw').write_text('\n'.join(gtkw)+'\n',encoding='utf-8')
-        analyze(Signals(changes,byhandle,widths),mapping,read_csv(args.expected),args.fuop,out,args.expected_latency)
+        sig = Signals(changes,byhandle,widths)
+        start, end = analyze(sig,mapping,expected,args.fuop,out,args.expected_latency)
+        if args.export_vcd:
+            timescale = fst.fst_info(lib,wave)['timescale_exp']
+            export_vcd(out/'vdot_window.vcd',sig,widths,timescale,start,end)
     return 0
 
 if __name__=='__main__':

@@ -132,7 +132,8 @@ def execute(args):
             with path.open('a', encoding='utf-8') as output:
                 output.write('\n' + str(error))
         base = int(row['LANDING_BASE'], 0)
-        valid, pc = benchmark.valid_execution(path.read_text(encoding='utf-8', errors='replace'), code, base)
+        terminal = row.get('terminal') or 'EXCEEDING CYCLE/INSTR LIMIT'
+        valid, pc = benchmark.valid_execution(path.read_text(encoding='utf-8', errors='replace'), code, base, terminal)
         result = dict(name=row['name'], M=row['M'], N=row['N'], K=row['K'], method=row['impl'], scope=row['scope'],
                       repeat=repeat, direction=direction, submission_order=order, started_utc=started,
                       seconds=round(time.monotonic()-began, 3), status='PASS' if valid else 'FAIL',

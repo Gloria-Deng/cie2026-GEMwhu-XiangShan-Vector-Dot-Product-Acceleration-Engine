@@ -1,0 +1,18 @@
+RECORDED_SOURCE_CHANGE_ACCEPTED path=rtl/xiangshan-patch/VDotU.scala change=comments_removed
+RECORDED_SOURCE_CHANGE_ACCEPTED path=rtl/xiangshan-patch/apply.sh change=comments_removed_and_tooling_adaptation
+RECORDED_SOURCE_CHANGE_ACCEPTED path=rtl/chisel/vdot/vdot/src/vdot/VDotUnit.scala change=comments_removed
+RECORDED_SOURCE_CHANGE_ACCEPTED path=nemu/apply_nemu_patch.py change=comments_removed_and_tooling_adaptation
+RECORDED_SOURCE_CHANGE_ACCEPTED path=tools/gen_cluster_programs.py change=comments_removed_and_tooling_adaptation
+HISTORICAL_SOURCE_CHANGED path=cluster/build.sbatch current_code_verified=false reason=record_actual_build_configuration
+RECORDED_SOURCE_CHANGE_ACCEPTED path=cluster/prepare_sources.py change=comments_removed
+HISTORICAL_SOURCE_CHANGED path=cluster/build_manifest.py current_code_verified=false reason=record_actual_build_configuration
+RECORDED_SOURCE_CHANGE_ACCEPTED path=cluster/run_suite.py change=comments_removed_and_tooling_adaptation
+RECORDED_SOURCE_CHANGE_ACCEPTED path=cluster/test.sbatch change=comments_removed
+RECORDED_SOURCE_CHANGE_ACCEPTED path=tools/run_instruction_cosim.py change=comments_removed
+RECORDED_SOURCE_CHANGE_ACCEPTED path=nemu/cosim/cosim_baseline.c change=comments_removed
+RECORDED_SOURCE_CHANGE_ACCEPTED path=nemu/cosim/probe_offsets.c change=comments_removed
+RECORDED_SOURCE_CHANGE_ACCEPTED path=nemu/cosim/rtl_vectors_to_cosim.py change=comments_removed
+independent: baseline 5.500000 cycles, vdot 1.500000 cycles, speedup 3.666667x, reduction 72.7273%
+dependent: baseline 28.000000 cycles, vdot 14.000000 cycles, speedup 2.000000x, reduction 50.0000%
+COMPLETE 48 successful measurements; tables: C:\Users\lenovo\.codex\visualizations\2026\10\29\01a18826-b447-7e43-9eb3-a9fa543a2e72\program_check_20261104\latency_replay
+CURRENT_CODE_VERIFIED=false; only saved measurements were recalculated

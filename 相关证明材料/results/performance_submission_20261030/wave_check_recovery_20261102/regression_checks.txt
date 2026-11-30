@@ -1,0 +1,1 @@
+PASS: actual colored and plain output accepted; wrong PC, disabled DiffTest, abort, failed check, duplicate terminal PC, missing and empty waveform rejected.

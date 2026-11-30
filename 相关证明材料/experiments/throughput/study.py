@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import csv
 from datetime import datetime, timezone
+import gzip
 import hashlib
 import math
 import os
@@ -551,13 +552,16 @@ def analyze(folder, out):
         expected_repeats = next(iter(repeats))
     for row in runs:
         path = folder / row["output"]
-        if not path.is_file() or sha(path) != row["output_sha256"]:
+        compressed = path.with_name(path.name + ".gz")
+        output = path.read_bytes() if path.is_file() else gzip.decompress(compressed.read_bytes())
+        if hashlib.sha256(output).hexdigest() != row["output_sha256"]:
             raise ValueError("执行输出已变化：" + str(path))
         if row["measurement_kind"] == "XIANGSHAN_CYCLES" and row["status"] == "PASS":
             program = next((p for p in programs if p["name"] == row["name"]), None)
             if program is None:
                 raise ValueError("找不到对应程序")
-            parsed = classify(path.read_text(encoding="utf-8", errors="replace"), int(row["exit_code"]), program)
+            text = output.decode("utf-8", errors="replace").replace("\r\n", "\n")
+            parsed = classify(text, int(row["exit_code"]), program)
             if parsed["status"] != "PASS" or str(parsed["cycles_lower"]) != row["cycles_lower"]:
                 raise ValueError("结果表与原始输出不一致")
     fits, summaries = summarize(programs, runs, expected_repeats, expected_ns)

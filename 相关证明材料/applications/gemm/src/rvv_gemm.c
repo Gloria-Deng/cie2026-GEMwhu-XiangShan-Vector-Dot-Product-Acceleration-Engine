@@ -15,7 +15,7 @@ const char *rvv_gemm_backend(void)
 
 static int valid_method(enum rvv_gemm_method method)
 {
-    return method == RVV_GEMM_DOT || method == RVV_GEMM_OUTER;
+    return method == RVV_GEMM_DOT || method == RVV_GEMM_OUTER || method == RVV_GEMM_OUTER_ROWS;
 }
 
 static int valid_dimensions(size_t m, size_t n, size_t k)
@@ -142,6 +142,59 @@ static void outer_row(const int8_t *a, const int8_t *b, int32_t *c, size_t n, si
     }
 }
 
+#if defined(RVV_GEMM_ASM)
+#define OUTER_INIT(vd) "vmv.v.i v" #vd ",0\n\t"
+#define OUTER_ACC(vd, left) \
+    "lb t0,0(%[" #left "])\n\t" \
+    "vwmacc.vx v" #vd ",t0,v26\n\t" \
+    "addi %[" #left "],%[" #left "],1\n\t"
+#define OUTER_STORE(vd, out) "vse32.v v" #vd ",(%[" #out "])\n\t"
+#define OUTER_START "vsetvli %[vl],%[remain],e32,m4,ta,ma\n\t"
+#define OUTER_LOOP \
+    "vsetvli zero,%[vl],e16,m2,ta,ma\n\t" \
+    "1: vle8.v v24,(%[right])\n\t" \
+    "vsext.vf2 v26,v24\n\t"
+#define OUTER_END \
+    "add %[right],%[right],%[n]\n\t" \
+    "addi %[count],%[count],-1\n\t" \
+    "bnez %[count],1b\n\t" \
+    "vsetvli zero,%[vl],e32,m4,ta,ma\n\t"
+
+static void outer_rows(const int8_t *a, const int8_t *b, int32_t *c,
+                       size_t n, size_t k, int four_rows)
+{
+    for (size_t j = 0, vl; j < n; j += vl) {
+        const int8_t *left0 = a, *right = b + j;
+        size_t count = k, remain = n - j;
+        int32_t *out0 = c + j;
+        if (four_rows) {
+            const int8_t *left1 = a + k, *left2 = left1 + k, *left3 = left2 + k;
+            int32_t *out1 = out0 + n, *out2 = out1 + n, *out3 = out2 + n;
+            __asm__ volatile(
+                OUTER_START OUTER_INIT(8) OUTER_INIT(12) OUTER_INIT(16) OUTER_INIT(20)
+                OUTER_LOOP
+                OUTER_ACC(8, left0) OUTER_ACC(12, left1) OUTER_ACC(16, left2) OUTER_ACC(20, left3)
+                OUTER_END
+                OUTER_STORE(8, out0) OUTER_STORE(12, out1) OUTER_STORE(16, out2) OUTER_STORE(20, out3)
+                : [vl] "=&r"(vl), [count] "+&r"(count), [right] "+&r"(right),
+                  [left0] "+&r"(left0), [left1] "+&r"(left1),
+                  [left2] "+&r"(left2), [left3] "+&r"(left3)
+                : [remain] "r"(remain), [n] "r"(n), [out0] "r"(out0), [out1] "r"(out1),
+                  [out2] "r"(out2), [out3] "r"(out3)
+                : "t0", "v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15",
+                  "v16", "v17", "v18", "v19", "v20", "v21", "v22", "v23",
+                  "v24", "v26", "v27", "memory");
+        } else {
+            __asm__ volatile(
+                OUTER_START OUTER_INIT(8) OUTER_LOOP OUTER_ACC(8, left0) OUTER_END OUTER_STORE(8, out0)
+                : [vl] "=&r"(vl), [count] "+&r"(count), [right] "+&r"(right), [left0] "+&r"(left0)
+                : [remain] "r"(remain), [n] "r"(n), [out0] "r"(out0)
+                : "t0", "v8", "v9", "v10", "v11", "v24", "v26", "v27", "memory");
+        }
+    }
+}
+#endif
+
 int rvv_gemm_packed(const int8_t *a, const int8_t *packed, int32_t *c,
                    size_t m, size_t n, size_t k, enum rvv_gemm_method method)
 {
@@ -152,7 +205,15 @@ int rvv_gemm_packed(const int8_t *a, const int8_t *packed, int32_t *c,
         for (size_t i = 0; i < m*n; i++) c[i] = 0;
         return 0;
     }
-    for (size_t i = 0; i < m; i++) {
+    size_t i = 0;
+#if defined(RVV_GEMM_ASM)
+    if (method == RVV_GEMM_OUTER_ROWS) {
+        for (; m - i >= 4; i += 4) outer_rows(a+i*k,packed,c+i*n,n,k,1);
+        for (; i < m; ++i) outer_rows(a+i*k,packed,c+i*n,n,k,0);
+        return 0;
+    }
+#endif
+    for (; i < m; ++i) {
         if (method == RVV_GEMM_DOT) dot_row(a+i*k,packed,c+i*n,n,k);
         else outer_row(a+i*k,packed,c+i*n,n,k);
     }

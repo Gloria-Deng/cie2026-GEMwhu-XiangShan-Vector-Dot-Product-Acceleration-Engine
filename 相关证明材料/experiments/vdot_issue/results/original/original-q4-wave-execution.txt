@@ -1,0 +1,15 @@
+VDOT03_CYCLES=0x000000000000021a
+emu compiled at Nov 25 2026, 22:56:35
+Using seed = 1
+Using simulated 1048576B flash
+dump wave to /tmp02/chensiyuan/gemwhu-issue-03-20261127/original-waves/q4_chain.fst...
+Core  0's Commit SHA is: 9e98cc2b43, dirty: 0
+Using simulated 256MB RAM
+The image is /tmp02/chensiyuan/gemwhu-issue-03-20261127/results/original/q4_chain-64.bin
+The reference model is /project/chensiyuan/vdot/gemwhu-lowbit-02-20261126/standalone-nemu/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x800001d8
+[0m[35mCore-0 instrCnt = 471, cycleCnt = 9,138, IPC = 0.051543
+[0m[34mSeed=1 Guest cycle spent: 9,144 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 218,160ms
+[0m

@@ -1,0 +1,14 @@
+武大超算 · VDotBench 首例脚本复跑
+2026-11-27 23:16:55–23:17:29（北京时间）
+作业 4655974 · 节点 n0361 · COMPLETED · 退出状态 0:0 · 作业用时 34 秒
+执行脚本 reproduce_first.sh，镜像 first_general_fixed8.bin。
+独立 NEMU 和香山 DiffTest 使用同一份已修正 mtval 的通用版参考库。
+
+以下为实际输出，已去除终端颜色字符。
+IMAGE PASS pc=0x8000504c instructions=190
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000504c
+Core-0 instrCnt = 196, cycleCnt = 4,937, IPC = 0.039700
+Host time spent: 33,077ms
+
+完整原始输出见 judge-rerun-4655974.txt.gz。

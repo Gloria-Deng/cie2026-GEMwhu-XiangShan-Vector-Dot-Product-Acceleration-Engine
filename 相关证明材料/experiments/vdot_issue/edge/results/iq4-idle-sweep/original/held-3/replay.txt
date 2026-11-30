@@ -1,0 +1,5 @@
+ACTIVITY_PASS transactions=1728 cycles=6912 start_ns=20 end_ns=69140
+- /tmp02/chensiyuan/gemwhu-task05-20261127/verification/task05/activity_tb.sv:62: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 69us; walltime 2.113 s; speed 32.714 us/s
+- Verilator: cpu 2.087 s on 1 threads; allocated 10 MB

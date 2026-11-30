@@ -1,0 +1,5 @@
+model,context,predicted_cycles,measured_cycles,prediction_minus_measured,prediction_error_pct,top1,fixed_cycles,q8_0_cycles,measured_change_vs_q8_0_pct,same_top1_as_q8_0
+q8_0,1,5482042,5482042,0,0.000,9038,256281,5482042,0.000,True
+q4_0,1,4226046,4225301,745,0.018,9038,256281,5482042,-22.925,True
+iq4_nl,1,8546403,8542020,4383,0.051,9038,256281,5482042,55.818,True
+mix_12,1,7991410,7985840,5570,0.070,9038,256281,5482042,45.673,True

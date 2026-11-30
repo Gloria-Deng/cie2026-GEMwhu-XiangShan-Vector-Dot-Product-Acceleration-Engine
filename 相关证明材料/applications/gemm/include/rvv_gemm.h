@@ -2,7 +2,7 @@
 #define RVV_GEMM_H
 #include "vdot_gemm.h"
 
-enum rvv_gemm_method { RVV_GEMM_DOT = 0, RVV_GEMM_OUTER = 1 };
+enum rvv_gemm_method { RVV_GEMM_DOT = 0, RVV_GEMM_OUTER = 1, RVV_GEMM_OUTER_ROWS = 2 };
 const char *rvv_gemm_backend(void);
 /* DOT uses the existing column-padded layout; OUTER uses row-major B. */
 int rvv_gemm_pack_b(const int8_t *b, size_t n, size_t k, int8_t *packed,

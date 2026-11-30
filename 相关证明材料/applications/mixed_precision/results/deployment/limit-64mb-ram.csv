@@ -1,0 +1,2 @@
+epsilon,status,model,gguf_bytes,memory_context,guest_peak_bytes,ram_span_bytes,heldout_delta_ppl,confirmation_delta_ppl,worst_delta_ppl,predicted_bos_cycles,measured_bos_cycles,measured_bos_token,runner_up,predicted_gap_cycles
+0.075,no_candidate,,,,,,,,,,,,,

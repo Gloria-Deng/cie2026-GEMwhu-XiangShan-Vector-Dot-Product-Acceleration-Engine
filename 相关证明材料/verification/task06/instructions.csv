@@ -1,0 +1,7 @@
+operation,mnemonic,competition_opcode,competition_funct6,general_opcode,general_funct6,funct3,source_elements,legal_vl,weight,reads_old_vd,vlen,sew,lmul,vm,vstart,result_bits,zeroed_upper_bits,illegal_mcause
+fixed8,vdot.vv,0x57,44,0x0b,5,2,8,any,int8,no,128,8,1,1,0,32,96,2
+acc,vdotacc.vv,0x57,46,0x0b,6,2,8 or 16,8|16,int8,yes,128,8,1,1,0,32,96,2
+q4_low,vdotq4lo.vv,0x0b,0,0x0b,0,2,16,16,low nibble minus 8,yes,128,8,1,1,0,32,96,2
+q4_high,vdotq4hi.vv,0x0b,1,0x0b,1,2,16,16,high nibble minus 8,yes,128,8,1,1,0,32,96,2
+iq4_low,vdotiq4lo.vv,0x0b,2,0x0b,2,2,16,16,low nibble codebook,yes,128,8,1,1,0,32,96,2
+iq4_high,vdotiq4hi.vv,0x0b,3,0x0b,3,2,16,16,high nibble codebook,yes,128,8,1,1,0,32,96,2

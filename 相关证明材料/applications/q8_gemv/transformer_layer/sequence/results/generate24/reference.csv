@@ -1,0 +1,4 @@
+method,position,q_max,k_max,v_max,attention_max,layer_max,logit_max,logit_rmse,top1,ref_top1
+f32_auto,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9038,9038
+k8_auto,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9038,9038
+kv8_auto,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9038,9038

@@ -1,0 +1,36 @@
+
+/tmp02/chensiyuan/gemwhu-outer4-07-20261127/pack-on-original/rvv_pack_00.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0000000080000046 <.data+0x46>:
+    80000046:	7179                	addi	sp,sp,-48
+    80000048:	f406                	sd	ra,40(sp)
+    8000004a:	f022                	sd	s0,32(sp)
+    8000004c:	0330000f          	fence	rw,rw
+    80000050:	c0002473          	rdcycle	s0
+    80000054:	0330000f          	fence	rw,rw
+    80000058:	00180597          	auipc	a1,0x180
+    8000005c:	fa858593          	addi	a1,a1,-88 # 0x80180000
+    80000060:	00044517          	auipc	a0,0x44
+    80000064:	76050513          	addi	a0,a0,1888 # 0x800447c0
+    80000068:	0f0000ef          	jal	0x80000158
+    8000006c:	0330000f          	fence	rw,rw
+    80000070:	c0002573          	rdcycle	a0
+    80000074:	0330000f          	fence	rw,rw
+    80000078:	00180797          	auipc	a5,0x180
+    8000007c:	f8878793          	addi	a5,a5,-120 # 0x80180000
+    80000080:	00000717          	auipc	a4,0x0
+    80000084:	1c170713          	addi	a4,a4,449 # 0x80000241
+    80000088:	001c4597          	auipc	a1,0x1c4
+    8000008c:	4f858593          	addi	a1,a1,1272 # 0x801c4580
+    80000090:	03c00613          	li	a2,60
+    80000094:	a039                	j	0x800000a2
+    80000096:	0785                	addi	a5,a5,1
+    80000098:	00b78b63          	beq	a5,a1,0x800000ae
+    8000009c:	00074603          	lbu	a2,0(a4)
+    800000a0:	0705                	addi	a4,a4,1
+    800000a2:	0007c683          	lbu	a3,0(a5)
+    800000a6:	fec688e3          	beq	a3,a2,0x80000096
+    800000aa:	f87ff0ef          	jal	0x80000030

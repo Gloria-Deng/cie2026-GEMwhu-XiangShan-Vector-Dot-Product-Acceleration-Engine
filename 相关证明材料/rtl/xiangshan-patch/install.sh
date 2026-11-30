@@ -4,6 +4,7 @@ set -euo pipefail
 DRY=0; CHECK=0; COPY=1
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 VDOT_UNIT_SRC="${VDOT_UNIT:-$SCRIPT_DIR/../chisel/vdot/vdot/src/vdot/VDotUnit.scala}"
+VDOT_ACC_SRC="$SCRIPT_DIR/../chisel/vdot/vdot/src/vdot/VDotAccUnit.scala"
 XS_ROOT_ARG="${XS_ROOT:-}"
 
 usage() {
@@ -242,8 +243,9 @@ EOF
 
 cat > "$WORK/old_vd.scla" <<'EOF'
   when (decodedInst.fuType === FuType.vdot.U) {
-    decodedInst.srcType(2) := SrcType.no
-    decodedInst.vpu.isDependOldVd := false.B
+    val isAcc = xiangshan.backend.fu.wrapper.VdotType.accumulates(decodedInst.fuOpType)
+    decodedInst.srcType(2) := Mux(isAcc, SrcType.vp, SrcType.no)
+    decodedInst.vpu.isDependOldVd := isAcc
     decodedInst.vpu.isWritePartVd := false.B
   }
 
@@ -255,11 +257,33 @@ EOF
 
 cat > "$WORK/dec_row.scla" <<'EOF'
     VDOT_VV      -> OPMVV(T, FuType.vdot, VdotType.vdot_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOTACC_VV   -> OPMVV(T, FuType.vdot, VdotType.vdotacc_vv, F, T, F, UopSplitType.VEC_VVV),
+EOF
+
+cat > "$WORK/q4_dec.scla" <<'EOF'
+    VDOTQ4LO_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4lo_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOTQ4HI_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
+EOF
+
+cat > "$WORK/iq4_dec.scla" <<'EOF'
+    VDOTIQ4LO_VV -> OPMVV(T, FuType.vdot, VdotType.vdotiq4lo_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOTIQ4HI_VV -> OPMVV(T, FuType.vdot, VdotType.vdotiq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
+EOF
+
+cat > "$WORK/q4_enc.scla" <<'EOF'
+  def VDOTQ4LO_VV = BitPat("b000000???????????010?????0001011")
+  def VDOTQ4HI_VV = BitPat("b000001???????????010?????0001011")
+EOF
+
+cat > "$WORK/iq4_enc.scla" <<'EOF'
+  def VDOTIQ4LO_VV = BitPat("b000010???????????010?????0001011")
+  def VDOTIQ4HI_VV = BitPat("b000011???????????010?????0001011")
 EOF
 
 cat > "$WORK/enc_obj.scla" <<'EOF'
 object XVdot {
   def VDOT_VV = BitPat("b101100???????????010?????1010111")
+  def VDOTACC_VV = BitPat("b101110???????????010?????1010111")
 }
 EOF
 
@@ -328,7 +352,7 @@ if [ "$CHECK" -eq 0 ]; then
 fi
 
 log "drift check against the delivery docs"
-drift "$SCRIPT_DIR/decode-payload.scala" "$WORK/dec_imports.scla" "$WORK/dec_row.scla" "$WORK/enc_obj.scla"
+drift "$SCRIPT_DIR/decode-payload.scala" "$WORK/dec_imports.scla" "$WORK/dec_row.scla" "$WORK/enc_obj.scla" "$WORK/q4_dec.scla" "$WORK/iq4_dec.scla" "$WORK/q4_enc.scla" "$WORK/iq4_enc.scla"
 
 if [ "$CHECK" -eq 1 ]; then
   :
@@ -337,6 +361,7 @@ else
     copy_in "$SCRIPT_DIR/VDotU.scala"   "$WRAP_DIR/VDotU.scala"
     copy_in "$SCRIPT_DIR/VdotCfg.scala" "$WRAP_DIR/VdotCfg.scala"
     copy_in "$VDOT_UNIT_SRC"            "$VDOT_DIR/VDotUnit.scala"
+    copy_in "$VDOT_ACC_SRC" "$VDOT_DIR/VDotAccUnit.scala"
   fi
 
   insert_if_absent "S1a FuType.vdot addType"        "$FU_TYPE" "val vdot = addType"        "$A_VSEGSTU"  "$WORK/fu_type.scla"
@@ -345,6 +370,8 @@ else
 
   insert_before_if_absent "S2a FuConfig.VdotCfg"          "$FU_CFG"  "val VdotCfg = FuConfig"  "$A_VIDIVCFG"   "$WORK/vdot_cfg.scla"
   insert_before_if_absent "D6 no old vd operand" "$DECUNIT" "when (decodedInst.fuType === FuType.vdot.U) {" "  decodedInst.vlsInstr := isVls" "$WORK/old_vd.scla"
+  sub_once "D6 packed accumulator source" "$DECUNIT" 'val isAcc = xiangshan.backend.fu.wrapper.VdotType.isVdotAcc(decodedInst.fuOpType)' 'val isAcc = xiangshan.backend.fu.wrapper.VdotType.accumulates(decodedInst.fuOpType)'
+  sub_once "D6 packed vector uop" "$DECUNIT" 'uopInfoGen.io.in.preInfo.isVecArith := inst.isVecArith' 'uopInfoGen.io.in.preInfo.isVecArith := inst.isVecArith || decodedInst.fuType === FuType.vdot.U'
   sub_once       "S2b VecArithFuConfigs += VdotCfg" "$FU_CFG"  "$A_VECFGS_OLD" "$A_VECFGS_NEW"
   sub_once       "S2c needVecCtrl += vdot"          "$FU_CFG"  "$A_VECCTRL_OLD" "$A_VECCTRL_NEW"
   sub_once       "S2d isVecArith += vdot"           "$FU_CFG"  "$A_ISVEC_OLD" "$A_ISVEC_NEW"
@@ -356,6 +383,10 @@ else
   insert_if_absent "D1 VecDecoder imports"              "$VECDEC" "import xiangshan.backend.decode.XVdot._" "$A_ZVBB_IMP" "$WORK/dec_imports.scla"
   insert_if_absent "D2 VecDecoder opmvv row"             "$VECDEC" "VDOT_VV      -> OPMVV("                  "$A_VPOPV"    "$WORK/dec_row.scla"
   append_block     "D3 Instructions.scala object XVdot" "$INSTS"  "object XVdot"                             "$WORK/enc_obj.scla"
+  insert_if_absent "D2 packed decode" "$VECDEC" "VDOTQ4LO_VV  ->" "VDOTACC_VV   -> OPMVV(" "$WORK/q4_dec.scla"
+  insert_if_absent "D3 packed encodings" "$INSTS" "def VDOTQ4LO_VV" "def VDOTACC_VV =" "$WORK/q4_enc.scla"
+  insert_if_absent "D2 IQ4_NL decode" "$VECDEC" "VDOTIQ4LO_VV ->" "VDOTQ4HI_VV  -> OPMVV(" "$WORK/iq4_dec.scla"
+  insert_if_absent "D3 IQ4_NL encodings" "$INSTS" "def VDOTIQ4LO_VV" "def VDOTQ4HI_VV =" "$WORK/iq4_enc.scla"
   remove_if_present "VX decode removal" "$VECDEC" "$A_VDOTVX_ROW"
   remove_if_present "VX encoding removal" "$INSTS" "$A_VDOTVX_BP"
 fi
@@ -395,11 +426,17 @@ expect 1 "$VECEX" "$A_VECEX_NEW" "D7 vdot legality output"
 expect 1 "$VECDEC"  "import xiangshan.backend.decode.XVdot._"  "D1 import XVdot"
 expect 1 "$VECDEC"  "import xiangshan.backend.fu.wrapper.VdotType" "D1 import VdotType"
 expect 1 "$VECDEC"  "VDOT_VV      -> OPMVV(T, FuType.vdot"        "D2 opmvv row"
+expect 1 "$VECDEC"  "VDOTACC_VV   -> OPMVV(T, FuType.vdot"        "D2 accumulator opmvv row"
+expect 1 "$VECDEC"  "VDOTQ4LO_VV  -> OPMVV(T, FuType.vdot"        "D2 packed low row"
+expect 1 "$VECDEC"  "VDOTQ4HI_VV  -> OPMVV(T, FuType.vdot"        "D2 packed high row"
 expect 1 "$INSTS"   "  def VDOT_VV = BitPat(\"b101100???????????010?????1010111\")" "D3 BitPat"
+expect 1 "$INSTS"   "  def VDOTACC_VV = BitPat(\"b101110???????????010?????1010111\")" "D3 accumulator BitPat"
+expect 1 "$INSTS"   "  def VDOTQ4LO_VV = BitPat(\"b000000???????????010?????0001011\")" "D3 packed low BitPat"
+expect 1 "$INSTS"   "  def VDOTQ4HI_VV = BitPat(\"b000001???????????010?????0001011\")" "D3 packed high BitPat"
 expect 0 "$VECDEC"  "VDOT_VX" "VV-only decoding"
 expect 0 "$INSTS"   "VDOT_VX" "VV-only encoding"
 if [ "$COPY" -eq 1 ]; then
-  for f in "$WRAP_DIR/VDotU.scala" "$WRAP_DIR/VdotCfg.scala" "$VDOT_DIR/VDotUnit.scala"; do
+  for f in "$WRAP_DIR/VDotU.scala" "$WRAP_DIR/VdotCfg.scala" "$VDOT_DIR/VDotUnit.scala" "$VDOT_DIR/VDotAccUnit.scala"; do
     if [ -f "$f" ]; then printf '  OK   copied %s\n' "$f"
     else printf '  BAD  missing %s\n' "$f"; fail=1; fi
   done

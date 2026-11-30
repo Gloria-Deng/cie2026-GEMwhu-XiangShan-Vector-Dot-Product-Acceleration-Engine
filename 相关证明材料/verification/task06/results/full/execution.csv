@@ -1,0 +1,11 @@
+program,profile,nemu,rtl,difftest,nemu_seconds,rtl_seconds,instructions,cycles
+suite_general_fixed8,general,pass,pass,pass,0.014,123.056,1125,12971
+suite_general_acc,general,pass,pass,pass,0.015,128.954,1138,13017
+suite_general_q4_low,general,pass,pass,pass,0.015,131.258,1143,13083
+suite_general_q4_high,general,pass,pass,pass,0.015,129.861,1143,13083
+suite_general_iq4_low,general,pass,pass,pass,0.015,130.853,1143,13083
+suite_general_iq4_high,general,pass,pass,pass,0.015,120.476,1143,13083
+comparison_general_fixed8,general,pass,pass,pass,0.009,42.317,196,4937
+comparison_competition_fixed8,competition,pass,pass,pass,0.021,46.706,196,4937
+comparison_general_acc,general,pass,pass,pass,0.010,42.988,199,4942
+comparison_competition_acc,competition,pass,pass,pass,0.011,44.788,199,4942

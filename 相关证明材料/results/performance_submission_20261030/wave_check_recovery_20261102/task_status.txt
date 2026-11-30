@@ -1,0 +1,8 @@
+2026-11-02T15:00:30+08:00
+       JOBID                   NAME      STATE       TIME NODELIST(REASON)
+     3952178            cie-gemm-72    PENDING       0:00 (QOSMaxCpuPerUserLimit)
+     3952177            cie-dot-348    RUNNING       0:12 n0375
+JobID                         JobName      State    Elapsed ExitCode 
+------------ ------------------------ ---------- ---------- -------- 
+3952177                   cie-dot-348    RUNNING   00:00:12      0:0 
+3952178                   cie-gemm-72    PENDING   00:00:00      0:0 

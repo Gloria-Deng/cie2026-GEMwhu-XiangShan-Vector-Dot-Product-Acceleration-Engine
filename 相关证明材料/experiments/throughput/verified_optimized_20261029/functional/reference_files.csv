@@ -1,0 +1,3 @@
+﻿role,path,sha256
+runner,/tmp/rvv-opt-reference-20261029/reference_runner,1f437ee2f61cc94da5d49d4e1da0c48efd75661a94a3f9afb6ea6f0410cb7811
+NEMU,/root/vdot-verify/full_build/NEMU/build/riscv64-nemu-interpreter-so,b8de67677ff4ff81838d998d208210be545efb1d1b7a51c0903df7e04054a299

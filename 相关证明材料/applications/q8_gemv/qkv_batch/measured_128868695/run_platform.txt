@@ -1,0 +1,13 @@
+XiangShan Kunminghu V2 RTL simulation, same emu and NEMU reference as Wuhan job 4553147.
+Emulator build compiled 2026-11-25 02:57:52. Toolchain xPack RISC-V GCC 14.2.0.
+Images compiled with the existing Stories15M model on the Wuhan University supercomputer.
+Timed on National Supercomputing Network Kunshan, kshctest CPU partition, one simulator per case.
+Pack and dot16 tasks: 128868695_0, _2, _4, _6, _8, _10.
+RVV outer product with ready weights: 128868987_1, _3, _5, _7, _9.
+Batch-3 RTL measurements: Wuhan University supercomputer, hpxg CPU partition, 4558713_1 and _2.
+Kunshan duplicate 128874742 was withdrawn while pending. The batch-3 NEMU check ran on the Kunshan login node.
+The final dispatcher check covered all six measured token counts on the Wuhan University supercomputer.
+The first dispatcher check used real QKV data at 1, 2 and 4 tokens on the Kunshan login node.
+Initial functional check: 128868694. Ready-weight RVV functional check: 128868984.
+Byte-for-byte check of the 279936-byte packed layout: 128869147.
+DiffTest and UART cycle reporting check with a short program: 128868547.

@@ -1,0 +1,292 @@
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc --version
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+Ubuntu LLVM version 21.1.5
+  Optimized build.
+
+  Registered Targets:
+    aarch64     - AArch64 (little endian)
+    aarch64_32  - AArch64 (little endian ILP32)
+    aarch64_be  - AArch64 (big endian)
+    amdgcn      - AMD GCN GPUs
+    arm         - ARM
+    arm64       - ARM64 (little endian)
+    arm64_32    - ARM64 (little endian ILP32)
+    armeb       - ARM (big endian)
+    avr         - Atmel AVR Microcontroller
+    bpf         - BPF (host endian)
+    bpfeb       - BPF (big endian)
+    bpfel       - BPF (little endian)
+    hexagon     - Hexagon
+    lanai       - Lanai
+    loongarch32 - 32-bit LoongArch
+    loongarch64 - 64-bit LoongArch
+    m68k        - Motorola 68000 family
+    mips        - MIPS (32-bit big endian)
+    mips64      - MIPS (64-bit big endian)
+    mips64el    - MIPS (64-bit little endian)
+    mipsel      - MIPS (32-bit little endian)
+    msp430      - MSP430 [experimental]
+    nvptx       - NVIDIA PTX 32-bit
+    nvptx64     - NVIDIA PTX 64-bit
+    ppc32       - PowerPC 32
+    ppc32le     - PowerPC 32 LE
+    ppc64       - PowerPC 64
+    ppc64le     - PowerPC 64 LE
+    r600        - AMD GPUs HD2XXX-HD6XXX
+    riscv32     - 32-bit RISC-V
+    riscv64     - 64-bit RISC-V
+    sparc       - Sparc
+    sparcel     - Sparc LE
+    sparcv9     - Sparc V9
+    spirv       - SPIR-V Logical
+    spirv32     - SPIR-V 32-bit
+    spirv64     - SPIR-V 64-bit
+    systemz     - SystemZ
+    thumb       - Thumb
+    thumbeb     - Thumb (big endian)
+    ve          - VE
+    wasm32      - WebAssembly 32-bit
+    wasm64      - WebAssembly 64-bit
+    x86         - 32-bit X86: Pentium-Pro and above
+    x86-64      - 64-bit X86: EM64T and AMD64
+    xcore       - XCore
+    xtensa      - Xtensa 32
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump --version
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump: /lib64/libcurl.so.4: no version information available (required by <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump)
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+Ubuntu LLVM version 21.1.5
+  Optimized build.
+
+
+  Registered Targets:
+    aarch64     - AArch64 (little endian)
+    aarch64_32  - AArch64 (little endian ILP32)
+    aarch64_be  - AArch64 (big endian)
+    amdgcn      - AMD GCN GPUs
+    arm         - ARM
+    arm64       - ARM64 (little endian)
+    arm64_32    - ARM64 (little endian ILP32)
+    armeb       - ARM (big endian)
+    avr         - Atmel AVR Microcontroller
+    bpf         - BPF (host endian)
+    bpfeb       - BPF (big endian)
+    bpfel       - BPF (little endian)
+    hexagon     - Hexagon
+    lanai       - Lanai
+    loongarch32 - 32-bit LoongArch
+    loongarch64 - 64-bit LoongArch
+    m68k        - Motorola 68000 family
+    mips        - MIPS (32-bit big endian)
+    mips64      - MIPS (64-bit big endian)
+    mips64el    - MIPS (64-bit little endian)
+    mipsel      - MIPS (32-bit little endian)
+    msp430      - MSP430 [experimental]
+    nvptx       - NVIDIA PTX 32-bit
+    nvptx64     - NVIDIA PTX 64-bit
+    ppc32       - PowerPC 32
+    ppc32le     - PowerPC 32 LE
+    ppc64       - PowerPC 64
+    ppc64le     - PowerPC 64 LE
+    r600        - AMD GPUs HD2XXX-HD6XXX
+    riscv32     - 32-bit RISC-V
+    riscv64     - 64-bit RISC-V
+    sparc       - Sparc
+    sparcel     - Sparc LE
+    sparcv9     - Sparc V9
+    spirv       - SPIR-V Logical
+    spirv32     - SPIR-V 32-bit
+    spirv64     - SPIR-V 64-bit
+    systemz     - SystemZ
+    thumb       - Thumb
+    thumbeb     - Thumb (big endian)
+    ve          - VE
+    wasm32      - WebAssembly 32-bit
+    wasm64      - WebAssembly 64-bit
+    x86         - 32-bit X86: Pentium-Pro and above
+    x86-64      - 64-bit X86: EM64T and AMD64
+    xcore       - XCore
+    xtensa      - Xtensa 32
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc --triple=riscv64 --mattr=+experimental-zvqdotq --show-encoding <WORK>/output/llvm21/0.7.s
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+<WORK>/output/llvm21/0.7.s:1:1: error: unrecognized instruction mnemonic
+vdot4a.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.7.s:2:1: error: unrecognized instruction mnemonic
+vdot4a.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.7.s:3:1: error: unrecognized instruction mnemonic
+vdot4a.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:4:1: error: unrecognized instruction mnemonic
+vdot4a.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.7.s:5:1: error: unrecognized instruction mnemonic
+vdot4au.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.7.s:6:1: error: unrecognized instruction mnemonic
+vdot4au.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.7.s:7:1: error: unrecognized instruction mnemonic
+vdot4au.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:8:1: error: unrecognized instruction mnemonic
+vdot4au.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.7.s:9:1: error: unrecognized instruction mnemonic
+vdot4asu.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.7.s:10:1: error: unrecognized instruction mnemonic
+vdot4asu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.7.s:11:1: error: unrecognized instruction mnemonic
+vdot4asu.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:12:1: error: unrecognized instruction mnemonic
+vdot4asu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.7.s:13:1: error: unrecognized instruction mnemonic
+vdot4aus.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:14:1: error: unrecognized instruction mnemonic
+vdot4aus.vx v8, v16, a4, v0.t
+^
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc --triple=riscv64 --show-encoding <WORK>/output/llvm21/0.0.1.s
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+<WORK>/output/llvm21/0.0.1.s:1:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdot.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.0.1.s:2:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdot.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.0.1.s:3:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdot.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.0.1.s:4:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdot.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.0.1.s:5:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotu.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.0.1.s:6:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.0.1.s:7:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotu.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.0.1.s:8:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.0.1.s:9:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotsu.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.0.1.s:10:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotsu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.0.1.s:11:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotsu.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.0.1.s:12:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotsu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.0.1.s:13:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotus.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.0.1.s:14:1: error: instruction requires the following: 'Zvqdotq' (Vector quad widening 4D Dot Product)
+vqdotus.vx v8, v16, a4, v0.t
+^
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc --triple=riscv64 --mattr=+experimental-zvdot4a8i --show-encoding <WORK>/output/llvm21/0.7.s
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+'+experimental-zvdot4a8i' is not a recognized feature for this target (ignoring feature)
+<WORK>/output/llvm21/0.7.s:1:1: error: unrecognized instruction mnemonic
+vdot4a.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.7.s:2:1: error: unrecognized instruction mnemonic
+vdot4a.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.7.s:3:1: error: unrecognized instruction mnemonic
+vdot4a.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:4:1: error: unrecognized instruction mnemonic
+vdot4a.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.7.s:5:1: error: unrecognized instruction mnemonic
+vdot4au.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.7.s:6:1: error: unrecognized instruction mnemonic
+vdot4au.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.7.s:7:1: error: unrecognized instruction mnemonic
+vdot4au.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:8:1: error: unrecognized instruction mnemonic
+vdot4au.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.7.s:9:1: error: unrecognized instruction mnemonic
+vdot4asu.vv v8, v16, v24
+^
+<WORK>/output/llvm21/0.7.s:10:1: error: unrecognized instruction mnemonic
+vdot4asu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm21/0.7.s:11:1: error: unrecognized instruction mnemonic
+vdot4asu.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:12:1: error: unrecognized instruction mnemonic
+vdot4asu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm21/0.7.s:13:1: error: unrecognized instruction mnemonic
+vdot4aus.vx v8, v16, a4
+^
+<WORK>/output/llvm21/0.7.s:14:1: error: unrecognized instruction mnemonic
+vdot4aus.vx v8, v16, a4, v0.t
+^
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc --triple=riscv64 --mattr=+experimental-zvqdotq --filetype=obj <WORK>/output/llvm21/0.0.1.s -o <WORK>/output/llvm21/0.0.1.o
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump -d --mattr=+experimental-zvqdotq <WORK>/output/llvm21/0.0.1.o
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump: /lib64/libcurl.so.4: no version information available (required by <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump)
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+
+<WORK>/output/llvm21/0.0.1.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b30c2457     	vqdot.vv	v8, v16, v24
+       4: b10c2457     	vqdot.vv	v8, v16, v24, v0.t
+       8: b3076457     	vqdot.vx	v8, v16, a4
+       c: b1076457     	vqdot.vx	v8, v16, a4, v0.t
+      10: a30c2457     	vqdotu.vv	v8, v16, v24
+      14: a10c2457     	vqdotu.vv	v8, v16, v24, v0.t
+      18: a3076457     	vqdotu.vx	v8, v16, a4
+      1c: a1076457     	vqdotu.vx	v8, v16, a4, v0.t
+      20: ab0c2457     	vqdotsu.vv	v8, v16, v24
+      24: a90c2457     	vqdotsu.vv	v8, v16, v24, v0.t
+      28: ab076457     	vqdotsu.vx	v8, v16, a4
+      2c: a9076457     	vqdotsu.vx	v8, v16, a4, v0.t
+      30: bb076457     	vqdotus.vx	v8, v16, a4
+      34: b9076457     	vqdotus.vx	v8, v16, a4, v0.t
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc --triple=riscv64 --filetype=obj <WORK>/output/llvm21/machine-words.s -o <WORK>/output/llvm21/machine-words.o
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+$ <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump -d --mattr=+experimental-zvqdotq <WORK>/output/llvm21/machine-words.o
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump: /lib64/libcurl.so.4: no version information available (required by <WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump)
+<WORK>/llvm21-focal/usr/lib/llvm-21/bin/llvm-objdump: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+
+<WORK>/output/llvm21/machine-words.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b30c2457     	vqdot.vv	v8, v16, v24
+       4: b10c2457     	vqdot.vv	v8, v16, v24, v0.t
+       8: b3076457     	vqdot.vx	v8, v16, a4
+       c: b1076457     	vqdot.vx	v8, v16, a4, v0.t
+      10: a30c2457     	vqdotu.vv	v8, v16, v24
+      14: a10c2457     	vqdotu.vv	v8, v16, v24, v0.t
+      18: a3076457     	vqdotu.vx	v8, v16, a4
+      1c: a1076457     	vqdotu.vx	v8, v16, a4, v0.t
+      20: ab0c2457     	vqdotsu.vv	v8, v16, v24
+      24: a90c2457     	vqdotsu.vv	v8, v16, v24, v0.t
+      28: ab076457     	vqdotsu.vx	v8, v16, a4
+      2c: a9076457     	vqdotsu.vx	v8, v16, a4, v0.t
+      30: bb076457     	vqdotus.vx	v8, v16, a4
+      34: b9076457     	vqdotus.vx	v8, v16, a4, v0.t
+LLVM_MACHINE_WORDS_PASS count=14

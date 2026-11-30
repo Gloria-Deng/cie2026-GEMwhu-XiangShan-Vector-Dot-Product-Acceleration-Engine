@@ -13,6 +13,7 @@ xs = run/'XiangShan'; nm = run/'NEMU'
 copies = {
  'rtl/xiangshan-patch/VDotU.scala':xs/'src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala',
  'rtl/chisel/vdot/vdot/src/vdot/VDotUnit.scala':xs/'src/main/scala/vdot/VDotUnit.scala',
+ 'rtl/chisel/vdot/vdot/src/vdot/VDotAccUnit.scala':xs/'src/main/scala/vdot/VDotAccUnit.scala',
 }
 for source, dest in copies.items():
     if sha(root/source) != sha(dest): raise SystemExit('patched source mismatch: '+source)

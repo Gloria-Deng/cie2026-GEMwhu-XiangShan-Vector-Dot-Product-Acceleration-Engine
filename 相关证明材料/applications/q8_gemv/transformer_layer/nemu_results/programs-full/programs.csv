@@ -1,0 +1,4 @@
+method,image,ok_pc,bad_pc
+rvv,rvv.bin,0x8000017c,0x800006c0
+all_dot16,all_dot16.bin,0x80000174,0x800006b8
+functional,functional.bin,0x80000168,0x800006ac

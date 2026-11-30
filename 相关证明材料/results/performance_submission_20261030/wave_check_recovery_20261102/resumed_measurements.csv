@@ -1,0 +1,3 @@
+task,job_id,script,submitted
+dot,3952177,recovery_05_dot.sbatch,2026-11-02T14:59:51.089358
+gemm,3952178,recovery_06_gemm.sbatch,2026-11-02T14:59:51.118173

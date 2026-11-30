@@ -1,0 +1,29 @@
+--- a/src/vdot_gemm_acc16.c
++++ b/src/vdot_gemm_acc16.c
+@@ -20,25 +20,7 @@
+     if (!bytes || !b || !packed) return -1;
+     if (capacity < bytes) return -2;
+     size_t stride = bytes / n;
+-    size_t col = 0;
+-    for (; n - col >= 4; col += 4) {
+-        int8_t *dst0 = packed + col * stride;
+-        int8_t *dst1 = dst0 + stride, *dst2 = dst1 + stride, *dst3 = dst2 + stride;
+-        for (size_t q = 0; q < k; ++q) {
+-            const int8_t *src = b + q * n + col;
+-            dst0[q] = src[0];
+-            dst1[q] = src[1];
+-            dst2[q] = src[2];
+-            dst3[q] = src[3];
+-        }
+-        for (size_t q = k; q < stride; ++q) {
+-            dst0[q] = 0;
+-            dst1[q] = 0;
+-            dst2[q] = 0;
+-            dst3[q] = 0;
+-        }
+-    }
+-    for (; col < n; ++col) {
++    for (size_t col = 0; col < n; ++col) {
+         int8_t *dst = packed + col * stride;
+         for (size_t q = 0; q < k; ++q) dst[q] = b[q * n + col];
+         for (size_t q = k; q < stride; ++q) dst[q] = 0;

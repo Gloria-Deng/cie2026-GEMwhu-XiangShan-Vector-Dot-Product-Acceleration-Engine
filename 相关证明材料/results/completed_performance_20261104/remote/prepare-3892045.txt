@@ -1,0 +1,3 @@
+previous_job=3892044 state=TIMEOUT
+Resuming existing C++ build: /project/chensiyuan/vdot/performance_20261030/current_build/XiangShan/build/verilator-compile; jobs=4
+[2026-11-01T08:32:03.028] error: *** JOB 3892045 ON n0347 CANCELLED AT 2026-11-01T08:32:03 DUE TO TIME LIMIT ***

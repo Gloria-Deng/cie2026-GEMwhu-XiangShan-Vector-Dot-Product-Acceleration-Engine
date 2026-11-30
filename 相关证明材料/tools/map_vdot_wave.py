@@ -13,6 +13,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--hierarchy', required=True, type=Path)
     parser.add_argument('--out', required=True, type=Path)
+    parser.add_argument('--accumulate', action='store_true', help='Map the old destination input of vdotacc.vv')
     args = parser.parse_args()
     with gzip.open(args.hierarchy, 'rt', encoding='utf-8-sig', newline='') as stream:
         variables = list(csv.DictReader(stream))
@@ -42,6 +43,8 @@ def main():
     for role, port in dict(valid='io_in_valid', ready='io_in_ready', op='io_in_bits_ctrl_fuOpType',
                            src0='io_in_bits_data_src_0', src1='io_in_bits_data_src_1').items():
         add('in.' + role, unit + '.' + port)
+    if args.accumulate:
+        add('in.src2', unit + '.io_in_bits_data_src_2')
     for role, suffix in dict(rob='robIdx_value', flag='robIdx_flag', pdest='pdest').items():
         add('in.' + role, exu + '.io_in_bits_' + suffix)
     for role, port in dict(valid='io_out_valid', ready='io_out_ready', rob='io_out_bits_ctrl_robIdx_value',

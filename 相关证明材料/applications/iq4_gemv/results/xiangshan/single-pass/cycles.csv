@@ -1,0 +1,4 @@
+method,seed,cycles,matched_fp32_rows,matched_integer_blocks
+upstream_rvv,1,535930,864,0
+software_decode,1,215919,864,0
+hardware_packed,1,136259,864,0

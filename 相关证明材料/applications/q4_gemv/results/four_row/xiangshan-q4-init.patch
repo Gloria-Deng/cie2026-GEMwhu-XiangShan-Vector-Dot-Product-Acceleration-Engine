@@ -1,0 +1,63 @@
+diff --git a/src/main/scala/xiangshan/backend/decode/Instructions.scala b/src/main/scala/xiangshan/backend/decode/Instructions.scala
+--- a/src/main/scala/xiangshan/backend/decode/Instructions.scala
++++ b/src/main/scala/xiangshan/backend/decode/Instructions.scala
+@@ -31,4 +31,5 @@
+   def VDOTACC_VV = BitPat("b101110???????????010?????1010111")
+   def VDOTQ4LO_VV = BitPat("b000000???????????010?????0001011")
+   def VDOTQ4HI_VV = BitPat("b000001???????????010?????0001011")
++  def VDOTQ4INIT_VV = BitPat("b000100???????????010?????0001011")
+ }
+diff --git a/src/main/scala/xiangshan/backend/decode/VecDecoder.scala b/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
+--- a/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
++++ b/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
+@@ -445,6 +445,7 @@
+     VDOTACC_VV   -> OPMVV(T, FuType.vdot, VdotType.vdotacc_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOTQ4LO_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4lo_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOTQ4HI_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOTQ4INIT_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4init_vv, F, T, F, UopSplitType.VEC_VVV),
+   )
+ 
+   val opmvx: Array[(BitPat, XSDecodeBase)] = Array(
+diff --git a/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala b/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
+--- a/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
++++ b/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
+@@ -28,18 +28,20 @@
+ import vdot.VDotAccUnit
+ 
+ object VdotType {
+-  def vdot_vv = "b00_110_0_111".U
+-  def vdotacc_vv = "b00_110_1_000".U
+-  def vdotq4lo_vv = "b00_110_1_001".U
+-  def vdotq4hi_vv = "b00_110_1_010".U
++  // Control bits: Q4, IQ4, high nibble, allow 16, read old destination.
++  def vdot_vv = "b0011_00000".U
++  def vdotacc_vv = "b0011_00011".U
++  def vdotq4lo_vv = "b0011_10011".U
++  def vdotq4hi_vv = "b0011_10111".U
++  def vdotq4init_vv = "b0011_10010".U
+   def isVdot(fuOpType: UInt): Bool = fuOpType === vdot_vv
+   def isVdotAcc(fuOpType: UInt): Bool = fuOpType === vdotacc_vv
+-  def isQ4(fuOpType: UInt): Bool = fuOpType === vdotq4lo_vv || fuOpType === vdotq4hi_vv
+-  def accumulates(fuOpType: UInt): Bool = isVdotAcc(fuOpType) || isQ4(fuOpType)
++  def isQ4(fuOpType: UInt): Bool = fuOpType(4)
++  def accumulates(fuOpType: UInt): Bool = fuOpType(0)
+ }
+ 
+ class VDotU(cfg: FuConfig)(implicit p: Parameters) extends VecPipedFuncUnit(cfg) {
+-  XSError(io.in.valid && !VdotType.isVdot(fuOpType) && !VdotType.accumulates(fuOpType),
++  XSError(io.in.valid && !VdotType.isVdot(fuOpType) && !VdotType.isVdotAcc(fuOpType) && !VdotType.isQ4(fuOpType),
+     "VDotU OpType not supported")
+ 
+   private val dot = Module(new VDotAccUnit(earlyPairSum = true, carrySaveReduction = true, packedQ4 = true))
+@@ -49,9 +51,9 @@
+   dot.io.vs2 := vs2
+   dot.io.oldVd := oldVd(31, 0)
+   dot.io.accumulate := isAcc
+-  dot.io.useUpper := isAcc && vl === 16.U
++  dot.io.useUpper := fuOpType(1) && vl === 16.U
+   dot.io.q4.get := VdotType.isQ4(fuOpType)
+-  dot.io.highNibble.get := fuOpType === VdotType.vdotq4hi_vv
++  dot.io.highNibble.get := fuOpType(2)
+   io.out.bits.res.data := dot.io.vd
+ 
+   private val sewIllegal = outVecCtrl.vsew =/= VSew.e8

@@ -1,0 +1,4 @@
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80002434
+Core-0 instrCnt = 13,078, cycleCnt = 13,847, IPC = 0.944465
+Seed=1 Guest cycle spent: 13,853 (this will be different from cycleCnt if emu loads a snapshot)

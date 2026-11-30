@@ -1,0 +1,12 @@
+mode,model,image,image_bytes,gguf,gguf_bytes,context,prompt_tokens,new_tokens,dump_bytes
+demo,q8_0,images/demo/q8_0/inference.bin,26724096,models/q8_0.gguf,26671328,21,14,8,535160
+demo,mix_30,images/demo/mix_30/inference.bin,21701440,models/mix_30.gguf,21648608,21,14,8,535160
+demo,mix_21,images/demo/mix_21/inference.bin,16720256,models/mix_21.gguf,16667360,21,14,8,535160
+demo,mix_12,images/demo/mix_12/inference.bin,15559040,models/mix_12.gguf,15506144,21,14,8,535160
+demo,mix_35,images/demo/mix_35/inference.bin,14522176,models/mix_35.gguf,14469344,21,14,8,535160
+timing,q8_0,images/timing/q8_0/inference.bin,26443456,models/q8_0.gguf,26671328,1,1,1,
+timing,q4_0,images/timing/q4_0/inference.bin,14241536,models/q4_0.gguf,14469344,1,1,1,
+timing,iq4_nl,images/timing/iq4_nl/inference.bin,14241536,models/iq4_nl.gguf,14469344,1,1,1,
+timing,mix_12,images/timing/mix_12/inference.bin,15278336,models/mix_12.gguf,15506144,1,1,1,
+timing,mix_30,images/timing/mix_30/inference.bin,21420800,models/mix_30.gguf,21648608,1,1,1,
+timing,mix_21,images/timing/mix_21/inference.bin,16439552,models/mix_21.gguf,16667360,1,1,1,

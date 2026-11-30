@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "tag": "a2_correct",
+  "emu": "/project/chensiyuan/vdot/performance_20261030/current_build/XiangShan/build/emu",
+  "emu_sha256": "b57fbb47e6caa83df02e77bae81570e1d8197c775a1314735ebf886a748c56cd",
+  "library": "/project/chensiyuan/vdot/performance_20261030/current_build/NEMU/build/riscv64-nemu-interpreter-so",
+  "library_sha256": "f809be64a79323e6149bbb943972c423949296cbd02c6aeb02a5e33c9d1694dd",
+  "programs_dir": "/project/chensiyuan/vdot/performance_20261030/current_build/programs",
+  "manifest_sha256": "d8e7af6d5201b1c38537e7f50fc0370361ac2f339bf0001aabb5413372a678a8",
+  "runs": [
+    {
+      "ok": true,
+      "pc": "0x80000150",
+      "reason": "cycle landing PC checked",
+      "name": "bench_dependent_vdot_n16",
+      "repeat": 0,
+      "kind": "benchmark",
+      "command": [
+        "/project/chensiyuan/vdot/performance_20261030/current_build/XiangShan/build/emu",
+        "-i",
+        "/project/chensiyuan/vdot/performance_20261030/current_build/programs/bench_dependent_vdot_n16.bin",
+        "--diff=/project/chensiyuan/vdot/performance_20261030/current_build/NEMU/build/riscv64-nemu-interpreter-so",
+        "--ram-size=256MB",
+        "--no-squash",
+        "-s",
+        "1",
+        "-C",
+        "31920"
+      ],
+      "log": "bench_dependent_vdot_n16_r0.log",
+      "wall_seconds": 255.7,
+      "diff_lines": [],
+      "judge": "PASS"
+    },
+    {
+      "ok": true,
+      "pc": "0x80000088",
+      "reason": "terminal PC checked",
+      "name": "vadd_full_register",
+      "repeat": 0,
+      "kind": "vadd",
+      "command": [
+        "/project/chensiyuan/vdot/performance_20261030/current_build/XiangShan/build/emu",
+        "-i",
+        "/project/chensiyuan/vdot/performance_20261030/current_build/programs/vadd_full_register.bin",
+        "--diff=/project/chensiyuan/vdot/performance_20261030/current_build/NEMU/build/riscv64-nemu-interpreter-so",
+        "--ram-size=256MB",
+        "--no-squash",
+        "-s",
+        "1",
+        "-C",
+        "32200"
+      ],
+      "log": "vadd_full_register_r0.log",
+      "wall_seconds": 213.5,
+      "diff_lines": [],
+      "judge": "PASS"
+    }
+  ],
+  "all_ok": true
+}

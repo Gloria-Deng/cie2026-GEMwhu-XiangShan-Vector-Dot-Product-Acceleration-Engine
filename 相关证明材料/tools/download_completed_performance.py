@@ -18,7 +18,7 @@ from pathlib import Path
 import hashlib,json,sys,tarfile
 root=Path(sys.argv[1]).resolve()
 names=['dot_measurements','gemm_measurements','optimized_programs','gemm_programs','hello',
-       'materials/results/vdot_wave_20261106_231147_4127407','current_source_check',
+       'materials/results/vdot_wave_20261102_091822_3950526','current_source_check',
        'recovery_source_check','dot_functional','gemm_functional','wave_functional','tasks']
 names += [p.name for p in root.iterdir() if p.is_file() and p.suffix in ('.txt','.csv')
           and not p.name.startswith('completed_export_')]

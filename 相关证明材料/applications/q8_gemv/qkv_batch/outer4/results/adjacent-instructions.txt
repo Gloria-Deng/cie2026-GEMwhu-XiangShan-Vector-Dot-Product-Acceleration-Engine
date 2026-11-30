@@ -1,0 +1,16 @@
+outer4_ready
+rdcycle
+fence
+fence
+outer4_ggml
+rdcycle
+fence
+fence
+rvv_ready
+rdcycle
+fence
+fence
+dot16
+rdcycle
+fence
+fence

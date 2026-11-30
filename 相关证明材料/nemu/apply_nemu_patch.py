@@ -56,9 +56,13 @@ config CUSTOM_VDOT
   depends on RVV
   default n
   help
-    Enable the non-standard vdot.vv instruction: a signed int8 dot product
+    Enable the non-standard vdot.vv and vdotacc.vv instructions. vdot.vv is
+    a signed int8 dot product
     over the low 8 elements of vs1/vs2 written to vd element 0, with the rest
     of the destination register cleared. SEW=8, VLEN=128, unmasked.
+    vdotacc.vv adds the dot product of 8 or 16 elements to the old low word.
+    vdotq4lo.vv and vdotq4hi.vv accumulate 16 Q4_0 nibble by int8 products.
+    vdotiq4lo.vv and vdotiq4hi.vv use the GGML IQ4_NL codebook.
 """
 
 NAME_LIST_ANCHOR = """#ifdef CONFIG_RVV
@@ -66,7 +70,7 @@ NAME_LIST_ANCHOR = """#ifdef CONFIG_RVV
 """
 
 NAME_LIST_NEW = """#ifdef CONFIG_CUSTOM_VDOT
-#define VDOT_INSTR_TERNARY(f) f(vdot)
+#define VDOT_INSTR_TERNARY(f) f(vdot) f(vdotacc) f(vdotq4lo) f(vdotq4hi) f(vdotiq4lo) f(vdotiq4hi)
 #else
 #define VDOT_INSTR_TERNARY(f)
 #endif
@@ -82,10 +86,21 @@ WIRE_NEW = ("  XVEXP2_INSTR_TERNARY(f) \\\n"
 
 DECODE_ANCHOR = '  def_INSTR_TAB("101101 ? ????? ????? ??? ????? ????? ??", vmacc);'
 DECODE_NEW = ("""
-
+#ifdef CONFIG_CUSTOM_VDOT
   def_INSTR_TAB("101100 ? ????? ????? ??? ????? ????? ??", vdot);
+  def_INSTR_TAB("101110 ? ????? ????? ??? ????? ????? ??", vdotacc);
+#endif
 """
               + DECODE_ANCHOR)
+
+Q4_DECODE_ANCHOR = '  def_INSTR_IDTAB("??????? ????? ????? ??? ????? 10101 ??", OP_V  , OP_V);'
+Q4_DECODE_NEW = Q4_DECODE_ANCHOR + """
+#ifdef CONFIG_CUSTOM_VDOT
+  def_INSTR_IDTAB("000000? ????? ????? 010 ????? 00010 11", OP_V, vdotq4lo);
+  def_INSTR_IDTAB("000001? ????? ????? 010 ????? 00010 11", OP_V, vdotq4hi);
+  def_INSTR_IDTAB("000010? ????? ????? 010 ????? 00010 11", OP_V, vdotiq4lo);
+  def_INSTR_IDTAB("000011? ????? ????? 010 ????? 00010 11", OP_V, vdotiq4hi);
+#endif"""
 
 HELPER_ANCHOR = """//op-m
 def_EHelper(vredsum) {"""
@@ -93,10 +108,15 @@ def_EHelper(vredsum) {"""
 HELPER_NEW = """//op-m
 
 
+#ifdef CONFIG_CUSTOM_VDOT
 #define VDOT_NLANES 8
 #define VDOT_SEW_INDEX 0
 
-def_EHelper(vdot) {
+static const int8_t vdot_iq4_values[16] = {
+  -127, -104, -83, -65, -49, -35, -22, -10, 1, 13, 25, 38, 53, 69, 89, 113
+};
+
+static inline void exec_vdot_common(Decode *s, bool accumulate, int q4_shift, bool iq4) {
   require_vector(true);
   if (vtype->vsew != VDOT_SEW_INDEX) {
     Log("vdot.vv requires SEW=8, vtype.vsew=%u", (unsigned)vtype->vsew);
@@ -110,17 +130,30 @@ def_EHelper(vdot) {
     longjmp_exception(EX_II);
   }
 
-  int64_t acc = 0;
-  for (word_t idx = 0; idx < VDOT_NLANES; idx++) {
-
-
+  unsigned count = VDOT_NLANES;
+  uint32_t acc = 0;
+  if (accumulate) {
+    if (vl->val != 8 && vl->val != 16) {
+      longjmp_exception(EX_II);
+    }
+    if (q4_shift >= 0 && vl->val != 16) {
+      longjmp_exception(EX_II);
+    }
+    count = vl->val;
+    rtlreg_t old;
+    get_vreg(id_dest->reg, 0, &old, 2, 0, 0, 0);
+    acc = (uint32_t)old;
+  }
+  for (word_t idx = 0; idx < count; idx++) {
     rtlreg_t a, b;
     get_vreg(id_src2->reg, idx, &a, vtype->vsew, vtype->vlmul, 1, 0);
     get_vreg(id_src->reg,  idx, &b, vtype->vsew, vtype->vlmul, 1, 0);
-    acc += (int64_t)a * (int64_t)b;
+    if (q4_shift >= 0) {
+      int index = ((uint8_t)b >> q4_shift) & 15;
+      b = (int64_t)(iq4 ? vdot_iq4_values[index] : index - 8);
+    }
+    acc += (uint32_t)((int64_t)a * (int64_t)b);
   }
-
-
   for (int i = 0; i < VLEN / 8; i++) {
     set_vreg(id_dest->reg, i, 0, VDOT_SEW_INDEX, vtype->vlmul, 0);
   }
@@ -131,6 +164,31 @@ def_EHelper(vdot) {
   vstart->val = 0;
 }
 
+def_EHelper(vdot) {
+  exec_vdot_common(s, false, -1, false);
+}
+
+def_EHelper(vdotacc) {
+  exec_vdot_common(s, true, -1, false);
+}
+
+def_EHelper(vdotq4lo) {
+  exec_vdot_common(s, true, 0, false);
+}
+
+def_EHelper(vdotq4hi) {
+  exec_vdot_common(s, true, 4, false);
+}
+
+def_EHelper(vdotiq4lo) {
+  exec_vdot_common(s, true, 0, true);
+}
+
+def_EHelper(vdotiq4hi) {
+  exec_vdot_common(s, true, 4, true);
+}
+#endif
+
 """ + HELPER_ANCHOR
 
 
@@ -140,6 +198,41 @@ VCOMMON_INSERT = "  IFDEF(CONFIG_SHARE, csr_difftest_mark_dirty());\n"
 
 BUILD_MK_ANCHOR = "CFLAGS  := -MMD -Wall -Werror $(INCLUDES) $(CFLAGS) $(PGO_FLAGS)"
 BUILD_MK_NEW = "CFLAGS  := -MMD -Wall -Wno-error $(INCLUDES) $(CFLAGS) $(PGO_FLAGS)"
+
+FFLAGS_ANCHOR = """  fcsr->fflags.val = fcsr->fflags.val | f;
+  fflags->val = fcsr->fflags.val;
+"""
+
+FFLAGS_NEW = """  uint32_t previous_flags = fcsr->fflags.val;
+  fcsr->fflags.val = previous_flags | f;
+  fflags->val = fcsr->fflags.val;
+#ifdef CONFIG_SHARE
+  if (previous_flags != fcsr->fflags.val) {
+    csr_difftest_mark_dirty();
+  }
+#endif
+"""
+
+TRAP_ENTRY = "word_t raise_intr(word_t NO, vaddr_t epc) {"
+ILLEGAL_TVAL = "MUXDEF(CONFIG_TVAL_EX_II, cpu.instr, 0)"
+ILLEGAL_TVAL_HELPER = """static word_t illegal_trap_value(word_t exception) {
+#if defined(CONFIG_SHARE) && defined(CONFIG_CUSTOM_VDOT)
+  const uint32_t vdotacc_unmasked = 0xba002057u;
+  const uint32_t operation_mask = 0xfe00707fu;
+  const bool packed = (cpu.instr & 0xf200707fu) == 0x0200200bu;
+  const bool acc = (cpu.instr & operation_mask) == vdotacc_unmasked;
+  // XiangShan captures an instruction word for decode-time traps. A bad
+  // vdotacc length is detected in the execution unit, with no word captured.
+  if (exception == EX_II &&
+      !vtype->vill && vtype->vsew == 0 && vtype->vlmul == 0 && vstart->val == 0 &&
+      vl->val != 16 && (packed || (acc && vl->val != 8))) {
+    return 0;
+  }
+#endif
+  return MUXDEF(CONFIG_TVAL_EX_II, cpu.instr, 0);
+}
+
+"""
 
 
 LDFLAGS_ANCHOR = "LDFLAGS += -static-libstdc++ -Wl,--gc-sections -Wl,--exclude-libs,ALL"
@@ -158,6 +251,9 @@ def main():
 
         if rel in (".", "tools/kconfig", "tools/fixdep", "resource/softfloat"):
             ignored.update({"build"}.intersection(names))
+        if rel.startswith("resource/softfloat/repo/build/"):
+            # SoftFloat's build directories also contain the makefiles for each host.
+            ignored.update(name for name in names if name.endswith((".o", ".a")))
         return ignored
     shutil.copytree(src, dst, ignore=ignore_builds)
 
@@ -177,6 +273,9 @@ def main():
     p = os.path.join(dst, "src/isa/riscv64/instr/rvv/vcompute.h")
     save(p, sub(load(p), HELPER_ANCHOR, HELPER_NEW, "rvv/vcompute.h def_EHelper(vdot)", log))
 
+    p = os.path.join(dst, "src/isa/riscv64/instr/decode.c")
+    save(p, sub(load(p), Q4_DECODE_ANCHOR, Q4_DECODE_NEW, "decode.c Q4_0 custom-0", log))
+
     p = os.path.join(dst, "src/isa/riscv64/instr/rvv/vcommon.c")
     t = load(p)
     if "csr_difftest_mark_dirty" in t:
@@ -184,6 +283,15 @@ def main():
                          "refusing to double-apply the difftest fix")
     save(p, sub(t, VCOMMON_ANCHOR, VCOMMON_ANCHOR + VCOMMON_INSERT,
                 "rvv/vcommon.c set_vtype_vl mark_dirty", log))
+
+    p = os.path.join(dst, "src/isa/riscv64/instr/fp.c")
+    save(p, sub_in(load(p), "void isa_fp_set_ex(uint32_t ex) {", FFLAGS_ANCHOR, FFLAGS_NEW,
+                   "fp.c export updated floating-point flags", log))
+
+    p = os.path.join(dst, "src/isa/riscv64/system/intr.c")
+    t = load(p).replace(ILLEGAL_TVAL, "illegal_trap_value(NO)")
+    save(p, sub(t, TRAP_ENTRY, ILLEGAL_TVAL_HELPER + TRAP_ENTRY,
+                "intr.c model the late vdotacc length trap value", log))
 
     p = os.path.join(dst, "scripts/build.mk")
     t = load(p)

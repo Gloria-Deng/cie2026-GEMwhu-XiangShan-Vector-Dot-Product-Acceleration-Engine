@@ -1,0 +1,16 @@
+
+build-competition16/cases.elf:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+00000000800001f6 <q8_acc16>:
+800001f6: 02850407     	vl1r.v	v8, (a0)
+800001fa: 02858487     	vl1r.v	v9, (a1)
+800001fe: cd00f057     	vsetivli	zero, 0x1, e32, m1, ta, ma
+80000202: 42066557     	vmv.s.x	v10, a2
+80000206: cc087057     	vsetivli	zero, 0x10, e8, m1, ta, ma
+8000020a: ba942557	vdotacc.vv	v10, v9, v8
+8000020e: cd00f057     	vsetivli	zero, 0x1, e32, m1, ta, ma
+80000212: 42a02557     	vmv.x.s	a0, v10
+80000216: 2501         	sext.w	a0, a0
+80000218: 8082         	ret

@@ -1,0 +1,9 @@
+previous_job=3892045 state=TIMEOUT
+Resuming existing C++ build: /project/chensiyuan/vdot/performance_20261030/current_build/XiangShan/build/verilator-compile; jobs=4
+patched_vwred PASS {'cases': 939, 'mismatches': 0, 'variant': 'vwred', 'instructions': 4, 'upper_bytes': 0, 'low_mismatches': 0, 'tail_mismatches': 0, 'compare_bits': 128, 'rc': 0, 'pass_check': True, 'library_sha256': 'f809be64a79323e6149bbb943972c423949296cbd02c6aeb02a5e33c9d1694dd'}
+patched_vwred-g PASS {'cases': 939, 'mismatches': 0, 'variant': 'vwred-g', 'instructions': 4, 'upper_bytes': 0, 'low_mismatches': 0, 'tail_mismatches': 0, 'compare_bits': 128, 'rc': 0, 'pass_check': True, 'library_sha256': 'f809be64a79323e6149bbb943972c423949296cbd02c6aeb02a5e33c9d1694dd'}
+patched_legacy-tail PASS {'cases': 939, 'mismatches': 939, 'variant': 'legacy-tail', 'instructions': 4, 'upper_bytes': 11268, 'low_mismatches': 0, 'tail_mismatches': 939, 'compare_bits': 128, 'rc': 1, 'pass_check': True, 'library_sha256': 'f809be64a79323e6149bbb943972c423949296cbd02c6aeb02a5e33c9d1694dd'}
+patched_vdot PASS {'cases': 939, 'mismatches': 0, 'variant': 'vdot', 'instructions': 1, 'upper_bytes': 0, 'low_mismatches': 0, 'tail_mismatches': 0, 'compare_bits': 128, 'rc': 0, 'pass_check': True, 'library_sha256': 'f809be64a79323e6149bbb943972c423949296cbd02c6aeb02a5e33c9d1694dd'}
+BUILD PASS: /project/chensiyuan/vdot/performance_20261030/current_build
+CURRENT_PROCESSOR_SOURCES_PASS checks=34
+FAIL Command '['make', '-j4']' returned non-zero exit status 2.

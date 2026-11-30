@@ -1,0 +1,10 @@
+JobID|JobName|State|Elapsed|AllocCPUS|ExitCode
+1779883|gemwhu16-minimal|FAILED|00:01:22|64|1:0
+1779971|gemwhu16-minimal|COMPLETED|00:07:52|64|0:0
+1779972|gemwhu16-min-meas|COMPLETED|00:02:52|25|0:0
+Retry used the XiangShan source-supplied espresso in PATH.
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+Same DefaultConfig timing binaries and same Q4_0 early image; seed 1 for QKV.
+Q4_CYCLES=143812
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x8000003c

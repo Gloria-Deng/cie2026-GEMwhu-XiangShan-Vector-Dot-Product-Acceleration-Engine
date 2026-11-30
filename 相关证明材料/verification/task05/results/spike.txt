@@ -1,0 +1,10 @@
+Spike upstream commit: 6e18887745c63f33048e4be3d880c65a72aad0df
+SoftFloat upstream commit: 07ebd29db0cfb55723a79fbbffe99103ef38e305
+Instruction-restricted upstream build: 103 encodings including aliases with overlapping encodings
+Command: spike --isa=rv64gcv_zvdot4a -l --log-commits --log=dot4a-trace.txt dot4a.elf
+SPIKE_DOT4A_PASS
+Illegal-instruction traps:
+core   0: exception trap_illegal_instruction, epc 0x0000000080000120
+core   0: exception trap_illegal_instruction, epc 0x00000000800001f0
+Completion write:
+core   0: 3 0x0000000080000228 (0x00a2b023) mem 0x0000000080001040 0x0000000000000001

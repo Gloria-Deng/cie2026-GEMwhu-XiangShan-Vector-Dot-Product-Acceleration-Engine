@@ -1,0 +1,9 @@
+case,cache,method,context,batch,new_tokens,name,cycles_or_count
+attention_32_k8,k8,dot,32,1,0,cycles,45835
+attention_32_k8,k8,dot,32,1,0,kv_bytes_per_token,1560
+attention_32_k8,k8,dot,32,1,0,rope,1115
+attention_32_k8,k8,dot,32,1,0,cache_write,8726
+attention_32_k8,k8,dot,32,1,0,query_quant,8088
+attention_32_k8,k8,dot,32,1,0,score,8818
+attention_32_k8,k8,dot,32,1,0,softmax,4041
+attention_32_k8,k8,dot,32,1,0,value,14286

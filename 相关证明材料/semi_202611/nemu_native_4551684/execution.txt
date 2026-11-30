@@ -1,0 +1,6 @@
+x86_64-redhat-linux
+/dev/stdin: ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), not stripped
+f32_add 0x40a00000
+f32_mul 0x40c00000
+scalar Core 0: [32mHIT GOOD TRAP at pc = 0x80000054
+mixed Core 0: [32mHIT GOOD TRAP at pc = 0x8000005c

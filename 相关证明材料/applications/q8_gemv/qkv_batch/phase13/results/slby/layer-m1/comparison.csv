@@ -1,0 +1,2 @@
+M,N_qkv,K_qkv,prepared,calls,fixed_cycles,original_cycles,adaptive_cycles,adaptive_first_cycles,adaptive_first_method,adaptive_last_method,fixed_qkv_cycles,original_qkv_cycles,adaptive_qkv_cycles,adaptive_saved_vs_original
+1,864,288,0,1,601788,566878,567179,567043,4,4,137507,102669,102699,-301

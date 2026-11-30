@@ -1,0 +1,14 @@
+model=stories15M-q8_0.gguf
+weights=blk.0.attn_q.weight,blk.0.attn_k.weight,blk.0.attn_v.weight
+full_tensor=864x288
+selected_rows=0..863
+input=token_embd.weight[1] after blk.0.attn_norm.weight RMSNorm
+rms_epsilon=9.999999747378752e-06
+activation_format=Q8_0
+projection_rows=blk.0.attn_q.weight=288,blk.0.attn_k.weight=288,blk.0.attn_v.weight=288
+
+batch_sizes=1,2,4,8,16
+token_ids=1,9038,2501,263,931,727,471,263,2217,7826,1058,10600,297,263,2319,5720
+token_pieces=BOS,▁Once,▁upon,▁a,▁time,▁there,▁was,▁a,▁little,▁girl,▁who,▁lived,▁in,▁a,▁small,▁village
+batch_input=take the first N embedding rows above, then apply layer-0 RMSNorm and Q8_0 quantization
+output_order=token,then Q/K/V row

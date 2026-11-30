@@ -1,0 +1,3 @@
+method,seed,cycles,matched_fp32_rows,matched_integer_blocks
+software_decode,1,215389,864,7776
+hardware_packed,1,136421,864,7776

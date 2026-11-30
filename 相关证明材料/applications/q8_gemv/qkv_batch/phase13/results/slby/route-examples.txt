@@ -1,0 +1,8 @@
+N=864 K=288 M=1 calls=0 selected=4 expected=4
+N=864 K=288 M=4 calls=0 selected=8 expected=8
+N=864 K=288 M=4 calls=0 selected=7 expected=7
+N=864 K=288 M=8 calls=1 selected=6 expected=6
+N=864 K=288 M=8 calls=3 selected=8 expected=8
+N=768 K=288 M=4 calls=0 selected=8 expected=8
+N=19 K=65 M=4 calls=0 selected=4 expected=4
+N=864 K=288 M=1 calls=0 selected=0 expected=0

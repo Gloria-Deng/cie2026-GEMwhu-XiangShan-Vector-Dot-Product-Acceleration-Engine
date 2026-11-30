@@ -11,7 +11,7 @@ import subprocess
 import sys
 
 
-def analyze(target, top, liberty, clock_ns=10.0, timeout=600):
+def analyze(target, top, liberty, clock_ns=10.0, timeout=600, case_analysis=None, name=None):
     design = json.loads((target / 'mapped.json').read_text())
     module = design['modules'][top]
     # Yosys 0.33 emits invalid Unicode escapes in source-location attributes
@@ -36,8 +36,12 @@ def analyze(target, top, liberty, clock_ns=10.0, timeout=600):
     if conversion.returncode:
         raise RuntimeError('cannot prepare timing netlist: ' + str(target))
     stages = {}
-    for label, pattern in [('multiply', r'(?:.*\.)?prod_\d+'),
-                           ('reduce', r'(?:.*\.)?red')]:
+    stage_patterns = (
+        [('multiply', r'(?:productS1|pairs)_\d+'), ('reduce', r'result')]
+        if top == 'VDotAccUnit'
+        else [('multiply', r'(?:.*\.)?prod_\d+'), ('reduce', r'(?:.*\.)?red')]
+    )
+    for label, pattern in stage_patterns:
         bits = {b for n, net in module['netnames'].items()
                 if re.fullmatch(pattern, n) for b in net['bits'] if isinstance(b, int)}
         pins = [name + '/D' for name, cell in module['cells'].items()
@@ -48,6 +52,8 @@ def analyze(target, top, liberty, clock_ns=10.0, timeout=600):
     script = [
         'read_liberty {' + str(liberty.resolve()) + '}',
         'read_verilog {' + str(named_netlist) + '}', 'link_design ' + top,
+        *(f'set_case_analysis {value} [get_ports {port}]'
+          for port, value in (case_analysis or {}).items()),
         f'create_clock -name core_clock -period {clock_ns:g} [get_ports clock]',
         'set data_inputs {}',
         'foreach port [all_inputs] { if {[get_full_name $port] ne "clock"} { lappend data_inputs $port } }',
@@ -59,15 +65,22 @@ def analyze(target, top, liberty, clock_ns=10.0, timeout=600):
     for label, pins in stages.items():
         script += ['puts {TIMING_SECTION ' + label + '}',
                    'report_checks -path_delay max -group_path_count 1 -format full_clock_expanded -digits 4 -to [get_pins {' + ' '.join(pins) + '}]']
+    if case_analysis:
+        script += ['puts {TIMING_SECTION multiply_data}',
+                   'report_checks -path_delay max -group_path_count 1 -format full_clock_expanded -digits 4'
+                   ' -from [get_ports {io_vs1* io_vs2*}] -to [get_pins {' +
+                   ' '.join(stages['multiply']) + '}]']
     script += ['exit']
-    path = target / 'timing.tcl'
+    filename = 'timing' if name is None else 'timing_' + name
+    path = target / (filename + '.tcl')
     path.write_text('\n'.join(script) + '\n', encoding='utf-8')
     result = subprocess.run(['sta', '-exit', str(path)], capture_output=True,
                             text=True, timeout=timeout)
     output = result.stdout + result.stderr
-    (target / 'timing.txt').write_text(output, encoding='utf-8')
+    report = target / (filename + '.txt')
+    report.write_text(output, encoding='utf-8')
     if result.returncode or re.search(r'\bError:|not found|No paths found', output, re.I):
-        raise RuntimeError('timing analysis failed: ' + str(target / 'timing.txt'))
+        raise RuntimeError('timing analysis failed: ' + str(report))
     values = {}
     for section in re.split(r'TIMING_SECTION ', output)[1:]:
         label = section.splitlines()[0].strip()
@@ -76,6 +89,26 @@ def analyze(target, top, liberty, clock_ns=10.0, timeout=600):
             raise RuntimeError('no timed paths in ' + label)
         values[('max_reported_arrival_ns' if label == 'overall' else label + '_arrival_ns')] = max(map(float, arrivals))
     values['timing_status'] = 'ESTIMATED'
+    return values
+
+
+def analyze_target(target, name, top, liberty, clock_ns, timeout):
+    values = analyze(target, top, liberty, clock_ns, timeout)
+    if name.startswith(('q4_compare_', 'iq4_compare_')):
+        modes = {'int8': {'io_useUpper': 1}}
+        if name in ('q4_compare_packed', 'iq4_compare_packed'):
+            modes['int8'].update(io_q4=0, io_highNibble=0)
+            modes['q4_low'] = {'io_useUpper': 1, 'io_q4': 1, 'io_highNibble': 0}
+            modes['q4_high'] = {'io_useUpper': 1, 'io_q4': 1, 'io_highNibble': 1}
+        if name == 'iq4_compare_packed':
+            for pins in modes.values():
+                pins['io_iq4'] = 0
+            modes['iq4_low'] = {'io_useUpper': 1, 'io_q4': 0, 'io_iq4': 1, 'io_highNibble': 0}
+            modes['iq4_high'] = {'io_useUpper': 1, 'io_q4': 0, 'io_iq4': 1, 'io_highNibble': 1}
+        for mode, pins in modes.items():
+            timing = analyze(target, top, liberty, clock_ns, timeout, case_analysis=pins, name=mode)
+            values[f'{mode}_data_arrival_ns'] = timing['multiply_data_arrival_ns']
+            values[f'{mode}_max_arrival_ns'] = timing['max_reported_arrival_ns']
     return values
 
 
@@ -92,14 +125,15 @@ def main():
         reader = csv.DictReader(stream)
         columns = list(reader.fieldnames)
         rows = list(reader)
-    for column in ['multiply_arrival_ns', 'reduce_arrival_ns']:
-        if column not in columns:
-            columns.append(column)
     for row in rows:
-        target = out / row['module']
-        top = row['module'] if row['module'] in ['VDotU', 'VIMacU', 'VIAluFix'] else 'VDotUnit'
-        row.update(analyze(target, top, args.liberty, float(row['clock_ns']), args.timeout))
-        print('TIMING_TARGET_PASS', row['module'], row['max_reported_arrival_ns'], flush=True)
+        name = row['module']
+        top = name if name in ('VDotU', 'VIMacU', 'VIAluFix') else 'VDotUnit'
+        if name.startswith(('shared_vdotacc', 'q4_compare_', 'iq4_compare_', 'tq2_')):
+            top = 'VDotAccUnit'
+        timing = analyze_target(out / name, name, top, args.liberty, float(row['clock_ns']), args.timeout)
+        columns.extend(key for key in timing if key not in columns)
+        row.update(timing)
+        print('TIMING_TARGET_PASS', name, row['max_reported_arrival_ns'], flush=True)
     with (out / 'summary.csv').open('w', encoding='utf-8-sig', newline='') as stream:
         writer = csv.DictWriter(stream, columns)
         writer.writeheader()

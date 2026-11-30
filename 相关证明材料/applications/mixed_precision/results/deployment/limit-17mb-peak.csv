@@ -1,0 +1,2 @@
+epsilon,status,model,gguf_bytes,memory_context,guest_peak_bytes,ram_span_bytes,heldout_delta_ppl,confirmation_delta_ppl,worst_delta_ppl,predicted_bos_cycles,measured_bos_cycles,measured_bos_token,runner_up,predicted_gap_cycles
+0.3,selected,mix_12,15506144,21,16094520,84421240,0.127843,0.251794,0.251794,7991410,7985840,9038,,

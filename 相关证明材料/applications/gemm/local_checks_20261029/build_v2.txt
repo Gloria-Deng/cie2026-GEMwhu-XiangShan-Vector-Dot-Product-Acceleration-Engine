@@ -1,0 +1,3 @@
+GEMM_COMPILED programs=24
+GEMM_COMPILED programs=1
+T4_PROGRAMS_PASS timed=24 validation=1

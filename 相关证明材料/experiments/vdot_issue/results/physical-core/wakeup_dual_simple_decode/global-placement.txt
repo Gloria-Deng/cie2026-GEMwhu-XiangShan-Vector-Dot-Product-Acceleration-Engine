@@ -1,0 +1,146 @@
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: ( 20.140 21.000 ) ( 5999.820 5999.000 ) um
+[INFO GPL-0006] NumInstances:           6485596
+[INFO GPL-0007] NumPlaceInstances:      6323914
+[INFO GPL-0008] NumFixedInstances:       134460
+[INFO GPL-0009] NumDummyInstances:        27222
+[INFO GPL-0010] NumNets:                7161283
+[INFO GPL-0011] NumPins:               25040868
+[INFO GPL-0012] DieBBox:  (  0.000  0.000 ) ( 6020.000 6020.000 ) um
+[INFO GPL-0013] CoreBBox: ( 20.140 21.000 ) ( 5999.820 5999.000 ) um
+[INFO GPL-0016] CoreArea:            35746527.040 um^2
+[INFO GPL-0017] NonPlaceInstsArea:   1813023.814 um^2
+[INFO GPL-0018] PlaceInstsArea:      10645854.128 um^2
+[INFO GPL-0019] Util:                    31.373 %
+[INFO GPL-0020] StdInstsArea:        10645854.128 um^2
+[INFO GPL-0021] MacroInstsArea:           0.000 um^2
+[InitialPlace]  Iter: 1 CG residual: 0.00444208 HPWL: 214262491980
+[InitialPlace]  Iter: 2 CG residual: 0.00226954 HPWL: 230815885555
+[InitialPlace]  Iter: 3 CG residual: 0.00184758 HPWL: 220423443272
+[InitialPlace]  Iter: 4 CG residual: 0.00093196 HPWL: 213157838738
+[InitialPlace]  Iter: 5 CG residual: 0.00065588 HPWL: 203433460189
+[InitialPlace]  Iter: 6 CG residual: 0.00053790 HPWL: 194112415057
+[InitialPlace]  Iter: 7 CG residual: 0.00086590 HPWL: 187025410457
+[InitialPlace]  Iter: 8 CG residual: 0.00044315 HPWL: 178594227170
+[InitialPlace]  Iter: 9 CG residual: 0.00046168 HPWL: 173828126749
+[InitialPlace]  Iter: 10 CG residual: 0.00039272 HPWL: 169875744484
+[InitialPlace]  Iter: 11 CG residual: 0.00040398 HPWL: 166417730111
+[InitialPlace]  Iter: 12 CG residual: 0.00028626 HPWL: 163842205149
+[InitialPlace]  Iter: 13 CG residual: 0.00026923 HPWL: 161416637156
+[InitialPlace]  Iter: 14 CG residual: 0.00020177 HPWL: 159623350505
+[InitialPlace]  Iter: 15 CG residual: 0.00019255 HPWL: 157910176384
+[InitialPlace]  Iter: 16 CG residual: 0.00016416 HPWL: 156892274607
+[InitialPlace]  Iter: 17 CG residual: 0.00015317 HPWL: 156016470643
+[InitialPlace]  Iter: 18 CG residual: 0.00011970 HPWL: 155429177476
+[InitialPlace]  Iter: 19 CG residual: 0.00012635 HPWL: 154706847119
+[InitialPlace]  Iter: 20 CG residual: 0.00014777 HPWL: 154190052284
+[INFO GPL-0031] FillerInit:NumGCells:   8616632
+[INFO GPL-0032] FillerInit:NumGNets:    7161283
+[INFO GPL-0033] FillerInit:NumGPins:   25040868
+[INFO GPL-0023] TargetDensity:            0.420
+[INFO GPL-0024] AvrgPlaceInstArea:        1.683 um^2
+[INFO GPL-0025] IdealBinArea:             4.008 um^2
+[INFO GPL-0026] IdealBinCnt:            8918433
+[INFO GPL-0027] TotalBinArea:        35746527.040 um^2
+[INFO GPL-0028] BinCnt:      1024   1024
+[INFO GPL-0029] BinSize: (  5.840  5.838 )
+[INFO GPL-0030] NumBins: 1048576
+[NesterovSolve] Iter:    1 overflow: 0.993 HPWL: 120871979131
+[NesterovSolve] Iter:   10 overflow: 0.982 HPWL: 129452346648
+[NesterovSolve] Iter:   20 overflow: 0.975 HPWL: 132101612712
+[NesterovSolve] Iter:   30 overflow: 0.972 HPWL: 135257403062
+[NesterovSolve] Iter:   40 overflow: 0.969 HPWL: 137478885931
+[NesterovSolve] Iter:   50 overflow: 0.967 HPWL: 139051667097
+[NesterovSolve] Iter:   60 overflow: 0.965 HPWL: 139924358860
+[NesterovSolve] Iter:   70 overflow: 0.964 HPWL: 140190222041
+[NesterovSolve] Iter:   80 overflow: 0.964 HPWL: 140180835116
+[NesterovSolve] Iter:   90 overflow: 0.963 HPWL: 140371853523
+[NesterovSolve] Iter:  100 overflow: 0.962 HPWL: 140910003290
+[NesterovSolve] Iter:  110 overflow: 0.961 HPWL: 141676636364
+[NesterovSolve] Iter:  120 overflow: 0.959 HPWL: 142621207595
+[NesterovSolve] Iter:  130 overflow: 0.958 HPWL: 143585306059
+[NesterovSolve] Iter:  140 overflow: 0.957 HPWL: 144410605477
+[NesterovSolve] Iter:  150 overflow: 0.957 HPWL: 145005636764
+[NesterovSolve] Iter:  160 overflow: 0.956 HPWL: 145485564335
+[NesterovSolve] Iter:  170 overflow: 0.956 HPWL: 145974306009
+[NesterovSolve] Iter:  180 overflow: 0.956 HPWL: 146691011836
+[NesterovSolve] Iter:  190 overflow: 0.955 HPWL: 147778884593
+[NesterovSolve] Iter:  200 overflow: 0.954 HPWL: 149276911887
+[NesterovSolve] Iter:  210 overflow: 0.954 HPWL: 151306460790
+[NesterovSolve] Iter:  220 overflow: 0.953 HPWL: 153918890796
+[NesterovSolve] Iter:  230 overflow: 0.951 HPWL: 157068868513
+[NesterovSolve] Iter:  240 overflow: 0.950 HPWL: 160805231136
+[NesterovSolve] Iter:  250 overflow: 0.948 HPWL: 165137372585
+[NesterovSolve] Iter:  260 overflow: 0.945 HPWL: 170138021126
+[NesterovSolve] Iter:  270 overflow: 0.941 HPWL: 175994446095
+[NesterovSolve] Iter:  280 overflow: 0.937 HPWL: 182741401268
+[NesterovSolve] Iter:  290 overflow: 0.932 HPWL: 190480836408
+[NesterovSolve] Iter:  300 overflow: 0.925 HPWL: 199962293023
+[NesterovSolve] Iter:  310 overflow: 0.918 HPWL: 211163876589
+[NesterovSolve] Iter:  320 overflow: 0.911 HPWL: 226542869341
+[NesterovSolve] Iter:  330 overflow: 0.905 HPWL: 237517951147
+[NesterovSolve] Iter:  340 overflow: 0.900 HPWL: 245776398162
+[NesterovSolve] Iter:  350 overflow: 0.895 HPWL: 254436271925
+[NesterovSolve] Iter:  360 overflow: 0.889 HPWL: 263114640287
+[NesterovSolve] Iter:  370 overflow: 0.883 HPWL: 272093640810
+[NesterovSolve] Iter:  380 overflow: 0.877 HPWL: 280957146895
+[NesterovSolve] Iter:  390 overflow: 0.870 HPWL: 289472645324
+[NesterovSolve] Iter:  400 overflow: 0.863 HPWL: 298006104329
+[NesterovSolve] Iter:  410 overflow: 0.855 HPWL: 307569720315
+[NesterovSolve] Iter:  420 overflow: 0.846 HPWL: 317484149675
+[NesterovSolve] Iter:  430 overflow: 0.838 HPWL: 327002692928
+[NesterovSolve] Iter:  440 overflow: 0.831 HPWL: 337155900389
+[NesterovSolve] Iter:  450 overflow: 0.822 HPWL: 346807500632
+[NesterovSolve] Iter:  460 overflow: 0.812 HPWL: 356329056196
+[NesterovSolve] Iter:  470 overflow: 0.803 HPWL: 363371507593
+[NesterovSolve] Iter:  480 overflow: 0.791 HPWL: 368347289931
+[NesterovSolve] Iter:  490 overflow: 0.772 HPWL: 373501711590
+[NesterovSolve] Iter:  500 overflow: 0.752 HPWL: 383231490695
+[NesterovSolve] Iter:  510 overflow: 0.738 HPWL: 392708859521
+[NesterovSolve] Iter:  520 overflow: 0.727 HPWL: 401708592644
+[NesterovSolve] Iter:  530 overflow: 0.715 HPWL: 409771218037
+[NesterovSolve] Iter:  540 overflow: 0.700 HPWL: 416693001079
+[NesterovSolve] Iter:  550 overflow: 0.676 HPWL: 417227293299
+[NesterovSolve] Iter:  560 overflow: 0.638 HPWL: 416339687824
+[NesterovSolve] Iter:  570 overflow: 0.605 HPWL: 425733137513
+[NesterovSolve] Iter:  580 overflow: 0.592 HPWL: 429485472141
+[NesterovSolve] Iter:  590 overflow: 0.555 HPWL: 431045116425
+[NesterovSolve] Iter:  600 overflow: 0.520 HPWL: 436850355091
+[NesterovSolve] Iter:  610 overflow: 0.495 HPWL: 440286333275
+[NesterovSolve] Iter:  620 overflow: 0.450 HPWL: 438022289006
+[NesterovSolve] Iter:  630 overflow: 0.411 HPWL: 438215634236
+[NesterovSolve] Iter:  640 overflow: 0.371 HPWL: 438593216755
+[NesterovSolve] Iter:  650 overflow: 0.335 HPWL: 433219334089
+[NesterovSolve] Iter:  660 overflow: 0.305 HPWL: 425607459592
+[NesterovSolve] Iter:  670 overflow: 0.271 HPWL: 417540063864
+[NesterovSolve] Iter:  680 overflow: 0.240 HPWL: 409605354636
+[NesterovSolve] Iter:  690 overflow: 0.211 HPWL: 402135532134
+[NesterovSolve] Iter:  700 overflow: 0.183 HPWL: 395246406838
+[NesterovSolve] Iter:  710 overflow: 0.158 HPWL: 388847944618
+[NesterovSolve] Iter:  720 overflow: 0.134 HPWL: 383011491549
+[NesterovSolve] Iter:  730 overflow: 0.112 HPWL: 377486681819
+[NesterovSolve] Finished with Overflow: 0.099847
+	Command being timed: "/tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-tools/openroad-package/usr/bin/openroad -threads 5 -no_init -no_splash -exit /tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-plain-control/physical.tcl"
+	User time (seconds): 9863.91
+	System time (seconds): 89.43
+	Percent of CPU this job got: 141%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:56:55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 23713520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2318
+	Minor (reclaiming a frame) page faults: 45559270
+	Voluntary context switches: 55589
+	Involuntary context switches: 33932
+	Swaps: 0
+	File system inputs: 663016
+	File system outputs: 6993472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

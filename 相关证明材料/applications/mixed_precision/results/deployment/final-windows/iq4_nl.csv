@@ -1,0 +1,2 @@
+model,context,windows,scored_tokens,ppl,nll,gguf_bytes
+iq4_nl,128,1880,118440,4.735300,184179.5507438729,14469344

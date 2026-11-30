@@ -1,0 +1,5 @@
+model,context_capacity,new_tokens,prompt,tensor_matches,layer_route_matches,image_bytes
+q8_0,1,1,1,57,42,26443456
+q4_0,1,1,1,57,42,14241536
+iq4_nl,1,1,1,57,42,14241536
+mix_12,1,1,1,57,42,15278336

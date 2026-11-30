@@ -20,9 +20,9 @@ def main():
     if args.out.exists() and any(args.out.iterdir()):
         parser.error('--out must be new or empty')
     args.out.mkdir(parents=True, exist_ok=True)
-    files = [ROOT / 'README.md', *sorted((ROOT / '技术文档/src').rglob('*.md')),
-             *sorted((ROOT / '技术文档/答辩材料').glob('*.md')),
-             *sorted((ROOT / '技术文档/提交准备').glob('*.md'))]
+    files = [ROOT / 'README.md', *sorted((ROOT / '答辩材料').glob('*.md')),
+             *sorted((ROOT / '技术文档/执行日志').rglob('README.md')),
+             ROOT / '项目演示视频/README.md']
     files.extend(ROOT / '相关证明材料' / p for p in [
         'synth/README.md', 'experiments/throughput/README.md', 'applications/gemm/README.md',
         'performance/README.md', 'verification_20261104/README.md',
@@ -46,8 +46,6 @@ def main():
             rows.append([path.relative_to(ROOT).as_posix(), target, 'PASS' if exists else 'FAIL'])
             if not exists:
                 failures.append(f'{path.name}: {target}')
-        if path.parent.name == 'src' and not re.search(r'修订|版本', text[:400]):
-            failures.append('missing revision note: ' + path.name)
     materials = ROOT / '相关证明材料'
     counts = {group: sum(len(s.split()) == 4 for s in (materials / f'tests/cases_{group}.txt').read_text().splitlines())
               for group in ('pos', 'neg', 'bound', 'rand')}
@@ -55,12 +53,13 @@ def main():
         failures.append('input counts differ')
     summary = json.loads((materials / 'results/cluster/20261019/summary.json').read_text(encoding='utf-8'))
     manifest = json.loads((materials / 'results/cluster/20261019/program_manifest.json').read_text(encoding='utf-8'))
-    if len(summary['runs']) != 16 or len(manifest['programs']) != 16:
+    if len(summary['runs']) != 64 or len(manifest['programs']) != 32:
         failures.append('processor counts differ')
-    manual = (ROOT / '技术文档/src/original/2.3.0_共用环境部署与操作手册.txt').read_text(encoding='utf-8')
-    for chapter in ('3', '4.1', '6.1', '6.2', '7', '9.4'):
-        if not re.search(r'(?m)^' + re.escape(chapter) + r'\s+', manual):
-            failures.append('missing manual chapter: ' + chapter)
+    for report in ('第一阶段_环境部署与向量加法执行.docx',
+                   '第二阶段_指令设计与功能验证.docx',
+                   '第三阶段_协同验证与性能分析.docx'):
+        if not (ROOT / '技术文档' / report).is_file():
+            failures.append('missing report: ' + report)
     with (args.out / 'links.csv').open('w', encoding='utf-8-sig', newline='') as stream:
         writer = csv.writer(stream); writer.writerow(['document', 'target', 'status']); writer.writerows(rows)
     pending = []

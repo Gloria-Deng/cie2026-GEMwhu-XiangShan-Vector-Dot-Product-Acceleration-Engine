@@ -1,0 +1,7 @@
+rows,columns,method,repeat,order,status,cycles_lower,cycles_upper,terminal_pc,output,job_id
+16,256,rvv,1,forward,PASS,4656,4671,0x8000248c,16x256_rvv_1.txt,4550488
+16,256,rvv_intrinsic,1,forward,PASS,4304,4319,0x80002434,16x256_rvv_intrinsic_1.txt,4550750
+16,256,vdot8,1,forward,PASS,3792,3807,0x800023b4,16x256_vdot8_1.txt,4550488
+32,768,rvv,1,forward,PASS,26880,26895,0x80008a40,32x768_rvv_1.txt,4550488
+32,768,rvv_intrinsic,1,forward,PASS,24928,24943,0x80008858,32x768_rvv_intrinsic_1.txt,4550750
+32,768,vdot8,1,forward,PASS,21792,21807,0x80008548,32x768_vdot8_1.txt,4550488

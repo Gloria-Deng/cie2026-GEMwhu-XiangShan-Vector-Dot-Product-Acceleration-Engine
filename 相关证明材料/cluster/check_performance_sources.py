@@ -24,6 +24,7 @@ XS_ADDED = (
     'src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala',
     'src/main/scala/xiangshan/backend/fu/wrapper/VdotCfg.scala',
     'src/main/scala/vdot/VDotUnit.scala',
+    'src/main/scala/vdot/VDotAccUnit.scala',
 )
 NEMU_FILES = (
     'src/isa/riscv64/Kconfig', 'src/isa/riscv64/include/isa-all-instr.h',

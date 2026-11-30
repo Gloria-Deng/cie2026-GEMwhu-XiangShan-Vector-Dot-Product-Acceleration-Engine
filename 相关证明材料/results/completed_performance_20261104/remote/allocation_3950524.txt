@@ -1,0 +1,30 @@
+JobId=3950524 JobName=cie-uart-recovery
+   UserId=chensiyuan(59544) GroupId=chensiyuan(59544) MCS_label=N/A
+   Priority=30983 Nice=0 Account=chensiyuan QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A
+   SubmitTime=2026-11-02T08:59:44 EligibleTime=2026-11-02T08:59:44
+   AccrueTime=2026-11-02T08:59:44
+   StartTime=2026-11-02T08:59:46 EndTime=2026-11-02T12:59:46 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-02T08:59:46 Scheduler=Main
+   Partition=hpxg AllocNode:Sid=swarm02:4006176
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=n0349
+   BatchHost=n0349
+   NumNodes=1 NumCPUs=16 NumTasks=1 CPUs/Task=16 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=16,mem=90000M,node=1,billing=16
+   AllocTRES=cpu=16,mem=90000M,node=1,billing=16
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=16 MinMemoryNode=90000M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/project/chensiyuan/vdot/performance_20261030/tasks/08_recover_prepare.sbatch
+   WorkDir=/project/chensiyuan/vdot/performance_20261030
+   StdErr=/project/chensiyuan/vdot/performance_20261030/recovery_prepare-3950524.txt
+   StdIn=/dev/null
+   StdOut=/project/chensiyuan/vdot/performance_20261030/recovery_prepare-3950524.txt
+   KillOInInvalidDependent=Yes
+   TresPerTask=cpu=16
+   
+

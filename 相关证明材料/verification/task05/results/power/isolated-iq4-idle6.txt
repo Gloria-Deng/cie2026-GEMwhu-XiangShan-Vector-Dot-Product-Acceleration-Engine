@@ -1,0 +1,14 @@
+ACTIVITY_PASS transactions=1728 cycles=12096 start_ns=20 end_ns=120980
+Annotated 33717 pin activities.
+vcd         33717
+unannotated     0
+Total                2.91821721e-04 2.07074409e-04 2.78102729e-04 7.76998815e-04 100.0%
+             2.1025   data arrival time
+            -2.1025   data arrival time
+             7.8544   slack (MET)
+             2.1081   data arrival time
+            -2.1081   data arrival time
+             7.8566   slack (MET)
+             2.0860   data arrival time
+            -2.0860   data arrival time
+             7.8788   slack (MET)

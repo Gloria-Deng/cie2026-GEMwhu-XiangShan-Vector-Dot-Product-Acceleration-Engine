@@ -1,0 +1,5 @@
+﻿target,source
+q4_compare_packed,gen/chisel/VDotAccPackedCompare.sv
+iq4_compare_packed,gen/chisel/VDotAccIQ4Compare.sv
+tq2_multiply,gen/chisel/VDotAccTQ2Multiply.sv
+tq2_bypass,gen/chisel/VDotAccTQ2Bypass.sv

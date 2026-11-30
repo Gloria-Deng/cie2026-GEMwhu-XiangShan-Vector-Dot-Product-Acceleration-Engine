@@ -1,0 +1,7 @@
+﻿check,status,count
+original_program_rows,PASS,72
+semantic_cases,PASS,2904
+nemu_programs,PASS,116
+existing_measured_records,PASS,252
+optimized_difftest,NOT_RUN,0
+optimized_processor_measurements,NOT_RUN,0

@@ -1,0 +1,26 @@
+#SBATCH --time=20:00:00
+
+q8_0
+IMAGE PASS pc=0x80000140 instructions=170249948
+6182,471,1407,24173,1363,1183,471,2675
+Mary was very excited because she was going
+
+mix_30
+IMAGE PASS pc=0x80000140 instructions=171301709
+6182,471,1407,24173,1363,1183,471,2675
+Mary was very excited because she was going
+
+mix_21
+IMAGE PASS pc=0x80000038 instructions=184579309
+6182,471,1407,24173,1363,1183,471,2675
+Mary was very excited because she was going
+
+mix_12
+IMAGE PASS pc=0x80000038 instructions=188734221
+6182,471,1407,24173,1363,1183,471,2675
+Mary was very excited because she was going
+
+mix_35
+IMAGE PASS pc=0x800001bc instructions=154560927
+6182,471,263,1407,12758,7826,29889,3118
+Mary was a very curious girl. One

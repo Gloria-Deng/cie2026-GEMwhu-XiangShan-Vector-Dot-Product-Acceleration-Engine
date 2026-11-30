@@ -1,0 +1,9 @@
+case,cache,method,context,batch,new_tokens,name,cycles_or_count
+attention_32_f32_vector_score,f32,dot,32,1,0,cycles,74783
+attention_32_f32_vector_score,f32,dot,32,1,0,kv_bytes_per_token,2304
+attention_32_f32_vector_score,f32,dot,32,1,0,rope,1107
+attention_32_f32_vector_score,f32,dot,32,1,0,cache_write,555
+attention_32_f32_vector_score,f32,dot,32,1,0,query_quant,366
+attention_32_f32_vector_score,f32,dot,32,1,0,score,60457
+attention_32_f32_vector_score,f32,dot,32,1,0,softmax,3954
+attention_32_f32_vector_score,f32,dot,32,1,0,value,7603

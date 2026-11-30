@@ -1,0 +1,3 @@
+qemu-riscv64 version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)
+RVV v1.0, VLEN=128: all three shapes passed
+RVV v1.0, VLEN=256: all three shapes passed

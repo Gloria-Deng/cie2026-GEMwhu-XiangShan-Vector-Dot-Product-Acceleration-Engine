@@ -1,4 +1,0 @@
-optimized_dot PASS
-rvv_gemm PASS
-MEASURED_RESULTS_PASS records=420 groups=140 expected_repeats=3
-OUTPUT E:\Temp\xiangshan_submit_check_20261107\latency_replay

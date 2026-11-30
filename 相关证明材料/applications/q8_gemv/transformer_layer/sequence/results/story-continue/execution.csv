@@ -1,0 +1,7 @@
+method,prompt_tokens,prefill_calls,prefill_max_batch,allocated_context,new_tokens,decode_calls,prefill_outer_calls,decode_outer_calls,nemu_instructions
+f32_dot,64,4,16,67,4,3,0,0,558097139
+f32_outer,64,4,16,67,4,3,4,3,559346816
+f32_auto,64,4,16,67,4,3,4,0,558711738
+f32_auto_vector_history,64,4,16,67,4,3,4,0,471706985
+f32_auto_vector_history_paired,64,4,16,67,4,3,4,0,350465747
+f32_auto_history_paired,64,4,16,67,4,3,4,0,353179353

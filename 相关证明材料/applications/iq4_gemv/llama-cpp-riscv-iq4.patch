@@ -1,0 +1,49 @@
+--- a/ggml/src/ggml-cpu/arch/riscv/quants.c
++++ b/ggml/src/ggml-cpu/arch/riscv/quants.c
+@@ -7,6 +7,10 @@
+ 
+ #include "../../quants.h"
+ #include "../../ggml-cpu-impl.h"
++
++#if defined(__riscv_v) && defined(GGML_GEMWHU_VDOTIQ4)
++#include "vdot_iq4.h"
++#endif
+ 
+ #include <math.h>
+ #include <string.h>
+@@ -5490,8 +5494,14 @@
+ 
+     const int nb = n / QK4_NL;
+ 
++    float sumf = 0;
++#ifdef GGML_GEMWHU_VDOTIQ4
++    for (int i = 0; i < nb; ++i) {
++        const int32_t dot = gemwhu_iq4_dot_packed(x[i].qs, y[i].qs);
++        sumf += GGML_CPU_FP16_TO_FP32(x[i].d) * GGML_CPU_FP16_TO_FP32(y[i].d) * dot;
++    }
++#else
+     int ib = 0;
+-    float sumf = 0;
+ 
+     // Load the lookup table once.
+     const vint8m2_t values = __riscv_vle8_v_i8m2(kvalues_iq4nl, 16);
+@@ -5527,6 +5537,19 @@
+         sumf += ((GGML_CPU_FP16_TO_FP32(x[ib + 0].d) * GGML_CPU_FP16_TO_FP32(y[ib + 0].d) * acc1));
+         sumf += ((GGML_CPU_FP16_TO_FP32(x[ib + 1].d) * GGML_CPU_FP16_TO_FP32(y[ib + 1].d) * acc2));
+     }
++
++    if (ib < nb) {
++        vuint8m1_t packed = __riscv_vle8_v_u8m1(x[ib].qs, 16);
++        vint8m2_t q8 = __riscv_vle8_v_i8m2(y[ib].qs, 32);
++        vuint8m2_t indices = __riscv_vcreate_v_u8m1_u8m2(
++            __riscv_vand_vx_u8m1(packed, 15, 16), __riscv_vsrl_vx_u8m1(packed, 4, 16));
++        vint8m2_t decoded = __riscv_vrgather_vv_i8m2(values, indices, 32);
++        vint16m4_t products = __riscv_vwmul_vv_i16m4(q8, decoded, 32);
++        __riscv_vse32_v_i32m1(&acc1, __riscv_vwredsum_vs_i16m4_i32m1(
++            products, __riscv_vmv_v_x_i32m1(0, 1), 32), 1);
++        sumf += GGML_CPU_FP16_TO_FP32(x[ib].d) * GGML_CPU_FP16_TO_FP32(y[ib].d) * acc1;
++    }
++#endif
+ 
+     *s = sumf;
+ }

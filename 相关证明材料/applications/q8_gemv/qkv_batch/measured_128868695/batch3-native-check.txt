@@ -1,0 +1,2 @@
+dot16_03 NEMU PASS matched_fp32=2592
+rvv_outer_03 NEMU PASS matched_fp32=2592

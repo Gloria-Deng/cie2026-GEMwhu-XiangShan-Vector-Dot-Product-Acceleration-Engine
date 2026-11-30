@@ -1,0 +1,5 @@
+epsilon,status,model,gguf_bytes,memory_context,guest_peak_bytes,ram_span_bytes,heldout_delta_ppl,confirmation_delta_ppl,worst_delta_ppl,predicted_bos_cycles,measured_bos_cycles,measured_bos_token,runner_up,predicted_gap_cycles
+0.025,no_candidate,,,,,,,,,,,,,
+0.075,selected,mix_30,21648608,21,22236920,84421240,0.015332,0.037100,0.037100,5601191,5588014,9038,,
+0.15,selected,mix_30,21648608,21,22236920,84421240,0.015332,0.037100,0.037100,5601191,5588014,9038,mix_21,1996798
+0.3,selected,mix_30,21648608,21,22236920,84421240,0.015332,0.037100,0.037100,5601191,5588014,9038,llama_iq4_nl,1074565

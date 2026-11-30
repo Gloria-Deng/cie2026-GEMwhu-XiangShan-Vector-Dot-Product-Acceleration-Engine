@@ -1,0 +1,7 @@
+       JOBID                   NAME      STATE       TIME NODELIST(REASON)
+     3940547        cie-resume-next    PENDING       0:00 (Dependency)
+     3892049            cie-gemm-72    PENDING       0:00 (Dependency)
+     3892048            cie-dot-348    PENDING       0:00 (Dependency)
+     3892047          cie-vdot-wave    PENDING       0:00 (Dependency)
+     3892046              cie-hello    PENDING       0:00 (Dependency)
+     3892045     cie-finish-prepare    RUNNING   13:28:10 n0347

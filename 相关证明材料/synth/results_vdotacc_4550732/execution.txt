@@ -1,0 +1,16 @@
+tree0
+ABC: WireLoad = "none"  Gates =   4016 (  7.2 %)   Cap =  3.5 ff (  0.0 %)   Area =     4511.89 (100.0 %)   Delay =  1074.57 ps  (  0.9 %)               
+         "area":              5185.670000,
+         "area":              5185.670000,
+tree0_n16
+ABC: WireLoad = "none"  Gates =   8061 (  6.1 %)   Cap =  3.6 ff (  0.0 %)   Area =     9092.41 (100.0 %)   Delay =  1334.46 ps  (  0.9 %)               
+         "area":              10349.528000,
+         "area":              10349.528000,
+shared_vdotacc
+ABC: WireLoad = "none"  Gates =   8299 (  7.0 %)   Cap =  3.5 ff (  0.0 %)   Area =     9433.69 (100.0 %)   Delay =  2098.75 ps  (  0.6 %)               
+         "area":              10885.252000,
+         "area":              10885.252000,
+shared_vdotacc_early
+ABC: WireLoad = "none"  Gates =   8642 (  6.7 %)   Cap =  3.5 ff (  0.0 %)   Area =     9709.27 (100.0 %)   Delay =  1809.35 ps  (  0.9 %)               
+         "area":              10618.188000,
+         "area":              10618.188000,

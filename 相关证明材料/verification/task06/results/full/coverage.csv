@@ -1,0 +1,32 @@
+rule,scope,requirement,cases,sail,nemu,rtl,difftest
+positive,fixed8,All eight products can be positive,1,1,1,1,1
+signed,all,Activation is signed and INT8 weights are signed,11,11,11,11,11
+endpoints,all,Exercise −128 and 127 activation and weight endpoints where applicable,11,11,11,11,11
+fixed_selection,fixed8,Only source bytes 0 through 7 affect the result,3,3,3,3,3
+fixed_old_ignored,fixed8,Old destination value does not contribute to the result,2,2,2,2,2
+vl0,fixed8,Execute eight products even when vl is zero,1,1,1,1,1
+vl8,fixed8|acc,An e8/m1 instruction with vl=8 is legal,4,4,4,4,4
+vl16,all,An e8/m1 instruction with vl=16 is legal,8,8,8,8,8
+acc_selection,acc,Compare upper source bytes at vl=8 and vl=16,2,2,2,2,2
+acc_old,accumulators,Read old destination bits 31:0,9,9,9,9,9
+wrap,accumulators,Reduce the signed sum plus old destination modulo 2^32,5,5,5,5,5
+q4_low,q4_low,Decode all 16 low nibble values as nibble−8,1,1,1,1,1
+q4_high,q4_high,Decode all 16 high nibble values as nibble−8,1,1,1,1,1
+iq4_low,iq4_low,Decode all 16 low indexes using the IQ4_NL codebook,1,1,1,1,1
+iq4_high,iq4_high,Decode all 16 high indexes using the IQ4_NL codebook,1,1,1,1,1
+upper_zero,all,Clear destination bits 127:32 regardless of the previous value,91,91,91,91,91
+overlap_vs2,all,Read activation before writing an overlapping destination,9,9,9,9,9
+overlap_vs1,all,Read weights before writing an overlapping destination,6,6,6,6,6
+overlap_both,all,All three operands may use the same vector register including v0,6,6,6,6,6
+tail_mask_policy,all,vta and vma leave the full 128-bit write unchanged,6,6,6,6,6
+masked,all,Reject vm=0 with mcause=2 and preserve the destination,6,6,6,6,6
+sew,all,Reject e16 with mcause=2 and preserve the destination,6,6,6,6,6
+lmul,all,Reject aligned m2 with mcause=2 and preserve the destination,6,6,6,6,6
+vill,all,Reject vill with mcause=2 and preserve the destination,6,6,6,6,6
+vstart,all,Reject vstart=1 with mcause=2 and preserve vstart and the destination,6,6,6,6,6
+vs_off,all,Reject mstatus.VS=Off with mcause=2 and preserve the destination,6,6,6,6,6
+length_zero,accumulators,Reject vl=0 with mcause=2 and preserve the destination,5,5,5,5,5
+length_eight,packed,Reject vl=8 with mcause=2 and preserve the destination,4,4,4,4,4
+length_other,accumulators,Reject vl=4 with mcause=2 and preserve the destination,5,5,5,5,5
+random,all,Exercise eight deterministic inputs per operation,48,48,48,48,48
+encoding_pair,fixed8|acc,Corresponding competition and general encodings use identical inputs,4,4,4,4,4

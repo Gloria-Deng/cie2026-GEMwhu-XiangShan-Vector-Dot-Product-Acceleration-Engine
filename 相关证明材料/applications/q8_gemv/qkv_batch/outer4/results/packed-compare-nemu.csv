@@ -1,0 +1,7 @@
+method,tokens,rows,columns,matched_fp32,nemu_instructions
+outer4_pack,0,864,288,0,165876
+rvv_pack,0,864,288,0,274204
+outer4_pack,0,768,288,0,147450
+rvv_pack,0,768,288,0,243742
+outer4_pack,0,19,65,0,4045
+rvv_pack,0,19,65,0,4032

@@ -1,0 +1,2 @@
+model,window,context,scored_tokens,nemu_ppl,reference_ppl,nemu_minus_reference_nll,upstream_ppl
+mix_30,0,128,63,3.246163,3.246163,0.0000000000,3.2692

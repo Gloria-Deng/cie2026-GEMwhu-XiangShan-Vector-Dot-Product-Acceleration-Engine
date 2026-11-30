@@ -1,0 +1,43 @@
+--- a/VDotAccUnit.scala
++++ b/VDotAccUnit.scala
+@@ -95,7 +95,10 @@
+   // Flipping eight 17-bit sign bits adds 8 * 2^16 to the unsigned reduction.
+   // Apply the opposite constant to the old destination before the pipeline register.
+   private val initialAddend = if (carrySaveReduction) addend - (1 << 19).U else addend
+-  private val addendS1 = RegEnable(initialAddend, io.fire)
++  private val addendS1 = if (groupedQ8) {
++    val rowZero = Mux(io.accumulate, io.groupOldVd.get(31, 0), 0.U)
++    RegEnable(Mux(io.grouped.get, rowZero, initialAddend), io.fire)
++  } else RegEnable(initialAddend, io.fire)
+   private val validS1 = RegNext(io.fire, false.B)
+ 
+   // Each eight-lane bank sums exactly in 19 signed bits.
+@@ -126,17 +129,19 @@
+ 
+   // Discard the carry out to implement the 32-bit wrapping accumulator.
+   private val compressed = compress(sums(0), sums(1), addendS1)
+-  private val result = RegEnable(compressed(0) + compressed(1), validS1)
+-  private val scalarResult = Cat(0.U(96.W), result)
++  private val scalarSum = compressed(0) + compressed(1)
+   io.vd := (if (groupedQ8) {
+     val groupedS1 = RegEnable(io.grouped.get, io.fire)
+-    val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
+-    val oldS1 = RegEnable(old, io.fire && io.grouped.get)
+-    val groupedResult = RegEnable(VecInit(Seq.tabulate(4) { row =>
+-      val dot = (pairs(2 * row) +& pairs(2 * row + 1)).pad(32).asUInt
+-      oldS1(row) + dot
++    val oldHigh = Mux(io.accumulate, io.groupOldVd.get(127, 32), 0.U)
++      .asTypeOf(Vec(3, UInt(32.W)))
++    val oldHighS1 = RegEnable(oldHigh, io.fire && io.grouped.get)
++    def groupDot(row: Int): UInt =
++      (pairs(2 * row) +& pairs(2 * row + 1)).pad(32).asUInt
++    val upper = RegEnable(VecInit((1 until 4).map { row =>
++      oldHighS1(row - 1) + groupDot(row)
+     }), validS1 && groupedS1)
++    val low = RegEnable(Mux(groupedS1, addendS1 + groupDot(0), scalarSum), validS1)
+     val groupedS2 = RegEnable(groupedS1, validS1)
+-    Mux(groupedS2, groupedResult.asUInt, scalarResult)
+-  } else scalarResult)
++    Cat(Mux(groupedS2, upper.asUInt, 0.U(96.W)), low)
++  } else Cat(0.U(96.W), RegEnable(scalarSum, validS1)))
+ }

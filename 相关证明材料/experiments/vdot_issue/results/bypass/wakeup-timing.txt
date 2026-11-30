@@ -1,0 +1,323 @@
+OpenSTA 3.1.0 87f2de4392 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+TIMING_SECTION overall
+Startpoint: reset (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$128647
+          (recovery check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v reset (in)
+   0.0087    0.0087 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$137258/ZN (INV_X1)
+   0.0000    0.0087 ^ $auto$ff.cc:337:slice$128647/RN (DFFR_X1)
+             0.0087   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$128647/CK (DFFR_X1)
+   0.0532   10.0532   library recovery time
+            10.0532   data required time
+-------------------------------------------------------------
+            10.0532   data required time
+            -0.0087   data arrival time
+-------------------------------------------------------------
+            10.0445   slack (MET)
+
+
+Startpoint: reset (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$128648
+          (recovery check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v reset (in)
+   0.0087    0.0087 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$183404/ZN (INV_X1)
+   0.0000    0.0087 ^ $auto$ff.cc:337:slice$128648/RN (DFFR_X1)
+             0.0087   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$128648/CK (DFFR_X1)
+   0.0532   10.0532   library recovery time
+            10.0532   data required time
+-------------------------------------------------------------
+            10.0532   data required time
+            -0.0087   data arrival time
+-------------------------------------------------------------
+            10.0445   slack (MET)
+
+
+Startpoint: reset (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$128649
+          (recovery check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v reset (in)
+   0.0087    0.0087 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$183405/ZN (INV_X1)
+   0.0000    0.0087 ^ $auto$ff.cc:337:slice$128649/RN (DFFR_X1)
+             0.0087   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$128649/CK (DFFR_X1)
+   0.0532   10.0532   library recovery time
+            10.0532   data required time
+-------------------------------------------------------------
+            10.0532   data required time
+            -0.0087   data arrival time
+-------------------------------------------------------------
+            10.0445   slack (MET)
+
+
+Startpoint: reset (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$128650
+          (recovery check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v reset (in)
+   0.0087    0.0087 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$183406/ZN (INV_X1)
+   0.0000    0.0087 ^ $auto$ff.cc:337:slice$128650/RN (DFFR_X1)
+             0.0087   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$128650/CK (DFFR_X1)
+   0.0532   10.0532   library recovery time
+            10.0532   data required time
+-------------------------------------------------------------
+            10.0532   data required time
+            -0.0087   data arrival time
+-------------------------------------------------------------
+            10.0445   slack (MET)
+
+
+Startpoint: reset (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$128651
+          (recovery check against rising-edge clock core_clock)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v reset (in)
+   0.0087    0.0087 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$183407/ZN (INV_X1)
+   0.0000    0.0087 ^ $auto$ff.cc:337:slice$128651/RN (DFFR_X1)
+             0.0087   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$128651/CK (DFFR_X1)
+   0.0532   10.0532   library recovery time
+            10.0532   data required time
+-------------------------------------------------------------
+            10.0532   data required time
+            -0.0087   data arrival time
+-------------------------------------------------------------
+            10.0445   slack (MET)
+
+
+Startpoint: io_fromDataPath_vf_0_1_bits_exuSources_3_value[0]
+            (input port clocked by core_clock)
+Endpoint: io_toExus_vf_0_1_bits_src_1[0] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_fromDataPath_vf_0_1_bits_exuSources_3_value[0] (in)
+   0.0053    0.0053 v $abc$136940$auto$blifparse.cc:397:parse_blif$137157/ZN (INV_X1)
+   3.2879    3.2932 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$147756/ZN (NOR2_X1)
+  -0.1138    3.1794 v $abc$136940$auto$blifparse.cc:397:parse_blif$149189/ZN (AOI22_X1)
+   0.1843    3.3636 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149190/ZN (OAI222_X1)
+   0.0362    3.3999 v $abc$136940$auto$blifparse.cc:397:parse_blif$149191/ZN (AOI211_X1)
+   0.1189    3.5188 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$180283/ZN (OAI221_X1)
+   0.0000    3.5188 ^ io_toExus_vf_0_1_bits_src_1[0] (out)
+             3.5188   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.5188   data arrival time
+-------------------------------------------------------------
+             6.4812   slack (MET)
+
+
+Startpoint: io_fromDataPath_vf_0_1_bits_exuSources_3_value[0]
+            (input port clocked by core_clock)
+Endpoint: io_toExus_vf_0_1_bits_src_0[6] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_fromDataPath_vf_0_1_bits_exuSources_3_value[0] (in)
+   0.0053    0.0053 v $abc$136940$auto$blifparse.cc:397:parse_blif$137157/ZN (INV_X1)
+   3.2879    3.2932 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$147756/ZN (NOR2_X1)
+  -0.1138    3.1794 v $abc$136940$auto$blifparse.cc:397:parse_blif$149137/ZN (AOI22_X1)
+   0.1843    3.3636 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149138/ZN (OAI222_X1)
+   0.0362    3.3998 v $abc$136940$auto$blifparse.cc:397:parse_blif$149139/ZN (AOI211_X1)
+   0.1188    3.5187 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$179801/ZN (OAI221_X1)
+   0.0000    3.5187 ^ io_toExus_vf_0_1_bits_src_0[6] (out)
+             3.5187   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.5187   data arrival time
+-------------------------------------------------------------
+             6.4813   slack (MET)
+
+
+Startpoint: io_fromDataPath_vf_0_1_bits_exuSources_3_value[0]
+            (input port clocked by core_clock)
+Endpoint: io_toExus_vf_0_1_bits_src_1[6] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_fromDataPath_vf_0_1_bits_exuSources_3_value[0] (in)
+   0.0053    0.0053 v $abc$136940$auto$blifparse.cc:397:parse_blif$137157/ZN (INV_X1)
+   3.2879    3.2932 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$147756/ZN (NOR2_X1)
+  -0.1138    3.1794 v $abc$136940$auto$blifparse.cc:397:parse_blif$149137/ZN (AOI22_X1)
+   0.1843    3.3636 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149138/ZN (OAI222_X1)
+   0.0362    3.3998 v $abc$136940$auto$blifparse.cc:397:parse_blif$149139/ZN (AOI211_X1)
+   0.1188    3.5187 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$180243/ZN (OAI221_X1)
+   0.0000    3.5187 ^ io_toExus_vf_0_1_bits_src_1[6] (out)
+             3.5187   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.5187   data arrival time
+-------------------------------------------------------------
+             6.4813   slack (MET)
+
+
+Startpoint: io_fromDataPath_vf_0_1_bits_exuSources_3_value[0]
+            (input port clocked by core_clock)
+Endpoint: io_toExus_vf_0_1_bits_src_0[12] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_fromDataPath_vf_0_1_bits_exuSources_3_value[0] (in)
+   0.0053    0.0053 v $abc$136940$auto$blifparse.cc:397:parse_blif$137157/ZN (INV_X1)
+   3.2879    3.2932 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$147756/ZN (NOR2_X1)
+  -0.1109    3.1823 v $abc$136940$auto$blifparse.cc:397:parse_blif$149087/ZN (AOI22_X1)
+   0.1567    3.3390 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149088/ZN (OAI22_X1)
+   0.0203    3.3593 v $abc$136940$auto$blifparse.cc:397:parse_blif$149089/ZN (AOI211_X1)
+   0.0897    3.4490 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149090/ZN (OAI21_X1)
+   0.0142    3.4632 v $abc$136940$auto$blifparse.cc:397:parse_blif$149091/ZN (INV_X1)
+   0.0438    3.5070 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$179758/ZN (OAI221_X1)
+   0.0000    3.5070 ^ io_toExus_vf_0_1_bits_src_0[12] (out)
+             3.5070   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.5070   data arrival time
+-------------------------------------------------------------
+             6.4930   slack (MET)
+
+
+Startpoint: io_fromDataPath_vf_0_1_bits_exuSources_3_value[0]
+            (input port clocked by core_clock)
+Endpoint: io_toExus_vf_0_1_bits_src_1[12] (output port clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ input external delay
+   0.0000    0.0000 ^ io_fromDataPath_vf_0_1_bits_exuSources_3_value[0] (in)
+   0.0053    0.0053 v $abc$136940$auto$blifparse.cc:397:parse_blif$137157/ZN (INV_X1)
+   3.2879    3.2932 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$147756/ZN (NOR2_X1)
+  -0.1109    3.1823 v $abc$136940$auto$blifparse.cc:397:parse_blif$149087/ZN (AOI22_X1)
+   0.1567    3.3390 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149088/ZN (OAI22_X1)
+   0.0203    3.3593 v $abc$136940$auto$blifparse.cc:397:parse_blif$149089/ZN (AOI211_X1)
+   0.0897    3.4490 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$149090/ZN (OAI21_X1)
+   0.0142    3.4632 v $abc$136940$auto$blifparse.cc:397:parse_blif$149091/ZN (INV_X1)
+   0.0438    3.5070 ^ $abc$136940$auto$blifparse.cc:397:parse_blif$180201/ZN (OAI221_X1)
+   0.0000    3.5070 ^ io_toExus_vf_0_1_bits_src_1[12] (out)
+             3.5070   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+   0.0000   10.0000   output external delay
+            10.0000   data required time
+-------------------------------------------------------------
+            10.0000   data required time
+            -3.5070   data arrival time
+-------------------------------------------------------------
+             6.4930   slack (MET)
+
+
+wns max 0.00
+tns max 0.00

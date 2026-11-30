@@ -1,0 +1,5 @@
+rvv IMAGE PASS pc=0x80000040 instructions=3202
+competition8 IMAGE PASS pc=0x80000040 instructions=3261
+competition16 IMAGE PASS pc=0x80000040 instructions=3206
+general8 IMAGE PASS pc=0x80000040 instructions=3261
+general16 IMAGE PASS pc=0x80000040 instructions=3206

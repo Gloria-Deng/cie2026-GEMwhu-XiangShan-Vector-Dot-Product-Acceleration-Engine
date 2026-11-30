@@ -1,0 +1,21 @@
+scope_vl0_ta0 PASS
+scope_vl1_ta1 PASS
+scope_vl4_ta0 PASS
+scope_vl8_ta0 PASS
+scope_vl16_ta1 PASS
+alias_v0 PASS
+alias_v8 PASS
+alias_v9 PASS
+corpus_vl8_ta1 PASS
+illegal_sew PASS
+vadd_full_register PASS
+illegal_lmul PASS
+illegal_fractional_lmul PASS
+illegal_mask PASS
+illegal_restart PASS
+illegal_vill PASS
+bench_independent_vdot_n16 PASS
+bench_independent_baseline_n16 PASS
+bench_dependent_vdot_n16 PASS
+bench_dependent_baseline_n16 PASS
+vdotacc_commit_regression_PASS

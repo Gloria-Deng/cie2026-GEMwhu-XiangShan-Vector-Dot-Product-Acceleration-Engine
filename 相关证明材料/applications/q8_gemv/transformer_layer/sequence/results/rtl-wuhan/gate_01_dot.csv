@@ -1,0 +1,2 @@
+case,cache,method,context,batch,new_tokens,name,cycles_or_count
+gate_01_dot,f32,dot,1,1,0,cycles,120732

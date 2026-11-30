@@ -139,6 +139,8 @@ def recorded_file(path, expected=None):
              ROOT / 'results/cluster/20261019', ROOT / 'waveforms')
     if path.parent in known:
         parents.extend(known)
+    if path.parent == ROOT / 'results/current':
+        parents.append(ROOT / 'results/recorded_nemu')
     for parent in dict.fromkeys(parents):
         candidates.append(parent / path.name)
         candidates.extend(sorted(parent.glob(path.stem + '__来自_*' + path.suffix)))

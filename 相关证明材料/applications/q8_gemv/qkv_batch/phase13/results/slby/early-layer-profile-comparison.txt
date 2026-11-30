@@ -1,0 +1,3 @@
+phase_04_0_1_adaptive: equal bytes outside phase_profile and in the 864x288 QKV M=4 cost row
+phase_08_0_3_adaptive: equal bytes outside phase_profile and in the 864x288 QKV M=8 cost row
+phase_04_0_1_adaptive: same CSV on c0041 and c0019, including 219462 QKV cycles and 2076255 first-layer cycles

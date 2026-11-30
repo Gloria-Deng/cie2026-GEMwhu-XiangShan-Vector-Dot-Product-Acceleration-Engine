@@ -1,0 +1,2 @@
+method,token_cycles,next_token,terminal_pc,output
+all_dot16,8604797,9038,0x80000174,all_dot16.txt

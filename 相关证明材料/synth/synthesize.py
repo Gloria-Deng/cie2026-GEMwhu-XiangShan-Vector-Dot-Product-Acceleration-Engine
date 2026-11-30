@@ -21,6 +21,19 @@ TARGETS = {
     'VIMacU': ('VIMacU', sorted((ROOT / 'rtl/xs_soc_generated_vimac').glob('*.sv'))),
     'VIAluFix': ('VIAluFix', sorted((ROOT / 'rtl/xs_soc_generated_vadd').glob('*.sv'))),
 }
+DEFAULT_TARGETS = tuple(TARGETS)
+TARGETS.update({
+    'tree0_n16': ('VDotUnit', [ROOT / 'gen/chisel/VDotUnit_t0_n16_o32_a20.sv']),
+    'shared_vdotacc': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccUnit.sv']),
+    'shared_vdotacc_early': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccEarly.sv']),
+    'shared_vdotacc_csa': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccCarrySave.sv']),
+    'q4_compare_int8': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccInt8Compare.sv']),
+    'q4_compare_packed': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccPackedCompare.sv']),
+    'iq4_compare_packed': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccIQ4Compare.sv']),
+    'iq4_isolated': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccIQ4Isolated.sv']),
+    'tq2_multiply': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccTQ2Multiply.sv']),
+    'tq2_bypass': ('VDotAccUnit', [ROOT / 'gen/chisel/VDotAccTQ2Bypass.sv']),
+})
 
 
 def quoted(path):
@@ -50,7 +63,7 @@ def main():
     parser.add_argument('--out', type=Path, default=ROOT / 'synth' / ('results_' + datetime.now().strftime('%Y%m%d_%H%M%S')))
     parser.add_argument('--liberty', type=Path, help='optional local standard-cell library')
     parser.add_argument('--clock-ns', type=float, default=10.0)
-    parser.add_argument('--target', nargs='+', choices=TARGETS, default=list(TARGETS))
+    parser.add_argument('--target', nargs='+', choices=TARGETS, default=DEFAULT_TARGETS)
     parser.add_argument('--timeout', type=int, default=600)
     parser.add_argument('--sv2v', help='sv2v executable for generated packed-array SystemVerilog')
     args = parser.parse_args()
@@ -109,13 +122,17 @@ def main():
                    clock_ns=args.clock_ns if args.liberty else '', timing_status='NOT_MEASURED',
                    liberty=str(args.liberty.resolve()) if args.liberty else '')
         if args.liberty and shutil.which('sta'):
-            from analyze_timing import analyze
-            row.update(analyze(target, top, args.liberty, args.clock_ns, args.timeout))
+            from analyze_timing import analyze_target
+            row.update(analyze_target(target, name, top, args.liberty, args.clock_ns, args.timeout))
         rows.append(row)
         print('SYNTH_TARGET_PASS', name, 'cells=' + str(row['cells']), flush=True)
     columns = ['module', 'cells', 'register_bits', 'area_um2', 'combinational_levels',
                'max_reported_arrival_ns', 'clock_ns', 'timing_status', 'liberty',
                'multiply_arrival_ns', 'reduce_arrival_ns']
+    mode_columns = [f'{mode}_{kind}_arrival_ns'
+                    for mode in ('int8', 'q4_low', 'q4_high', 'iq4_low', 'iq4_high')
+                    for kind in ('data', 'max')]
+    columns.extend(key for key in mode_columns if any(key in row for row in rows))
     with (out / 'summary.csv').open('w', encoding='utf-8-sig', newline='') as stream:
         writer = csv.DictWriter(stream, columns)
         writer.writeheader()

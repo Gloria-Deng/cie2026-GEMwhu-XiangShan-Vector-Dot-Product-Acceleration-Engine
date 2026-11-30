@@ -1,0 +1,10 @@
+Token 2 block 1 scale changed from 0x2194 to 0x2000 (1/128).
+Weight blocks and integer input bytes retained; 864/864 FP32 outputs of token 2 changed.
+rvv_outer_original_table: IMAGE FAIL pc=0x80000034
+rvv_outer_complete_table: IMAGE PASS pc=0x80000040 instructions=616714
+dot16_original_table: IMAGE FAIL pc=0x80000034
+dot16_complete_table: IMAGE PASS pc=0x80000040 instructions=599875
+The same 2592 FP32 outputs matched in each corrected 3-token program.
+dispatch_complete_table: IMAGE PASS pc=0x80000040 instructions=11467581
+The application dispatcher passed all six batch sizes with the changed prompt scale.
+Independently checked all 63488 finite binary16 entries in the actual RISC-V image.

@@ -1,0 +1,16 @@
+format,cols,rows,cycles,source_cycles,source_cols,source_rows,source,method
+Q8_0,288,1,0.000,80677,288,768,q8_gemv/transformer_layer/sequence/results/rtl-wuhan/gate_01_dot_paired.csv,omitted
+Q8_0,288,288,30253.875,80677,288,768,q8_gemv/transformer_layer/sequence/results/rtl-wuhan/gate_01_dot_paired.csv,scaled_by_blocks
+Q8_0,288,768,80677.000,80677,288,768,q8_gemv/transformer_layer/sequence/results/rtl-wuhan/gate_01_dot_paired.csv,scaled_by_blocks
+Q8_0,768,288,80677.000,80677,288,768,q8_gemv/transformer_layer/sequence/results/rtl-wuhan/gate_01_dot_paired.csv,scaled_by_blocks
+Q8_0,288,32000,3361541.667,80677,288,768,q8_gemv/transformer_layer/sequence/results/rtl-wuhan/gate_01_dot_paired.csv,scaled_by_blocks
+Q4_0,288,1,0.000,69825,288,864,q4_gemv/results/four_row/cycles.csv,omitted
+Q4_0,288,288,23275.000,69825,288,864,q4_gemv/results/four_row/cycles.csv,scaled_by_blocks
+Q4_0,288,768,62066.667,69825,288,864,q4_gemv/results/four_row/cycles.csv,scaled_by_blocks
+Q4_0,768,288,62066.667,69825,288,864,q4_gemv/results/four_row/cycles.csv,scaled_by_blocks
+Q4_0,288,32000,2586111.111,69825,288,864,q4_gemv/results/four_row/cycles.csv,scaled_by_blocks
+IQ4_NL,288,1,0.000,136259,288,864,iq4_gemv/results/xiangshan/single-pass/cycles.csv,omitted
+IQ4_NL,288,288,45419.667,136259,288,864,iq4_gemv/results/xiangshan/single-pass/cycles.csv,scaled_by_blocks
+IQ4_NL,288,768,121119.111,136259,288,864,iq4_gemv/results/xiangshan/single-pass/cycles.csv,scaled_by_blocks
+IQ4_NL,768,288,121119.111,136259,288,864,iq4_gemv/results/xiangshan/single-pass/cycles.csv,scaled_by_blocks
+IQ4_NL,288,32000,5046629.630,136259,288,864,iq4_gemv/results/xiangshan/single-pass/cycles.csv,scaled_by_blocks

@@ -1,0 +1,4 @@
+Original 32-row header matches the measured header
+ggml_rvv IMAGE PASS pc=0x8004ef90 instructions=642873
+ggml_vdot8 IMAGE PASS pc=0x80057d50 instructions=933177
+ggml_vdotacc IMAGE PASS pc=0x80050b68 instructions=699897

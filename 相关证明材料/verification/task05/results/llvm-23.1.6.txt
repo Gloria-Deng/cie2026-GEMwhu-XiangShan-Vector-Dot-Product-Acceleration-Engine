@@ -1,0 +1,81 @@
+Debian LLVM version 23.1.6
+  Optimized build.
+
+$ cat dot-words.s
+.text
+vdot4a.vv v4, v9, v8
+vdot4a.vv v4, v9, v8, v0.t
+.insn 4, 0x1600200b
+.insn 4, 0x1a00200b
+$ llvm-mc --triple=riscv64 --mattr=+experimental-zvdot4a8i --show-encoding dot-words.s
+	.text
+	vdot4a.vv	v4, v9, v8              # encoding: [0x57,0x22,0x94,0xb2]
+	vdot4a.vv	v4, v9, v8, v0.t        # encoding: [0x57,0x22,0x94,0xb0]
+	.insn 0x4, 369106955                    # encoding: [0x0b,0x20,0x00,0x16]
+	.insn 0x4, 436215819                    # encoding: [0x0b,0x20,0x00,0x1a]
+$ llvm-mc --triple=riscv64 --mattr=+experimental-zvdot4a8i --filetype=obj dot-words.s -o dot-words.o
+$ llvm-objdump -d --mattr=+experimental-zvdot4a8i dot-words.o
+
+dot-words.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b2942257     	vdot4a.vv	v4, v9, v8
+       4: b0942257     	vdot4a.vv	v4, v9, v8, v0.t
+       8: 1600200b     	<unknown>
+       c: 1a00200b     	<unknown>
+$ llvm-objdump -d dot-words.o
+
+dot-words.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b2942257     	vdot4a.vv	v4, v9, v8
+       4: b0942257     	vdot4a.vv	v4, v9, v8, v0.t
+       8: 1600200b     	<unknown>
+       c: 1a00200b     	<unknown>
+$ llvm-mc --triple=riscv64 --filetype=obj dot-words.s -o missing-extension.o
+dot-words.s:2:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+$ llvm-readelf -A dot-words.o
+BuildAttributes {
+}
+$ llvm-objdump -d --mattr=-experimental-zvdot4a8i dot-words.o
+
+dot-words.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b2942257     	<unknown>
+       4: b0942257     	<unknown>
+       8: 1600200b     	<unknown>
+       c: 1a00200b     	<unknown>
+$ cat raw.s
+.text
+.insn 4, 0xb2942257
+$ llvm-mc --triple=riscv64 --filetype=obj raw.s -o raw.o
+$ llvm-objdump -d raw.o
+
+raw.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b2942257     	<unknown>
+$ llvm-readelf -Ws dot-words.o raw.o
+
+File: dot-words.o
+
+Symbol table '.symtab' contains 2 entries:
+   Num:    Value          Size Type    Bind   Vis       Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
+     1: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT     2 $xrv64i2p1_zicsr2p0_zvdot4a8i0p1_zve32x1p0_zvl32b1p0
+
+File: raw.o
+
+Symbol table '.symtab' contains 2 entries:
+   Num:    Value          Size Type    Bind   Vis       Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
+     1: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT     2 $xrv64i2p1

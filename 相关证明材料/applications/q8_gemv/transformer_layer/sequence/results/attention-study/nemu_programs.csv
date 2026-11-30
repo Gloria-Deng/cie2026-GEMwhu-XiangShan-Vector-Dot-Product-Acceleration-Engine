@@ -1,0 +1,15 @@
+variant,ok_pc,retired_instructions
+f32_dot_vector_history,0x800000cc,427256431
+k8_dot_vector,0x800000cc,430626865
+kv8_dot_vector_fused,0x800000cc,432338083
+kv8_dot_vector_head,0x800000cc,433441692
+kv8_dot_vector_pair_head_fused,0x800000cc,430013708
+kv8_dot_vector_pair_head_pvrow_single,0x800000cc,432470378
+kv8_dot_vector_pair_head_soft_fused,0x800000cc,429259029
+kv8_dot_vector_pair_rms_soft_pvrow,0x800000cc,433984287
+kv8_dot_vector_pair,0x800000cc,428928158
+kv8_dot_vector_pvrow,0x800000cc,436795595
+kv8_dot_vector_pv,0x800000cc,440659224
+kv8_dot_vector_rms,0x800000cc,433194868
+kv8_dot_vector_soft,0x800000cc,432832710
+kv8_dot_vector,0x800000cc,432989722

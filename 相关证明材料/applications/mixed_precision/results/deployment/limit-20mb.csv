@@ -1,0 +1,2 @@
+epsilon,status,model,gguf_bytes,memory_context,guest_peak_bytes,ram_span_bytes,heldout_delta_ppl,confirmation_delta_ppl,worst_delta_ppl,predicted_bos_cycles,measured_bos_cycles,measured_bos_token,runner_up,predicted_gap_cycles
+0.3,selected,llama_iq4_nl,19077344,21,19665624,84421240,0.202925,0.288200,0.288200,6675756,6672073,9038,mix_21,922233

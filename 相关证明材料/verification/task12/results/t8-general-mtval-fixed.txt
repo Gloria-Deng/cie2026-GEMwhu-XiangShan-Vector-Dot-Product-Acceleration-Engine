@@ -1,0 +1,26 @@
+Slurm 1780439  KunminghuV2Config  DiffTest with original Zvdot4a8i 0.7 NEMU library
+ORIGINAL_T8_IMAGES_MATCH  cmp on general.bin and competition.bin
+
+NEMU general
+IMAGE PASS pc=0x800001e8 instructions=158
+XiangShan general
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x800001e8
+Core-0 instrCnt = 158, cycleCnt = 5,021, IPC = 0.031468
+NEMU grouped
+IMAGE PASS pc=0x80002ae8 instructions=2721
+XiangShan grouped
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80002ae8
+Core-0 instrCnt = 2,716, cycleCnt = 14,996, IPC = 0.181115
+NEMU zvdot4a8i-0.7
+IMAGE PASS pc=0x80000204 instructions=159
+XiangShan zvdot4a8i-0.7
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80000204
+Core-0 instrCnt = 160, cycleCnt = 5,013, IPC = 0.031917
+
+Slurm 1780469  frozen output/legacy/general.bin  seed 0  FST enabled
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x800001e8
+Core-0 instrCnt = 158, cycleCnt = 5,021, IPC = 0.031468

@@ -1,0 +1,23 @@
+4649459          FAILED   00:40:23      1:0                                                                                                                            sbatch --parsable --no-requeue replay.sbatch /tmp02/chensiyuan/gemwhu-issue-03-20261127/late_wakeup_dual_simple_decode/XiangShan /tmp02/chensiyuan/gemwhu-issue-03-20261127/replay-instrumented /tmp02/chensiyuan/gemwhu-issue-03-20261127/results/late_wakeup_dual_simple_decode/q4_chain-64.bin /tmp02/chensiyuan/gemwhu-issue-03-20261127/results/late_wakeup_dual_simple_decode/q4_chain-64.elf 
+4653439       COMPLETED   00:03:47      0:0                                                                                                                   sbatch --parsable -c1 --mem=5000M -t 00:15:00 --requeue replay.sbatch /tmp02/chensiyuan/gemwhu-issue-03-20261127/late-replay-fixed/XiangShan /tmp02/chensiyuan/gemwhu-issue-03-20261127/replay-fixed-sim /tmp02/chensiyuan/gemwhu-issue-03-20261127/results/late_wakeup_dual_simple_decode/q4_chain-64.bin /tmp02/chensiyuan/gemwhu-issue-03-20261127/results/late_wakeup_dual_simple_decode/q4_chain-64.elf 
+Using seed = 1
+The first instruction of core 0 has commited. Difftest enabled. 
+VDOT03_PRODUCER_REFUSED rob=0:27 pdest=57
+VDOT03_CONSUMER_REFUSED rob=0:28 pdest=58
+Core 0: HIT GOOD TRAP at pc = 0x800001d8
+Core-0 instrCnt = 471, cycleCnt = 8,763, IPC = 0.053749
+Using seed = 2
+The first instruction of core 0 has commited. Difftest enabled. 
+VDOT03_PRODUCER_REFUSED rob=0:27 pdest=57
+VDOT03_CONSUMER_REFUSED rob=0:28 pdest=58
+Core 0: HIT GOOD TRAP at pc = 0x800001d8
+Core-0 instrCnt = 471, cycleCnt = 8,763, IPC = 0.053749
+Using seed = 3
+The first instruction of core 0 has commited. Difftest enabled. 
+VDOT03_PRODUCER_REFUSED rob=0:27 pdest=57
+VDOT03_CONSUMER_REFUSED rob=0:28 pdest=58
+Core 0: HIT GOOD TRAP at pc = 0x800001d8
+Core-0 instrCnt = 471, cycleCnt = 8,763, IPC = 0.053749
+seed 1 passed
+seed 2 passed
+seed 3 passed

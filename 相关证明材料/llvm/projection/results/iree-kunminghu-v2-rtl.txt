@@ -1,0 +1,59 @@
+XiangShan Kunminghu V2 RTL, IREE v3.11.0, bare-metal local-sync
+Inputs: identical 1088-byte weights and 34-byte activation for all three modules.
+The VMFB payload of each RTL image is byte-for-byte equal to its QEMU module.
+
+RVV (competition RTL)
+swarm02
+2026-11-28 11:04:16 +0800
+emu compiled at Nov 25 2026, 02:57:52
+Using seed = 1
+Using simulated 256MB RAM
+The image is /tmp02/chensiyuan/gemwhu-iree-rtl/rvv-newlib/projection-rtl.bin
+The reference model is /project/chensiyuan/vdot/gemwhu_optimization_20261124/qkv-batch-portable.aM2VSW/nemu.so
+Embedded VMFB: 272050 bytes
+The first instruction of core 0 has commited. Difftest enabled.
+IREE_VM_INVOKE q8.project
+IREE_FP32_BITS c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000
+Core 0: HIT GOOD TRAP at pc = 0x80000050
+Core-0 instrCnt = 336,429, cycleCnt = 271,542, IPC = 1.238958
+Host time spent: 2,147,804ms
+Independent reference: 32/32 FP32 bitwise matches
+Prior QEMU result (rvv-128): 128/128 bytes identical
+
+competition16 (OP-V 0x57)
+swarm02
+2026-11-28 11:04:16 +0800
+emu compiled at Nov 25 2026, 02:57:52
+Using seed = 1
+Using simulated 256MB RAM
+The image is /tmp02/chensiyuan/gemwhu-iree-rtl/competition16-newlib/projection-rtl.bin
+The reference model is /project/chensiyuan/vdot/gemwhu_optimization_20261124/qkv-batch-portable.aM2VSW/nemu.so
+Embedded VMFB: 272058 bytes
+The first instruction of core 0 has commited. Difftest enabled.
+IREE_VM_INVOKE q8.project
+IREE_FP32_BITS c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000
+Core 0: HIT GOOD TRAP at pc = 0x80000050
+Core-0 instrCnt = 336,294, cycleCnt = 270,183, IPC = 1.244690
+Host time spent: 2,168,987ms
+Independent reference: 32/32 FP32 bitwise matches
+Prior QEMU result (competition16): 128/128 bytes identical
+
+general16 (custom-0 0x0b)
+swarm02
+2026-11-28 10:04:41 +0800
+emu compiled at Nov 27 2026, 09:50:38
+Using seed = 1
+Using simulated 256MB RAM
+The image is /tmp02/chensiyuan/gemwhu-iree-rtl/general16-newlib/projection-rtl.bin
+The reference model is /tmp02/chensiyuan/gemwhu-task05-20261127/q4-build-4642740/NEMU/build/riscv64-nemu-interpreter-so
+Embedded VMFB: 272042 bytes
+The first instruction of core 0 has commited. Difftest enabled.
+IREE_VM_INVOKE q8.project
+IREE_FP32_BITS c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000 c53d8000 c681b000 44c50000 46925000 45028000 c6736000 c6256000 467ea000
+Core 0: HIT GOOD TRAP at pc = 0x80000050
+Core-0 instrCnt = 336,319, cycleCnt = 269,812, IPC = 1.246494
+Host time spent: 2,172,737ms
+Independent reference: 32/32 FP32 bitwise matches
+Prior QEMU result (general16): 128/128 bytes identical
+
+RTL total: 96/96 FP32 bitwise matches. All three 128-byte output blocks are identical.

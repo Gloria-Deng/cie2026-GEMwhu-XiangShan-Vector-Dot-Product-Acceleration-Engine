@@ -1,0 +1,19 @@
+LLVM 23.1.6
+Included from td/RISCV/Legacy.td:110:
+td/RISCV/xvdotv.td:21:43: error: Value specified for template argument 'AssemblerPredicate:cond' is of type string; expected type dag: "all_of FeatureVendorXvdotv"
+def XvdotvAsmOperand : AssemblerPredicate<"all_of FeatureVendorXvdotv",
+                                          ^
+asm-matcher generated (13643 lines)
+disassembler generated (20965 lines)
+emitter generated (15824 lines)
+instr-info generated (80058 lines)
+subtarget generated (178001 lines)
+
+	.insn r 87, 2, 89, v0, v0, v0           # encoding: [0x57,0x20,0x00,0xb2]
+	.insn r 87, 2, 89, v8, v10, v9          # encoding: [0x57,0x24,0x95,0xb2]
+	.insn r 87, 2, 89, v1, v3, v2           # encoding: [0xd7,0xa0,0x21,0xb2]
+	.insn r 87, 2, 89, v31, v17, v16        # encoding: [0xd7,0xaf,0x08,0xb3]
+	.insn r 87, 2, 89, v24, v26, v25        # encoding: [0x57,0x2c,0x9d,0xb3]
+	.insn r 87, 2, 93, v4, v8, v9           # encoding: [0x57,0x22,0x94,0xba]
+	.insn r 11, 2, 11, v4, v8, v9           # encoding: [0x0b,0x22,0x94,0x16]
+	.insn r 11, 2, 13, v4, v8, v9           # encoding: [0x0b,0x22,0x94,0x1a]

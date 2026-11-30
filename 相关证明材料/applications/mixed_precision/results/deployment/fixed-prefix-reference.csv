@@ -1,0 +1,7 @@
+model,context,input_token,next_token,text,max_logit_diff,max_layer0_diff
+q8_0,1,1,9038,▁Once,0.0,0.0
+q8_0,2,9038,2501,▁upon,0.0,0.0
+q8_0,3,2501,263,▁a,0.0,0.0
+mix_30,1,1,9038,▁Once,0.0,0.0
+mix_30,2,9038,2501,▁upon,0.0,0.0
+mix_30,3,2501,263,▁a,0.0,0.0

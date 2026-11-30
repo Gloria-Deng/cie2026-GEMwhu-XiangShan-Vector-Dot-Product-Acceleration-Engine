@@ -1,0 +1,4 @@
+﻿target,source
+tree0,gen/chisel/VDotUnit_t0_n8_o32_a19.sv
+tree0_n16,gen/chisel/VDotUnit_t0_n16_o32_a20.sv
+shared_vdotacc,gen/chisel/VDotAccUnit.sv

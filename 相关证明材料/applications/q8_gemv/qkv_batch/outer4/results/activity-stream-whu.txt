@@ -1,0 +1,9 @@
+Kunminghu V2 archived trace: core-trap-4552281/vdotacc_modes.fst
+Retired PCs: 0x80000044 0x800000a4
+start_tick end_tick start_commit_cycle end_commit_cycle ticks_per_cycle
+4318 4424 4316 4422 1
+$timescale 1ps $end
+#0 #1060000
+XSCore scope: TOP/SimTop/cpu/l_soc/core_with_l2/core
+Compressed bytes: 9673189
+4654692|COMPLETED|00:01:15|0:0

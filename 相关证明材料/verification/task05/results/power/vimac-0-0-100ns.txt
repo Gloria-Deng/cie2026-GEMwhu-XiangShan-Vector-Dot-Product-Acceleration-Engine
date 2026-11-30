@@ -1,0 +1,19 @@
+VIMAC_PASS dots=576 mac=0 cycles=578 stalls=0
+Annotated 203321 pin activities.
+unannotated     0
+Total                4.26788865e-05 2.73199075e-05 1.42508326e-03 1.49508205e-03 100.0%
+             0.5287   data arrival time
+            -0.5287   data arrival time
+            99.4167   slack (MET)
+             0.0259   data arrival time
+            -0.0259   data arrival time
+           100.0266   slack (MET)
+            43.8057   data arrival time
+           -43.8057   data arrival time
+            56.1512   slack (MET)
+            43.6346   data arrival time
+           -43.6346   data arrival time
+            56.3246   slack (MET)
+            43.6305   data arrival time
+           -43.6305   data arrival time
+            56.3254   slack (MET)

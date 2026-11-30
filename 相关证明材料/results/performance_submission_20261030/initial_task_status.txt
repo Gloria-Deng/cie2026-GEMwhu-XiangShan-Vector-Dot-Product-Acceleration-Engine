@@ -1,0 +1,16 @@
+             JOBID                   NAME      STATE       TIME NODELIST(REASON)
+           3752401          w5-patent-rtl    PENDING       0:00 (DependencyNeverSatisfied)
+           3752404                 w8-e2e    PENDING       0:00 (Dependency)
+           3752403                 w7-e2e    PENDING       0:00 (Dependency)
+           3752402                w6-attn    PENDING       0:00 (Dependency)
+           3754423         w8-yosys-full2    PENDING       0:00 (Dependency)
+           3754422         w8-yosys-clean    PENDING       0:00 (Dependency)
+           3892049            cie-gemm-72    PENDING       0:00 (Dependency)
+           3892048            cie-dot-348    PENDING       0:00 (Dependency)
+           3892047          cie-vdot-wave    PENDING       0:00 (Dependency)
+           3892046              cie-hello    PENDING       0:00 (Dependency)
+           3892045     cie-finish-prepare    PENDING       0:00 (Dependency)
+           3892044      cie-current-build    RUNNING       0:00 n0356
+3891803         v16_dqi  COMPLETED   00:01:35          8     normal 
+3891804        v16_chem  COMPLETED   00:00:31          4     normal 
+3892044      cie-curre+    RUNNING   00:00:00         16     normal 

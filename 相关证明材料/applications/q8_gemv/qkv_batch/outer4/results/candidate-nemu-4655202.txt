@@ -1,0 +1,4 @@
+NEMU from candidate build 4655202
+IMAGE PASS pc=0x800002dc instructions=944
+128 INT32 values match the previously verified independent reference.
+IMAGE PASS pc=0x80000140 instructions=79

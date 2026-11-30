@@ -1,0 +1,4 @@
+method,prompt_tokens,prefill_calls,prefill_max_batch,allocated_context,new_tokens,decode_calls,prefill_outer_calls,decode_outer_calls,nemu_instructions
+f32_auto,1,1,1,24,24,23,0,0,384786815
+k8_auto,1,1,1,24,24,23,0,0,386289008
+kv8_auto,1,1,1,24,24,23,0,0,389573099

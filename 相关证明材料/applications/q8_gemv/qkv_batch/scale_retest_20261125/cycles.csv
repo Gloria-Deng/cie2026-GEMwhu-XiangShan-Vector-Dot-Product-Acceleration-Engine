@@ -1,0 +1,5 @@
+tokens,method,cycles,previous_cycles,difference_cycles,matched_fp32
+3,rvv_outer,538961,538961,0,2592
+3,dot16,398684,398684,0,2592
+4,rvv_outer,499030,499030,0,3456
+4,dot16,531446,531446,0,3456

@@ -1,0 +1,2 @@
+model,frozen_ppl,rebuilt_ppl,scored_tokens,gguf_bytes,gguf_bytes_equal
+mix_12,3.4478,3.4478,15750,15506144,True

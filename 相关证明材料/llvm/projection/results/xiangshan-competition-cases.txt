@@ -1,0 +1,16 @@
+4653621            hpxg  COMPLETED   00:47:53      0:0 
+rvv
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000040
+Core-0 instrCnt = 3,208, cycleCnt = 6,177, IPC = 0.519346
+Host time spent: 59,696ms
+competition8
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000040
+Core-0 instrCnt = 3,267, cycleCnt = 6,167, IPC = 0.529755
+Host time spent: 59,624ms
+competition16
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000040
+Core-0 instrCnt = 3,212, cycleCnt = 6,088, IPC = 0.527595
+Host time spent: 59,172ms

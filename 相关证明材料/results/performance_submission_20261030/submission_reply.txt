@@ -1,0 +1,7 @@
+ALL_SUBMISSION_CHECKS_PASS
+build 3892044 none
+prepare 3892045 afterany:3892044
+hello 3892046 afterok:3892045
+wave 3892047 afterok:3892046
+dot 3892048 afterok:3892047
+gemm 3892049 afterok:3892047

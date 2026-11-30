@@ -1,0 +1,6 @@
+mode,projection_text_bytes,full_qkv_elf_bytes,compile_seconds
+rvv,430,597776,6.087
+competition8,468,597776,14.211
+competition16,410,597776,15.024
+general8,468,597776,14.677
+general16,410,597776,14.658

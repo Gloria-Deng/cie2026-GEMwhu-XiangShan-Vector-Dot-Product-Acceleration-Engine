@@ -1,0 +1,15 @@
+module,depth,width,write_granularity,implementation,cells_per_instance
+sram_array_1p128x24m6s1h0l1b_bp_sc,128,24,6,fakeram45_128x32,1
+sram_array_1p128x74m37s1h0l1b_icsh_tag,128,74,37,fakeram45_128x116,1
+sram_array_1p128x76m1s1h0l1b_bp_ittage,128,76,1,fakeram45_128x116,1
+sram_array_1p256x16m1s1h0l1b_bp_tage_us,256,16,1,fakeram45_256x16,1
+sram_array_1p256x66m66s1h0l1b_icsh_dat,256,66,66,fakeram45_256x34,2
+sram_array_1p256x72m72s1h0l1b_dcsh_dat,256,72,72,fakeram45_256x95,1
+sram_array_1p256x86m43s1h0l1b_dcsh_tag,256,86,43,fakeram45_256x95,1
+sram_array_1p256x8m2s1h0l1b_bp_tage_bt,256,8,2,fakeram45_256x16,1
+sram_array_1p32x148m74s1h0l1b_pftch_pht,32,148,74,fakeram45_32x32,5
+sram_array_1p32x90m45s1h0l1b_bitmap,32,90,45,fakeram45_32x32,3
+sram_array_1p4x786m131s1h0l1b_ptw_l1,4,786,131,registers,0
+sram_array_1p512x24m12s1h0l1b_bp_tage,512,24,12,fakeram45_1024x32,1
+sram_array_1p512x40m10s1h0l1b_bp_ftb,512,40,10,fakeram45_512x64,1
+sram_array_1p64x114m57s1h0l1b_ptw_l0,64,114,57,fakeram45_64x32,4

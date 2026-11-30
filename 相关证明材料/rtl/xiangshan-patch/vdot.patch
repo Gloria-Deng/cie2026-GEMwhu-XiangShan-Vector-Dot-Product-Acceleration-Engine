@@ -1,5 +1,126 @@
+diff --git a/src/main/scala/vdot/VDotAccUnit.scala b/src/main/scala/vdot/VDotAccUnit.scala
+new file mode 100644
+index 0000000..e826612
+--- /dev/null
++++ b/src/main/scala/vdot/VDotAccUnit.scala
+@@ -0,0 +1,115 @@
++// See LICENSE for license details.
++package vdot
++
++import chisel3._
++import chisel3.util._
++
++object TernaryProduct extends Enumeration {
++  val Multiply, Bypass = Value
++}
++
++class VDotAccUnit(earlyPairSum: Boolean = false, carrySaveReduction: Boolean = false,
++                  packedQ4: Boolean = false, packedIQ4: Boolean = false,
++                  ternary: Option[TernaryProduct.Value] = None) extends Module {
++  val io = IO(new Bundle {
++    val fire = Input(Bool())
++    val vs1 = Input(UInt(128.W))
++    val vs2 = Input(UInt(128.W))
++    val oldVd = Input(UInt(32.W))
++    val accumulate = Input(Bool())
++    val useUpper = Input(Bool())
++    val q4 = if (packedQ4) Some(Input(Bool())) else None
++    val iq4 = if (packedIQ4) Some(Input(Bool())) else None
++    val highNibble = if (packedQ4 || packedIQ4) Some(Input(Bool())) else None
++    val pairIndex = if (ternary.nonEmpty) Some(Input(UInt(2.W))) else None
++    val vd = Output(UInt(128.W))
++  })
++
++  private val a = io.vs1.asTypeOf(Vec(16, SInt(8.W)))
++  private val b = io.vs2.asTypeOf(Vec(16, SInt(8.W)))
++  private val iq4Values = if (packedIQ4) Some(VecInit(
++    Seq(-127, -104, -83, -65, -49, -35, -22, -10, 1, 13, 25, 38, 53, 69, 89, 113).map(_.S(8.W))
++  )) else None
++  private def integerProduct(index: Int): SInt = {
++    val weight = if (packedQ4 || packedIQ4) {
++      val raw = a(index).asUInt
++      val nibble = Mux(io.highNibble.get, raw(7, 4), raw(3, 0))
++      val linear = if (packedQ4) {
++        // Q4_0 stores n + 8. Flip bit 3 and sign-extend to recover n.
++        Mux(io.q4.get, (nibble ^ 8.U(4.W)).asSInt.pad(8), a(index))
++      } else a(index)
++      if (packedIQ4) Mux(io.iq4.get, iq4Values.get(nibble), linear) else linear
++    } else a(index)
++    val enabledA = if (index < 8) weight else Mux(io.useUpper, weight, 0.S(8.W))
++    enabledA * b(index)
++  }
++
++  private def ternaryProduct(index: Int, implementation: TernaryProduct.Value): SInt = {
++    val byte = a(index).asUInt
++    val codes = VecInit(Seq.tabulate(4)(pair => byte(2 * pair + 1, 2 * pair)))
++    val code = codes(io.pairIndex.get)
++    val active = if (index < 8) true.B else io.useUpper
++    // The GGML writer emits 0, 1, 2. Code 3 contributes zero in this study.
++    val negative = code === 0.U && active
++    val positive = code === 2.U && active
++    (implementation match {
++      case TernaryProduct.Multiply =>
++        val weight = Mux(negative, (-1).S(2.W), Mux(positive, 1.S(2.W), 0.S(2.W)))
++        weight * b(index)
++      case TernaryProduct.Bypass =>
++        val activation = b(index).pad(9)
++        Mux(negative, -activation, Mux(positive, activation, 0.S(9.W)))
++    }).pad(16)
++  }
++
++  private val products = VecInit(Seq.tabulate(16) { index =>
++    ternary.fold(integerProduct(index))(implementation => ternaryProduct(index, implementation))
++  })
++
++  private def sumPairs(values: Seq[SInt]): Vec[SInt] =
++    VecInit(values.grouped(2).map(pair => pair(0) +& pair(1)).toSeq)
++
++  private val pairs = if (earlyPairSum) {
++    RegEnable(sumPairs(products.toSeq), io.fire)
++  } else {
++    val productS1 = RegEnable(products, io.fire)
++    sumPairs(productS1.toSeq)
++  }
++  private val addend = Mux(io.accumulate, io.oldVd, 0.U)
++  // Flipping eight 17-bit sign bits adds 8 * 2^16 to the unsigned reduction.
++  // Apply the opposite constant to the old destination before the pipeline register.
++  private val initialAddend = if (carrySaveReduction) addend - (1 << 19).U else addend
++  private val addendS1 = RegEnable(initialAddend, io.fire)
++  private val validS1 = RegNext(io.fire, false.B)
++
++  // Each eight-lane bank sums exactly in 19 signed bits.
++  private def reduceBank(bank: Seq[SInt]): UInt = {
++    val low = bank(0) +& bank(1)
++    val high = bank(2) +& bank(3)
++    (low +& high).pad(32).asUInt
++  }
++
++  private def compress(a: UInt, b: UInt, c: UInt): Seq[UInt] = {
++    val carry = (a & b) | (a & c) | (b & c)
++    Seq(a ^ b ^ c, Cat(carry(carry.getWidth - 2, 0), 0.U(1.W)))
++  }
++
++  private def reduceCarries(values: Seq[UInt]): Seq[UInt] =
++    if (values.length <= 2) values
++    else reduceCarries(values.grouped(3).flatMap {
++      case Seq(a, b, c) => compress(a, b, c)
++      case rest => rest
++    }.toSeq)
++
++  private val sums = if (carrySaveReduction) {
++    val biasedPairs = pairs.toSeq.map(pair => (pair.asUInt ^ (1 << 16).U).pad(20))
++    reduceCarries(biasedPairs).map(_.pad(32))
++  } else {
++    Seq(reduceBank(pairs.toSeq.take(4)), reduceBank(pairs.toSeq.drop(4)))
++  }
++
++  // Discard the carry out to implement the 32-bit wrapping accumulator.
++  private val compressed = compress(sums(0), sums(1), addendS1)
++  private val result = RegEnable(compressed(0) + compressed(1), validS1)
++  io.vd := Cat(0.U(96.W), result)
++}
 diff --git a/src/main/scala/vdot/VDotUnit.scala b/src/main/scala/vdot/VDotUnit.scala
-new file mode 100755
+new file mode 100644
 index 0000000..194d4a1
 --- /dev/null
 +++ b/src/main/scala/vdot/VDotUnit.scala
@@ -130,36 +251,50 @@ index c8c4de5..3b5eb53 100644
        ), numEntries = 16, numEnq = 2, numComp = 12),
        IssueBlockParams(Seq(
 diff --git a/src/main/scala/xiangshan/backend/decode/DecodeUnit.scala b/src/main/scala/xiangshan/backend/decode/DecodeUnit.scala
-index 2285d69..3585e59 100644
+index 2285d69..54fc528 100644
 --- a/src/main/scala/xiangshan/backend/decode/DecodeUnit.scala
 +++ b/src/main/scala/xiangshan/backend/decode/DecodeUnit.scala
-@@ -1076,6 +1076,12 @@ class DecodeUnit(implicit p: Parameters) extends XSModule with DecodeUnitConstan
+@@ -1076,13 +1076,20 @@ class DecodeUnit(implicit p: Parameters) extends XSModule with DecodeUnitConstan
    decodedInst.vpu.specVsew := io.enq.vtype.vsew
    decodedInst.vpu.specVlmul := io.enq.vtype.vlmul
  
 +  when (decodedInst.fuType === FuType.vdot.U) {
-+    decodedInst.srcType(2) := SrcType.no
-+    decodedInst.vpu.isDependOldVd := false.B
++    val isAcc = xiangshan.backend.fu.wrapper.VdotType.accumulates(decodedInst.fuOpType)
++    decodedInst.srcType(2) := Mux(isAcc, SrcType.vp, SrcType.no)
++    decodedInst.vpu.isDependOldVd := isAcc
 +    decodedInst.vpu.isWritePartVd := false.B
 +  }
 +
    decodedInst.vlsInstr := isVls
  
    decodedInst.srcType(3) := Mux(inst.VM === 0.U, SrcType.vp, SrcType.DC) // mask src
+   decodedInst.srcType(4) := SrcType.vp // vconfig
+ 
+   val uopInfoGen = Module(new UopInfoGen)
+-  uopInfoGen.io.in.preInfo.isVecArith := inst.isVecArith
++  uopInfoGen.io.in.preInfo.isVecArith := inst.isVecArith || decodedInst.fuType === FuType.vdot.U
+   uopInfoGen.io.in.preInfo.isVecMem := inst.isVecStore || inst.isVecLoad
+   uopInfoGen.io.in.preInfo.isAmoCAS := inst.isAMOCAS
+ 
 diff --git a/src/main/scala/xiangshan/backend/decode/Instructions.scala b/src/main/scala/xiangshan/backend/decode/Instructions.scala
-index 0b2f535..7db3391 100644
+index 0b2f535..9a0b566 100644
 --- a/src/main/scala/xiangshan/backend/decode/Instructions.scala
 +++ b/src/main/scala/xiangshan/backend/decode/Instructions.scala
-@@ -25,3 +25,7 @@ object Zimop {
+@@ -25,3 +25,12 @@ object Zimop {
    def MOP_R  = BitPat("b1?00??0111???????100?????1110011")
    def MOP_RR = BitPat("b1?00??1??????????100?????1110011")
  }
 +
 +object XVdot {
 +  def VDOT_VV = BitPat("b101100???????????010?????1010111")
++  def VDOTACC_VV = BitPat("b101110???????????010?????1010111")
++  def VDOTQ4LO_VV = BitPat("b000000???????????010?????0001011")
++  def VDOTQ4HI_VV = BitPat("b000001???????????010?????0001011")
++  def VDOTIQ4LO_VV = BitPat("b000010???????????010?????0001011")
++  def VDOTIQ4HI_VV = BitPat("b000011???????????010?????0001011")
 +}
 diff --git a/src/main/scala/xiangshan/backend/decode/VecDecoder.scala b/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
-index 3764191..e28197d 100644
+index 3764191..f33c633 100644
 --- a/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
 +++ b/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
 @@ -12,6 +12,8 @@ import xiangshan.backend.fu.FuType
@@ -171,11 +306,16 @@ index 3764191..e28197d 100644
  
  abstract class VecDecode extends XSDecodeBase {
    def generate() : List[BitPat]
-@@ -439,6 +441,7 @@ object VecDecoder extends DecodeConstants {
+@@ -439,6 +441,12 @@ object VecDecoder extends DecodeConstants {
      VCLZ_V       -> OPMVV(T, FuType.vialuF, VialuFixType.vclz_v,   F, T, F, UopSplitType.VEC_VVV, src1 = SrcType.no),
      VCTZ_V       -> OPMVV(T, FuType.vialuF, VialuFixType.vctz_v,   F, T, F, UopSplitType.VEC_VVV, src1 = SrcType.no),
      VCPOP_V      -> OPMVV(T, FuType.vialuF, VialuFixType.vcpop_v,  F, T, F, UopSplitType.VEC_VVV, src1 = SrcType.no),
 +    VDOT_VV      -> OPMVV(T, FuType.vdot, VdotType.vdot_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOTACC_VV   -> OPMVV(T, FuType.vdot, VdotType.vdotacc_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOTQ4LO_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4lo_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOTQ4HI_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOTIQ4LO_VV -> OPMVV(T, FuType.vdot, VdotType.vdotiq4lo_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOTIQ4HI_VV -> OPMVV(T, FuType.vdot, VdotType.vdotiq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
    )
  
    val opmvx: Array[(BitPat, XSDecodeBase)] = Array(
@@ -285,11 +425,11 @@ index 5172900..192ce96 100644
      vfalu -> "vfalu",
      vfma -> "vfma",
 diff --git a/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala b/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
-new file mode 100755
-index 0000000..db75c27
+new file mode 100644
+index 0000000..61d201d
 --- /dev/null
 +++ b/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
-@@ -0,0 +1,80 @@
+@@ -0,0 +1,69 @@
 +/****************************************************************************************
 + * Copyright (c) 2020-2021 Institute of Computing Technology, Chinese Academy of Sciences
 + * Copyright (c) 2020-2021 Peng Cheng Laboratory
@@ -307,71 +447,60 @@ index 0000000..db75c27
 + ****************************************************************************************
 + */
 +
-+// Fixed eight-byte dot product; design document 2.1, datapath and integration.
++// Fixed eight-byte competition operation and an eight- or sixteen-byte accumulative operation.
 +package xiangshan.backend.fu.wrapper
 +
 +import org.chipsalliance.cde.config.Parameters
 +import chisel3._
-+import chisel3.util._
 +import utility.XSError
 +import xiangshan.ExceptionNO
 +import xiangshan.backend.fu.FuConfig
 +import xiangshan.backend.fu.vector.Bundles.VSew
 +import xiangshan.backend.fu.vector.VecPipedFuncUnit
-+import vdot.{VDotParams, VDotUnit}
++import vdot.VDotAccUnit
 +
 +object VdotType {
-+
-+  // FuOpType: vector arithmetic class with the private low-three-bit opcode 111.
-+  def vdot_vv      = "b00_110_0_111".U
-+  def getOpcode(fuOpType: UInt): UInt = fuOpType(2, 0)
-+  def vdotOpcode: UInt = "b111".U(3.W)
-+  def isVdot(fuOpType: UInt): Bool = getOpcode(fuOpType) === vdotOpcode
++  def vdot_vv = "b00_110_0_111".U
++  def vdotacc_vv = "b00_110_1_000".U
++  def vdotq4lo_vv = "b00_110_1_001".U
++  def vdotq4hi_vv = "b00_110_1_010".U
++  def vdotiq4lo_vv = "b00_110_1_011".U
++  def vdotiq4hi_vv = "b00_110_1_100".U
++  def isVdot(fuOpType: UInt): Bool = fuOpType === vdot_vv
++  def isVdotAcc(fuOpType: UInt): Bool = fuOpType === vdotacc_vv
++  def isQ4(fuOpType: UInt): Bool = fuOpType === vdotq4lo_vv || fuOpType === vdotq4hi_vv
++  def isIQ4(fuOpType: UInt): Bool = fuOpType === vdotiq4lo_vv || fuOpType === vdotiq4hi_vv
++  def isPacked(fuOpType: UInt): Bool = isQ4(fuOpType) || isIQ4(fuOpType)
++  def accumulates(fuOpType: UInt): Bool = isVdotAcc(fuOpType) || isPacked(fuOpType)
 +}
 +
 +class VDotU(cfg: FuConfig)(implicit p: Parameters) extends VecPipedFuncUnit(cfg) {
-+  XSError(io.in.valid && !VdotType.isVdot(fuOpType), "VDotU OpType not supported")
++  XSError(io.in.valid && !VdotType.isVdot(fuOpType) && !VdotType.accumulates(fuOpType),
++    "VDotU OpType not supported")
 +
-+  private val dataWidth = cfg.destDataBits
-+
-+  require(dataWidth == VLEN, s"VDotU: destDataBits($dataWidth) must equal VLEN($VLEN)")
-+
-+  private val elementBits = 8
-+  private val dotLanes    = 8
-+  require(dotLanes * elementBits == 64, s"vdot.vv consumes the low 64 bits, got ${dotLanes * elementBits}")
-+
-+  private val vdotParams = VDotParams(
-+    vlen   = dataWidth,
-+    sew    = elementBits,
-+    nlanes = dotLanes,
-+    lanes  = dataWidth / elementBits,
-+    // Eight (-128 * -128) products reach +131072, requiring signed width 19.
-+    accw   = 19,
-+    outw   = 32,
-+    tree   = 0
-+  )
-+
-+  private val dot = Module(new VDotUnit(vdotParams).suggestName("VDotDatapath"))
-+
-+  // VecPipedFuncUnit aligns output controls through HasPipelineReg.
-+  // Match its io.in.valid enable; the datapath captures products on the same edge.
++  private val dot = Module(new VDotAccUnit(
++    earlyPairSum = true, carrySaveReduction = true, packedQ4 = true, packedIQ4 = true))
++  private val isAcc = VdotType.accumulates(fuOpType)
 +  dot.io.fire := io.in.valid
-+  dot.io.vs1  := vs1
-+  dot.io.vs2  := vs2
-+
++  dot.io.vs1 := vs1
++  dot.io.vs2 := vs2
++  dot.io.oldVd := oldVd(31, 0)
++  dot.io.accumulate := isAcc
++  dot.io.useUpper := isAcc && vl === 16.U
++  dot.io.q4.get := VdotType.isQ4(fuOpType)
++  dot.io.iq4.get := VdotType.isIQ4(fuOpType)
++  dot.io.highNibble.get := fuOpType === VdotType.vdotq4hi_vv || fuOpType === VdotType.vdotiq4hi_vv
 +  io.out.bits.res.data := dot.io.vd
 +
-+  // Use output-stage controls so exceptions stay aligned with delayed results.
-+  // DecodeUnit disables old-vd dependency: all 128 destination bits are overwritten.
 +  private val sewIllegal = outVecCtrl.vsew =/= VSew.e8
 +  private val lmulIllegal = outVecCtrl.vlmul =/= 0.U
-+  private val maskIllegal = !outVm
-+  private val restartIllegal = outVstart =/= 0.U
++  private val lengthIllegal = outVl =/= 16.U &&
++    (VdotType.isPacked(outCtrl.fuOpType) || (VdotType.isVdotAcc(outCtrl.fuOpType) && outVl =/= 8.U))
 +  io.out.bits.ctrl.exceptionVec.get(ExceptionNO.illegalInstr) :=
-+    outVecCtrl.vill || sewIllegal || lmulIllegal || maskIllegal || restartIllegal
++    outVecCtrl.vill || sewIllegal || lmulIllegal || !outVm || outVstart =/= 0.U || lengthIllegal
 +}
 diff --git a/src/main/scala/xiangshan/backend/fu/wrapper/VdotCfg.scala b/src/main/scala/xiangshan/backend/fu/wrapper/VdotCfg.scala
-new file mode 100755
+new file mode 100644
 index 0000000..8b3f0c2
 --- /dev/null
 +++ b/src/main/scala/xiangshan/backend/fu/wrapper/VdotCfg.scala

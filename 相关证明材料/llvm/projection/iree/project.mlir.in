@@ -1,0 +1,50 @@
+#cpu = #hal.executable.target<"llvm-cpu", "embedded-elf-@ARCH@", {
+  target_triple = "@TRIPLE@",
+  data_layout = "@LAYOUT@",
+  native_vector_size = 16 : index@FEATURES@
+}>
+#device = #hal.device.target<"local", [#cpu]> : !hal.device
+
+module @q8 attributes {hal.device.targets = [#device]} {
+  stream.executable private @projection attributes {
+    hal.executable.objects = #hal.executable.objects<{
+      #cpu = [#hal.executable.object<{path = "projection-link.o"}>]
+    }>
+  } {
+    stream.executable.export public @compute workgroups() -> (index, index, index) {
+      %rows = arith.constant 8 : index
+      %one = arith.constant 1 : index
+      stream.return %rows, %one, %one : index, index, index
+    }
+
+    builtin.module {
+      func.func private @q8_workgroup(memref<i8>, index, memref<i8>, index,
+                                     memref<f32>, index, index)
+        attributes {hal.import.static, llvm.bareptr = true}
+
+      func.func @compute(%weights: !stream.binding, %input: !stream.binding,
+                        %output: !stream.binding) {
+        %zero = arith.constant 0 : index
+        %id = stream.dispatch.workgroup.id[0] : index
+        %w = stream.binding.subspan %weights[%zero] : !stream.binding -> memref<1088xi8>
+        %x = stream.binding.subspan %input[%zero] : !stream.binding -> memref<34xi8>
+        %y = stream.binding.subspan %output[%zero] : !stream.binding -> memref<32xf32>
+        %wb, %wo, %ws, %wstride = iree_codegen.extract_strided_metadata %w
+            : memref<1088xi8> -> memref<i8>, index, index, index
+        %xb, %xo, %xs, %xstride = iree_codegen.extract_strided_metadata %x
+            : memref<34xi8> -> memref<i8>, index, index, index
+        %yb, %yo, %ys, %ystride = iree_codegen.extract_strided_metadata %y
+            : memref<32xf32> -> memref<f32>, index, index, index
+        func.call @q8_workgroup(%wb, %wo, %xb, %xo, %yb, %yo, %id)
+            : (memref<i8>, index, memref<i8>, index, memref<f32>, index, index) -> ()
+        return
+      }
+    }
+  }
+
+  func.func @project(%weights: tensor<1088xi8>, %input: tensor<34xi8>) -> tensor<32xf32> {
+    %output = flow.dispatch @projection::@compute[](%weights, %input)
+        : (tensor<1088xi8>, tensor<34xi8>) -> tensor<32xf32>
+    return %output : tensor<32xf32>
+  }
+}

@@ -1,0 +1,4 @@
+vdotacc instruction modes and standard vmacc.vv PASS
+864x288_ggml_vdotacc repeat=1 PASS cycles=134944–134959
+864x288_ggml_vdot8 repeat=1 PASS cycles=179072–179087
+864x288_ggml_rvv repeat=1 PASS cycles=244384–244399

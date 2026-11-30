@@ -1,0 +1,7 @@
+job,rows,columns,method,status,cycles_lower,cycles_upper,terminal_pc
+4553213,32,288,ggml_rvv,PASS,8464,8479,0x80003844
+4553213,32,288,ggml_vdotacc,PASS,5040,5055,0x800034ec
+4553213,32,288,ggml_vdotacc2,PASS,5104,5119,0x800034fc
+4553274,32,288,ggml_rvv,PASS,8464,8479,0x80003844
+4553274,32,288,ggml_vdotacc,PASS,5040,5055,0x800034ec
+4553274,32,288,ggml_vdotacc_split,PASS,5120,5135,0x80003500

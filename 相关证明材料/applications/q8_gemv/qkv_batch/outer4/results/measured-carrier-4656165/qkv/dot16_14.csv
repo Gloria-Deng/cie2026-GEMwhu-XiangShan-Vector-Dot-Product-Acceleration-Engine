@@ -1,0 +1,2 @@
+method,tokens,rows,columns,pack_cycles,first_project_cycles,first_total_cycles,repeat_cycles,matched_fp32,terminal_pc
+dot16,14,864,288,0,1846846,1846846,1846738,24192,0x80000114
