@@ -10,6 +10,7 @@
 | 参赛团队 | 等一个棋迹 |
 | 参赛单位 | 武汉大学集成电路学院 |
 | 参赛队员 | GEMwhu（陈思远） |
+| 指导老师 | 刘文娟 |
 | 官方提交通道 | [OpenXiangShan/XiangShanLab PR #128](https://github.com/OpenXiangShan/XiangShanLab/pull/128)（已合并） |
 | 上游固定基线 | 香山 `42f87803` · NEMU `3d9f9fb8`（完整子工程版本见 [source_revisions.csv](相关证明材料/source_revisions.csv)） |
 
