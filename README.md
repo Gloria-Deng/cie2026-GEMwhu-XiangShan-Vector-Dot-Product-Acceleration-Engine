@@ -2,6 +2,13 @@
 
 在国产开源高性能 RISC-V 处理器 **香山（昆明湖 V2）** 的向量执行路径中设计并实现了面向边缘 AI 与大语言模型推理的自定义向量点积加速引擎。项目从赛题规定的固定八路有符号 INT8 点积指令 `vdot.vv` 出发，构建了涵盖 **共享 8/16 项累加、原生 `Q4_0` / `IQ4_NL` 低比特直读、`4×4` 外积复用、`Zvdot4a8i 0.7` 分组点积、发射级微架构优化、LLVM 23.1.6 自动选指与自适应调度、以及 `Stories15M` 端到端量化推理** 的全栈软硬件实现与验证体系。
 
+## 12 月更新
+
+| 运行条件 | 更新结果 |
+| --- | --- |
+| 22 MB 连续 RAM，Stories15M，上下文容量为 21 个词元 | 共享词嵌入与词表投影后，Q8_0 需要 **16,936,064 B** 连续 RAM，昆明湖 V2 整核首步用 **5,483,048 周期**，选出词元 `Once`。 [容量选型](相关证明材料/applications/mixed_precision/results/shared-story-20261203/comparison/22mb-selection.csv) · [首步读数](相关证明材料/applications/mixed_precision/results/shared-story-20261203/comparison/first-step.csv) · [共享权重导出](相关证明材料/applications/mixed_precision/share_weights.py) |
+| Stories15M 首层 864×288 QKV，4 词元，复用已预排的权重 | 标准 RVV 与 4×4 指令分别用 **459,752** 和 **130,212 周期**。同按 100 MHz 计时，整核全局布线功耗估算对应单批 **7.870 → 2.196 mJ**，减少 **72.10%**。 [整核全局布线估算](相关证明材料/applications/q8_gemv/qkv_batch/outer4/results/physical-wuzhen-20261201/global-estimate/repeat.csv) |
+
 ## 基本信息
 
 | 项目 | 说明 |
