@@ -1,5 +1,26 @@
 # 面积与时序评估
 
+## 含 `outer4` 的模块详细布线
+
+从武大作业 4657665 已生成的昆明湖 V2 物理设计电路读取 `VDotU`、`VIMacU` 和各自实例化的子模块。将两组 SystemVerilog 分别放入输入目录的 `VDotU/` 和 `VIMacU/`，随后在 Linux 中执行：
+
+```bash
+bash synth/route_vector_units.sh "$rtl" "$output" "$nangate45"
+```
+
+需要 sv2v 0.0.13、Yosys 0.33、OpenROAD 26Q2-1164 和 OpenSTA 3.1.0。工艺目录使用 Nangate45 typical 版，提供 `lib/`、`lef/`、`setRC.tcl` 和 `rcx_patterns.rules`。两模块使用 10 ns 时钟、同一套端口时序及负载、24% 初始利用率、相同走线层和保持时间修复设置。分别由 OpenRCX 导出 SPEF，由 OpenSTA 重新读入布线后网表和寄生参数。 [Nangate45 工艺配置](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts/tree/master/flow/platforms/nangate45)
+
+在同样的 10 ns 时钟下，两模块均完成详细布线，走线违规为零，建立与保持总负余量均为 0。含 `outer4` 的 `VDotU` 面积为 `VIMacU` 的 **26.09%**，最差建立余量多 **5.39 ns**。
+
+| 模块 | 布线后标准单元面积（µm²） | 最差建立余量（ns） | 最差保持余量（ns） | SPEF 提取网数 |
+| --- | ---: | ---: | ---: | ---: |
+| `VDotU`，含 `outer4` | 19,145 | +7.70 | +0.08 | 16,594 |
+| `VIMacU` | 73,370 | +2.31 | +0.06 | 63,986 |
+
+[配对汇总](results_20261210_vector_units/summary.csv) · [VDotU 时序](results_20261210_vector_units/VDotU-timing.txt) · [VIMacU 时序](results_20261210_vector_units/VIMacU-timing.txt)
+
+## 2026-10-30 综合与时序估算
+
 2026-10-30 已实际完成六个对象的 Nangate45 综合与 OpenSTA 分析，见 [汇总表](results_20261030_nangate45/summary.csv) 和 [分析章节](../../技术文档/第三阶段_协同验证与性能分析.docx)。同一综合流程重算的 tree0 面积、单元数与两级路径时间一致。
 
 从“相关证明材料”目录执行以下命令。Ubuntu 24.04 的软件源未提供 `opensta`，因此使用固定版本源码安装。

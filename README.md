@@ -12,8 +12,8 @@ flowchart LR
     Prompt --> RagDecode["检索辅助下一词元"]
     Candidate --> RagDecode
     RagDecode --> Dot16
-    Decode --> Draft["前三层提出词元"]
-    Draft --> Verify["后三层全词表验证"]
+    Decode --> Draft["前几层提出词元"]
+    Draft --> Verify["剩余层全词表验证"]
     Cards --> Dot["vdot.vv"]
     Decode --> Dot16["vdotacc.vv"]
     Verify --> Outer["4×4 outer4"]
@@ -31,7 +31,7 @@ flowchart LR
 | 22 MB 连续 RAM，Stories15M，上下文容量为 21 个词元 | 共享词嵌入与词表投影后，Q8_0 需要 **16,936,064 B** 连续 RAM，昆明湖 V2 整核首步用 **5,483,048 周期**，选出词元 `Once`。 [容量选型](相关证明材料/applications/mixed_precision/results/shared-story-20261203/comparison/22mb-selection.csv) · [首步读数](相关证明材料/applications/mixed_precision/results/shared-story-20261203/comparison/first-step.csv) · [共享权重导出](相关证明材料/applications/mixed_precision/share_weights.py) |
 | Stories15M 首层 864×288 QKV，4 词元，复用已预排的权重 | 标准 RVV 与 4×4 指令分别用 **459,752** 和 **130,212 周期**。同按 100 MHz 计时，整核全局布线功耗估算对应单批 **7.870 → 2.196 mJ**，减少 **72.10%**。 [整核全局布线估算](相关证明材料/applications/q8_gemv/qkv_batch/outer4/results/physical-wuzhen-20261201/global-estimate/repeat.csv) |
 | 同一故事前缀，查询池塘或教室 | 裸机用 `vdot.vv` 在 8 张 INT8 卡片中取前两张，由卡片词元与常用词得到 **91** 或 **95** 个候选。 [裸机检索与逐项核对](相关证明材料/applications/mixed_precision/results/rag-20261210/) |
-| 同一 Q8_0 模型，比较逐词与自投机解码 | 两组生成共 **24** 个相同词元，**832,000** 项全词表分数逐位一致，两组投机镜像均低于 **22 MB**。 [解码结果](相关证明材料/applications/q8_gemv/transformer_layer/sequence/results/speculative-20261210/) |
+| 同一 Q8_0 模型，比较逐词与自投机解码 | 三组生成共 **32** 个相同词元，**1,152,000** 项全词表分数逐位一致，三组投机镜像均低于 **22 MB**。 [解码结果](相关证明材料/applications/q8_gemv/transformer_layer/sequence/results/speculative-20261210/exit5/) |
 
 ## 基本信息
 
