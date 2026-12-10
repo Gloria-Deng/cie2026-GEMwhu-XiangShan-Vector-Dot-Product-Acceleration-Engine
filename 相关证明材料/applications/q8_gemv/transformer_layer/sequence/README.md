@@ -18,7 +18,7 @@ python3 experiment.py verify --model "$model" --programs "$images" --out "$resul
 
 从 BOS 与两个不同的八词元前缀启动，共生成 **32 个词元**，逐词版和投机版均相同；36 个核对位置的 **1,152,000 项 FP32 分数逐位一致**。第五层退出的三组分别接受 **11/11、5/5、4/6**，投机镜像的连续 RAM 预留为 **18,715,184–19,531,776 B**，整个裸机程序的 NEMU 指令数较逐词执行分别多 **5.27%、3.14%、20.45%**。第三层退出的早期实验在前两组分别接受 7/18 和 3/7。[第五层退出结果](results/speculative-20261210/exit5/) · [第三层退出结果](results/speculative-20261210/bos/)
 
-六层推理从模型嵌入开始，逐层执行 Q8_0 投影、RoPE、因果注意力和 SwiGLU，最后计算完整的 32,000 项词表分数。输入提示词可以分批处理。提示词处理结束后，每次只把上一个选出的词元送回模型，遇到 EOS 或达到指定数量即结束。原八项 `vdot.vv` 的语义沿用赛题，模型投影和量化 Q·K 可使用工程已有的十六项 `vdotacc.vv`。[赛题](../../../../../官方赛题要求/香山赛题.md) · [单词元首层实验](../README.md)
+六层推理从模型嵌入开始，逐层执行 Q8_0 投影、RoPE、因果注意力和 SwiGLU，最后计算完整的 32,000 项词表分数。输入提示词可以分批处理。提示词处理结束后，每次只把上一个选出的词元送回模型，遇到 EOS 或达到指定数量即结束。原八项 `vdot.vv` 的语义沿用赛题，模型投影和量化 Q·K 可使用工程已有的十六项 `vdotacc.vv`。[赛题](https://github.com/OpenXiangShan/XiangShanLab/blob/master/2026-CIE-RISC-V-Contest-Application-Track/README.md#赛题名称) · [单词元首层实验](../README.md)
 
 第 11 项独立比较成对 Q·K、RMSNorm 自点积、定点 softmax、整数 P·V 及其组合。在上下文 1、32、64 检查六层程序，以 TinyStories 独立文本计算困惑度。 [实现、成本分解与复现](ATTENTION_STUDY.md)
 
