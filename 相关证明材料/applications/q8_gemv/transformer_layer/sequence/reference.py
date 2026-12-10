@@ -104,7 +104,7 @@ class Model:
         self.rope = np.stack((self.cos, self.sin), axis=-1)
         self.scale = np.float32(1 / np.sqrt(self.head_dim))
         self.embedding = self.matrix("token_embd")
-        self.classifier = self.matrix("output")
+        self.classifier = self.matrix("output") if "output.weight" in self.tensors else self.embedding
         self.output_norm = self.norm("output_norm")
         self.layers = []
         for index in range(self.count):

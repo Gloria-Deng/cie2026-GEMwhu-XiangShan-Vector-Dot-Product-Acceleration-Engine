@@ -8,4 +8,6 @@ SECTIONS
   .bss : { *(.bss*) *(.sbss*) *(COMMON) }
   . = ALIGN(64);
   .weights : { *(.weights) }
+  _image_end = .;
+  _compact_stack_top = ALIGN(16) + 4096;
 }

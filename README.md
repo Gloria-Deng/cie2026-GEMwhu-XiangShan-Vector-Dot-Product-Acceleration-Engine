@@ -2,12 +2,36 @@
 
 在国产开源高性能 RISC-V 处理器 **香山（昆明湖 V2）** 的向量执行路径中设计并实现了面向边缘 AI 与大语言模型推理的自定义向量点积加速引擎。项目从赛题规定的固定八路有符号 INT8 点积指令 `vdot.vv` 出发，构建了涵盖 **共享 8/16 项累加、原生 `Q4_0` / `IQ4_NL` 低比特直读、`4×4` 外积复用、`Zvdot4a8i 0.7` 分组点积、发射级微架构优化、LLVM 23.1.6 自动选指与自适应调度、以及 `Stories15M` 端到端量化推理** 的全栈软硬件实现与验证体系。
 
+## 从应用到香山向量后端
+
+```mermaid
+flowchart LR
+    Query["主题查询"] --> Cards["INT8 卡片 Top-2"]
+    Cards --> Candidate["检索得到的候选词表"]
+    Prompt["输入前缀和共享 Q8_0 权重"] --> Decode["Stories15M 推理"]
+    Prompt --> RagDecode["检索辅助下一词元"]
+    Candidate --> RagDecode
+    RagDecode --> Dot16
+    Decode --> Draft["前三层提出词元"]
+    Draft --> Verify["后三层全词表验证"]
+    Cards --> Dot["vdot.vv"]
+    Decode --> Dot16["vdotacc.vv"]
+    Verify --> Outer["4×4 outer4"]
+    Dot --> XS["昆明湖 V2 向量执行通路"]
+    Dot16 --> XS
+    Outer --> XS
+```
+
+在检索演示中，模型只在卡片派生的词表里选下一词元。自投机解码使用完整词表，以逐词 Q8_0 结果为对照。[向量检索与词表](相关证明材料/applications/mixed_precision/README.md#从-int8-知识卡检索词表) · [自投机解码](相关证明材料/applications/q8_gemv/transformer_layer/sequence/README.md#逐词生成中的-44-验证)
+
 ## 12 月更新
 
 | 运行条件 | 更新结果 |
 | --- | --- |
 | 22 MB 连续 RAM，Stories15M，上下文容量为 21 个词元 | 共享词嵌入与词表投影后，Q8_0 需要 **16,936,064 B** 连续 RAM，昆明湖 V2 整核首步用 **5,483,048 周期**，选出词元 `Once`。 [容量选型](相关证明材料/applications/mixed_precision/results/shared-story-20261203/comparison/22mb-selection.csv) · [首步读数](相关证明材料/applications/mixed_precision/results/shared-story-20261203/comparison/first-step.csv) · [共享权重导出](相关证明材料/applications/mixed_precision/share_weights.py) |
 | Stories15M 首层 864×288 QKV，4 词元，复用已预排的权重 | 标准 RVV 与 4×4 指令分别用 **459,752** 和 **130,212 周期**。同按 100 MHz 计时，整核全局布线功耗估算对应单批 **7.870 → 2.196 mJ**，减少 **72.10%**。 [整核全局布线估算](相关证明材料/applications/q8_gemv/qkv_batch/outer4/results/physical-wuzhen-20261201/global-estimate/repeat.csv) |
+| 同一故事前缀，查询池塘或教室 | 裸机用 `vdot.vv` 在 8 张 INT8 卡片中取前两张，由卡片词元与常用词得到 **91** 或 **95** 个候选。 [裸机检索与逐项核对](相关证明材料/applications/mixed_precision/results/rag-20261210/) |
+| 同一 Q8_0 模型，比较逐词与自投机解码 | 两组生成共 **24** 个相同词元，**832,000** 项全词表分数逐位一致，两组投机镜像均低于 **22 MB**。 [解码结果](相关证明材料/applications/q8_gemv/transformer_layer/sequence/results/speculative-20261210/) |
 
 ## 基本信息
 

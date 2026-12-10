@@ -25,6 +25,7 @@ sys.path.insert(0, str(SEQUENCE))
 from reference import Model, Q8, Reference, exp_f32
 from experiment import DUMP_ADDRESS, HEADER_WORDS, cache_seed, load_output
 from bench import BAREMETAL, FLAGS, ModelData, command, rms_norm, tool
+from story_grammar import CARDS, TOP_K, compile_rag, rag_rows
 
 CTYPES = {"Q8_0": ("block_q8_0", "MIXED_Q8"), "Q4_0": ("block_q4_0", "MIXED_Q4"),
           "IQ4_NL": ("block_iq4_nl", "MIXED_IQ4")}
@@ -69,6 +70,8 @@ class MixedModel(Model):
             values = (t.tensor_type.name, int(t.n_bytes), int(t.data_offset))
             if values != (row["format"], int(row["bytes"]), int(row["file_offset"])):
                 raise ValueError(f"The tensor list disagrees with the loaded GGUF at {t.name}")
+        if self.classifier.fmt == self.embedding.fmt and np.array_equal(self.classifier.data, self.embedding.data):
+            self.classifier = self.embedding
 
     def join_qkv(self, matrices):
         return tuple(matrices)
@@ -191,7 +194,8 @@ def inspect_image(args):
             _, index, key = key.split(".")
             symbol = f"layer{index}_{key}"
         else:
-            symbol = {"token_embd": "embedding_data", "output": "classifier_data"}.get(key, key)
+            classifier_symbol = "embedding_data" if model.classifier is model.embedding else "classifier_data"
+            symbol = {"token_embd": "embedding_data", "output": classifier_symbol}.get(key, key)
         values = dequantize(tensor.data, tensor.tensor_type) if key.endswith("_norm") else tensor.data
         expected = values.tobytes()
         if expected != read_image(addresses[symbol], len(expected)):
@@ -214,12 +218,12 @@ def inspect_image(args):
     if expected_prompt != read_image(addresses["prompt_tokens"], len(expected_prompt)):
         raise ValueError(f"{folder.name}: embedded prompt differs from execution.csv")
     write_csv(args.out, ("model", "context_capacity", "new_tokens", "prompt", "tensor_matches",
-                         "layer_route_matches", "image_bytes"),
+                         "layer_route_matches", "image_bytes", "shared_classifier"),
               [(args.model.stem, config["context"], config["new"], config["prompt"],
-                len(model.tensors), model.count * len(ROLES), len(image))])
+                len(model.tensors), model.count * len(ROLES), len(image), int(model.classifier is model.embedding))])
 
 
-def write_weights(folder, model, prompt, positions, context, prefilled=False):
+def write_weights(folder, model, prompt, positions, context, prefilled=False, allowed=None, rag=None):
     data = ModelData()
 
     def matrix(symbol, mat):
@@ -228,7 +232,7 @@ def write_weights(folder, model, prompt, positions, context, prefilled=False):
         return f"{{ {symbol}, {fmt} }}"
 
     embed = matrix("embedding_data", model.embedding)
-    classifier = matrix("classifier_data", model.classifier)
+    classifier = embed if model.classifier is model.embedding else matrix("classifier_data", model.classifier)
     layers = []
     for index, weights in enumerate(model.layers):
         prefix = f"layer{index}_"
@@ -245,6 +249,19 @@ def write_weights(folder, model, prompt, positions, context, prefilled=False):
     data.add("check_positions", np.asarray(positions, dtype="<i4"), "const int")
     data.add("rope_table", model.rope[:context], "const float")
     data.add("output_norm", model.output_norm, "const float")
+    rag_constants = {}
+    if rag is not None:
+        data.add("rag_query", rag["query"], "const int8_t")
+        data.add("rag_card_keys", rag["keys"], "const int8_t")
+        for name, key in (("common", "common"), ("card_tokens", "tokens"),
+                          ("offsets", "offsets"), ("punctuation", "punctuation")):
+            data.add("rag_" + name, rag[key], "const uint16_t")
+        rag_constants = {"RAG_CARDS": len(CARDS), "RAG_TOP_K": TOP_K,
+                         "RAG_COMMON": len(rag["common"]), "LEGAL_CAPACITY": rag["capacity"]}
+    elif allowed is not None:
+        offsets = np.cumsum([0] + [len(rows) for rows in allowed], dtype="<i4")
+        data.add("legal_offsets", offsets, "const int")
+        data.add("legal_tokens", np.concatenate(allowed).astype("<u2"), "const uint16_t")
     if prefilled:
         reference = MixedReference(model, "f32")
         for token in prompt[:-1]:
@@ -252,14 +269,18 @@ def write_weights(folder, model, prompt, positions, context, prefilled=False):
         data.add("seed_key", cache_seed(reference.keys, context), "const float")
         data.add("seed_value", cache_seed(reference.values, context), "const float")
         _, logits = reference.step(prompt[-1], classify=True)
-        (folder / "expected-token.txt").write_text(f"{int(logits.argmax())}\n", encoding="ascii")
+        token = int(logits.argmax()) if allowed is None else allowed[-1][logits[allowed[-1]].argmax()]
+        (folder / "expected-token.txt").write_text(f"{token}\n", encoding="ascii")
     scales = np.arange(65536, dtype="<u2").view("<f2").astype("<f4")
     data.add("ggml_table_f32_f16", scales, "float")
     data.write(folder, {"DIM": model.dim, "HEADS": model.heads, "HEAD_DIM": model.head_dim,
                         "HIDDEN": model.hidden, "LAYER_COUNT": model.count, "CONTEXT": context,
                         "RMS_EPSILON": model.epsilon.hex(), "ATTENTION_SCALE": float(model.scale).hex() + "f",
                         "CHECK_COUNT": len(positions), "VOCAB": model.vocab,
-                        "EOS_TOKEN": model.eos, "PROMPT_COUNT": len(prompt)}, describe_layers=False)
+                        "EOS_TOKEN": model.eos, "PROMPT_COUNT": len(prompt),
+                        **({"LEGAL_CAPACITY": max(map(len, allowed))} if allowed is not None else {}),
+                        **rag_constants},
+               describe_layers=False)
     with (folder / "model.h").open("a", encoding="ascii") as file:
         print("static const struct mixed_matrix embeddings = " + embed + ";", file=file)
         print("static const struct mixed_matrix classifier = " + classifier + ";", file=file)
@@ -283,8 +304,17 @@ def build(args):
     generated = 0 if args.fixed_decode else args.new
     steps = len(prompt) if args.fixed_decode else args.new
     context = steps if measuring else max(len(prompt), len(prompt) + generated - 1)
+    if args.context_capacity is not None:
+        if args.context_capacity < context:
+            raise ValueError("The reserved context must hold all requested steps")
+        context = args.context_capacity
     if not prompt or context > m.context or not all(0 <= t < m.vocab for t in prompt):
         raise ValueError("The prompt and requested output must fit Stories15M")
+    rag = compile_rag(m, args.rag_query) if args.rag_query is not None else None
+    allowed = rag_rows(rag, m, prompt) if rag is not None else None
+    if args.legacy_story_grammar:
+        from legacy_story_grammar import legal_rows
+        allowed = legal_rows(m, prompt)
     if measuring:
         positions = []
     else:
@@ -292,7 +322,12 @@ def build(args):
         if positions[0] < 0 or positions[-1] >= len(prompt):
             raise ValueError("Captured positions must be within the prompt")
     args.out.mkdir(parents=True)
-    write_weights(args.out, m, prompt, positions, context, prefilled=args.at_context is not None)
+    write_weights(args.out, m, prompt, positions, context, prefilled=args.at_context is not None,
+                  allowed=allowed, rag=rag)
+    if rag is not None:
+        write_csv(args.out / "rag-expected.csv", ("rank", "id", "card", "score"),
+                  [(rank, card, CARDS[card][0], rag["scores"][card])
+                   for rank, card in enumerate(rag["top"], 1)])
     gcc, objcopy, nm, size = (tool(args.prefix, name) for name in ("gcc", "objcopy", "nm", "size"))
     ggml = args.llama / "ggml"
     includes = [APP, Q8_APP, Q8_APP / "qkv_batch", APP.parent / "q4_gemv",
@@ -300,6 +335,7 @@ def build(args):
     incflags = [arg for folder in includes for arg in ("-I", folder)]
     defines = ["-DMIXED_PRECISION", "-DCACHE_MODE=0", "-DMETHOD=1", "-DVECTOR_AUX", "-DENABLE_FP",
                "-DPROMPT_BATCH=1", f"-DGENERATE={1 if args.at_context is not None else steps}",
+               "-DBAREMETAL_STACK_SYMBOL=_compact_stack_top" if args.compact_stack else
                f"-DBAREMETAL_STACK={STACK_TOP:#x}"]
     if measuring:
         defines.append("-DMIXED_MEASURE")
@@ -309,6 +345,14 @@ def build(args):
         defines.append(f"-DMIXED_START_POS={args.at_context - 1}")
     if args.check_blocks:
         defines.append("-DMIXED_CHECK")
+    if args.dot == "rvv":
+        defines.append("-DMIXED_STANDARD_RVV")
+    if allowed is not None:
+        defines.append("-DMIXED_STORY_GRAMMAR")
+    if rag is not None:
+        defines.append("-DMIXED_STORY_RAG")
+    if args.vocabulary == "legal":
+        defines.append("-DMIXED_LEGAL_ONLY")
     elf = args.out / "inference.elf"
     image = elf.with_suffix(".bin")
     command([gcc, *FLAGS, *defines, *incflags, "-ffunction-sections", "-fdata-sections",
@@ -322,8 +366,86 @@ def build(args):
                for mark in ("OK_TRAP", "BAD_TRAP"))
     sections = command([size, "-A", elf])
     (args.out / "sections.txt").write_text(sections, encoding="utf-8")
-    write_csv(args.out / "execution.csv", ("ok", "bad", "context", "new", "prompt", "positions"),
-              [(ok, bad, context, generated, ",".join(map(str, prompt)), ",".join(map(str, positions)))])
+    stack_top = STACK_TOP
+    if args.compact_stack:
+        stack_top = int(re.search(r"^([0-9a-f]+) . _compact_stack_top$", markers, re.M)[1], 16)
+    done = re.search(r"^([0-9a-f]+) T MEASURE_DONE$", markers, re.M)
+    header = ("ok", "bad", "context", "new", "prompt", "positions", "stack_top", "done")
+    row = (ok, bad, context, generated, ",".join(map(str, prompt)), ",".join(map(str, positions)),
+           hex(stack_top), hex(int(done[1], 16)) if done else "")
+    if rag is not None:
+        symbols = command([nm, "-S", elf])
+        record = re.search(r"^([0-9a-f]+) ([0-9a-f]+) [Bb] rag_result$", symbols, re.M)
+        header += ("rag_address", "rag_bytes", "rag_steps")
+        row += (hex(int(record[1], 16)), int(record[2], 16), 1 if args.at_context is not None else steps)
+    write_csv(args.out / "execution.csv", header, [row])
+
+
+def verify_rag(args):
+    program = args.program
+    config = read_csv(program / "execution.csv")[0]
+    model = MixedModel(args.model, args.manifest)
+    prompt = list(map(int, config["prompt"].split(",")))
+    rag = compile_rag(model, args.rag_query)
+    dump = program / "rag-result.bin"
+    run = subprocess.run([args.runner, args.nemu, program / "inference.bin", config["done"],
+                          config["bad"], "0", str(args.limit), config["rag_address"],
+                          config["rag_bytes"], dump],
+                         env={**os.environ, "VDOT_IMAGE_STACK_TOP": config["stack_top"]},
+                         text=True, capture_output=True, check=True)
+    instructions = int(re.search(r"IMAGE PASS .* instructions=(\d+)", run.stdout)[1])
+    result = np.fromfile(dump, dtype="<u4")
+    cards = result[2:2 + TOP_K].tolist()
+    scores = result[2 + TOP_K:2 + 2 * TOP_K].view("<i4").tolist()
+    if cards != rag["top"] or scores != [rag["scores"][card] for card in cards]:
+        raise ValueError("The guest and reference chose different cards or INT8 dot products")
+
+    steps = int(config["rag_steps"])
+    offset = 2 + 2 * TOP_K
+    counts = result[offset:offset + steps]
+    next_ids = result[offset + steps:offset + 2 * steps]
+    offset += 2 * steps
+    all_rows = rag_rows(rag, model, prompt)
+    reference = MixedReference(model, "f32")
+    rows = []
+    for pos, token in enumerate(prompt):
+        step = pos - (len(prompt) - steps)
+        _, logits = reference.step(token, classify=step >= 0)
+        if step < 0:
+            continue
+        start = offset + step * rag["capacity"]
+        actual = result[start:start + counts[step]].tolist()
+        allowed = all_rows[pos]
+        top = allowed[int(logits[allowed].argmax())]
+        if actual != allowed or next_ids[step] != top:
+            raise ValueError(f"The guest differs from the retrieved vocabulary at position {pos + 1}")
+        rows.append((args.rag_query, pos + 1, *(CARDS[card][0] for card in cards), *scores,
+                     len(allowed), top, model.decode([top]).strip(),
+                     int(config["stack_top"], 16) - 0x80000000, instructions))
+    write_csv(program / "rag-verified.csv", ("query", "context", "top_card", "second_card",
+              "top_score", "second_score", "candidate_tokens", "next_id", "next_text",
+              "ram_bytes", "nemu_instructions"), rows)
+
+
+def measure_memory(args):
+    folder = args.program
+    config = read_csv(folder / "execution.csv")[0]
+    stack_top = int(config["stack_top"], 16)
+    image = folder / "inference.bin"
+    image_bytes = image.stat().st_size
+    ram_bytes = stack_top - 0x80000000
+    if config["positions"] or not 4096 <= ram_bytes - image_bytes <= 4111:
+        raise ValueError("Use a compact timing image to measure contiguous deployment memory")
+    cmd = [args.runner, args.nemu, image, config["done"], config["bad"], "0", str(args.limit)]
+    env = {**os.environ, "VDOT_IMAGE_STACK_TOP": hex(stack_top)}
+    report = subprocess.run(list(map(str, cmd)), text=True, capture_output=True, env=env)
+    (folder / "memory-nemu.txt").write_text(report.stdout + report.stderr, encoding="utf-8")
+    report.check_returncode()
+    stack_bytes = int(re.search(r"^IMAGE STACK .* bytes=(\d+)$", report.stdout, re.M)[1])
+    if stack_bytes > ram_bytes - image_bytes:
+        raise ValueError("The measured stack overlaps the model image")
+    write_csv(folder / "memory.csv", ("context_capacity", "image_bytes", "stack_bytes", "guest_peak_bytes", "ram_bytes"),
+              [(config["context"], image_bytes, stack_bytes, image_bytes + stack_bytes, ram_bytes)])
 
 
 def verify(args):
@@ -497,10 +619,12 @@ def main():
     manifest.add_argument("out", type=Path)
     builder = commands.add_parser("build")
     check = commands.add_parser("verify")
+    memory = commands.add_parser("measure-memory", help="Measure stack use on the actual timing image in NEMU")
+    rag = commands.add_parser("verify-rag", help="Check the guest's dot products, vocabulary and next token in NEMU")
     inspect = commands.add_parser("inspect-image")
     upstream = commands.add_parser("compare-upstream", help="Compare the saved NEMU result with llama.cpp")
     scoring = commands.add_parser("score", help="Measure perplexity with the deployment arithmetic reference")
-    for sub in (builder, check, inspect, upstream, scoring):
+    for sub in (builder, check, inspect, upstream, scoring, rag):
         sub.add_argument("--model", type=Path, required=True)
         sub.add_argument("--manifest", type=Path, required=True)
     for arg in ("llama", "out"):
@@ -516,9 +640,20 @@ def main():
     builder.add_argument("--at-context", type=int,
                          help="Time one fixed-input step after preloading its FP32 K/V history")
     builder.add_argument("--check-blocks", action="store_true")
-    for arg in ("runner", "nemu", "program"):
-        check.add_argument(f"--{arg}", type=Path, required=True)
-    check.add_argument("--limit", type=int, default=3_000_000_000)
+    builder.add_argument("--context-capacity", type=int, help="Reserve this many FP32 K/V positions")
+    builder.add_argument("--dot", choices=("custom", "rvv"), default="custom")
+    vocabulary = builder.add_mutually_exclusive_group()
+    vocabulary.add_argument("--rag-query", help="Retrieve cards for the story vocabulary on the RISC-V guest")
+    vocabulary.add_argument("--legacy-story-grammar", "--story-grammar", action="store_true",
+                            help="Reproduce the archived controlled story vocabulary")
+    builder.add_argument("--vocabulary", choices=("full", "legal"), default="full")
+    builder.add_argument("--compact-stack", action="store_true",
+                         help="Place the timing image and its stack in one contiguous region")
+    for sub in (check, memory, rag):
+        for arg in ("runner", "nemu", "program"):
+            sub.add_argument(f"--{arg}", type=Path, required=True)
+        sub.add_argument("--limit", type=int, default=3_000_000_000)
+    rag.add_argument("--rag-query", required=True)
     check.add_argument("--reuse-output", action="store_true", help="Compare a NEMU result already written in the program folder")
     check.add_argument("--measure-stack", action="store_true", help="Report guest memory using the stack pointer observed by NEMU")
     inspect.add_argument("--prefix", required=True)
@@ -539,9 +674,20 @@ def main():
     elif args.action == "build":
         if args.new < 0:
             parser.error("--new must be nonnegative")
+        constrained = args.rag_query is not None or args.legacy_story_grammar
+        if constrained and not args.fixed_decode:
+            parser.error("The constrained vocabulary requires --fixed-decode")
+        if args.vocabulary == "legal" and not constrained:
+            parser.error("--vocabulary legal requires --rag-query or --legacy-story-grammar")
+        if args.compact_stack and not (args.timing or args.fixed_decode):
+            parser.error("--compact-stack requires a timing image without the separate verification output")
         build(args)
     elif args.action == "inspect-image":
         inspect_image(args)
+    elif args.action == "measure-memory":
+        measure_memory(args)
+    elif args.action == "verify-rag":
+        verify_rag(args)
     elif args.action == "compare-upstream":
         compare_upstream(args)
     elif args.action == "score":

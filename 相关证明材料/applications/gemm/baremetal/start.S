@@ -12,7 +12,9 @@ _start:
   csrw 0x744,t0
   la t0,BAD
   csrw mtvec,t0
-#ifdef BAREMETAL_STACK
+#ifdef BAREMETAL_STACK_SYMBOL
+  la sp,BAREMETAL_STACK_SYMBOL
+#elif defined(BAREMETAL_STACK)
   li sp,BAREMETAL_STACK
 #else
   li sp,0x81000000

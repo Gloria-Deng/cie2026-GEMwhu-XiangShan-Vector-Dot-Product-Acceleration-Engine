@@ -1,5 +1,23 @@
 # Stories15M 逐张量混合精度
 
+## 从 INT8 知识卡检索词表
+
+八张知识卡描述不同场景，每张有八维 INT8 向量。构建时用 Stories15M 分词器把卡片文字转换为完整词元编号，按同样八个主题维度编码查询。裸机每次执行八条 `vdot.vv`，取分数最高的两张卡，合并卡片词元、常用词和当前位置允许的标点，并按词元编号排序后交给分类器。同分时优先取编号较小的卡片。
+
+同一段 `bird` 前缀用 `pond` 和 `classroom` 查询，在 NEMU 上分别得到 **91** 和 **95** 个候选词元，并选出 `tall` 和 `cheer`。独立的 Python 计算逐项核对了卡片排名、内积分数、候选词元和最终选择。两次执行的裸机连续 RAM 预留均为 **17,135,168 B**。[两组结果](results/rag-20261210/) · [卡片和查询编码](story_grammar.py) · [裸机实现](story_rag.h)
+
+使用共享 Q8_0 模型和相应的张量清单，执行一个已预填上下文的词元：
+
+```bash
+python3 deploy.py build --model "$model" --manifest "$manifest" --llama "$llama" \
+    --prefix "$prefix" --out "$image" --prompt bird --fixed-decode --at-context 7 \
+    --context-capacity 21 --compact-stack --rag-query pond --vocabulary legal
+python3 deploy.py verify-rag --model "$model" --manifest "$manifest" \
+    --runner "$runner" --nemu "$nemu" --program "$image" --rag-query pond
+```
+
+12 月 3 日的固定故事实验使用当时的预定义词表，复算入口为 `--legacy-story-grammar`。该实验的 293 行与本节按查询检索出的词表对应不同输入条件。
+
 从同一高精度 Stories15M GGUF 生成三种统一格式和分组混合配置。选择器以完整 GGUF 字节数为主目标，选择语料的整模型困惑度约束可行解，同大小时按香山预测周期排序。部署程序读取逐张量列表与 GGUF，把每张矩阵的格式和原始字节编入裸机镜像，六层前向按该格式调用实际计算入口。
 
 ## 部署限额选型

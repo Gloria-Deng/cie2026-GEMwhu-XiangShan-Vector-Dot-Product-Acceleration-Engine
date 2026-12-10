@@ -11,6 +11,10 @@
 #ifdef PHASE_RUNTIME
 #include "../../../../llvm/projection/projection.h"
 #endif
+#ifdef SPECULATIVE_EXIT
+#include "../../qkv_batch/outer4/q8_outer4.h"
+void q8_outer4_classifier(const qkv_q8_block *, const qkv_q8_block *, float *, size_t);
+#endif
 #if defined(PAIRED_PROJECT) || defined(BATCHED_QK) || defined(INTEGER_PV)
 #include "vdot_q8.h"
 #endif
@@ -112,10 +116,22 @@ struct sequence_output {
     uint64_t checked_blocks;
     uint64_t checked_rows;
 #endif
+#ifdef COMPACT_DECODE
+    uint32_t draft_tokens, accepted_tokens, verification_batches;
+#endif
 };
+#ifdef COMPACT_DECODE
+struct sequence_output compact_result;
+static struct sequence_output *const result = &compact_result;
+#else
 static struct sequence_output *const result = (void *)0x85000000;
 #endif
+#endif
+#ifdef MIXED_LEGAL_ONLY
+static float logits[LEGAL_CAPACITY];
+#else
 static float logits[VOCAB];
+#endif
 #endif
 
 __attribute__((noinline, used, aligned(4))) void BAD(void)
@@ -539,8 +555,17 @@ static void attention_for_token(int layer, int pos, float *q, dot_fn dot)
 #endif
 }
 
-static void project_qkv(int layer, int batch, int repetitions, dot_fn dot)
+static void project_qkv(int layer, int batch, int repetitions, dot_fn dot, int verifying)
 {
+#ifdef SPECULATIVE_EXIT
+    if (verifying && batch > 1) {
+        q8_outer4_project_ggml(layers[layer].qkv, qkv_input, qkv, batch);
+        ++outer_batches;
+        return;
+    }
+#else
+    (void)verifying;
+#endif
 #ifdef MIXED_PRECISION
     (void)repetitions;
     (void)dot;
@@ -620,7 +645,7 @@ static void project_qkv(int layer, int batch, int repetitions, dot_fn dot)
 #endif
 }
 
-static void forward(int pos, int batch, int repetitions)
+static void forward_layers(int pos, int batch, int repetitions, int first, int end)
 {
 #ifdef DECODE_STUDY
     const uint64_t begin = cycle();
@@ -630,7 +655,7 @@ static void forward(int pos, int batch, int repetitions)
 #else
     const dot_fn dot = METHOD == RVV ? ggml_reference_q8 : ggml_vec_dot_q8_0_q8_0;
 #endif
-    for (int index = 0; index < LAYER_COUNT; ++index) {
+    for (int index = first; index < end; ++index) {
         const struct layer *w = &layers[index];
         for (int lane = 0; lane < batch; ++lane) {
             uint64_t start = cycle();
@@ -640,7 +665,7 @@ static void forward(int pos, int batch, int repetitions)
             memcpy(qkv_input + lane * INPUT_BLOCKS, activation, INPUT_BLOCKS * sizeof(*qkv_input));
             mark(QUANT, start);
         }
-        project_qkv(index, batch, repetitions, dot);
+        project_qkv(index, batch, repetitions, dot, first != 0);
         for (int lane = 0; lane < batch; ++lane) {
             const int position = pos + lane;
             float *hidden = x[lane];
@@ -699,6 +724,11 @@ static void forward(int pos, int batch, int repetitions)
 #endif
 }
 
+static void forward(int pos, int batch, int repetitions)
+{
+    forward_layers(pos, batch, repetitions, 0, LAYER_COUNT);
+}
+
 static void load_embedding(int lane, int token)
 {
 #ifdef MIXED_PRECISION
@@ -710,7 +740,30 @@ static void load_embedding(int lane, int token)
 }
 
 #if !defined(RTL_MEASURE) || defined(DECODE_STUDY)
-static int classify(int lane)
+#ifdef MIXED_STORY_RAG
+#include "story_rag.h"
+#elif defined(MIXED_STORY_GRAMMAR)
+static int story_vocabulary(int position, const uint16_t **rows)
+{
+    *rows = legal_tokens + legal_offsets[position];
+    return legal_offsets[position + 1] - legal_offsets[position];
+}
+#endif
+
+#ifndef MIXED_STORY_GRAMMAR
+static int greedy(const float *row)
+{
+    int best = 0;
+    for (int id = 1; id < VOCAB; ++id) {
+        if (row[id] > row[best]) {
+            best = id;
+        }
+    }
+    return best;
+}
+#endif
+
+static int classify(int lane, int position)
 {
 #ifdef DECODE_STUDY
     const uint64_t start = cycle();
@@ -720,15 +773,111 @@ static int classify(int lane)
     mark(FINAL_NORM, start);
 #endif
     quantize(normalized, activation, DIM);
+#ifdef MIXED_STORY_GRAMMAR
+    const uint16_t *legal;
+    const int count = story_vocabulary(position, &legal);
+#ifdef MIXED_LEGAL_ONLY
+    const uint64_t vocabulary_start = cycle();
+    project_rows(logits, classifier, activation, DIM / QK8_0, count, legal);
+    projection_cycles[VOCAB_CYCLES] += cycle() - vocabulary_start;
+#else
+    project_mixed(logits, classifier, activation, DIM, VOCAB);
+#endif
+    const uint64_t select_start = cycle();
+    int best = 0;
+    for (int i = 1; i < count; ++i) {
+#ifdef MIXED_LEGAL_ONLY
+        if (logits[i] > logits[best]) best = i;
+#else
+        if (logits[legal[i]] > logits[legal[best]]) best = i;
+#endif
+    }
+    projection_cycles[SELECT_CYCLES] += cycle() - select_start;
+    return legal[best];
+#else
+    (void)position;
     project_weight(METHOD == RVV ? ggml_reference_q8 : ggml_vec_dot_q8_0_q8_0,
                    logits, classifier, activation, DIM, VOCAB);
-    int token = 0;
-    for (int i = 1; i < VOCAB; ++i) {
-        if (logits[i] > logits[token]) {
-            token = i;
+    return greedy(logits);
+#endif
+}
+#endif
+
+#if defined(COMPACT_DECODE) && !defined(RTL_MEASURE)
+static void capture_decode_scores(int position, const float *scores_row)
+{
+    for (int i = 0; i < CHECK_COUNT; ++i) {
+        if (check_positions[i] == position) {
+            memcpy(result->logits[i], scores_row, VOCAB * sizeof(float));
         }
     }
-    return token;
+}
+#endif
+
+#ifdef SPECULATIVE_EXIT
+enum { VERIFY_LANES = 4 };
+static float draft_hidden[VERIFY_LANES][DIM];
+static float verify_logits[VERIFY_LANES * VOCAB];
+
+static void generate_speculatively(int next)
+{
+    for (int generated = 0; generated < GENERATE;) {
+        const int pos = PROMPT_COUNT + generated;
+        const int remaining = GENERATE - generated;
+        if (next == EOS_TOKEN || remaining == 1) {
+            result->generated[generated++] = next;
+            result->count = generated;
+            break;
+        }
+        if (remaining == 2) {
+            result->generated[generated++] = next;
+            load_embedding(0, next);
+            forward(pos, 1, 1);
+            next = classify(0, pos);
+            capture_decode_scores(pos, logits);
+            result->generated[generated++] = next;
+            result->count = generated;
+            break;
+        }
+
+        const int batch = remaining > VERIFY_LANES ? VERIFY_LANES : remaining - 1;
+        int candidate[VERIFY_LANES] = {next};
+        for (int lane = 0; lane < batch; ++lane) {
+            load_embedding(0, candidate[lane]);
+            forward_layers(pos + lane, 1, 1, 0, SPECULATIVE_EXIT);
+            memcpy(draft_hidden[lane], x[0], sizeof(x[0]));
+            if (lane + 1 < batch) {
+                candidate[lane + 1] = classify(0, pos + lane);
+            }
+        }
+        result->draft_tokens += batch - 1;
+        memcpy(x, draft_hidden, batch * sizeof(x[0]));
+
+        forward_layers(pos, batch, 1, SPECULATIVE_EXIT, LAYER_COUNT);
+        for (int lane = 0; lane < batch; ++lane) {
+            rms_norm(normalized, x[lane], output_norm);
+            quantize(normalized, activation, DIM);
+            memcpy(qkv_input + lane * INPUT_BLOCKS, activation, INPUT_BLOCKS * sizeof(*qkv_input));
+        }
+        q8_outer4_classifier((const void *)classifier, qkv_input, verify_logits, batch);
+        ++result->verification_batches;
+
+        for (int lane = 0; lane < batch; ++lane) {
+            result->generated[generated++] = candidate[lane];
+            result->count = generated;
+            if (candidate[lane] == EOS_TOKEN) {
+                return;
+            }
+            const float *scores_row = verify_logits + lane * VOCAB;
+            capture_decode_scores(pos + lane, scores_row);
+            next = greedy(scores_row);
+            if (lane + 1 == batch || next != candidate[lane + 1]) {
+                break;
+            }
+            ++result->accepted_tokens;
+        }
+        // Attention only reads through the current position, so later writes overwrite rejected KV slots.
+    }
 }
 #endif
 
@@ -736,9 +885,19 @@ static int classify(int lane)
 void run(void)
 {
 #ifdef MIXED_MEASURE
-    static const char *const names[MIXED_STAGES] = {"embed", "square", "up", "down", "vocab"};
+    static const char *const names[MIXED_STAGES] = {"embed", "square", "up", "down", "vocab"
+#ifdef MIXED_STORY_GRAMMAR
+                                                  , "select"
+#endif
+    };
     uint64_t totals[GENERATE], parts[GENERATE][MIXED_STAGES];
     int tokens[GENERATE];
+#ifdef MIXED_STORY_GRAMMAR
+    static uint32_t legal_scores[GENERATE][LEGAL_CAPACITY];
+#endif
+#ifdef MIXED_STORY_RAG
+    rag_retrieve();
+#endif
     int token = prompt_tokens[0];
 #ifdef MIXED_START_POS
     const int start_pos = MIXED_START_POS;
@@ -756,11 +915,37 @@ void run(void)
         uint64_t start = cycle();
         load_embedding(0, token);
         forward(pos, 1, 1);
-        token = classify(0);
+        token = classify(0, pos);
         totals[step] = cycle() - start;
         tokens[step] = token;
         memcpy(parts[step], projection_cycles, sizeof(projection_cycles));
+#ifdef MIXED_STORY_GRAMMAR
+        const uint16_t *legal;
+        const int count = story_vocabulary(pos, &legal);
+#ifdef MIXED_STORY_RAG
+        rag_result.count[step] = count;
+        rag_result.next[step] = token;
+#endif
+        for (int i = 0; i < count; ++i) {
+#ifdef MIXED_STORY_RAG
+            rag_result.ids[step][i] = legal[i];
+#endif
+#ifdef MIXED_LEGAL_ONLY
+            memcpy(&legal_scores[step][i], logits + i, sizeof(uint32_t));
+#else
+            memcpy(&legal_scores[step][i], logits + legal[i], sizeof(uint32_t));
+#endif
+        }
+#endif
     }
+    __asm__ volatile(".globl MEASURE_DONE\nMEASURE_DONE:" ::: "memory");
+#ifdef MIXED_STORY_RAG
+    report("rag_cycles", rag_result.cycles);
+    for (int i = 0; i < RAG_TOP_K; ++i) {
+        report("rag_card", rag_result.cards[i]);
+        report("rag_score", rag_result.scores[i]);
+    }
+#endif
     for (int step = 0; step < GENERATE; ++step) {
         report("context", start_pos + step + 1);
 #ifdef MIXED_FIXED_DECODE
@@ -771,6 +956,20 @@ void run(void)
         for (int i = 0; i < MIXED_STAGES; ++i) {
             report(names[i], parts[step][i]);
         }
+#ifdef MIXED_STORY_GRAMMAR
+        const uint16_t *legal;
+        const int count = story_vocabulary(start_pos + step, &legal);
+        report("legal", count);
+#ifdef MIXED_LEGAL_ONLY
+        report("rows", count);
+#else
+        report("rows", VOCAB);
+#endif
+        for (int i = 0; i < count; ++i) {
+            report("id", legal[i]);
+            report("scorebits", legal_scores[step][i]);
+        }
+#endif
     }
 #else
 #ifdef MIXED_CHECK
@@ -792,13 +991,13 @@ void run(void)
             int captured = 0;
             for (int i = 0; i < CHECK_COUNT; ++i) {
                 if (check_positions[i] == pos + lane) {
-                    next = classify(lane);
+                    next = classify(lane, pos + lane);
                     memcpy(result->logits[i], logits, sizeof(logits));
                     captured = 1;
                 }
             }
             if (!captured && GENERATE && pos + lane == PROMPT_COUNT - 1) {
-                next = classify(lane);
+                next = classify(lane, pos + lane);
             }
         }
         pos += batch;
@@ -807,6 +1006,9 @@ void run(void)
     result->prefill_calls = prefill_calls;
     result->prefill_max_batch = PROMPT_COUNT < PROMPT_BATCH ? PROMPT_COUNT : PROMPT_BATCH;
     result->prefill_outer = outer_batches;
+#ifdef SPECULATIVE_EXIT
+    generate_speculatively(next);
+#else
     for (int i = 0; i < GENERATE; ++i) {
         result->generated[i] = next;
         result->count = i + 1;
@@ -815,8 +1017,12 @@ void run(void)
         }
         load_embedding(0, next);
         forward(PROMPT_COUNT + i, 1, 1);
-        next = classify(0);
+        next = classify(0, PROMPT_COUNT + i);
+#ifdef COMPACT_DECODE
+        capture_decode_scores(PROMPT_COUNT + i, logits);
+#endif
     }
+#endif
     result->decode_outer = outer_batches - result->prefill_outer;
 #endif
     finish();
@@ -861,7 +1067,7 @@ void run(void)
     const uint64_t start = cycle();
     load_embedding(0, 0);
     forward(POSITION, 1, 1);
-    const int top = classify(0);
+    const int top = classify(0, POSITION);
     const uint64_t cycles = cycle() - start;
     const char *const names[] = {
         "norm", "quant", "q", "k", "v", "qkv", "rope", "cache_write", "query_quant",

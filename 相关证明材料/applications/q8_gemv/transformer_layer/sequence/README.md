@@ -1,5 +1,23 @@
 # Stories15M 连续生成与量化 KV 缓存
 
+## 逐词生成中的 4×4 验证
+
+`--speculative-exit 3` 从同一份 Q8_0 权重执行前三层，逐步提出最多三个词元。随后将已确定的当前词元与提议词元一起送入后三层。每层 QKV 和全词表投影使用已有的 `outer4`，按当前位置保留原来的因果注意力。每批接受从头开始连续匹配的提议，第一次不匹配时使用完整模型的最高分词元。后续计算从这个位置覆盖先前提议写入的 K/V。嵌入与词表投影共用同一份模型权重，草稿和验证共用同一份 K/V。[LayerSkip](https://aclanthology.org/2024.acl-long.681/) · [实现](infer.c)
+
+构建及核对：
+
+```bash
+python3 experiment.py build --model "$model" --ggml-source "$llama" \
+    --prefix "$prefix" --out "$images" --tokens bos --generate 16 --methods dot \
+    --speculative-exit 3 --check-generated-scores
+python3 experiment.py verify --model "$model" --programs "$images" --out "$results" \
+    --runner "$runner" --nemu "$nemu"
+```
+
+`--check-generated-scores` 保存每个真实输入位置的全部 32,000 项分数，用于和逐词 Q8_0 按位核对。构建同时生成逐词对照镜像和投机镜像，在紧凑布局中预留模型、缓存、结果和栈。[运行结果](results/speculative-20261210/)
+
+从 BOS 生成 16 个词元，从固定八词元前缀续写 8 个词元，两种执行方式均逐词相同。在 26 个核对位置，逐词和投机版本的 **832,000 项 FP32 分数逐位一致**。两组投机权重均与嵌入共享，连续 RAM 预留低于 22 MB。退出层为 3 时，两组提议分别接受 7/18 和 3/7。两组投机程序的 NEMU 指令数均高于逐词对照。[BOS 生成与计数](results/speculative-20261210/bos/) · [八词元前缀续写](results/speculative-20261210/prefix/)
+
 六层推理从模型嵌入开始，逐层执行 Q8_0 投影、RoPE、因果注意力和 SwiGLU，最后计算完整的 32,000 项词表分数。输入提示词可以分批处理。提示词处理结束后，每次只把上一个选出的词元送回模型，遇到 EOS 或达到指定数量即结束。原八项 `vdot.vv` 的语义沿用赛题，模型投影和量化 Q·K 可使用工程已有的十六项 `vdotacc.vv`。[赛题](../../../../../官方赛题要求/香山赛题.md) · [单词元首层实验](../README.md)
 
 第 11 项独立比较成对 Q·K、RMSNorm 自点积、定点 softmax、整数 P·V 及其组合。在上下文 1、32、64 检查六层程序，以 TinyStories 独立文本计算困惑度。 [实现、成本分解与复现](ATTENTION_STUDY.md)
