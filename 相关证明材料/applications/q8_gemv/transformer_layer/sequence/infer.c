@@ -15,7 +15,7 @@
 #include "../../qkv_batch/outer4/q8_outer4.h"
 void q8_outer4_classifier(const qkv_q8_block *, const qkv_q8_block *, float *, size_t);
 #endif
-#if defined(PAIRED_PROJECT) || defined(BATCHED_QK) || defined(INTEGER_PV)
+#if defined(PAIRED_PROJECT) || defined(BATCHED_QK) || defined(INTEGER_PV) || defined(SPECULATIVE_EXIT)
 #include "vdot_q8.h"
 #endif
 
@@ -815,9 +815,93 @@ static void capture_decode_scores(int position, const float *scores_row)
 #endif
 
 #ifdef SPECULATIVE_EXIT
-enum { VERIFY_LANES = 4 };
+enum { VERIFY_LANES = 4, DRAFT_CANDIDATES = 256 };
 static float draft_hidden[VERIFY_LANES][DIM];
 static float verify_logits[VERIFY_LANES * VOCAB];
+
+struct draft_candidate {
+    float score;
+    int token;
+};
+
+static float draft_block_energy(const block_q8_0 *block)
+{
+    const float scale = ggml_table_f32_f16[block->d];
+    return (scale * scale) * vdotacc_dot(block->qs, block->qs);
+}
+
+static int draft_next_token(void)
+{
+    rms_norm(normalized, x[0], output_norm);
+    quantize(normalized, activation, DIM);
+
+    int high = 0, second = 1;
+    float high_energy = draft_block_energy(activation);
+    float second_energy = draft_block_energy(activation + 1);
+    if (second_energy > high_energy) {
+        high = 1;
+        second = 0;
+        const float energy = high_energy;
+        high_energy = second_energy;
+        second_energy = energy;
+    }
+    for (int b = 2; b < INPUT_BLOCKS; ++b) {
+        const float energy = draft_block_energy(activation + b);
+        if (energy > high_energy) {
+            second = high;
+            second_energy = high_energy;
+            high = b;
+            high_energy = energy;
+        } else if (energy > second_energy) {
+            second = b;
+            second_energy = energy;
+        }
+    }
+    const float scale_high = ggml_table_f32_f16[activation[high].d];
+    const float scale_second = ggml_table_f32_f16[activation[second].d];
+
+    // Keep the best partial scores in a min-heap, then score those rows in full.
+    struct draft_candidate heap[DRAFT_CANDIDATES];
+    for (int i = 0; i < DRAFT_CANDIDATES; ++i) {
+        heap[i] = (struct draft_candidate){-INFINITY, 0};
+    }
+    for (int token = 0; token < VOCAB; ++token) {
+        const block_q8_0 *row = classifier + token * INPUT_BLOCKS;
+        const float first = vdotacc_dot(row[high].qs, activation[high].qs) *
+                            (ggml_table_f32_f16[row[high].d] * scale_high);
+        const float score = first + vdotacc_dot(row[second].qs, activation[second].qs) *
+                                   (ggml_table_f32_f16[row[second].d] * scale_second);
+        if (score <= heap[0].score) {
+            continue;
+        }
+        int index = 0;
+        for (int child = 1; child < DRAFT_CANDIDATES; child = 2 * index + 1) {
+            if (child + 1 < DRAFT_CANDIDATES && heap[child + 1].score < heap[child].score) {
+                ++child;
+            }
+            if (score <= heap[child].score) {
+                break;
+            }
+            heap[index] = heap[child];
+            index = child;
+        }
+        heap[index] = (struct draft_candidate){score, token};
+    }
+
+    int best = 0;
+    float best_score = -INFINITY;
+    for (int i = 0; i < DRAFT_CANDIDATES; ++i) {
+        const int token = heap[i].token;
+        float score;
+        ggml_vec_dot_q8_0_q8_0(DIM, &score, 0, classifier + token * INPUT_BLOCKS,
+                               0, activation, 0, 1);
+        if (score > best_score || (score == best_score && token < best)) {
+            best_score = score;
+            best = token;
+        }
+    }
+    return best;
+}
 
 static void generate_speculatively(int next)
 {
@@ -847,7 +931,7 @@ static void generate_speculatively(int next)
             forward_layers(pos + lane, 1, 1, 0, SPECULATIVE_EXIT);
             memcpy(draft_hidden[lane], x[0], sizeof(x[0]));
             if (lane + 1 < batch) {
-                candidate[lane + 1] = classify(0, pos + lane);
+                candidate[lane + 1] = draft_next_token();
             }
         }
         result->draft_tokens += batch - 1;

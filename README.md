@@ -12,7 +12,7 @@ flowchart LR
     Prompt --> RagDecode["检索辅助下一词元"]
     Candidate --> RagDecode
     RagDecode --> Dot16
-    Decode --> Draft["前几层提出词元"]
+    Decode --> Draft["前五层筛出 256 个候选并试猜"]
     Draft --> Verify["剩余层全词表验证"]
     Cards --> Dot["vdot.vv"]
     Decode --> Dot16["vdotacc.vv"]
@@ -22,7 +22,7 @@ flowchart LR
     Outer --> XS
 ```
 
-在检索演示中，模型只在卡片派生的词表里选下一词元。自投机解码使用完整词表，以逐词 Q8_0 结果为对照。[向量检索与词表](相关证明材料/applications/mixed_precision/README.md#从-int8-知识卡检索词表) · [自投机解码](相关证明材料/applications/q8_gemv/transformer_layer/sequence/README.md#逐词生成中的-44-验证)
+在检索演示中，模型从卡片派生的词表里选下一词元。自投机先用少量权重试猜，再用 `outer4` 对 32,000 个词元完成验证。三组共生成 32 个词元，逐个匹配逐词 Q8_0 输出，最大连续 RAM 预留 19.53 MB。[向量检索与词表](相关证明材料/applications/mixed_precision/README.md#从-int8-知识卡检索词表) · [自投机解码](相关证明材料/applications/q8_gemv/transformer_layer/sequence/README.md#逐词生成中的-44-验证)
 
 ## 12 月更新
 
