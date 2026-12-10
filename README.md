@@ -32,6 +32,7 @@ flowchart LR
 | Stories15M 首层 864×288 QKV，4 词元，复用已预排的权重 | 标准 RVV 与 4×4 指令分别用 **459,752** 和 **130,212 周期**。同按 100 MHz 计时，整核全局布线功耗估算对应单批 **7.870 → 2.196 mJ**，减少 **72.10%**。 [整核全局布线估算](相关证明材料/applications/q8_gemv/qkv_batch/outer4/results/physical-wuzhen-20261201/global-estimate/repeat.csv) |
 | 同一故事前缀，查询池塘或教室 | 裸机用 `vdot.vv` 在 8 张 INT8 卡片中取前两张，由卡片词元与常用词得到 **91** 或 **95** 个候选。 [裸机检索与逐项核对](相关证明材料/applications/mixed_precision/results/rag-20261210/) |
 | 同一 Q8_0 模型，比较逐词与自投机解码 | 三组生成共 **32** 个相同词元，**1,152,000** 项全词表分数逐位一致，三组投机镜像均低于 **22 MB**。 [解码结果](相关证明材料/applications/q8_gemv/transformer_layer/sequence/results/speculative-20261210/exit5/) |
+| Nangate45 typical，10 ns，两个模块独立布线 | 两模块走线违规均为零。含 `outer4` 的 `VDotU` 布线后面积是 `VIMacU` 的 **26.09%**，最差建立余量分别为 **+7.70 ns** 与 **+2.31 ns**。 [配对详细布线与 OpenSTA 结果](相关证明材料/synth/README.md#含-outer4-的模块详细布线) |
 
 ## 基本信息
 
