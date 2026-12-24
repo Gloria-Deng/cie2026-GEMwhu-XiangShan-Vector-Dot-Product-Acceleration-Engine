@@ -1,0 +1,2 @@
+IMAGE_PASS pc=0x80001274 instructions=1390
+GPR 80ffffd8 4ef 8018008c ffffffffffffd78b 80001000 80001274 ffffffffffffe12c 80ffffdd

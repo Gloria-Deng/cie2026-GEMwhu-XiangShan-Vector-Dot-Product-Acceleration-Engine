@@ -1,0 +1,20 @@
+IREE (https://iree.dev):
+  IREE compiler version 3.11.0rc20260316 @ e4a3b0405d7d23554da26403658d0e8c3c5ecf25
+  LLVM version 23.0.0git
+  Optimized build
+rvv 267192 bytes
+   415f4: eec4a557     	vwmul.vv	v10, v12, v9
+   415f8: eee6a857     	vwmul.vv	v16, v14, v13
+   41672: eec6a557     	vwmul.vv	v10, v12, v13
+   4167a: c6a48557     	vwredsum.vs	v10, v10, v9
+competition16 267200 bytes
+   41614: baa5a657	vdotacc.vv	v12, v10, v11
+   41618: ba84a657	vdotacc.vv	v12, v8, v9
+   4166e: ee962557     	vwmul.vv	v10, v9, v12
+   41676: c6a404d7     	vwredsum.vs	v9, v10, v8
+general16 267176 bytes
+   4160c: 1aa5a60b	vdotacc.vv	v12, v10, v11
+   41610: 1a84a60b	vdotacc.vv	v12, v8, v9
+   41666: ee962557     	vwmul.vv	v10, v9, v12
+   4166e: c6a404d7     	vwredsum.vs	v9, v10, v8
+IREE Q8_0: 32 FP32 bitwise matches

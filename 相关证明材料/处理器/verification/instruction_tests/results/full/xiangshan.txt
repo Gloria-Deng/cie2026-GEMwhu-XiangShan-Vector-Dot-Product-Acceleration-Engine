@@ -1,0 +1,40 @@
+suite_general_fixed8  The first instruction of core 0 has commited. Difftest enabled.
+suite_general_fixed8  Core 0: HIT GOOD TRAP at pc = 0x8000604c
+suite_general_fixed8  Core-0 instrCnt = 1,125, cycleCnt = 12,971, IPC = 0.086732
+suite_general_fixed8  Host time spent: 122,990ms
+suite_general_q4_low  The first instruction of core 0 has commited. Difftest enabled.
+suite_general_q4_low  Core 0: HIT GOOD TRAP at pc = 0x8000604c
+suite_general_q4_low  Core-0 instrCnt = 1,143, cycleCnt = 13,083, IPC = 0.087365
+suite_general_q4_low  Host time spent: 131,189ms
+suite_general_q4_high  The first instruction of core 0 has commited. Difftest enabled.
+suite_general_q4_high  Core 0: HIT GOOD TRAP at pc = 0x8000604c
+suite_general_q4_high  Core-0 instrCnt = 1,143, cycleCnt = 13,083, IPC = 0.087365
+suite_general_q4_high  Host time spent: 129,791ms
+suite_general_iq4_low  The first instruction of core 0 has commited. Difftest enabled.
+suite_general_iq4_low  Core 0: HIT GOOD TRAP at pc = 0x8000604c
+suite_general_iq4_low  Core-0 instrCnt = 1,143, cycleCnt = 13,083, IPC = 0.087365
+suite_general_iq4_low  Host time spent: 130,785ms
+suite_general_acc  The first instruction of core 0 has commited. Difftest enabled.
+suite_general_acc  Core 0: HIT GOOD TRAP at pc = 0x8000604c
+suite_general_acc  Core-0 instrCnt = 1,138, cycleCnt = 13,017, IPC = 0.087424
+suite_general_acc  Host time spent: 128,888ms
+suite_general_iq4_high  The first instruction of core 0 has commited. Difftest enabled.
+suite_general_iq4_high  Core 0: HIT GOOD TRAP at pc = 0x8000604c
+suite_general_iq4_high  Core-0 instrCnt = 1,143, cycleCnt = 13,083, IPC = 0.087365
+suite_general_iq4_high  Host time spent: 120,411ms
+comparison_general_fixed8  The first instruction of core 0 has commited. Difftest enabled.
+comparison_general_fixed8  Core 0: HIT GOOD TRAP at pc = 0x8000504c
+comparison_general_fixed8  Core-0 instrCnt = 196, cycleCnt = 4,937, IPC = 0.039700
+comparison_general_fixed8  Host time spent: 42,253ms
+comparison_competition_fixed8  The first instruction of core 0 has commited. Difftest enabled.
+comparison_competition_fixed8  Core 0: HIT GOOD TRAP at pc = 0x8000504c
+comparison_competition_fixed8  Core-0 instrCnt = 196, cycleCnt = 4,937, IPC = 0.039700
+comparison_competition_fixed8  Host time spent: 45,787ms
+comparison_general_acc  The first instruction of core 0 has commited. Difftest enabled.
+comparison_general_acc  Core 0: HIT GOOD TRAP at pc = 0x8000504c
+comparison_general_acc  Core-0 instrCnt = 199, cycleCnt = 4,942, IPC = 0.040267
+comparison_general_acc  Host time spent: 42,922ms
+comparison_competition_acc  The first instruction of core 0 has commited. Difftest enabled.
+comparison_competition_acc  Core 0: HIT GOOD TRAP at pc = 0x8000504c
+comparison_competition_acc  Core-0 instrCnt = 199, cycleCnt = 4,942, IPC = 0.040267
+comparison_competition_acc  Host time spent: 44,723ms

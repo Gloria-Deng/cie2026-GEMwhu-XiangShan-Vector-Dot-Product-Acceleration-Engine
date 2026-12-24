@@ -1,0 +1,5 @@
+Recomputed comparison.csv and summary.csv match the published tables byte for byte.
+Differential executions: 324
+M,N,K,scope,rvv_outer,rvv_outer_rows,vdot_unroll4,vdotacc_1x4,vdotacc_4x1,fixed8_minus_best_rvv,acc16_1x4_minus_best_rvv,acc16_4x1_minus_best_rvv
+32,32,32,prepared1,19608,16408,17328,7448,7568,920,-8960,-8840
+32,32,32,total1,19608,16408,18944,8504,8544,2536,-7904,-7864

@@ -1,0 +1,6 @@
+QKV 864x288 M=1 calls=1 followup=warm choose=llvm_dot16
+QKV 864x288 M=1 calls=2 followup=warm choose=llvm_dot16
+QKV 864x288 M=1 calls=3 followup=warm choose=outer4_pack
+QKV 864x288 M=1 calls=1 followup=cold choose=llvm_dot16
+QKV 864x288 M=1 calls=3 followup=cold choose=llvm_dot16
+QKV 864x288 M=1 calls=4 followup=cold choose=outer4_pack

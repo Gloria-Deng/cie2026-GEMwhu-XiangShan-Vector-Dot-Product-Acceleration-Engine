@@ -1,0 +1,21 @@
+name,kind,judge,pc,reason
+corpus_vl8_ta1,functional,PASS,0x80000088,terminal PC checked
+scope_vl0_ta0,functional,PASS,0x80000088,terminal PC checked
+scope_vl1_ta1,functional,PASS,0x80000088,terminal PC checked
+scope_vl4_ta0,functional,PASS,0x80000088,terminal PC checked
+scope_vl8_ta0,functional,PASS,0x80000088,terminal PC checked
+scope_vl16_ta1,functional,PASS,0x80000088,terminal PC checked
+alias_v0,functional,PASS,0x80000088,terminal PC checked
+alias_v8,functional,PASS,0x80000088,terminal PC checked
+alias_v9,functional,PASS,0x80000088,terminal PC checked
+vadd_full_register,vadd,PASS,0x80000088,terminal PC checked
+illegal_sew,illegal,PASS,0x8000005c,terminal PC checked
+illegal_lmul,illegal,PASS,0x8000005c,terminal PC checked
+illegal_fractional_lmul,illegal,PASS,0x8000005c,terminal PC checked
+illegal_mask,illegal,PASS,0x8000005c,terminal PC checked
+illegal_restart,illegal,PASS,0x80000064,terminal PC checked
+illegal_vill,illegal,PASS,0x8000005c,terminal PC checked
+bench_independent_vdot_n16,benchmark,PASS,0x8000010c,cycle landing PC checked
+bench_independent_baseline_n16,benchmark,PASS,0x80000154,cycle landing PC checked
+bench_dependent_vdot_n16,benchmark,PASS,0x80000120,cycle landing PC checked
+bench_dependent_baseline_n16,benchmark,PASS,0x80000194,cycle landing PC checked

@@ -1,0 +1,18 @@
+basic_pos NEMU
+IMAGE PASS pc=0x80000088 instructions=797
+basic_pos XiangShan
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000088
+Core-0 instrCnt = 803, cycleCnt = 7,264, IPC = 0.110545
+basic_neg NEMU
+IMAGE PASS pc=0x80000088 instructions=831
+basic_neg XiangShan
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000088
+Core-0 instrCnt = 837, cycleCnt = 7,395, IPC = 0.113185
+basic_bound NEMU
+IMAGE PASS pc=0x80000088 instructions=780
+basic_bound XiangShan
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000088
+Core-0 instrCnt = 786, cycleCnt = 7,202, IPC = 0.109136

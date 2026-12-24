@@ -1,0 +1,10 @@
+Ordinary-decode XSCore, Slurm 4761404, OpenROAD 26Q2-1164-g08f67ee5ec
+Detailed routing read the original pin-access.odb (8014715767 bytes).
+Allocated 16 CPUs and 90000 MB, ran OpenROAD with 4 threads.
+GLIBC_TUNABLES=glibc.malloc.arena_max=2:glibc.malloc.mmap_threshold=131072:glibc.malloc.trim_threshold=131072
+[INFO DRT-0179] Init gr pin query.
+Command terminated by signal 9
+Maximum resident set size from /usr/bin/time: 68336828 kB
+4761404.batch|OUT_OF_MEMORY|0:125|00:13:08|68477744K
+Slurm reported one OOM kill. Track assignment did not start.
+Both original pin access files remain available.

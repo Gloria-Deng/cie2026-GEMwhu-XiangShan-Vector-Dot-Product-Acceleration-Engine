@@ -1,0 +1,8 @@
+model=stories15M-q8_0.gguf
+weights=blk.0.attn_q.weight,blk.0.attn_k.weight,blk.0.attn_v.weight
+full_tensor=864x288
+selected_rows=0..863
+input=token_embd.weight[1] after blk.0.attn_norm.weight RMSNorm
+rms_epsilon=9.999999747378752e-06
+activation_format=Q8_0
+projection_rows=blk.0.attn_q.weight=288,blk.0.attn_k.weight=288,blk.0.attn_v.weight=288

@@ -1,0 +1,13 @@
+FIRST_TOTAL_CYCLES=139735
+FIRST_PROJECT_CYCLES=60730
+PACK_CYCLES=79005
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_0.mainPipe: a_req_hit,                 2981
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_0.mainPipe: a_req_miss,                 2114
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_1.mainPipe: a_req_hit,                 3018
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_1.mainPipe: a_req_miss,                 2115
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_2.mainPipe: a_req_hit,                 3132
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_2.mainPipe: a_req_miss,                 2119
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_3.mainPipe: a_req_hit,                 3162
+[PERF ][time=              154791] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.slices_3.mainPipe: a_req_miss,                 2127
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x800000e0

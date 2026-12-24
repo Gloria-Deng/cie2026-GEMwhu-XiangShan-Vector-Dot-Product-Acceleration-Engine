@@ -1,0 +1,5 @@
+epsilon,model,gguf_bytes,heldout_delta_ppl,confirmation_delta_ppl,worst_delta_ppl,predicted_cycles,cycle_scope,heldout_ppl,confirmation_ppl
+0.025,q8_0,26671328,-0.0013,0.0023,0.0023,5539821,projection,3.3178,5.3043
+0.075,mix_30,21648608,0.0164,0.0374,0.0374,5647189,projection,3.3355,5.3394
+0.15,mix_21,16667360,0.0546,0.1443,0.1443,7446625,projection,3.3737,5.4463
+0.3,mix_12,15506144,0.1287,0.2526,0.2526,7804833,projection,3.4478,5.5546

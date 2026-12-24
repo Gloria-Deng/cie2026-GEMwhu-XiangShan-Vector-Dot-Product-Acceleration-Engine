@@ -1,0 +1,3 @@
+four_native_early_once_nemu: 864 FP32 rows passed
+four_init_native_early_once_nemu: 864 FP32 rows passed
+four_native_early_once_seed1: 63503 cycles, DiffTest and 864 FP32 rows passed

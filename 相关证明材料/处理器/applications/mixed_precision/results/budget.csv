@@ -1,0 +1,5 @@
+epsilon,model,selection_ppl,selection_delta_ppl,heldout_ppl,heldout_delta_ppl,gguf_bytes,predicted_cycles,heldout_within_budget
+0.025,mix_30,3.3167,0.0213,3.3355,0.0164,21648608,5647189,True
+0.075,mix_21,3.357,0.0616,3.3737,0.0546,16667360,7446625,True
+0.15,mix_12,3.4385,0.1431,3.4478,0.1287,15506144,7804833,True
+0.3,mix_35,3.5897,0.2943,3.5987,0.2796,14469344,5169842,True

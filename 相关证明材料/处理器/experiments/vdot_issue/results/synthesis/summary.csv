@@ -1,0 +1,6 @@
+﻿module,cells,register_bits,area_um2,combinational_levels,max_reported_arrival_ns,clock_ns,timing_status,liberty,multiply_arrival_ns,reduce_arrival_ns
+original,9686,201,11696.286,35,1.9181,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.9181,1.7135
+baugh_wooley,8270,201,9714.852,36,1.7949,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,,
+late,9557,202,11535.622,35,2.0482,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,,
+late_feedback,9623,202,11551.582,35,2.1818,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,,
+dual,19311,402,23169.132,35,2.0748,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,,

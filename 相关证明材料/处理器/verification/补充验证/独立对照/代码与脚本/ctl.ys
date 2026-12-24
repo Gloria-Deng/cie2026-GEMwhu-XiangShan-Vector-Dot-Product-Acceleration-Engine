@@ -1,0 +1,6 @@
+read_verilog ctl.sv
+hierarchy -check -top ctl
+proc; opt
+synth -noabc -top ctl
+abc -liberty D:/vmwork/lib/sky130_hd_tt.lib -script +strash;map;print_stats
+stat

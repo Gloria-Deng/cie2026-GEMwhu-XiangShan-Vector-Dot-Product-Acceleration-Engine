@@ -1,0 +1,4 @@
+rvv_outer_03 table_at=0x800536a0 same_bytes_outside=True scale_0x2000=00000000->0000003c
+dot16_03 table_at=0x8004fa40 same_bytes_outside=True scale_0x2000=00000000->0000003c
+rvv_outer_04 table_at=0x800536a0 same_bytes_outside=True scale_0x2000=00000000->0000003c
+dot16_04 table_at=0x8004fa40 same_bytes_outside=True scale_0x2000=00000000->0000003c

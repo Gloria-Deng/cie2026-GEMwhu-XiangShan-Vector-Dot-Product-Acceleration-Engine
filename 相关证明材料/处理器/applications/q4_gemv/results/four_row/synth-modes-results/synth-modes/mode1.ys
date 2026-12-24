@@ -1,0 +1,13 @@
+read_verilog -sv combined.v
+chparam -set CONTROL_MODE 1 Q4InitModes
+hierarchy -check -top Q4InitModes
+proc
+flatten
+opt
+synth -top Q4InitModes -noabc
+read_liberty -lib "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib"
+dfflibmap -liberty "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib"
+abc -liberty "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib" -D 10000
+clean
+stat -liberty "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib"
+write_verilog -noattr -noexpr -norename mode1.v

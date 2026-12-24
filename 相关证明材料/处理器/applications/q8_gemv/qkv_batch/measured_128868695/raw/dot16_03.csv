@@ -1,0 +1,2 @@
+method,tokens,cycles,matched_fp32,terminal_pc,output
+dot16,3,398684,2592,0x80000040,dot16_03.txt

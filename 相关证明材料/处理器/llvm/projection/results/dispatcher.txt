@@ -1,0 +1,3 @@
+competition IMAGE PASS pc=0x800005f0 instructions=7193670
+general IMAGE PASS pc=0x800005f0 instructions=7193670
+Per encoding: 25056 full-QKV FP32 outputs and 256 slice FP32 outputs matched bit for bit.

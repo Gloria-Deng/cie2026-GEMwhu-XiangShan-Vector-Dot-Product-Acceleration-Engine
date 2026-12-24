@@ -1,0 +1,32 @@
+Wuhan University supercomputer, RISC-V Linux user mode
+swarm02
+2026-11-27 23:44:49 +0800
+IREE v3.11.0; riscv64-linux-gnu-gcc-12 (Debian 12.2.0-13) 12.2.0
+ELF 64-bit LSB executable, UCB RISC-V, version 1 (SYSV), statically linked
+Stock QEMU: qemu-riscv64 version 8.2.0
+QEMU with project vdotacc extension: qemu-riscv64 version 8.2.0
+Embedded projection binding after linking
+rvv:     25: 000000000000002e   430 FUNC    LOCAL  DEFAULT    1 q8_project
+R_RISCV_JUMP_SLOT count: 0
+competition16:     25: 000000000000002e   410 FUNC    LOCAL  DEFAULT    1 q8_project
+R_RISCV_JUMP_SLOT count: 0
+general16:     25: 000000000000002e   410 FUNC    LOCAL  DEFAULT    1 q8_project
+R_RISCV_JUMP_SLOT count: 0
+RVV VLEN=128
+EXEC @project
+IREE Q8_0: 32 FP32 bitwise matches
+RVV VLEN=256
+EXEC @project
+IREE Q8_0: 32 FP32 bitwise matches
+competition16
+EXEC @project
+IREE Q8_0: 32 FP32 bitwise matches
+Executed vdotacc: 64 (VL=16: 64)
+general16
+EXEC @project
+IREE Q8_0: 32 FP32 bitwise matches
+Executed vdotacc: 64 (VL=16: 64)
+RISC-V total: 128 FP32 bitwise matches, 0 mismatches
+x86_64 host regression after rebuilding the embedded projection
+EXEC @project
+IREE Q8_0: 32 FP32 bitwise matches

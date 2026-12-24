@@ -1,0 +1,4 @@
+  mtval different at pc = 0x0080001b50, right = 0x000000001a85220b, wrong = 0x0000000000000000
+Core 0: ABORT at pc = 0x80001b50
+Core-0 instrCnt = 401, cycleCnt = 6,653, IPC = 0.060274
+Host time spent: 63,045ms

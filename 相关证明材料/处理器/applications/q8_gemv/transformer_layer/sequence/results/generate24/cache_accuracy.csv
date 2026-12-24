@@ -1,0 +1,4 @@
+method,position,logit_max,logit_rmse,attention_max,top1,f32_top1
+f32_auto,0,0.0,0.0,0.0,9038,9038
+k8_auto,0,0.0,0.0,0.0,9038,9038
+kv8_auto,0,0.18265247,0.15117303,0.003849484,9038,9038

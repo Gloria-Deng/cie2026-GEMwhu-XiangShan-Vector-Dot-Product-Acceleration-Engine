@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+w=/tmp02/$USER/gemwhu-task06-20261127
+cd "$w"
+general=/tmp02/$USER/gemwhu-task05-20261127/q4-build-4642740/NEMU
+export PATH="/project/$USER/vdot/tools/bin:/project/$USER/vdot/tools/verilator/bin:$PATH"
+export NEMU_HOME="$w/nemu-general-tval"
+mkdir -p "$NEMU_HOME"
+rsync -a --exclude=/build/ --exclude=/.git/ "$general/" "$NEMU_HOME/"
+"$w/python-pkg/bin/python3.13" -B "$w/select_encoding.py" general --nemu "$NEMU_HOME"
+make -C "$NEMU_HOME" -j"$SLURM_CPUS_PER_TASK" SHARE=1 >"$w/general-tval-build.txt" 2>&1
+export VDOT_GENERAL_NEMU="$NEMU_HOME/build/riscv64-nemu-interpreter-so"
+selected=()
+for program in suite_general_fixed8 suite_general_acc suite_general_q4_low suite_general_q4_high \
+               suite_general_iq4_low suite_general_iq4_high comparison_general_fixed8 \
+               comparison_competition_fixed8 comparison_general_acc comparison_competition_acc; do
+    if ! grep -qE "^$program,[^,]+,pass,pass,pass," full/execution.csv; then
+        selected+=(--program "$program")
+    fi
+done
+bash runner.sh full "${selected[@]}" --jobs "$SLURM_CPUS_PER_TASK" --out "$w/full-continued"
+

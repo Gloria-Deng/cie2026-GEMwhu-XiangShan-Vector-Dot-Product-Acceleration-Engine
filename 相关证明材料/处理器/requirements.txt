@@ -1,0 +1,9 @@
+# Direct FST reading
+cffi==2.0.0
+# Optional chart generation
+matplotlib==3.10.8
+# Sequence model generation (bundled GGUF wheel)
+numpy>=1.17
+pyyaml>=5.1
+requests>=2.25
+tqdm>=4.27

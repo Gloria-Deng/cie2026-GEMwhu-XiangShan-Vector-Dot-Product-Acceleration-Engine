@@ -1,0 +1,29 @@
+Design wakeup_dual_simple_decode
+Kunshan Slurm job 129836362, node k14r3n18
+OpenROAD 26Q2-1164-g08f67ee5ec, 32 allocated CPUs
+Times in China Standard Time on 2026-12-04
+
+12:17:51   Job memory.usage_in_bytes 112001089536
+12:17:51   Job memory.limit_in_bytes 117440512000
+12:30:11   Router VmRSS 108375304 KiB; RssAnon 108340096 KiB
+12:33:08   Router VmRSS 90443004 KiB; RssAnon 90407800 KiB
+12:33:38   First-pass regions started 24224; finished 24192 of 42025
+12:33:52   Job memory.usage_in_bytes 92611375104
+12:33:52   Job memory.limit_in_bytes 117440512000
+Change in job memory usage between readings: -19389714432 bytes (-18.06 GiB)
+
+The region workers already own the boundary-pin data copied by
+FlexDR::createWorker. After the local processWorkersBatch call returned in
+FlexDR::optimizationFlow, the router called FlexDR::removeGCell2BoundaryPin
+with the same router instance. The original vector was populated before
+the call and empty afterward. The router resumed the same optimization pass.
+
+The identical intervention was exercised on the same small Nangate45
+design with this OpenROAD binary on Wuhan and Kunshan. On each platform,
+all six output files below matched the corresponding unchanged run:
+  detailed-drc.rpt, routed.def, postroute-clock.csv, postroute-area.csv,
+  postroute-setup.rpt, postroute-hold.rpt
+Detailed routing violations: 0
+Extracted minimum clock period: 0.4174590 ns
+Worst setup slack: 9.5825415 ns
+Worst hold slack: 0.0626415 ns

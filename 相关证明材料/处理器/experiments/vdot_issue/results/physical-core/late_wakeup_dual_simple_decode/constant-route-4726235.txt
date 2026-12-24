@@ -1,0 +1,9 @@
+Slurm step 4726235.0, late-forwarding XSCore, OpenROAD 26Q2-1164-g08f67ee5ec
+Input: global-route.odb (7614080586 bytes)
+Output: route-ties.odb (7599969982 bytes)
+Connected 4416 constant inputs to individual tie cells
+Diamond Move Success:           4416 (100.00%)
+Total Placement Failures:          0
+Global routing provided guides for 4416 constant nets
+Real runtime: 6m5.820s
+4726235.0|COMPLETED|00:06:07|36751524K

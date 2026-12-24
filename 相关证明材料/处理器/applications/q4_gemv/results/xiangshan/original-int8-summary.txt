@@ -1,0 +1,6 @@
+The image is /project/chensiyuan/vdot/gemwhu_optimization_20261124/qkv-app/measurement-4553147/vdotacc_modes.bin
+The reference model is /project/chensiyuan/vdot/q4-stories15m-20261125/q4-build-4576488/NEMU/build/riscv64-nemu-interpreter-so
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000140
+Core-0 instrCnt = 84, cycleCnt = 4,570, IPC = 0.018381
+Seed=1 Guest cycle spent: 4,576 (this will be different from cycleCnt if emu loads a snapshot)

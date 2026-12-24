@@ -1,0 +1,21 @@
+core   0: exception trap_illegal_instruction, epc 0x00000000800020fc
+core   0: exception trap_illegal_instruction, epc 0x00000000800021ec
+core   0: exception trap_illegal_instruction, epc 0x00000000800022c4
+core   0: exception trap_illegal_instruction, epc 0x00000000800023bc
+core   0: exception trap_illegal_instruction, epc 0x00000000800024b8
+core   0: exception trap_illegal_instruction, epc 0x00000000800025bc
+core   0: exception trap_illegal_instruction, epc 0x00000000800026b4
+core   0: exception trap_illegal_instruction, epc 0x00000000800027ac
+core   0: exception trap_illegal_instruction, epc 0x0000000080002894
+core   0: exception trap_illegal_instruction, epc 0x0000000080002988
+core   0: exception trap_illegal_instruction, epc 0x0000000080002a24
+core   0: exception trap_illegal_instruction, epc 0x0000000080002ae8
+vdot4aus.vx 6
+vdot4asu.vv 6
+vdot4a.vv 16
+vdot4asu.vx 5
+vdot4au.vv 6
+vdot4a.vx 6
+vdot4au.vx 5
+illegal_traps 12
+last_completion core   0: 3 0x0000000080002ae4 (0x0062b023) mem 0x00000000800042c0 0x0000000000000001

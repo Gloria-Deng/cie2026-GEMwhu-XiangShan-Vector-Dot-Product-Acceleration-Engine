@@ -1,0 +1,18 @@
+LOWBIT_PASS transactions=1732 pipeline_cycles=1733 latency=2 initiation_interval=1
+- tb/vdot_lowbit_tb.sv:67: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 17ns; walltime 0.011 s; speed 1.641 us/s
+- Verilator: cpu 0.010 s on 1 threads; allocated 3 MB
+LOWBIT_PASS transactions=1538 pipeline_cycles=1539 latency=2 initiation_interval=1
+- tb/vdot_lowbit_tb.sv:67: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 15ns; walltime 0.116 s; speed 133.416 ns/s
+- Verilator: cpu 0.114 s on 1 threads; allocated 5 MB
+LOWBIT_PASS transactions=1538 pipeline_cycles=1539 latency=2 initiation_interval=1
+- tb/vdot_lowbit_tb.sv:67: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 15ns; walltime 0.101 s; speed 153.168 ns/s
+- Verilator: cpu 0.098 s on 1 threads; allocated 5 MB
+implementation,internal_scalar_nets,zero_to_one,one_to_zero,total
+tq2_multiply,2513,322639,322674,645313
+tq2_bypass,2003,293672,293638,587310

@@ -1,0 +1,5 @@
+epsilon,previous_model,selected_model,gguf_bytes,selection_ppl,selection_delta_ppl,predicted_cycles
+0.025,mix_30,mix_30,21648608,3.3167,0.0213,5601191
+0.075,mix_21,mix_21,16667360,3.357,0.0616,7597989
+0.15,mix_12,mix_12,15506144,3.4385,0.1431,7991410
+0.3,mix_35,mix_35,14469344,3.5897,0.2943,5189540

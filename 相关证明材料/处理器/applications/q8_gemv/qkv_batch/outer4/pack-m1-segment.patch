@@ -1,0 +1,58 @@
+--- a/q8_outer4.c
++++ b/q8_outer4.c
+@@ -26,26 +26,28 @@
+     const int8_t *w1 = first[1 * QKV_BLOCKS].values;
+     const int8_t *w2 = first[2 * QKV_BLOCKS].values;
+     const int8_t *w3 = first[3 * QKV_BLOCKS].values;
+-    // Load GGML's two-byte-aligned weights as bytes. Each row writes
+-    // its four-byte groups 16 bytes apart in the output.
++    // Q8_0 starts its bytes after a 16-bit scale. Load bytes before interleaving words.
+     __asm__ volatile(
+-        "vsetvli zero, %[bytes], e8, m2, ta, ma\n\t"
+-        "vle8.v v8, (%[w0])\n\t"
+-        "vle8.v v10, (%[w1])\n\t"
+-        "vle8.v v12, (%[w2])\n\t"
+-        "vle8.v v14, (%[w3])\n\t"
+-        "vsetivli zero, 8, e32, m2, ta, ma\n\t"
+-        "vsse32.v v8, (%[out0]), %[stride]\n\t"
+-        "vsse32.v v10, (%[out1]), %[stride]\n\t"
+-        "vsse32.v v12, (%[out2]), %[stride]\n\t"
+-        "vsse32.v v14, (%[out3]), %[stride]\n\t"
++        "vsetivli zero, 16, e8, m1, ta, ma\n\t"
++        "vle8.v v4, (%[w0])\n\t"
++        "vle8.v v5, (%[w1])\n\t"
++        "vle8.v v6, (%[w2])\n\t"
++        "vle8.v v7, (%[w3])\n\t"
++        "vsetivli zero, 4, e32, m1, ta, ma\n\t"
++        "vsseg4e32.v v4, (%[lo])\n\t"
++        "vsetivli zero, 16, e8, m1, ta, ma\n\t"
++        "vle8.v v4, (%[w0hi])\n\t"
++        "vle8.v v5, (%[w1hi])\n\t"
++        "vle8.v v6, (%[w2hi])\n\t"
++        "vle8.v v7, (%[w3hi])\n\t"
++        "vsetivli zero, 4, e32, m1, ta, ma\n\t"
++        "vsseg4e32.v v4, (%[hi])\n\t"
+         :
+-        : [bytes] "r"((size_t)QKV_BLOCK_SIZE),
+-          [w0] "r"(w0), [w1] "r"(w1), [w2] "r"(w2), [w3] "r"(w3),
+-          [out0] "r"(out->weights[0][0]), [out1] "r"(out->weights[0][1]),
+-          [out2] "r"(out->weights[0][2]), [out3] "r"(out->weights[0][3]),
+-          [stride] "r"(sizeof(out->weights[0]))
+-        : "v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15", "memory");
++        : [w0] "r"(w0), [w1] "r"(w1), [w2] "r"(w2), [w3] "r"(w3),
++          [w0hi] "r"(w0 + 16), [w1hi] "r"(w1 + 16),
++          [w2hi] "r"(w2 + 16), [w3hi] "r"(w3 + 16),
++          [lo] "r"(out->weights[0]), [hi] "r"(out->weights[4])
++        : "v4", "v5", "v6", "v7", "memory");
+ }
+ 
+ static inline size_t tile_rows(size_t row)
+@@ -193,8 +195,6 @@
+         for (size_t block = 0; block < QKV_BLOCKS; ++block) {
+             pack_block(&packed_row[block], weights + row * QKV_BLOCKS + block, lanes);
+         }
+-        // Packing leaves e32,m2 active. The projection starts with e32,m1 intrinsics.
+-        __asm__ volatile("vsetvli zero, %0, e32, m1, ta, ma" :: "r"(lanes) : "memory");
+         project_batch(packed_row, NULL, inputs, outputs, tokens, false, row, row + Q8_OUTER4_ROWS);
+     }
+ }

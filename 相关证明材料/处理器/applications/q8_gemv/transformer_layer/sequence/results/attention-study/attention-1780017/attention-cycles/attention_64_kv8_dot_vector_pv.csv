@@ -1,0 +1,9 @@
+case,cache,method,context,batch,new_tokens,name,cycles_or_count
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,cycles,87354
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,kv_bytes_per_token,816
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,rope,1089
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,cache_write,5222
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,query_quant,3245
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,score,15400
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,softmax,7001
+attention_64_kv8_dot_vector_pv,kv8,dot,64,1,0,value,54613

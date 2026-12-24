@@ -1,0 +1,40 @@
+Found 685202 unannotated drivers.
+Found 1959725 partially unannotated drivers.
+Annotated 539326 pin activities.
+vcd         539326
+unannotated 25652942
+Warning 2402: power activity propagation through registers did not converge after 50 passes.
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           4.36742842e-01 2.31879447e-02 6.45211190e-02 5.24451911e-01  31.0%
+Combinational        1.53979301e-01 1.57887489e-01 3.31728935e-01 6.43595695e-01  38.0%
+Clock                1.90166429e-01 1.68954432e-01 1.04245599e-02 3.69545400e-01  21.8%
+Macro                6.25247881e-02 3.30696674e-03 8.40313733e-02 1.49863124e-01   8.9%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                8.46225441e-01 3.52476805e-01 4.93939340e-01 1.69264150e+00 100.0%
+                              50.0%          20.8%          29.2%
+	Command being timed: "/work/home/acsb1sul9j/gemwhu-outer4-07-20261201/global-estimate/runtime/lib/ld-linux-x86-64.so.2 --inhibit-cache --library-path /work/home/acsb1sul9j/gemwhu-outer4-07-20261201/global-estimate/runtime/lib /work/home/acsb1sul9j/gemwhu-outer4-07-20261201/global-estimate/sta-activity -no_init -no_splash -exit /work/home/acsb1sul9j/gemwhu-outer4-07-20261201/global-estimate/control/routed_power.tcl"
+	User time (seconds): 5421.73
+	System time (seconds): 347.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:36:11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 52118100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 34
+	Minor (reclaiming a frame) page faults: 291760298
+	Voluntary context switches: 174
+	Involuntary context switches: 8467
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

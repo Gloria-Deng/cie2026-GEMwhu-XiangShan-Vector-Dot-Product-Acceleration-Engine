@@ -1,0 +1,3 @@
+864x288_ggml_rvv IMAGE PASS pc=0x8004ef90 instructions=642873
+864x288_ggml_vdot8 IMAGE PASS pc=0x80057d50 instructions=933177
+864x288_ggml_vdotacc IMAGE PASS pc=0x80050b68 instructions=699897

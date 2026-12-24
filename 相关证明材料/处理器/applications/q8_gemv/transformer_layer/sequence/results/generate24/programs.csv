@@ -1,0 +1,4 @@
+name,image,ok_pc,bad_pc,cache,method,context,batch,generate
+f32_auto,f32_auto.bin,0x800000cc,0x8000090c,f32,auto,24,1,24
+k8_auto,k8_auto.bin,0x800000cc,0x800009e8,k8,auto,24,1,24
+kv8_auto,kv8_auto.bin,0x800000cc,0x80000a04,kv8,auto,24,1,24

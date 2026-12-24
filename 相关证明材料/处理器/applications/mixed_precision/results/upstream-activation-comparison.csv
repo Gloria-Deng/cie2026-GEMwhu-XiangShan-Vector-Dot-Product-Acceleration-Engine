@@ -1,0 +1,7 @@
+model,prompt,q8_0_activation,weight_repacking,same_generation,max_logit_diff
+mix_12,story,scalar_reference,default,True,0.245381
+mix_12,story,scalar_reference,disabled,True,0.297346
+mix_30,bird,scalar_reference,default,True,4e-06
+mix_30,bird,scalar_reference,disabled,True,4e-06
+mix_35,mary,scalar_reference,default,False,0.114548
+mix_35,mary,scalar_reference,disabled,False,0.173686

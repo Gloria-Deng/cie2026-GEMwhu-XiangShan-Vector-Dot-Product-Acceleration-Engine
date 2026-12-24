@@ -1,0 +1,17 @@
+Slurm step 4726116.21, ordinary-decode XSCore, OpenROAD 26Q2-1164-g08f67ee5ec
+Input: global-route.odb (7608471862 bytes)
+Output: route-ties.odb (7594345049 bytes)
+frontend/inner_icache/zero_: 2112 input pins, 0 driver pins
+memBlock/inner_dcache/zero_: 2304 input pins, 0 driver pins
+Connected 4416 constant inputs to individual tie cells
+Diamond Move Success:           4416 (100.00%)
+Total Placement Failures:          0
+Global routing provided guides for 4416 constant nets
+Real runtime: 5m45.131s
+4726116.21|COMPLETED|00:05:46|36751524K
+
+Comparison of saved routing databases:
+Global grid origin, count and pitch on both axes: 0, 1433, 8400 DBU before and after
+Existing guide counts before and after: clock 142, reset 637074, _backend_io_fenceio_fencei 63
+Sampled guide geometry for the three existing nets matched before and after
+The first inserted tie cell has Z on vdot_constant_net_0, VDD on special VDD and VSS on special VSS

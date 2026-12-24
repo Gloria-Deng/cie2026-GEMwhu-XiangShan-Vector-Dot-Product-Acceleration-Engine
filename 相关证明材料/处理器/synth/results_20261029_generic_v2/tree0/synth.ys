@@ -1,0 +1,14 @@
+read_verilog -sv -DSYNTHESIS "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/gen/chisel/VDotUnit_t0_n8_o32_a19.sv"
+hierarchy -check -top VDotUnit
+proc
+flatten
+opt
+write_json "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_generic_v2/tree0/rtl.json"
+synth -top VDotUnit -noabc
+abc
+clean
+check -assert
+tee -o stat.json stat -json
+ltp -noff
+write_json "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_generic_v2/tree0/mapped.json"
+write_verilog -noattr -noexpr "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_generic_v2/tree0/mapped.v"

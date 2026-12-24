@@ -1,0 +1,17 @@
+set -euo pipefail
+w=/tmp02/$USER/gemwhu-task06-20261127
+p=/project/$USER/vdot
+general=/tmp02/$USER/gemwhu-task05-20261127/q4-build-4642740
+legacy=$p/q4-stories15m-20261125/q4-build-4576488
+export PYTHONPATH="$w/py-deps"
+export VDOT_PYTHON="$w/python-pkg/bin/python3.13"
+export PATH="$p/tools/bin:$p/tools/verilator/bin:$PATH"
+mode=$1
+shift
+bash "$w/task06/wuhan.sbatch" "$mode" --act4 "$w/upstream-act4" \
+    --sail "$w/custom-sail/build/c_emulator/sail_riscv_sim" \
+    --riscv-prefix "$p/tools/riscv/xpack-riscv-none-elf-gcc-14.2.0-3/bin/riscv-none-elf-" \
+    --runner "$p/gemwhu-lowbit-02-20261126/nemu-output/run_image" \
+    --nemu "${VDOT_GENERAL_NEMU:-$general/NEMU/build/riscv64-nemu-interpreter-so}" --emu "$general/XiangShan/build/emu" \
+    --competition-nemu "$legacy/NEMU/build/riscv64-nemu-interpreter-so" --competition-emu "$legacy/XiangShan/build/emu" "$@"
+

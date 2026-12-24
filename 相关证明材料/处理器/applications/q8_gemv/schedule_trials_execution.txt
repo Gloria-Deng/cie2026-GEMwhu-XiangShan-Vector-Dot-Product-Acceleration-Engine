@@ -1,0 +1,33 @@
+4553213       COMPLETED      0:0 
+4553274       COMPLETED      0:0 
+Input header and both control images match the 4552282 run byte for byte.
+
+4553213 32x288_ggml_rvv_1.txt
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80003844
+[0m[35mCore-0 instrCnt = 23,871, cycleCnt = 31,950, IPC = 0.747136
+
+4553213 32x288_ggml_vdotacc_1.txt
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x800034ec
+[0m[35mCore-0 instrCnt = 25,983, cycleCnt = 23,399, IPC = 1.110432
+
+4553213 32x288_ggml_vdotacc2_1.txt
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x800034fc
+[0m[35mCore-0 instrCnt = 26,239, cycleCnt = 23,324, IPC = 1.124979
+
+4553274 32x288_ggml_rvv_1.txt
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80003844
+[0m[35mCore-0 instrCnt = 23,871, cycleCnt = 31,950, IPC = 0.747136
+
+4553274 32x288_ggml_vdotacc_1.txt
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x800034ec
+[0m[35mCore-0 instrCnt = 25,983, cycleCnt = 23,399, IPC = 1.110432
+
+4553274 32x288_ggml_vdotacc_split_1.txt
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80003500
+[0m[35mCore-0 instrCnt = 27,711, cycleCnt = 24,305, IPC = 1.140136

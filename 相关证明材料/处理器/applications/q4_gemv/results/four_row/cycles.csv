@@ -1,0 +1,17 @@
+dataset,method,seed,cycles,matched_fp32,l1d_first_issue_misses,job,core
+stories15m,hardware_packed,1,134386,864,1787,4639518,kunminghu_v2
+stories15m,four_table,1,69825,864,2265,4639551_0,kunminghu_v2
+stories15m,row_table_once,1,136598,864,1766,4639551_1,kunminghu_v2
+stories15m,row_bits_once,1,134809,864,312,4639551_3,kunminghu_v2
+stories15m,row_native_once,1,135713,864,1014,4639525,kunminghu_v2
+stories15m,four_table_once,1,69236,864,2268,4639551_2,kunminghu_v2
+stories15m,four_bits_once,1,76193,864,860,4639551_4,kunminghu_v2
+stories15m,four_native_once,1,69669,864,1525,4639551_5,kunminghu_v2
+stories15m,four_vector_once,1,92329,864,911,4639551_6,kunminghu_v2
+stories15m,four_native_early_once,1,63503,864,1535,4639705,kunminghu_v2
+scale_1_over_128,hardware_packed,1,134180,864,1797,4639526,kunminghu_v2
+scale_1_over_128,four_native_early_once,1,63503,864,1535,4639788,kunminghu_v2
+stories15m,four_table_once,1,69236,864,2268,4639733_0,kunminghu_v2_q4_init
+stories15m,four_init_table_once,1,64128,864,2283,4639733_2,kunminghu_v2_q4_init
+stories15m,four_native_early_once,1,63503,864,1535,4639775_0,kunminghu_v2_q4_init
+stories15m,four_init_native_early_once,1,59493,864,1478,4639775_1,kunminghu_v2_q4_init

@@ -1,0 +1,17 @@
+set -euo pipefail
+w=/tmp02/$USER/gemwhu-task06-20261127
+d="$w/first"
+p=/project/$USER/vdot
+g=/tmp02/$USER/gemwhu-task05-20261127/q4-build-4642740
+t="$p/tools/riscv/xpack-riscv-none-elf-gcc-14.2.0-3/bin/riscv-none-elf-"
+f="$d/build/first_general_fixed8.sig.elf"
+"${t}objcopy" -O binary "$f" "$d/first-capture.bin"
+"${t}nm" "$f" >"$d/first-capture.symbols"
+sym() { awk -v n="$1" '$3 == n { print "0x"$1 }' "$d/first-capture.symbols"; }
+b=$(sym begin_signature)
+e=$(sym end_signature)
+"$p/gemwhu-lowbit-02-20261126/nemu-output/run_image" "$g/NEMU/build/riscv64-nemu-interpreter-so" "$d/first-capture.bin" "$(sym write_tohost_pass)" "$(sym write_tohost_fail)" 0 250000 "$b" "$((e-b))" "$d/nemu-actual.bin"
+cat "$d/build/first_general_fixed8.sig"
+od -An -t x8 -w8 "$d/nemu-actual.bin"
+cat "$d/cases/first_general_fixed8.csv"
+tail -14 "$d/build/first_general_fixed8.sig.log"

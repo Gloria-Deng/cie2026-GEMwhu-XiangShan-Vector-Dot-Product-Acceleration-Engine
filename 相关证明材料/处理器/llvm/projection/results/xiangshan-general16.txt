@@ -1,0 +1,6 @@
+4653599_4          hpxg  COMPLETED   00:00:45      0:0 
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000040
+Core-0 instrCnt = 3,212, cycleCnt = 6,088, IPC = 0.527595
+Seed=1 Guest cycle spent: 6,094 (this will be different from cycleCnt if emu loads a snapshot)
+Host time spent: 43,566ms

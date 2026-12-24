@@ -1,0 +1,4 @@
+Verified 0 buffer inputs on 2 reset nets from _frontend_io_resetInFrontend
+Verified 4681 buffer inputs on 4682 reset nets from reset
+119131 preserved terminals including block ports
+All non-reset signal guides are identical

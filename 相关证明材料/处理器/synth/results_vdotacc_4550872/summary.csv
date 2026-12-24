@@ -1,0 +1,2 @@
+﻿module,cells,register_bits,area_um2,combinational_levels,max_reported_arrival_ns,clock_ns,timing_status,liberty,multiply_arrival_ns,reduce_arrival_ns
+shared_vdotacc_csa,8857,201,10603.824,29,,10.0,NOT_MEASURED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,,

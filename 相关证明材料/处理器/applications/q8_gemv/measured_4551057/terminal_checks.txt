@@ -1,0 +1,12 @@
+16x256_rvv_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x800023ac
+16x256_vdot8_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000232c
+32x768_rvv_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80008518
+32x768_vdot8_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x800091f8

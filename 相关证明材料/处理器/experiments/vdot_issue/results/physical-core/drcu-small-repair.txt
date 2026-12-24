@@ -1,0 +1,35 @@
+[   0.240] Finish initializing database
+[   0.645] Finish all RRR iterations and PostRoute
+[   0.650] Finish writing def
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.67
+	Maximum resident set size (kbytes): 70884
+Instances and nets: 149, 24
+Design routed: 1
+      3 violation type: NS Metal
+clknet_0_reset
+clknet_4_0_0_reset
+clock
+_frontend_io_resetInFrontend
+reset
+Nets selected for replacement: 5
+[INFO DRT-0157] Number of guides:     52
+[INFO DRT-0199]   Number of violations = 0.
+Design routed: 1
+worst slack max 9.5825748
+worst slack min 0.0603052
+period_min_ns,fmax_mhz
+0.4174252,2395.63876
+standard_cells,standard_area_um2,macros,macro_area_um2,die_width_um,die_height_um
+149,175.0280,0,0.0000,100.0000,100.0000
+
+Kunshan reproduction on 2026-12-04 using the same routing settings:
+Imported routing for 24 nets while preserving the original design and pin connections.
+Design routed: 1
+Nets selected for replacement: 5
+Detailed routing violations: 0
+worst slack max 9.5825748
+worst slack min 0.0603052
+period_min_ns,fmax_mhz
+0.4174252,2395.63876
+standard_cells,standard_area_um2,macros,macro_area_um2,die_width_um,die_height_um
+149,175.0280,0,0.0000,100.0000,100.0000

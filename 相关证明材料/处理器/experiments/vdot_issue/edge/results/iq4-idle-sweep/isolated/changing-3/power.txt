@@ -1,0 +1,182 @@
+OpenSTA 3.1.0 87f2de4392 Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 33717 pin activities.
+vcd         33717
+unannotated     0
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           1.00720667e-04 9.97297957e-06 1.58948842e-05 1.26588537e-04  11.7%
+Combinational        3.47209832e-04 3.49933020e-04 2.62101763e-04 9.59244615e-04  88.3%
+Clock                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Macro                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                4.47930535e-04 3.59906291e-04 2.77996704e-04 1.08583353e-03 100.0%
+                              41.3%          33.1%          25.6%
+Startpoint: io_q4 (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$2725
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v io_q4 (in)
+   0.6421    0.6421 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$21129/ZN (NOR2_X1)
+   0.1815    0.8236 v $abc$20956$auto$blifparse.cc:397:parse_blif$27683/ZN (OAI211_X1)
+   0.3141    1.1377 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27731/ZN (AOI211_X1)
+   0.0519    1.1895 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28145/Z (XOR2_X1)
+   0.0144    1.2040 v $abc$20956$auto$blifparse.cc:397:parse_blif$28146/ZN (INV_X1)
+   0.0433    1.2472 v $abc$20956$auto$blifparse.cc:397:parse_blif$28148/ZN (XNOR2_X1)
+   0.0503    1.2975 v $abc$20956$auto$blifparse.cc:397:parse_blif$28149/ZN (XNOR2_X1)
+   0.0547    1.3522 v $abc$20956$auto$blifparse.cc:397:parse_blif$28226/Z (XOR2_X1)
+   0.0788    1.4311 v $abc$20956$auto$blifparse.cc:397:parse_blif$28250/ZN (OR3_X1)
+   0.0367    1.4677 v $abc$20956$auto$blifparse.cc:397:parse_blif$28251/ZN (AND2_X1)
+   0.0429    1.5106 v $abc$20956$auto$blifparse.cc:397:parse_blif$28324/ZN (XNOR2_X1)
+   0.0462    1.5567 v $abc$20956$auto$blifparse.cc:397:parse_blif$28335/ZN (XNOR2_X1)
+   0.0467    1.6035 v $abc$20956$auto$blifparse.cc:397:parse_blif$28399/ZN (XNOR2_X1)
+   0.0621    1.6656 v $abc$20956$auto$blifparse.cc:397:parse_blif$28402/Z (XOR2_X1)
+   0.0464    1.7120 v $abc$20956$auto$blifparse.cc:397:parse_blif$28459/ZN (XNOR2_X1)
+   0.0439    1.7559 v $abc$20956$auto$blifparse.cc:397:parse_blif$28461/ZN (XNOR2_X1)
+   0.0541    1.8100 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28587/ZN (AOI21_X1)
+   0.0284    1.8384 v $abc$20956$auto$blifparse.cc:397:parse_blif$28588/ZN (OAI21_X1)
+   0.0465    1.8849 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28589/ZN (AOI21_X1)
+   0.0284    1.9133 v $abc$20956$auto$blifparse.cc:397:parse_blif$28590/ZN (OAI21_X1)
+   0.0465    1.9599 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28591/ZN (AOI21_X1)
+   0.0285    1.9884 v $abc$20956$auto$blifparse.cc:397:parse_blif$28592/ZN (OAI21_X1)
+   0.0459    2.0342 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28595/ZN (AOI21_X1)
+   0.0242    2.0585 v $abc$20956$auto$blifparse.cc:397:parse_blif$30672/ZN (OAI21_X1)
+   0.0243    2.0828 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$30688/ZN (OAI211_X1)
+   0.0197    2.1025 v $abc$20956$auto$blifparse.cc:397:parse_blif$30689/ZN (OAI21_X1)
+   0.0000    2.1025 v $auto$ff.cc:337:slice$2725/D (DFF_X1)
+             2.1025   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$2725/CK (DFF_X1)
+  -0.0432    9.9568   library setup time
+             9.9568   data required time
+-------------------------------------------------------------
+             9.9568   data required time
+            -2.1025   data arrival time
+-------------------------------------------------------------
+             7.8544   slack (MET)
+
+
+Startpoint: io_q4 (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$2724
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v io_q4 (in)
+   0.6421    0.6421 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$21129/ZN (NOR2_X1)
+   0.1815    0.8236 v $abc$20956$auto$blifparse.cc:397:parse_blif$27683/ZN (OAI211_X1)
+   0.3141    1.1377 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27731/ZN (AOI211_X1)
+   0.0519    1.1895 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28145/Z (XOR2_X1)
+   0.0144    1.2040 v $abc$20956$auto$blifparse.cc:397:parse_blif$28146/ZN (INV_X1)
+   0.0433    1.2472 v $abc$20956$auto$blifparse.cc:397:parse_blif$28148/ZN (XNOR2_X1)
+   0.0503    1.2975 v $abc$20956$auto$blifparse.cc:397:parse_blif$28149/ZN (XNOR2_X1)
+   0.0547    1.3522 v $abc$20956$auto$blifparse.cc:397:parse_blif$28226/Z (XOR2_X1)
+   0.0788    1.4311 v $abc$20956$auto$blifparse.cc:397:parse_blif$28250/ZN (OR3_X1)
+   0.0367    1.4677 v $abc$20956$auto$blifparse.cc:397:parse_blif$28251/ZN (AND2_X1)
+   0.0429    1.5106 v $abc$20956$auto$blifparse.cc:397:parse_blif$28324/ZN (XNOR2_X1)
+   0.0462    1.5567 v $abc$20956$auto$blifparse.cc:397:parse_blif$28335/ZN (XNOR2_X1)
+   0.0467    1.6035 v $abc$20956$auto$blifparse.cc:397:parse_blif$28399/ZN (XNOR2_X1)
+   0.0621    1.6656 v $abc$20956$auto$blifparse.cc:397:parse_blif$28402/Z (XOR2_X1)
+   0.0464    1.7120 v $abc$20956$auto$blifparse.cc:397:parse_blif$28459/ZN (XNOR2_X1)
+   0.0439    1.7559 v $abc$20956$auto$blifparse.cc:397:parse_blif$28461/ZN (XNOR2_X1)
+   0.0541    1.8100 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28587/ZN (AOI21_X1)
+   0.0284    1.8384 v $abc$20956$auto$blifparse.cc:397:parse_blif$28588/ZN (OAI21_X1)
+   0.0465    1.8849 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28589/ZN (AOI21_X1)
+   0.0284    1.9133 v $abc$20956$auto$blifparse.cc:397:parse_blif$28590/ZN (OAI21_X1)
+   0.0465    1.9599 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28591/ZN (AOI21_X1)
+   0.0285    1.9884 v $abc$20956$auto$blifparse.cc:397:parse_blif$28592/ZN (OAI21_X1)
+   0.0459    2.0342 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28595/ZN (AOI21_X1)
+   0.0152    2.0494 v $abc$20956$auto$blifparse.cc:397:parse_blif$28596/ZN (NOR2_X1)
+   0.0381    2.0876 v $abc$20956$auto$blifparse.cc:397:parse_blif$28627/ZN (XNOR2_X1)
+   0.0205    2.1081 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$28628/ZN (OAI21_X1)
+   0.0000    2.1081 ^ $auto$ff.cc:337:slice$2724/D (DFF_X1)
+             2.1081   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$2724/CK (DFF_X1)
+  -0.0353    9.9647   library setup time
+             9.9647   data required time
+-------------------------------------------------------------
+             9.9647   data required time
+            -2.1081   data arrival time
+-------------------------------------------------------------
+             7.8566   slack (MET)
+
+
+Startpoint: io_q4 (input port clocked by core_clock)
+Endpoint: $auto$ff.cc:337:slice$2741
+          (rising edge-triggered flip-flop clocked by core_clock)
+Path Group: core_clock
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clock (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v io_q4 (in)
+   0.6421    0.6421 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$21129/ZN (NOR2_X1)
+   0.1813    0.8234 v $abc$20956$auto$blifparse.cc:397:parse_blif$26621/ZN (OAI211_X1)
+   0.3178    1.1411 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$26700/ZN (AOI211_X1)
+   0.0633    1.2044 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27086/ZN (XNOR2_X1)
+   0.0144    1.2188 v $abc$20956$auto$blifparse.cc:397:parse_blif$27087/ZN (INV_X1)
+   0.0451    1.2639 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27089/ZN (XNOR2_X1)
+   0.0492    1.3132 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27090/ZN (XNOR2_X1)
+   0.0637    1.3768 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27166/Z (XOR2_X1)
+   0.0508    1.4276 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27191/ZN (XNOR2_X1)
+   0.0500    1.4776 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27263/ZN (XNOR2_X1)
+   0.0495    1.5271 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27274/ZN (XNOR2_X1)
+   0.0628    1.5899 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27334/Z (XOR2_X1)
+   0.0508    1.6407 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27338/ZN (XNOR2_X1)
+   0.0496    1.6903 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27397/ZN (XNOR2_X1)
+   0.0629    1.7532 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27400/Z (XOR2_X1)
+   0.0148    1.7680 v $abc$20956$auto$blifparse.cc:397:parse_blif$27530/ZN (NOR2_X1)
+   0.0375    1.8055 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27533/ZN (OAI21_X1)
+   0.0230    1.8285 v $abc$20956$auto$blifparse.cc:397:parse_blif$27534/ZN (AOI21_X1)
+   0.0408    1.8693 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27535/ZN (OAI21_X1)
+   0.0274    1.8966 v $abc$20956$auto$blifparse.cc:397:parse_blif$27536/ZN (OAI21_X1)
+   0.0386    1.9352 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27537/ZN (AOI21_X1)
+   0.0175    1.9526 v $abc$20956$auto$blifparse.cc:397:parse_blif$27538/ZN (NOR2_X1)
+   0.0442    1.9969 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27540/ZN (OAI21_X1)
+   0.0194    2.0162 v $abc$20956$auto$blifparse.cc:397:parse_blif$27541/ZN (NAND2_X1)
+   0.0500    2.0663 v $abc$20956$auto$blifparse.cc:397:parse_blif$27574/Z (XOR2_X1)
+   0.0197    2.0860 ^ $abc$20956$auto$blifparse.cc:397:parse_blif$27575/ZN (OAI21_X1)
+   0.0000    2.0860 ^ $auto$ff.cc:337:slice$2741/D (DFF_X1)
+             2.0860   data arrival time
+
+  10.0000   10.0000   clock core_clock (rise edge)
+   0.0000   10.0000   clock network delay (ideal)
+   0.0000   10.0000   clock reconvergence pessimism
+            10.0000 ^ $auto$ff.cc:337:slice$2741/CK (DFF_X1)
+  -0.0353    9.9647   library setup time
+             9.9647   data required time
+-------------------------------------------------------------
+             9.9647   data required time
+            -2.0860   data arrival time
+-------------------------------------------------------------
+             7.8788   slack (MET)
+
+

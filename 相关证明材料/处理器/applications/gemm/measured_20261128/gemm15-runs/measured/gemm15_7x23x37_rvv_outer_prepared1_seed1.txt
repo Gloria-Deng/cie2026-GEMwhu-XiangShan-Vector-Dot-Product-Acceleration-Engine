@@ -1,0 +1,7 @@
+The first instruction of core 0 has commited. Difftest enabled. 
+GEMM15_CYCLES=00000000000014a8
+GEMM15_MATCHED=00000000000000a1
+Core 0: [32mHIT GOOD TRAP at pc = 0x8000026c
+[0m[35mCore-0 instrCnt = 7,418, cycleCnt = 18,467, IPC = 0.401690
+[PERF ][time=               18472] SimTop.cpu.l_soc.core_with_l2.l2top.inner.l2cache.[0m[34mSeed=1 Guest cycle spent: 18,473 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 62,131ms

@@ -1,0 +1,5 @@
+object,whole_group_loads,whole_group_stores,scalar_stack_stores,vector_stack_accesses,saved_register_stack_stores,other_scalar_stack_stores,largest_stack_adjustment_bytes
+llvm_dot16,4,0,10,0,10,0,80
+llvm_rvv,0,0,10,0,10,0,80
+q8_outer4,0,0,49,0,38,11,1440
+qkv,0,0,35,0,28,7,144

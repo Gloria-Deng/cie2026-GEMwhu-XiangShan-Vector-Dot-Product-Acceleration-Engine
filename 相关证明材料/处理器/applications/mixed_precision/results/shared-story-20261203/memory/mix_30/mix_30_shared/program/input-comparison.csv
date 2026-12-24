@@ -1,0 +1,2 @@
+model,context_capacity,new_tokens,prompt,tensor_matches,layer_route_matches,image_bytes,shared_classifier
+mix_30_shared,21,1,1,56,42,16517248,1

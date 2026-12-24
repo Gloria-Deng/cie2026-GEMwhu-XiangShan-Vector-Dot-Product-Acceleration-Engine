@@ -1,0 +1,32 @@
+rule,scope,requirement
+positive,fixed8,All eight products can be positive
+signed,all,Activation is signed and INT8 weights are signed
+endpoints,all,Exercise −128 and 127 activation and weight endpoints where applicable
+fixed_selection,fixed8,Only source bytes 0 through 7 affect the result
+fixed_old_ignored,fixed8,Old destination value does not contribute to the result
+vl0,fixed8,Execute eight products even when vl is zero
+vl8,fixed8|acc,An e8/m1 instruction with vl=8 is legal
+vl16,all,An e8/m1 instruction with vl=16 is legal
+acc_selection,acc,Compare upper source bytes at vl=8 and vl=16
+acc_old,accumulators,Read old destination bits 31:0
+wrap,accumulators,Reduce the signed sum plus old destination modulo 2^32
+q4_low,q4_low,Decode all 16 low nibble values as nibble−8
+q4_high,q4_high,Decode all 16 high nibble values as nibble−8
+iq4_low,iq4_low,Decode all 16 low indexes using the IQ4_NL codebook
+iq4_high,iq4_high,Decode all 16 high indexes using the IQ4_NL codebook
+upper_zero,all,Clear destination bits 127:32 regardless of the previous value
+overlap_vs2,all,Read activation before writing an overlapping destination
+overlap_vs1,all,Read weights before writing an overlapping destination
+overlap_both,all,All three operands may use the same vector register including v0
+tail_mask_policy,all,vta and vma leave the full 128-bit write unchanged
+masked,all,Reject vm=0 with mcause=2 and preserve the destination
+sew,all,Reject e16 with mcause=2 and preserve the destination
+lmul,all,Reject aligned m2 with mcause=2 and preserve the destination
+vill,all,Reject vill with mcause=2 and preserve the destination
+vstart,all,Reject vstart=1 with mcause=2 and preserve vstart and the destination
+vs_off,all,Reject mstatus.VS=Off with mcause=2 and preserve the destination
+length_zero,accumulators,Reject vl=0 with mcause=2 and preserve the destination
+length_eight,packed,Reject vl=8 with mcause=2 and preserve the destination
+length_other,accumulators,Reject vl=4 with mcause=2 and preserve the destination
+random,all,Exercise eight deterministic inputs per operation
+encoding_pair,fixed8|acc,Corresponding competition and general encodings use identical inputs

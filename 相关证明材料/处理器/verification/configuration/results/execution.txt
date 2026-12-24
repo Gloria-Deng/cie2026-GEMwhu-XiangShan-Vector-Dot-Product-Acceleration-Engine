@@ -1,0 +1,30 @@
+JobID|JobName|State|Elapsed|AllocCPUS|ExitCode
+1779700|gemwhu16-rtl|COMPLETED|00:06:24|4|0:0
+1779703|gemwhu16-build|COMPLETED|00:08:10|64|0:0
+1779707|gemwhu16-rtl|COMPLETED|00:06:24|12|0:0
+trial,program,outcome,exit_status
+original,fixed8,pass,0
+original,iq4_high,pass,0
+original,q4_high,pass,0
+original,qkv,pass,0
+trial,program,outcome,exit_status
+disabled,fixed8,pass,0
+disabled,iq4_high,pass,0
+disabled,q4_high,pass,0
+disabled,qkv,pass,0
+unsigned_weight,fixed8,difference,1
+unsigned_weight,iq4_high,pass,0
+unsigned_weight,q4_high,pass,0
+unsigned_weight,qkv,pass,0
+sign_extend_high,fixed8,difference,1
+sign_extend_high,iq4_high,pass,0
+sign_extend_high,q4_high,pass,0
+sign_extend_high,qkv,pass,0
+q4_high_reads_low,fixed8,pass,0
+q4_high_reads_low,iq4_high,pass,0
+q4_high_reads_low,q4_high,difference,1
+q4_high_reads_low,qkv,difference,1
+original Q4_CYCLES=63503
+disabled Q4_CYCLES=63503
+unsigned_weight Q4_CYCLES=63503
+sign_extend_high Q4_CYCLES=63503

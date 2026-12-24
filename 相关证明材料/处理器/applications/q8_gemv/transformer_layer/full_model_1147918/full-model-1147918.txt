@@ -1,0 +1,2 @@
+all_dot16 DiffTest PASS cycles=8604797 next_token=9038
+rvv DiffTest PASS cycles=15957527 next_token=9038

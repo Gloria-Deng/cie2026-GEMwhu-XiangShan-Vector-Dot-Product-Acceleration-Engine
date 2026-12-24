@@ -1,0 +1,278 @@
+query,context,token_id,piece
+pond,7,263,▁a
+pond,7,278,▁the
+pond,7,297,▁in
+pond,7,304,▁to
+pond,7,306,▁I
+pond,7,310,▁of
+pond,7,319,▁A
+pond,7,322,▁and
+pond,7,338,▁is
+pond,7,363,▁for
+pond,7,366,▁you
+pond,7,372,▁it
+pond,7,373,▁on
+pond,7,385,▁an
+pond,7,393,▁that
+pond,7,411,▁with
+pond,7,445,▁this
+pond,7,450,▁The
+pond,7,470,▁or
+pond,7,471,▁was
+pond,7,472,▁at
+pond,7,474,▁i
+pond,7,491,▁by
+pond,7,508,▁can
+pond,7,512,▁In
+pond,7,515,▁from
+pond,7,526,▁are
+pond,7,530,▁An
+pond,7,540,▁he
+pond,7,541,▁but
+pond,7,590,▁my
+pond,7,591,▁we
+pond,7,670,▁his
+pond,7,739,▁It
+pond,7,769,▁then
+pond,7,887,▁You
+pond,7,892,▁were
+pond,7,896,▁they
+pond,7,902,▁her
+pond,7,910,▁This
+pond,7,940,▁He
+pond,7,963,▁them
+pond,7,1009,▁their
+pond,7,1090,▁under
+pond,7,1126,▁And
+pond,7,1152,▁For
+pond,7,1183,▁she
+pond,7,1205,▁But
+pond,7,1317,▁Is
+pond,7,1334,▁We
+pond,7,1394,▁Or
+pond,7,1497,▁said
+pond,7,1549,▁through
+pond,7,1551,▁On
+pond,7,1619,▁My
+pond,7,1763,▁To
+pond,7,1815,▁Can
+pond,7,1987,▁Then
+pond,7,2180,▁At
+pond,7,2193,▁That
+pond,7,2296,▁She
+pond,7,2439,▁Her
+pond,7,2648,▁By
+pond,7,2688,▁They
+pond,7,2973,▁With
+pond,7,3600,▁His
+pond,7,3645,▁From
+pond,7,4094,▁water
+pond,7,4344,▁children
+pond,7,4587,▁Of
+pond,7,4683,▁Are
+pond,7,4940,▁past
+pond,7,5447,▁tree
+pond,7,5785,▁float
+pond,7,7634,▁Under
+pond,7,9427,▁fish
+pond,7,11275,▁Their
+pond,7,11308,▁leaves
+pond,7,12030,▁Fish
+pond,7,12547,▁Was
+pond,7,13062,▁Water
+pond,7,15472,▁Tree
+pond,7,15655,▁tall
+pond,7,17044,▁Through
+pond,7,18281,▁flowers
+pond,7,19793,▁Past
+pond,7,20986,▁Children
+pond,7,25013,▁woods
+pond,7,27842,▁Float
+pond,7,29889,.
+pond,7,29892,","
+classroom,7,263,▁a
+classroom,7,278,▁the
+classroom,7,297,▁in
+classroom,7,304,▁to
+classroom,7,306,▁I
+classroom,7,310,▁of
+classroom,7,319,▁A
+classroom,7,322,▁and
+classroom,7,338,▁is
+classroom,7,363,▁for
+classroom,7,366,▁you
+classroom,7,372,▁it
+classroom,7,373,▁on
+classroom,7,385,▁an
+classroom,7,393,▁that
+classroom,7,411,▁with
+classroom,7,445,▁this
+classroom,7,450,▁The
+classroom,7,470,▁or
+classroom,7,471,▁was
+classroom,7,472,▁at
+classroom,7,474,▁i
+classroom,7,491,▁by
+classroom,7,508,▁can
+classroom,7,512,▁In
+classroom,7,515,▁from
+classroom,7,526,▁are
+classroom,7,530,▁An
+classroom,7,540,▁he
+classroom,7,541,▁but
+classroom,7,590,▁my
+classroom,7,591,▁we
+classroom,7,670,▁his
+classroom,7,739,▁It
+classroom,7,769,▁then
+classroom,7,887,▁You
+classroom,7,892,▁were
+classroom,7,896,▁they
+classroom,7,902,▁her
+classroom,7,910,▁This
+classroom,7,940,▁He
+classroom,7,963,▁them
+classroom,7,1009,▁their
+classroom,7,1065,▁run
+classroom,7,1126,▁And
+classroom,7,1152,▁For
+classroom,7,1183,▁she
+classroom,7,1205,▁But
+classroom,7,1303,▁read
+classroom,7,1317,▁Is
+classroom,7,1334,▁We
+classroom,7,1394,▁Or
+classroom,7,1497,▁said
+classroom,7,1550,▁while
+classroom,7,1551,▁On
+classroom,7,1619,▁My
+classroom,7,1763,▁To
+classroom,7,1815,▁Can
+classroom,7,1987,▁Then
+classroom,7,2125,▁take
+classroom,7,2180,▁At
+classroom,7,2193,▁That
+classroom,7,2296,▁She
+classroom,7,2436,▁write
+classroom,7,2439,▁Her
+classroom,7,2648,▁By
+classroom,7,2688,▁They
+classroom,7,2973,▁With
+classroom,7,3600,▁His
+classroom,7,3645,▁From
+classroom,7,4587,▁Of
+classroom,7,4683,▁Are
+classroom,7,5806,▁While
+classroom,7,7523,▁Read
+classroom,7,7525,▁Run
+classroom,7,7613,▁board
+classroom,7,7875,▁friends
+classroom,7,8175,▁race
+classroom,7,8277,▁books
+classroom,7,8287,▁ball
+classroom,7,8721,▁letters
+classroom,7,11190,▁Take
+classroom,7,11275,▁Their
+classroom,7,12169,▁turns
+classroom,7,12547,▁Was
+classroom,7,12590,▁Board
+classroom,7,13402,▁Ball
+classroom,7,13730,▁Books
+classroom,7,14350,▁Write
+classroom,7,15703,▁teacher
+classroom,7,22794,▁cheer
+classroom,7,23613,▁Race
+classroom,7,24817,▁kick
+classroom,7,29889,.
+classroom,7,29892,","
+read a book by the pond,7,263,▁a
+read a book by the pond,7,278,▁the
+read a book by the pond,7,297,▁in
+read a book by the pond,7,304,▁to
+read a book by the pond,7,306,▁I
+read a book by the pond,7,310,▁of
+read a book by the pond,7,319,▁A
+read a book by the pond,7,322,▁and
+read a book by the pond,7,338,▁is
+read a book by the pond,7,363,▁for
+read a book by the pond,7,366,▁you
+read a book by the pond,7,372,▁it
+read a book by the pond,7,373,▁on
+read a book by the pond,7,385,▁an
+read a book by the pond,7,393,▁that
+read a book by the pond,7,411,▁with
+read a book by the pond,7,445,▁this
+read a book by the pond,7,450,▁The
+read a book by the pond,7,470,▁or
+read a book by the pond,7,471,▁was
+read a book by the pond,7,472,▁at
+read a book by the pond,7,474,▁i
+read a book by the pond,7,491,▁by
+read a book by the pond,7,508,▁can
+read a book by the pond,7,512,▁In
+read a book by the pond,7,515,▁from
+read a book by the pond,7,526,▁are
+read a book by the pond,7,530,▁An
+read a book by the pond,7,540,▁he
+read a book by the pond,7,541,▁but
+read a book by the pond,7,590,▁my
+read a book by the pond,7,591,▁we
+read a book by the pond,7,670,▁his
+read a book by the pond,7,739,▁It
+read a book by the pond,7,769,▁then
+read a book by the pond,7,887,▁You
+read a book by the pond,7,892,▁were
+read a book by the pond,7,896,▁they
+read a book by the pond,7,902,▁her
+read a book by the pond,7,910,▁This
+read a book by the pond,7,940,▁He
+read a book by the pond,7,963,▁them
+read a book by the pond,7,1009,▁their
+read a book by the pond,7,1090,▁under
+read a book by the pond,7,1126,▁And
+read a book by the pond,7,1152,▁For
+read a book by the pond,7,1183,▁she
+read a book by the pond,7,1205,▁But
+read a book by the pond,7,1303,▁read
+read a book by the pond,7,1317,▁Is
+read a book by the pond,7,1334,▁We
+read a book by the pond,7,1394,▁Or
+read a book by the pond,7,1497,▁said
+read a book by the pond,7,1550,▁while
+read a book by the pond,7,1551,▁On
+read a book by the pond,7,1619,▁My
+read a book by the pond,7,1763,▁To
+read a book by the pond,7,1815,▁Can
+read a book by the pond,7,1987,▁Then
+read a book by the pond,7,2180,▁At
+read a book by the pond,7,2193,▁That
+read a book by the pond,7,2296,▁She
+read a book by the pond,7,2436,▁write
+read a book by the pond,7,2439,▁Her
+read a book by the pond,7,2648,▁By
+read a book by the pond,7,2688,▁They
+read a book by the pond,7,2973,▁With
+read a book by the pond,7,3600,▁His
+read a book by the pond,7,3645,▁From
+read a book by the pond,7,4094,▁water
+read a book by the pond,7,4587,▁Of
+read a book by the pond,7,4683,▁Are
+read a book by the pond,7,5785,▁float
+read a book by the pond,7,5806,▁While
+read a book by the pond,7,7523,▁Read
+read a book by the pond,7,7613,▁board
+read a book by the pond,7,7634,▁Under
+read a book by the pond,7,8277,▁books
+read a book by the pond,7,8721,▁letters
+read a book by the pond,7,9427,▁fish
+read a book by the pond,7,11275,▁Their
+read a book by the pond,7,12030,▁Fish
+read a book by the pond,7,12547,▁Was
+read a book by the pond,7,12590,▁Board
+read a book by the pond,7,13062,▁Water
+read a book by the pond,7,13730,▁Books
+read a book by the pond,7,14350,▁Write
+read a book by the pond,7,15703,▁teacher
+read a book by the pond,7,27842,▁Float
+read a book by the pond,7,29889,.
+read a book by the pond,7,29892,","

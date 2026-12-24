@@ -1,0 +1,14 @@
+32x288_rvv_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80003824
+Core-0 instrCnt = 24,082, cycleCnt = 23,506, IPC = 1.024504
+
+32x288_vdot8_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80003708
+Core-0 instrCnt = 33,986, cycleCnt = 20,559, IPC = 1.653096
+
+32x288_vdotacc_pair_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000348c
+Core-0 instrCnt = 27,040, cycleCnt = 14,692, IPC = 1.840457

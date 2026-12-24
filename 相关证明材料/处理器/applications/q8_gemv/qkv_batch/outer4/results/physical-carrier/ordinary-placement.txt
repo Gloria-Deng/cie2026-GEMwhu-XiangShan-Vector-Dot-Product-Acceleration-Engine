@@ -1,0 +1,38 @@
+[INFO RSZ-0058] Using max wire length 591um.
+[INFO RSZ-0034] Found 2458185 slew violations.
+[INFO RSZ-0036] Found 65494 capacitance violations.
+[INFO RSZ-0037] Found 56306 long wires.
+[INFO RSZ-0038] Inserted 366877 buffers in 2502486 nets.
+[INFO RSZ-0039] Resized 1387890 instances.
+Placement Analysis
+---------------------------------
+total displacement   23721274.7 u
+average displacement        3.5 u
+max displacement          113.4 u
+original HPWL        224605601.5 u
+legalized HPWL       247696750.4 u
+delta HPWL                   10 %
+
+	Command being timed: "/home-ssd/home/liangziqi/gemwhu-outer4-07-20261127/route-portable/openroad -threads 8 -no_init -no_splash -exit /home-ssd/home/liangziqi/gemwhu-outer4-07-20261127/physical-control-split/physical.tcl"
+	User time (seconds): 2266.18
+	System time (seconds): 336.60
+	Percent of CPU this job got: 134%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 32:18.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46522432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4818
+	Minor (reclaiming a frame) page faults: 113163313
+	Voluntary context switches: 23113386
+	Involuntary context switches: 147301
+	Swaps: 0
+	File system inputs: 214960
+	File system outputs: 7277792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

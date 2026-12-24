@@ -1,0 +1,5 @@
+rvv_outer_01 NEMU PASS matched_fp32=864
+rvv_outer_02 NEMU PASS matched_fp32=1728
+rvv_outer_04 NEMU PASS matched_fp32=3456
+rvv_outer_08 NEMU PASS matched_fp32=6912
+rvv_outer_16 NEMU PASS matched_fp32=13824

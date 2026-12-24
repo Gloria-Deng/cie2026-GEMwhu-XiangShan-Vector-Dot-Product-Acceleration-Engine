@@ -1,0 +1,10 @@
+#!/bin/bash
+ps -o pid,ppid,etime,time,pcpu,rss,args -p 689420
+for pid in $(pgrep -P 689420); do
+  ps -o pid,etime,time,comm -p "$pid"
+  tr '\0' '\n' </proc/"$pid"/cmdline | tail -1 | while read -r f; do
+    if [[ "$f" == /tmp/constraint_* ]]; then
+      tail -12 "$f" 2>/dev/null || true
+    fi
+  done
+done

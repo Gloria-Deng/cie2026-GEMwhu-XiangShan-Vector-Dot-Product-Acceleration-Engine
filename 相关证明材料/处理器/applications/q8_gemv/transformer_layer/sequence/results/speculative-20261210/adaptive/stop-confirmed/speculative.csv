@@ -1,0 +1,3 @@
+method,generated,drafted,accepted,verification_batches,decode_outer_calls,ram_bytes,nemu_instructions
+f32_dot,2,0,0,0,0,18204656,91473855
+f32_dot_spec,2,3,1,1,1,18730480,117407888

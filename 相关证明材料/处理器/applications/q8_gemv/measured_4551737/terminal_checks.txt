@@ -1,0 +1,6 @@
+32x288_ggml_rvv_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80003844
+32x288_ggml_vdot8_1.txt
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80003690

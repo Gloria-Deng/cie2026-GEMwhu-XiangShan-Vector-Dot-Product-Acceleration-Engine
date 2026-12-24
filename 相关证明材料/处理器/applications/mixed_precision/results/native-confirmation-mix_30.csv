@@ -1,0 +1,2 @@
+model,context,windows,scored_tokens,ppl,nll,gguf_bytes
+mix_30,128,1568,98784,5.339100,165468.8438238420,21648608

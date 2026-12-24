@@ -1,0 +1,15 @@
+dot16_04.bin byte-identical
+outer4_ggml_04.bin byte-identical
+outer4_pack_00.bin byte-identical
+outer4_ready_04.bin byte-identical
+rvv_pack_00.bin byte-identical
+rvv_ready_04.bin byte-identical
+outer4_first_04.bin byte-identical
+rvv_first_04.bin byte-identical
+00000000800000f4 T OUTER4_FIRST_START
+0000000080000114 T OUTER4_PROJECT_START
+000000008000013e T OUTER4_FIRST_DONE
+0000000080000132 T OUTER4_FIRST_START
+000000008000015c T OUTER4_FIRST_DONE
+000000008000016c T OUTER4_REPEAT_START
+0000000080000196 T OUTER4_REPEAT_DONE

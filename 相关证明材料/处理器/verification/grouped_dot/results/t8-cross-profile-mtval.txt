@@ -1,0 +1,3 @@
+[31] exception pc 00000000800001dc inst b2942257 cause 0000000000000002 <--
+  mtval different at pc = 0xfffe065005bfe1c7, right = 0x00000000b2942257, wrong = 0x0000000000000000
+Core 0: ABORT at pc = 0xfffe065005bfe1c7

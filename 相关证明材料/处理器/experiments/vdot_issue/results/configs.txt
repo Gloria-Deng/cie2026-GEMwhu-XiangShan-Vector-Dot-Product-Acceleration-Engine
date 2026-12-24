@@ -1,0 +1,26 @@
+
+wakeup_dual
+[860] enableCHI: true
+[860]   ICacheSets: 256
+[860]   ICacheWays: 4
+[860] Rob: size 160, numExuWbPorts: 25, numStdWbPorts: 2, commitwidth: 8
+[860]   DCacheSets: 256
+[860]   DCacheWays: 4
+[860] VirtualLoadQueue: size: 72
+[860] StoreQueue: size:56
+[860] ====== Inclusive TL-CHI L2 (256.0KB * 4-bank)  ======
+[860] prefetch: List(BOPParameters(true,256,12,5,50,2,10,16,300,1024,List(-256, -250, -243, -240, -225, -216, -200, -192, -180, -162, -160, -150, -144, -135, -128, -125, -120, -108, -100, -96, -90, -81, -80, -75, -72, -64, -60, -54, -50, -48, -45, -40, -36, -32, -30, -27, -25, -24, -20, -18, -16, -15, -12, -10, -9, -8, -6, -5, -4, -3, -2, -1, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30, 32, 36, 40, 45, 48, 50, 54, 60, 64, 72, 75, 80, 81, 90, 96, 100, 108, 120, 125, 128, 135, 144, 150, 160, 162, 180, 192, 200, 216, 225, 240, 243, 250)), PrefetchReceiverParams(32))
+[860] ====== Exclusive CHI-CHI LLC (4.0MB * 4-bank)  ======
+
+default-original
+[860] enableCHI: false
+[860]   ICacheSets: 256
+[860]   ICacheWays: 4
+[860] Rob: size 160, numExuWbPorts: 25, numStdWbPorts: 2, commitwidth: 8
+[860]   DCacheSets: 256
+[860]   DCacheWays: 4
+[860] VirtualLoadQueue: size: 72
+[860] StoreQueue: size:56
+[860] ====== Inclusive TL-TL L2 (256.0KB * 4-bank)  ======
+[860] prefetch: List(BOPParameters(true,256,12,5,50,2,10,16,300,1024,List(-256, -250, -243, -240, -225, -216, -200, -192, -180, -162, -160, -150, -144, -135, -128, -125, -120, -108, -100, -96, -90, -81, -80, -75, -72, -64, -60, -54, -50, -48, -45, -40, -36, -32, -30, -27, -25, -24, -20, -18, -16, -15, -12, -10, -9, -8, -6, -5, -4, -3, -2, -1, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30, 32, 36, 40, 45, 48, 50, 54, 60, 64, 72, 75, 80, 81, 90, 96, 100, 108, 120, 125, 128, 135, 144, 150, 160, 162, 180, 192, 200, 216, 225, 240, 243, 250)), TPParameters(16384,16,6,8,4,8,4,4,random,false), PrefetchReceiverParams(32))
+[860] ====== Non-inclusive L3 (4.0MB * 4-bank) prefetch: Some(L3PrefetchReceiverParams(32)) ======

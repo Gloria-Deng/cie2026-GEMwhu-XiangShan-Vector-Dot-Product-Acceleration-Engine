@@ -1,0 +1,7 @@
+QKV M=1: all costs used by the first-layer program match the final profile
+QKV M=2: all costs used by the first-layer program match the final profile
+QKV M=4: all costs used by the first-layer program match the final profile
+QKV M=5: all costs used by the first-layer program match the final profile
+QKV M=8: all costs used by the first-layer program match the final profile
+184 projection programs in five workloads
+8 first-layer conditions, 24 policy measurements

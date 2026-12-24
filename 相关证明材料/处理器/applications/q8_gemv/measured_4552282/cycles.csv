@@ -1,0 +1,4 @@
+rows,columns,method,repeat,order,status,cycles_lower,cycles_upper,terminal_pc,landing_base,output
+32,288,ggml_rvv,1,forward,PASS,8464,8479,0x80003844,0x80003000,32x288_ggml_rvv_1.txt
+32,288,ggml_vdot8,1,forward,PASS,6720,6735,0x80003690,0x80003000,32x288_ggml_vdot8_1.txt
+32,288,ggml_vdotacc,1,forward,PASS,5040,5055,0x800034ec,0x80003000,32x288_ggml_vdotacc_1.txt

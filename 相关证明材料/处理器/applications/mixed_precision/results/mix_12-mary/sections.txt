@@ -1,0 +1,12 @@
+/tmp02/chensiyuan/gemwhu-mixed-09-20261127/verified-mix_12-mary/inference.elf  :
+section                 size         addr
+.text                   5210   2147483648
+.rodata                 1432   2147488864
+.data                    352   2147490296
+.bss                  508000   2147490648
+.weights            15045312   2147998656
+.riscv.attributes        192            0
+.comment                  51            0
+Total               15560549
+
+

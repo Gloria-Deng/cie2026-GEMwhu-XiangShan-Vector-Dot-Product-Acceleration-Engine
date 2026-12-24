@@ -1,0 +1,5 @@
+epsilon,model,gguf_bytes,heldout_delta_ppl,confirmation_delta_ppl,worst_delta_ppl,predicted_cycles,cycle_scope,heldout_ppl,confirmation_ppl,timing_context,full_step_prediction,measured_cycles,prediction_minus_measured,prediction_error_pct,measured_change_vs_q8_0_pct
+0.025,q8_0,26671328,-0.0029,0.0029,0.0029,5482042,full_step,3.316213,5.304906,1,5482042,5482042,0,0.000,0.000
+0.075,mix_30,21648608,0.0153,0.0371,0.0371,5601191,full_step,3.334432,5.339100,1,5601191,5588014,13177,0.236,1.933
+0.15,mix_21,16667360,0.0539,0.1438,0.1438,7597989,full_step,3.372960,5.445841,1,7597989,7592649,5340,0.070,38.500
+0.3,mix_12,15506144,0.1278,0.2518,0.2518,7991410,full_step,3.446943,5.553794,1,7991410,7985840,5570,0.070,45.673

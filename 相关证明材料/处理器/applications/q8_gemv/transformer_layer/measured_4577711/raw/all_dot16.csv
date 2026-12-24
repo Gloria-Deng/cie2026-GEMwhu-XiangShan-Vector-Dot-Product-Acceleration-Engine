@@ -1,0 +1,2 @@
+method,qkv_cycles,layer_cycles,terminal_pc,output
+all_dot16,134989,584635,0x80000174,all_dot16.txt

@@ -1,0 +1,5 @@
+﻿module,cells,register_bits,area_um2,combinational_levels,max_reported_arrival_ns,clock_ns,timing_status,liberty,multiply_arrival_ns,reduce_arrival_ns,int8_data_arrival_ns,int8_max_arrival_ns,q4_low_data_arrival_ns,q4_low_max_arrival_ns,q4_high_data_arrival_ns,q4_high_max_arrival_ns,iq4_low_data_arrival_ns,iq4_low_max_arrival_ns,iq4_high_data_arrival_ns,iq4_high_max_arrival_ns
+q4_compare_packed,9072,201,10970.106,31,1.7652,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.6323,1.7652,1.3761,1.7652,1.4066,1.7652,1.407,1.7652,,,,
+iq4_compare_packed,9686,201,11696.286,35,1.9181,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.9181,1.7135,1.3822,1.7135,1.4972,1.7135,1.4945,1.7135,1.6307,1.7135,1.6223,1.7135
+tq2_multiply,2519,201,3337.768,29,1.7616,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.7061,1.7616,,,,,,,,,,
+tq2_bypass,2009,201,2713.2,28,1.5871,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.2098,1.5871,,,,,,,,,,

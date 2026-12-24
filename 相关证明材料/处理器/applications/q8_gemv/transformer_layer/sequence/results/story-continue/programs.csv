@@ -1,0 +1,7 @@
+name,image,ok_pc,bad_pc,cache,method,context,batch,generate
+f32_dot,f32_dot.bin,0x800000cc,0x80000948,f32,dot,67,16,4
+f32_outer,f32_outer.bin,0x800000cc,0x8000097c,f32,outer,67,16,4
+f32_auto,../story-continue/f32_auto.bin,0x800000cc,0x800009c0,f32,auto,67,16,4
+f32_auto_vector_history,f32_auto_vector_history.bin,0x800000cc,0x80000b68,f32,auto,67,16,4
+f32_auto_vector_history_paired,f32_auto_vector_history_paired.bin,0x80000038,0x80000b34,f32,auto,67,16,4
+f32_auto_history_paired,f32_auto_history_paired.bin,0x80000038,0x80000afc,f32,auto,67,16,4

@@ -1,0 +1,3 @@
+﻿module,cells,register_bits,area_um2,combinational_levels,max_reported_arrival_ns,clock_ns,timing_status,liberty,multiply_arrival_ns,reduce_arrival_ns
+original,9686,201,11696.286,35,1.9181,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.9181,1.7135
+outer4,11710,459,14829.5,36,1.8901,10.0,ESTIMATED,/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib,1.8901,1.5341

@@ -1,0 +1,33 @@
+Wuhan Slurm job 4829586, node n0367
+Design wakeup_dual_simple_decode
+Start 2026-12-05 05:56:59; end 2026-12-05 06:31:43 China Standard Time
+State OUT_OF_MEMORY; elapsed 34:44; maximum batch RSS 89393840 KiB
+
+[1620.905] mark poor via map...
+[1784.246] MEM(MB): init/cur=65481/75540, incr=10059
+[1784.565] Slice RouteGuides ...
+[1802.360] Construct r-trees for route guides of each net ...
+Slurm reported one OOM kill in batch 4829586. No routed DEF was present.
+
+Guide lookup revision:
+Nets with at most 32 sliced guide rectangles query those rectangles in
+input order with the original inclusive intersection predicate. Larger
+nets keep the original per-layer R-tree. Both guide-mapping and
+violation-counting queries use the same lookup.
+
+Small 149-instance, 24-net verification, 2026-12-05:
+  Wuhan, 4 Dr. CU threads: iter0_routed.def and routed.def identical,
+    50603 bytes each.
+  Kunshan, 16 Dr. CU threads: iter0_drcu-routed.def and drcu-routed.def
+    identical, 50603 bytes each.
+
+Matched whole-core follow-up:
+  Wuhan ordinary decode: 4869627 route, 4869629 finish and extraction.
+  Kunshan late forwarding: 130051195 route, finish and extraction.
+  Both use 16 Dr. CU threads and the existing via-selection settings.
+  Kunshan job 130051195 was cancelled before starting on 2026-12-05
+  at 10:59:43 China Standard Time. Slurm recorded elapsed 00:00:00.
+  Wuhan late forwarding fallback: 4873905 route, 4873906 finish and
+    extraction. Same build and settings as Wuhan ordinary decode.
+  Current Kunshan late forwarding job: 130156723. Same build and settings;
+    32 allocated CPUs and 112000M memory, 24 hours maximum.

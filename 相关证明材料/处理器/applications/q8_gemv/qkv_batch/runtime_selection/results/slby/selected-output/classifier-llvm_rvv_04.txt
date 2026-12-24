@@ -1,0 +1,9 @@
+THIRD_CYCLES=4203542
+REPEAT_CYCLES=4201858
+FIRST_TOTAL_CYCLES=4255792
+FIRST_PROJECT_CYCLES=4255792
+PACK_CYCLES=0
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000130
+Seed=1 Guest cycle spent: 12,737,865 (this will be different from cycleCnt if emu loads a snapshot)
+Host time spent: 46,530,316ms

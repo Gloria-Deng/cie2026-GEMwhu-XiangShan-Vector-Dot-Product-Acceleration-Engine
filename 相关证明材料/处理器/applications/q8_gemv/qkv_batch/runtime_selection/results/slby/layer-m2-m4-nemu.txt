@@ -1,0 +1,6 @@
+phase_02_0_1_fixed IMAGE PASS pc=0x800000c8 instructions=2030993
+phase_02_0_1_original IMAGE PASS pc=0x800000c8 instructions=2187494
+phase_02_0_1_adaptive IMAGE PASS pc=0x800000c8 instructions=1919665
+phase_04_0_1_fixed IMAGE PASS pc=0x800000c8 instructions=4267519
+phase_04_0_1_original IMAGE PASS pc=0x800000c8 instructions=4385437
+phase_04_0_1_adaptive IMAGE PASS pc=0x800000c8 instructions=3708880

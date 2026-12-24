@@ -1,0 +1,5 @@
+set -euo pipefail
+w=/tmp02/$USER/gemwhu-task06-20261127
+s="$w/custom-sail/build/c_emulator/sail_riscv_sim"
+d="$w/first"
+gdb -q -batch -ex 'set pagination off' -ex 'break hart::Model::zgemwhu_execute' -ex run -ex 'bt 5' -ex 'info registers rdi rsi rdx rcx r8 r9' --args "$s" --config "$d/dut/sail.json" --inst-limit 2000 "$d/build/first_general_fixed8.sig.elf"

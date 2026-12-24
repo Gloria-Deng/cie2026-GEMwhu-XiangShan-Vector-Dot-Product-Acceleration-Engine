@@ -1,0 +1,10 @@
+build,time,stage,instruction,vsew_encoding,complex_decode,illegal_instruction,csr_instruction_valid,mtval
+original,4934,decode_input,0xb2942257,0,0,,,
+original,4934,decode_output,0xb2942257,,,0,,
+original,4947,dot_unit_writeback,0xb2942257,,,1,0,
+original,4955,csr_mtval,,,,,0,0x0
+fixed,4933,decode_input,0xb2942257,0,1,,,
+fixed,4934,decode_output,0xb2942257,,,1,,
+fixed,4935,decode_to_csr,0xb2942257,,,,1,
+fixed,4937,csr_instruction,0xb2942257,,,,1,
+fixed,4954,csr_mtval,,,,,0,0xb2942257

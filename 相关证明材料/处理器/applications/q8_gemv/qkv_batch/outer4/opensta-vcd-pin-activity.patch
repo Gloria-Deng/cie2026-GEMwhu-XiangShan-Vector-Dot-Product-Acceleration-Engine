@@ -1,0 +1,87 @@
+--- a/power/VcdReader.cc
++++ b/power/VcdReader.cc
+@@ -25,6 +25,10 @@
+ #include "VcdReader.hh"
+ 
+ #include <cmath>
++#include <cstdlib>
++#include <fstream>
++#include <iomanip>
++#include <limits>
+ #include <cinttypes>
+ #include <unordered_map>
+ #include <vector>
+@@ -542,6 +546,12 @@
+   VcdTime time_max = vcd_reader_.timeMax();
+   VcdTime time_delta = time_max - time_min;
+   double time_scale = vcd_reader_.timeScale();
++  std::ofstream pin_activity;
++  if (const char *path = std::getenv("GEMWHU_VCD_ACTIVITY")) {
++    pin_activity.exceptions(std::ios::failbit | std::ios::badbit);
++    pin_activity.open(path);
++    pin_activity << std::setprecision(std::numeric_limits<float>::max_digits10);
++  }
+   for (auto &[id, vcd_counts] : vcd_reader_.countMap()) {
+     for (const VcdCount &vcd_count : vcd_counts) {
+       double transition_count = vcd_count.transitionCount();
+@@ -557,12 +567,17 @@
+       }
+       for (const Pin *pin : vcd_count.pins()) {
+         power_->setUserActivity(pin, density, duty, PwrActivityOrigin::vcd);
++        if (pin_activity.is_open())
++          pin_activity << std::quoted(sdc_network_->pathName(pin)) << '\t'
++                       << density << '\t' << duty << '\n';
+         if (sdc_->isLeafPinClock(pin))
+           checkClkPeriod(pin, transition_count);
+         annotated_pins_.insert(pin);
+       }
+     }
+   }
++  if (pin_activity.is_open())
++    pin_activity.close();
+ }
+ 
+ void
+--- a/power/Power.i
++++ b/power/Power.i
+@@ -25,6 +25,11 @@
+ %include "stdint.i"
+ 
+ %{
++#include <fstream>
++#include <iomanip>
++#include <string>
++
++#include "Network.hh"
+ #include "power/Power.hh"
+ 
+ #include "Mode.hh"
+@@ -227,6 +232,28 @@
+   return readSaif(filename, scope, sta);
+ }
+ 
++int
++read_vcd_pin_activities(const char *filename)
++{
++  Sta *sta = Sta::sta();
++  sta->ensureLibLinked();
++  Network *network = sta->sdcNetwork();
++  Power *power = sta->power();
++  std::ifstream input(filename);
++  std::string name;
++  float density;
++  float duty;
++  int pins = 0;
++  while (input >> std::quoted(name) >> density >> duty) {
++    const Pin *pin = network->findPin(name);
++    if (!pin)
++      return -1;
++    power->setUserActivity(pin, density, duty, PwrActivityOrigin::vcd);
++    pins++;
++  }
++  return input.eof() && !input.bad() ? pins : -1;
++}
++
+ void
+ report_activity_annotation_cmd(bool report_unannotated,
+                                bool report_annotated)

@@ -1,0 +1,6 @@
+武大超算任务 4552298，完整执行输出摘录。
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000140
+Core-0 instrCnt = 84, cycleCnt = 4,570, IPC = 0.018381
+Seed=1 Guest cycle spent: 4,576 (this will be different from cycleCnt if emu loads a snapshot)
+Host time spent: 213,477ms

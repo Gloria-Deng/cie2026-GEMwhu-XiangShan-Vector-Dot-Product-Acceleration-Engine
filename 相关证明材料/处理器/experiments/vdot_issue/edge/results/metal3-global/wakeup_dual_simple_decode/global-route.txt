@@ -1,0 +1,99 @@
+Cleared earlier guides on 7607758 nets
+Global metal3 track spacing: 280 -> 560 DBU
+[INFO GRT-0020] Min routing layer: metal1
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.2800  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 237
+[INFO GRT-0004] Blockages: 53908865
+[INFO GRT-0019] Found 43520 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 891
+Design statistics
+Nets:                7607756
+Special nets:        2
+Routing layers:      10
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal   61576000      61576000          0.00%
+metal2     Vertical     42555549      21277774          50.00%
+metal3     Horizontal   29208399      29208399          0.00%
+metal4     Vertical     28171822      21128867          25.00%
+metal5     Horizontal   29964173      22473130          25.00%
+metal6     Vertical     29963844      22472883          25.00%
+metal7     Horizontal    8218200       6163650          25.00%
+metal8     Vertical     10774368       8080776          25.00%
+metal9     Horizontal    5387184       4040388          25.00%
+metal10    Vertical      5387184       4040388          25.00%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Nets with overflow: 3007377.
+Stage 2: Pattern routing with detours.
+Nets with overflow: 2371160.
+Stage 3: Maze routing on sparsified graph.
+Nets with overflow: 3283434.
+Routing statistics
+Wire length:           1926676411
+Total via count:       64981864
+Total overflow:        5637357
+Min resource:          -45.15952380952381
+Bottleneck:            (2, 258, 1298)
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1        61576000             0            0.00%             0 /  0 /  0
+metal2        21277774       16240023           76.32%             0 / 36 / 1943777
+metal3        29208399       24090547           82.48%            45 /  0 / 2934324
+metal4        21128867       13296165           62.93%             0 /  7 / 211158
+metal5        22473130       15339572           68.26%             8 /  0 / 301525
+metal6        22472883       14541964           64.71%             0 /  7 / 243218
+metal7         6163650       1569336           25.46%             2 /  0 / 1466
+metal8         8080776       2080094           25.74%             0 /  2 / 1889
+metal9         4040388           861            0.02%             0 /  0 /  0
+metal10        4040388           270            0.01%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total        200462255       87158832           43.48%            55 / 52 / 5637357
+
+[INFO GRT-0018] Total wirelength: 463556406 um
+[INFO GRT-0014] Routed nets: 6817779
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 04:28:27
+Restored physical metal3 track spacing: 280 DBU
+	Command being timed: "stdbuf -oL -eL /tmp/vdot-metal3-4821623.l1aC80/cugr/lib/ld-linux-x86-64.so.2 --inhibit-cache --library-path /tmp/vdot-metal3-4821623.l1aC80/cugr/lib --preload /tmp/vdot-metal3-4821623.l1aC80/libjemalloc.so.2 /tmp/vdot-metal3-4821623.l1aC80/cugr/openroad.bin -threads 16 -no_init -no_splash -exit /tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-balanced-reset-control/physical-metal3-clock.tcl"
+	User time (seconds): 16136.31
+	System time (seconds): 87.91
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:31:11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 75829564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 33791515
+	Voluntary context switches: 189
+	Involuntary context switches: 21894
+	Swaps: 0
+	File system inputs: 507360
+	File system outputs: 15127616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

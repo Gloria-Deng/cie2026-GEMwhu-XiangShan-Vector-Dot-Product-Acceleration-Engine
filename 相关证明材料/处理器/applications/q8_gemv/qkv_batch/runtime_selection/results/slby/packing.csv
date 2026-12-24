@@ -1,0 +1,3 @@
+workload,N,K,method,cycles
+qkv,864,288,outer4_pack,87420
+qkv,864,288,rvv_pack,305044

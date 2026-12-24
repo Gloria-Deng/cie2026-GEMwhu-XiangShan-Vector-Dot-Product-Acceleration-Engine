@@ -1,0 +1,6 @@
+task,job_id,dependency
+prepare,3950524,
+hello,3950525,afterok:3950524
+wave,3950526,afterok:3950525
+dot,3950527,afterok:3950526
+gemm,3950528,afterok:3950526

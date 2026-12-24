@@ -1,0 +1,6 @@
+SYNTH_TARGET_PASS shared_vdotacc_csa cells=8857
+SYNTH_PASS targets=1 output=/project/chensiyuan/vdot/gemwhu_optimization_20261124/synthesis-4550872
+shared_vdotacc_csa
+ABC: WireLoad = "none"  Gates =   8656 (  7.3 %)   Cap =  3.5 ff (  0.0 %)   Area =     9694.90 (100.0 %)   Delay =  1647.27 ps  (  0.5 %)               
+         "area":              10603.824000,
+         "area":              10603.824000,

@@ -1,0 +1,8 @@
+read_verilog -sv xs_vdot_unit.sv
+hierarchy -check -top xs_vdot_unit
+chparam -set TREE 0 xs_vdot_unit
+chparam -set NLANES 8 xs_vdot_unit
+chparam -set ACCW 19 xs_vdot_unit
+proc; opt; flatten; opt
+synth -noabc -top xs_vdot_unit
+ltp -noff

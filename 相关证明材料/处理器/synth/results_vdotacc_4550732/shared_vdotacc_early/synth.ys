@@ -1,0 +1,16 @@
+read_verilog -sv -DSYNTHESIS "/project/chensiyuan/vdot/gemwhu_optimization_20261124/synthesis-4550507/shared_vdotacc_early/converted.v"
+hierarchy -check -top VDotAccUnit
+proc
+flatten
+opt
+write_json "/project/chensiyuan/vdot/gemwhu_optimization_20261124/arrival-4550732/shared_vdotacc_early/rtl.json"
+synth -top VDotAccUnit -noabc
+ltp -noff
+read_liberty -lib "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib"
+dfflibmap -liberty "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib"
+abc -liberty "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib" -D 10000 -script /project/chensiyuan/vdot/gemwhu_optimization_20261124/arrival-4550732/timing.abc
+clean
+check -assert
+tee -o stat.json stat -json -liberty "/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib"
+write_json "/project/chensiyuan/vdot/gemwhu_optimization_20261124/arrival-4550732/shared_vdotacc_early/mapped.json"
+write_verilog -noattr -noexpr -norename "/project/chensiyuan/vdot/gemwhu_optimization_20261124/arrival-4550732/shared_vdotacc_early/mapped.v"

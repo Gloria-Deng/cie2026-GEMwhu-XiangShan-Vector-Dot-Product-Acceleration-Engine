@@ -1,0 +1,114 @@
+--- a/target/riscv/cpu_cfg.h
++++ b/target/riscv/cpu_cfg.h
+@@ -139,6 +139,9 @@
+     char *user_spec;
+     char *bext_spec;
+     char *vext_spec;
++    bool gemwhu_opv;
++    bool gemwhu_custom0;
++
+     uint16_t vlen;
+     uint16_t elen;
+     uint16_t cbom_blocksize;
+--- a/target/riscv/cpu.c
++++ b/target/riscv/cpu.c
+@@ -1498,6 +1498,8 @@
+      * write_misa() is marked as experimental for now so mark
+      * it with -x and default to 'false'.
+      */
++    DEFINE_PROP_BOOL("x-gemwhu-opv", RISCVCPU, cfg.gemwhu_opv, false),
++    DEFINE_PROP_BOOL("x-gemwhu-custom0", RISCVCPU, cfg.gemwhu_custom0, false),
+     DEFINE_PROP_BOOL("x-misa-w", RISCVCPU, cfg.misa_w, false),
+     DEFINE_PROP_END_OF_LIST(),
+ };
+--- a/target/riscv/insn32.decode
++++ b/target/riscv/insn32.decode
+@@ -514,6 +514,8 @@
+ vremu_vx        100010 . ..... ..... 110 ..... 1010111 @r_vm
+ vrem_vv         100011 . ..... ..... 010 ..... 1010111 @r_vm
+ vrem_vx         100011 . ..... ..... 110 ..... 1010111 @r_vm
++gemwhu_opv       101110 1 ..... ..... 010 ..... 1010111 @r
++gemwhu_custom0   000110 1 ..... ..... 010 ..... 0001011 @r
+ vwmulu_vv       111000 . ..... ..... 010 ..... 1010111 @r_vm
+ vwmulu_vx       111000 . ..... ..... 110 ..... 1010111 @r_vm
+ vwmulsu_vv      111010 . ..... ..... 010 ..... 1010111 @r_vm
+--- a/target/riscv/helper.h
++++ b/target/riscv/helper.h
+@@ -1280,3 +1280,5 @@
+ DEF_HELPER_5(vsm4k_vi, void, ptr, ptr, i32, env, i32)
+ DEF_HELPER_4(vsm4r_vv, void, ptr, ptr, env, i32)
+ DEF_HELPER_4(vsm4r_vs, void, ptr, ptr, env, i32)
++
++DEF_HELPER_4(gemwhu_vdotacc, void, env, i32, i32, i32)
+--- a/target/riscv/trace-events
++++ b/target/riscv/trace-events
+@@ -9,3 +9,6 @@
+ 
+ mseccfg_csr_read(uint64_t mhartid, uint64_t val) "hart %" PRIu64 ": read mseccfg, val: 0x%" PRIx64
+ mseccfg_csr_write(uint64_t mhartid, uint64_t val) "hart %" PRIu64 ": write mseccfg, val: 0x%" PRIx64
++
++# vector_helper.c
++gemwhu_vdotacc(uint32_t vd, uint32_t vs1, uint32_t vs2, uint32_t vl) "vd=v%u vs1=v%u vs2=v%u vl=%u"
+--- a/target/riscv/insn_trans/trans_rvv.c.inc
++++ b/target/riscv/insn_trans/trans_rvv.c.inc
+@@ -3747,3 +3747,27 @@
+ GEN_INT_EXT_TRANS(vsext_vf2, 1, 3)
+ GEN_INT_EXT_TRANS(vsext_vf4, 2, 4)
+ GEN_INT_EXT_TRANS(vsext_vf8, 3, 5)
++
++/* The two encodings share the same vector state and accumulator contract. */
++static bool gen_gemwhu_vdotacc(DisasContext *s, bool enabled, arg_r *a)
++{
++    if (!enabled || !require_rvv(s) || s->vill ||
++        s->cfg_ptr->vlen != 128 || s->sew != MO_8 || s->lmul != 0) {
++        return false;
++    }
++
++    gen_helper_gemwhu_vdotacc(tcg_env, tcg_constant_i32(a->rd),
++                             tcg_constant_i32(a->rs1), tcg_constant_i32(a->rs2));
++    mark_vs_dirty(s);
++    return true;
++}
++
++static bool trans_gemwhu_opv(DisasContext *s, arg_gemwhu_opv *a)
++{
++    return gen_gemwhu_vdotacc(s, s->cfg_ptr->gemwhu_opv, a);
++}
++
++static bool trans_gemwhu_custom0(DisasContext *s, arg_gemwhu_custom0 *a)
++{
++    return gen_gemwhu_vdotacc(s, s->cfg_ptr->gemwhu_custom0, a);
++}
+--- a/target/riscv/vector_helper.c
++++ b/target/riscv/vector_helper.c
+@@ -28,7 +28,30 @@
+ #include "tcg/tcg-gvec-desc.h"
+ #include "internals.h"
+ #include "vector_internals.h"
++#include "trace.h"
+ #include <math.h>
++
++void HELPER(gemwhu_vdotacc)(CPURISCVState *env, uint32_t vd, uint32_t vs1,
++                          uint32_t vs2)
++{
++    if (env->vstart != 0 || (env->vl != 8 && env->vl != 16)) {
++        riscv_raise_exception(env, RISCV_EXCP_ILLEGAL_INST, GETPC());
++    }
++
++    /* With VLEN=128 each architectural register has two 64-bit chunks. */
++    uint64_t *dest = env->vreg + 2 * vd;
++    const int8_t *a = (const int8_t *)(env->vreg + 2 * vs1);
++    const int8_t *b = (const int8_t *)(env->vreg + 2 * vs2);
++    uint32_t acc = dest[0];
++
++    for (uint32_t i = 0; i < env->vl; ++i) {
++        acc += (uint32_t)((int32_t)a[H1(i)] * (int32_t)b[H1(i)]);
++    }
++    dest[0] = acc;
++    dest[1] = 0;
++    env->vstart = 0;
++    trace_gemwhu_vdotacc(vd, vs1, vs2, env->vl);
++}
+ 
+ target_ulong HELPER(vsetvl)(CPURISCVState *env, target_ulong s1,
+                             target_ulong s2)

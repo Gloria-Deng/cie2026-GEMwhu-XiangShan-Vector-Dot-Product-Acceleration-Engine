@@ -1,0 +1,10 @@
+Slurm job 4553436: COMPLETED 0:0
+Model source: ggml-org/tiny-llamas, revision def3e2dd70df35ecbf6403ea347de4c5977220c1
+GGML source: llama.cpp revision 0ce7f213b0749fa4dee4e87d8ae7bf63e621c1ad with the repository patch
+Input and three bare-metal images compared to job 4553147; native result table compared to job 4552804.
+
+Successfully installed gguf-0.18.0 numpy-1.26.4
+864x288_ggml_rvv IMAGE PASS pc=0x8004ef90 instructions=642873
+864x288_ggml_vdot8 IMAGE PASS pc=0x80057d50 instructions=933177
+864x288_ggml_vdotacc IMAGE PASS pc=0x80050b68 instructions=699897
+Downloaded model, generated input, output table and the three bare-metal images match the earlier runs.

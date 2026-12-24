@@ -1,0 +1,8 @@
+NEMU zvdot4a8i-0.7
+[<WORK>/nemu-1779845/src/isa/riscv64/include/../instr/rvv/vcompute.h:273,exec_vdot_common] vdot.vv requires SEW=8, vtype.vsew=2
+[<WORK>/nemu-1779845/src/isa/riscv64/include/../instr/rvv/vcompute.h:277,exec_vdot_common] vdot.vv is defined unmasked, but vm=0
+IMAGE PASS pc=0x80000204 instructions=159
+XiangShan zvdot4a8i-0.7
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000204
+Core-0 instrCnt = 160, cycleCnt = 5,013, IPC = 0.031917

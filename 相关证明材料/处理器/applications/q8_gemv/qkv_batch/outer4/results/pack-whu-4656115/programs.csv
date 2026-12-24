@@ -1,0 +1,4 @@
+name,method,tokens,image,ok_pc,bad_pc,rows,columns,repeat
+seg-m1,outer4_pack_seg-m1,0,seg-m1.bin,0x80000040,0x80000034,864,288,0
+seg-m2,outer4_pack_seg-m2,0,seg-m2.bin,0x80000040,0x80000034,864,288,0
+stride-m2,outer4_pack_stride-m2,0,stride-m2.bin,0x80000040,0x80000034,864,288,0

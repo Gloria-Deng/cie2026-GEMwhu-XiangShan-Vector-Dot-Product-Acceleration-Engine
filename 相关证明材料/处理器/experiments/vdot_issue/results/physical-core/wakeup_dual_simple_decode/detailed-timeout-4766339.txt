@@ -1,0 +1,17 @@
+JobID|State|Elapsed|Timelimit|Start|End|MaxRSS|ExitCode
+4766339|TIMEOUT|1-00:00:13|1-00:00:00|2026-12-02T07:10:04|2026-12-03T07:10:17||0:0
+4766339.batch|CANCELLED|1-00:00:14||2026-12-02T07:10:04|2026-12-03T07:10:18|89394376K|0:15
+Track assignment batch 8 -> 1, detailed routing batch 1024 -> 64
+[INFO DRT-0184] Done with 32573613 vertical wires in 29 frboxes and 43664433 horizontal wires in 29 frboxes.
+[INFO DRT-0186] Done with 17872114 vertical wires in 29 frboxes and 12358329 horizontal wires in 29 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 07:56:25, elapsed time = 07:58:12, memory = 59335.74 (MB), peak = 65586.48 (MB)
+[INFO DRT-0267] cpu time = 00:01:44, elapsed time = 00:01:44, memory = 76646.16 (MB), peak = 76646.16 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 3510845 violations.
+    elapsed time = 11:11:50, memory = 85433.21 (MB).
+detailed.odb missing
+final.odb missing
+postroute-clock.csv missing
+postroute-area.csv missing

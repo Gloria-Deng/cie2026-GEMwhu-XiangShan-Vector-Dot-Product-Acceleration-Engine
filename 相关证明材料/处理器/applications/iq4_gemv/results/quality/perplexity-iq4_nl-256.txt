@@ -1,0 +1,17 @@
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.100.608 W load: bad special token: 'tokenizer.ggml.seperator_token_id' = 4294967295, using default id -1
+0.00.100.615 W load: bad special token: 'tokenizer.ggml.padding_token_id' = 4294967295, using default id -1
+0.00.139.738 W llama_context: n_ctx_seq (256) > n_ctx_train (128) -- possible training context overflow
+0.00.143.033 I cmn          init: llama threadpool init, n_threads = 3
+0.00.144.983 W llama_perplexity: model was trained on only 128 context tokens (256 specified)
+0.00.144.990 I 
+0.00.145.074 I system_info: n_threads = 3 (n_threads_batch = 3) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 | 
+0.00.145.097 I perplexity: tokenizing the input ..
+0.00.216.813 I perplexity: tokenization took 71.695 ms
+0.00.216.875 I perplexity: calculating perplexity over 93 chunks, n_ctx=256, batch_size=256, n_seq=1
+0.00.276.372 I perplexity: 0.06 seconds per pass - ETA 0.08 minutes
+[1]2.4702,[2]3.3025,[3]3.1248,[4]3.1758,[5]3.0927,[6]3.2658,[7]3.2065,[8]3.2979,[9]3.2517,[10]3.2992,[11]3.2370,[12]3.2819,[13]3.3014,[14]3.3502,[15]3.3602,[16]3.4189,[17]3.4238,[18]3.4365,[19]3.4555,[20]3.5183,[21]3.5249,[22]3.5518,[23]3.4816,[24]3.5179,[25]3.5527,[26]3.5874,[27]3.5863,[28]3.5605,[29]3.5722,[30]3.5730,[31]3.5155,[32]3.5273,[33]3.5789,[34]3.5362,[35]3.5191,[36]3.5406,[37]3.5255,[38]3.5232,[39]3.5395,[40]3.5428,[41]3.5786,[42]3.5799,[43]3.5687,[44]3.5592,[45]3.5567,[46]3.5519,[47]3.5286,[48]3.5298,[49]3.5804,[50]3.5808,[51]3.5840,[52]3.5786,[53]3.5617,[54]3.5498,[55]3.5386,[56]3.5422,[57]3.5430,[58]3.5462,[59]3.5741,[60]3.5695,[61]3.5634,[62]3.5565,[63]3.5608,[64]3.5663,[65]3.5725,[66]3.5707,[67]3.5689,[68]3.5400,[69]3.5564,[70]3.5567,[71]3.5354,[72]3.5155,[73]3.5168,[74]3.5143,[75]3.5181,[76]3.5246,[77]3.5026,[78]3.5021,[79]3.4895,[80]3.4825,[81]3.4926,[82]3.4861,[83]3.4898,[84]3.4908,[85]3.5151,[86]3.5258,[87]3.5283,[88]3.5169,[89]3.5148,[90]3.5135,[91]3.5119,[92]3.5187,[93]3.5007,
+0.06.259.147 I Final estimate: PPL = 3.5007 +/- 0.06670
+

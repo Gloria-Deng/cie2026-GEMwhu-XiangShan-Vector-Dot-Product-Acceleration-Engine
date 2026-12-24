@@ -1,0 +1,340 @@
+
+VDotAccIQ4Compare-bias.txt
+Solving problem with 2015 variables and 5429 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress1.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress2.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress3.txt
+Solving problem with 1449 variables and 3840 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress4.txt
+Solving problem with 1413 variables and 3746 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress5.txt
+Solving problem with 1542 variables and 4079 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress6.txt
+Solving problem with 1530 variables and 4046 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-compress7.txt
+Solving problem with 1935 variables and 5141 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode0.txt
+Solving problem with 1932 variables and 5095 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode1.txt
+Solving problem with 1932 variables and 5095 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode2.txt
+Solving problem with 1932 variables and 5095 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode3.txt
+Solving problem with 1932 variables and 5095 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode4.txt
+Solving problem with 2126 variables and 5610 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode5.txt
+Solving problem with 2126 variables and 5610 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode6.txt
+Solving problem with 2126 variables and 5610 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-decode7.txt
+Solving problem with 2126 variables and 5610 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply0.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply1.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply2.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply3.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply4.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply5.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply6.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-multiply7.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Compare-pipeline.txt
+Base case for induction length 1 proven.
+Base case for induction length 2 proven.
+Induction step proven: SUCCESS!
+
+VDotAccIQ4Isolated-bias.txt
+Solving problem with 2015 variables and 5429 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress1.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress2.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress3.txt
+Solving problem with 1449 variables and 3840 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress4.txt
+Solving problem with 1413 variables and 3746 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress5.txt
+Solving problem with 1542 variables and 4079 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress6.txt
+Solving problem with 1530 variables and 4046 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-compress7.txt
+Solving problem with 1935 variables and 5141 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode0.txt
+Solving problem with 3707 variables and 9779 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode1.txt
+Solving problem with 3931 variables and 10291 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode2.txt
+Solving problem with 4155 variables and 10803 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode3.txt
+Solving problem with 4379 variables and 11315 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode4.txt
+Solving problem with 4707 variables and 12102 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode5.txt
+Solving problem with 4931 variables and 12614 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode6.txt
+Solving problem with 5155 variables and 13126 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-decode7.txt
+Solving problem with 5379 variables and 13638 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply0.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply1.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply2.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply3.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply4.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply5.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply6.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-multiply7.txt
+Solving problem with 2 variables and 4 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccIQ4Isolated-pipeline.txt
+Base case for induction length 1 proven.
+Base case for induction length 2 proven.
+Induction step proven: SUCCESS!
+
+VDotAccTQ2Bypass-bias.txt
+Solving problem with 2015 variables and 5429 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress1.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress2.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress3.txt
+Solving problem with 1449 variables and 3840 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress4.txt
+Solving problem with 1413 variables and 3746 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress5.txt
+Solving problem with 1542 variables and 4079 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress6.txt
+Solving problem with 1530 variables and 4046 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-compress7.txt
+Solving problem with 1935 variables and 5141 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair0.txt
+Solving problem with 1688 variables and 4557 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair1.txt
+Solving problem with 1688 variables and 4557 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair2.txt
+Solving problem with 1688 variables and 4557 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair3.txt
+Solving problem with 1688 variables and 4557 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair4.txt
+Solving problem with 1902 variables and 5124 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair5.txt
+Solving problem with 1902 variables and 5124 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair6.txt
+Solving problem with 1902 variables and 5124 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pair7.txt
+Solving problem with 1902 variables and 5124 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Bypass-pipeline.txt
+Base case for induction length 1 proven.
+Base case for induction length 2 proven.
+Induction step proven: SUCCESS!
+
+VDotAccTQ2Multiply-bias.txt
+Solving problem with 2015 variables and 5429 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress1.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress2.txt
+Solving problem with 1393 variables and 3689 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress3.txt
+Solving problem with 1449 variables and 3840 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress4.txt
+Solving problem with 1413 variables and 3746 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress5.txt
+Solving problem with 1542 variables and 4079 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress6.txt
+Solving problem with 1530 variables and 4046 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-compress7.txt
+Solving problem with 1935 variables and 5141 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair0.txt
+Solving problem with 3377 variables and 9682 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair1.txt
+Solving problem with 3377 variables and 9682 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair2.txt
+Solving problem with 3377 variables and 9682 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair3.txt
+Solving problem with 3377 variables and 9682 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair4.txt
+Solving problem with 3591 variables and 10249 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair5.txt
+Solving problem with 3591 variables and 10249 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair6.txt
+Solving problem with 3591 variables and 10249 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pair7.txt
+Solving problem with 3591 variables and 10249 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+VDotAccTQ2Multiply-pipeline.txt
+Base case for induction length 1 proven.
+Base case for induction length 2 proven.
+Induction step proven: SUCCESS!

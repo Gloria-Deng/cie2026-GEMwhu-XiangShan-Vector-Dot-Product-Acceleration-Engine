@@ -1,0 +1,14 @@
+JobID|JobName|State|Elapsed|AllocCPUS
+1779886|gemwhu12-core|FAILED|00:17:39|40
+1779981|gemwhu12-models|COMPLETED|00:00:19|20
+1779989|gemwhu12-original|COMPLETED|00:03:03|2
+1780006|gemwhu12-verify|FAILED|00:01:18|8
+1780280|gemwhu12-link|COMPLETED|00:05:35|10
+1780346|gemwhu12-compat|COMPLETED|00:00:19|2
+1780347|gemwhu12-projection|FAILED|00:16:04|4
+1780379|gemwhu12-word|COMPLETED|00:01:57|2
+1780432|gemwhu12-mtval-wave|COMPLETED|00:00:40|2
+1780439|gemwhu12-mtval-fix|COMPLETED|00:29:41|5
+1780469|gemwhu12-fixed-wave|COMPLETED|00:00:40|1
+1780899|gemwhu12-proj-fix-seg|COMPLETED|00:17:34|4
+1780900|gemwhu12-proj-fix-word|COMPLETED|00:01:48|2

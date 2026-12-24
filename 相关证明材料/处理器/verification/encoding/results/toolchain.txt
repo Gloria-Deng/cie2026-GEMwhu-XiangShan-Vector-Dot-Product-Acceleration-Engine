@@ -1,0 +1,26 @@
+GNU assembler (xPack GNU RISC-V Embedded GCC x86_64) 2.43.1
+GNU objdump (xPack GNU RISC-V Embedded GCC x86_64) 2.43.1
+Assembler messages:
+Error: rv64gcv_zvdot4a8i0p7: unknown prefixed ISA extension `zvdot4a8i'
+{standard input}:2: Error: unrecognized opcode `vdot4a.vv v4,v9,v8'
+{standard input}: Assembler messages:
+{standard input}:2: Error: unrecognized opcode `vdot4a.vv v4,v9,v8'
+LLVM (http://llvm.org/):
+  LLVM version 17.0.6
+llvm-mc: error: unable to get target for 'riscv64', see --version and --triple.
+    80000070:	1694220b          	.insn	4, 0x1694220b
+    800000a8:	1a94220b          	.insn	4, 0x1a94220b
+    800000e0:	1694220b          	.insn	4, 0x1694220b
+    80000118:	b2942257          	.insn	4, 0xb2942257
+    80000070:	b2942257          	.insn	4, 0xb2942257
+    800000a8:	ba942257          	.insn	4, 0xba942257
+    800000e0:	b2942257          	.insn	4, 0xb2942257
+    80000118:	1694220b          	.insn	4, 0x1694220b
+
+GNU binutils 2.47 release source (https://ftp.gnu.org/gnu/binutils/binutils-2.47.tar.xz)
+Reviewed extension names zvdot4a*, Zvqdotq and instruction definitions MATCH_VDOT4A*, MASK_VDOT4A*.
+bfd/elfxx-riscv.c: 0 matches
+gas/config/tc-riscv.c: 0 matches
+include/opcode/riscv-opc.h: 0 matches
+opcodes/riscv-opc.c: 0 matches
+Other dot product extensions found in the same extension table: zvqwdota8i, zvqwbdota8i.

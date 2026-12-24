@@ -1,0 +1,9 @@
+model=iq4_nl.gguf
+weights=blk.0.attn_q.weight,blk.0.attn_k.weight,blk.0.attn_v.weight
+rows=864
+columns=288
+packed_weight_bytes=139968
+activation_bytes=306
+bos=1
+rms_epsilon=9.999999747378752e-06
+activation=layer-0 RMSNorm and Q8_0

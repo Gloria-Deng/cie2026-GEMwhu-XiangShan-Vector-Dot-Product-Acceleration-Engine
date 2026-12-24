@@ -1,0 +1,41 @@
+--- a/ggml/src/ggml-cpu/arch/riscv/quants.c
++++ b/ggml/src/ggml-cpu/arch/riscv/quants.c
+@@ -4,6 +4,13 @@
+ #include "ggml-impl.h"
+ #include "ggml-cpu.h"
+ #include "simd-mappings.h"
++
++#if defined(__riscv_v) && defined(GGML_GEMWHU_VDOT)
++#if GGML_GEMWHU_VDOT != 8 && GGML_GEMWHU_VDOT != 16
++#error GGML_GEMWHU_VDOT must be 8 or 16
++#endif
++#include "vdot_q8.h"
++#endif
+ 
+ #include "../../quants.h"
+ #include "../../ggml-cpu-impl.h"
+@@ -450,9 +457,16 @@
+     float sumf = 0;
+ 
+ #if defined(__riscv_v)
++#if !defined(GGML_GEMWHU_VDOT)
+     size_t vl = qk;
++#endif
+ 
+     for (; ib < nb; ++ib) {
++#if defined(GGML_GEMWHU_VDOT) && GGML_GEMWHU_VDOT == 8
++        int sumi = vdot8_dot(x[ib].qs, y[ib].qs);
++#elif defined(GGML_GEMWHU_VDOT) && GGML_GEMWHU_VDOT == 16
++        int sumi = vdotacc_dot(x[ib].qs, y[ib].qs);
++#else
+         // load elements
+         vint8m2_t bx_0 = __riscv_vle8_v_i8m2(x[ib].qs, vl);
+         vint8m2_t by_0 = __riscv_vle8_v_i8m2(y[ib].qs, vl);
+@@ -463,6 +477,7 @@
+         vint32m1_t v_sum = __riscv_vwredsum_vs_i16m4_i32m1(vw_mul, v_zero, vl);
+ 
+         int sumi = __riscv_vmv_x_s_i32m1_i32(v_sum);
++#endif
+ 
+         sumf += sumi*(GGML_CPU_FP16_TO_FP32(x[ib].d)*GGML_CPU_FP16_TO_FP32(y[ib].d));
+     }

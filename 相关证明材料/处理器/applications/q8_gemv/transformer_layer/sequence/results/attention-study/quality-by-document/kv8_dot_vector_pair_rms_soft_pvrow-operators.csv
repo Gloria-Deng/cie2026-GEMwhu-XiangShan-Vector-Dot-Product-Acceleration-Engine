@@ -1,0 +1,7 @@
+measure,max_error
+exp_error,0.0002010255473894329
+rms_error,0.130035400390625
+pair_error,0
+softmax_error,7.56978988647461e-05
+softmax_sum_error,8.344650268554688e-07
+value_error,0.05073952674865723

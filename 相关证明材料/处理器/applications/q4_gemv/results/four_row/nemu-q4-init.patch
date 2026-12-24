@@ -1,0 +1,60 @@
+diff --git a/src/isa/riscv64/include/isa-all-instr.h b/src/isa/riscv64/include/isa-all-instr.h
+--- a/src/isa/riscv64/include/isa-all-instr.h
++++ b/src/isa/riscv64/include/isa-all-instr.h
+@@ -154,7 +154,7 @@
+ 
+ 
+ #ifdef CONFIG_CUSTOM_VDOT
+-#define VDOT_INSTR_TERNARY(f) f(vdot) f(vdotacc) f(vdotq4lo) f(vdotq4hi)
++#define VDOT_INSTR_TERNARY(f) f(vdot) f(vdotacc) f(vdotq4lo) f(vdotq4hi) f(vdotq4init)
+ #else
+ #define VDOT_INSTR_TERNARY(f)
+ #endif
+diff --git a/src/isa/riscv64/instr/decode.c b/src/isa/riscv64/instr/decode.c
+--- a/src/isa/riscv64/instr/decode.c
++++ b/src/isa/riscv64/instr/decode.c
+@@ -101,6 +101,7 @@
+ #ifdef CONFIG_CUSTOM_VDOT
+   def_INSTR_IDTAB("000000? ????? ????? 010 ????? 00010 11", OP_V, vdotq4lo);
+   def_INSTR_IDTAB("000001? ????? ????? 010 ????? 00010 11", OP_V, vdotq4hi);
++  def_INSTR_IDTAB("000100? ????? ????? 010 ????? 00010 11", OP_V, vdotq4init);
+ #endif
+ #endif // CONFIG_RVV
+ #ifdef CONFIG_RV_AME
+diff --git a/src/isa/riscv64/instr/rvv/vcompute.h b/src/isa/riscv64/instr/rvv/vcompute.h
+--- a/src/isa/riscv64/instr/rvv/vcompute.h
++++ b/src/isa/riscv64/instr/rvv/vcompute.h
+@@ -279,14 +279,18 @@
+ 
+   unsigned count = VDOT_NLANES;
+   uint32_t acc = 0;
+-  if (accumulate) {
++  if (q4_shift >= 0) {
++    if (vl->val != 16) {
++      longjmp_exception(EX_II);
++    }
++    count = 16;
++  } else if (accumulate) {
+     if (vl->val != 8 && vl->val != 16) {
+       longjmp_exception(EX_II);
+     }
+-    if (q4_shift >= 0 && vl->val != 16) {
+-      longjmp_exception(EX_II);
+-    }
+     count = vl->val;
++  }
++  if (accumulate) {
+     rtlreg_t old;
+     get_vreg(id_dest->reg, 0, &old, 2, 0, 0, 0);
+     acc = (uint32_t)old;
+@@ -324,6 +328,10 @@
+ 
+ def_EHelper(vdotq4hi) {
+   exec_vdot_common(s, true, 4);
++}
++
++def_EHelper(vdotq4init) {
++  exec_vdot_common(s, false, 0);
+ }
+ #endif
+ 

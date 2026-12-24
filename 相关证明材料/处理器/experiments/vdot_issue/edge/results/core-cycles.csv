@@ -1,0 +1,26 @@
+workload,variant,identical_output_work,cycles,reference_clock_mhz,time_at_reference_clock_us,cycle_source
+Q4_0_QKV_one_token,wakeup_dual_simple_decode,864 FP32,54191,100,541.91,experiments/vdot_issue/results/qkv-wakeup_dual_simple_decode/seed-1/four_native_early_once_seed1.csv
+fixed8,wakeup_dual_simple_decode,256 dots,861,100,8.61,experiments/vdot_issue/results/wakeup_dual_simple_decode/measurements.csv
+independent16,wakeup_dual_simple_decode,256 dots,264,100,2.64,experiments/vdot_issue/results/wakeup_dual_simple_decode/measurements.csv
+q4_chain,wakeup_dual_simple_decode,256 dots,861,100,8.61,experiments/vdot_issue/results/wakeup_dual_simple_decode/measurements.csv
+Q4_0_QKV_one_token,late_before_replay_fix,864 FP32,53858,100,538.58,experiments/vdot_issue/results/qkv-late_wakeup_dual_simple_decode/seed-1/four_native_early_once_seed1.csv
+fixed8,late_before_replay_fix,256 dots,861,100,8.61,experiments/vdot_issue/results/late_wakeup_dual_simple_decode/measurements.csv
+independent16,late_before_replay_fix,256 dots,264,100,2.64,experiments/vdot_issue/results/late_wakeup_dual_simple_decode/measurements.csv
+q4_chain,late_before_replay_fix,256 dots,351,100,3.51,experiments/vdot_issue/results/late_wakeup_dual_simple_decode/measurements.csv
+Q8_0_QKV_1_tokens,rvv_outer,864 FP32,240139,100,2401.39,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_1_tokens,dot16,864 FP32,134876,100,1348.76,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_2_tokens,rvv_outer,1728 FP32,298475,100,2984.75,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_2_tokens,dot16,1728 FP32,264111,100,2641.11,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_3_tokens,rvv_outer,2592 FP32,538961,100,5389.61,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_3_tokens,dot16,2592 FP32,398684,100,3986.84,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_4_tokens,rvv_outer,3456 FP32,499030,100,4990.3,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_4_tokens,dot16,3456 FP32,531446,100,5314.46,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_8_tokens,rvv_outer,6912 FP32,998263,100,9982.63,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_8_tokens,dot16,6912 FP32,1061785,100,10617.85,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_16_tokens,rvv_outer,13824 FP32,1995971,100,19959.71,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q8_0_QKV_16_tokens,dot16,13824 FP32,2123069,100,21230.69,applications/q8_gemv/qkv_batch/measured_128868695/cycles.csv
+Q4_0_QKV_one_token,late_wakeup_dual_simple_decode,864 FP32,53858,100,538.58,experiments/vdot_issue/edge/results/late-qkv/four_native_early_once_seed1.csv
+pure,wakeup_dual_simple_decode,256 dots + 0 vmul,264,100,2.64,experiments/vdot_issue/edge/results/mixed/reference/cycles.csv
+mixed,wakeup_dual_simple_decode,256 dots + 128 vmul,418,100,4.18,experiments/vdot_issue/edge/results/mixed/reference/cycles.csv
+pure,late_wakeup_dual_simple_decode,256 dots + 0 vmul,264,100,2.64,experiments/vdot_issue/edge/results/mixed/late/cycles.csv
+mixed,late_wakeup_dual_simple_decode,256 dots + 128 vmul,418,100,4.18,experiments/vdot_issue/edge/results/mixed/late/cycles.csv

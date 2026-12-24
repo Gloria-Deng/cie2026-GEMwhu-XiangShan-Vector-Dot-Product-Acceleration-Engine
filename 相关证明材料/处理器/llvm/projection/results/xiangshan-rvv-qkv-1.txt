@@ -1,0 +1,6 @@
+Wuhan Slurm 4653621
+QKV_CYCLES=266447
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000040
+Core-0 instrCnt = 319,119, cycleCnt = 309,017, IPC = 1.032691
+Host time spent: 2,811,643ms

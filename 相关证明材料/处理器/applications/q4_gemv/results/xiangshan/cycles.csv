@@ -1,0 +1,4 @@
+method,seed,cycles,matched_fp32,ok_pc,output
+upstream_rvv,1,227096,864,0x8000003c,upstream_rvv_seed1.txt
+software_split,1,150064,864,0x8000003c,software_split_seed1.txt
+hardware_packed,1,134383,864,0x8000003c,hardware_packed_seed1.txt

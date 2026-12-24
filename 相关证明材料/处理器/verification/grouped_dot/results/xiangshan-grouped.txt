@@ -1,0 +1,6 @@
+NEMU grouped
+IMAGE PASS pc=0x80002ae8 instructions=2721
+XiangShan grouped
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80002ae8
+Core-0 instrCnt = 2,716, cycleCnt = 14,996, IPC = 0.181115

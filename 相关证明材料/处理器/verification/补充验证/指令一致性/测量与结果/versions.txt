@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+w=/tmp02/$USER/gemwhu-task06-20261127
+p=/project/$USER/vdot
+tool="$p/tools/riscv/xpack-riscv-none-elf-gcc-14.2.0-3/bin/riscv-none-elf-"
+printf '%s\n' 'ACT4 4.0.0 a7c99303516f4e668f7488f172043392e23b9dfd' \
+               'Sail RISC-V 0.10 a33475aeb80090127433b5a8b30e717edaa19e71'
+export PATH="$w/sail/bin:$PATH"
+sail --version
+"$w/custom-sail/build/c_emulator/sail_riscv_sim" --version
+"$w/python-pkg/bin/python3.13" --version
+"${tool}gcc" --version | sed -n '1p'
+"${tool}as" --version | sed -n '1p'
+cmake --version | sed -n '1p'
+"$p/tools/verilator/bin/verilator" --version
+sacct -n -X -j 4653469,4654277,4654387,4653439 -o JobID,State,Elapsed,ExitCode

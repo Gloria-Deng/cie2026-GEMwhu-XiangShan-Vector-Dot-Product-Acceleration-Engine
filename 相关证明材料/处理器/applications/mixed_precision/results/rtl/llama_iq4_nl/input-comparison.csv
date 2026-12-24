@@ -1,0 +1,2 @@
+model,context_capacity,new_tokens,prompt,tensor_matches,layer_route_matches,image_bytes
+llama_iq4_nl,1,1,1,57,42,18849536

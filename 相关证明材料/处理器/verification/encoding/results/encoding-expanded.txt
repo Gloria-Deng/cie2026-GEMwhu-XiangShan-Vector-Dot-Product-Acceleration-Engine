@@ -1,0 +1,12 @@
+competition NEMU
+[/project/chensiyuan/vdot/q4-stories15m-20261125/q4-build-4576488/NEMU/src/isa/riscv64/include/../instr/rvv/vcompute.h:269,exec_vdot_common] vdot.vv requires SEW=8, vtype.vsew=2
+[/project/chensiyuan/vdot/q4-stories15m-20261125/q4-build-4576488/NEMU/src/isa/riscv64/include/../instr/rvv/vcompute.h:273,exec_vdot_common] vdot.vv is defined unmasked, but vm=0
+IMAGE PASS pc=0x800001e8 instructions=158
+competition XiangShan
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x800001e8
+Core-0 instrCnt = 158, cycleCnt = 5,024, IPC = 0.031449
+general NEMU
+[/project/chensiyuan/vdot/gemwhu-lowbit-02-20261126/standalone-nemu/src/isa/riscv64/include/../instr/rvv/vcompute.h:273,exec_vdot_common] vdot.vv requires SEW=8, vtype.vsew=2
+[/project/chensiyuan/vdot/gemwhu-lowbit-02-20261126/standalone-nemu/src/isa/riscv64/include/../instr/rvv/vcompute.h:277,exec_vdot_common] vdot.vv is defined unmasked, but vm=0
+IMAGE PASS pc=0x800001e8 instructions=158

@@ -1,0 +1,1741 @@
+[INFO CTS-0050] Root buffer is BUF_X8.
+[INFO CTS-0051] Sink buffer is BUF_X8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    BUF_X2
+                    BUF_X4
+                    BUF_X8
+[INFO CTS-0049] Characterization buffer is BUF_X8.
+[INFO CTS-0007] Net "clock" found for clock "core".
+[INFO CTS-0011]  Clock net "clock" for macros has 127 sinks.
+[INFO CTS-0011]  Clock net "clock_regs" for registers has 605190 sinks.
+[INFO CTS-0010]  Clock net "memBlock/inner_ptw/ptw.cache.ClockGate_1.Q" has 4723 sinks.
+[INFO CTS-0010]  Clock net "memBlock/inner_ptw/ptw.cache.ClockGate.Q" has 1904 sinks.
+[INFO CTS-0010]  Clock net "memBlock/inner_ptw/ptw.bitmapcache.ClockGate.Q" has 376 sinks.
+[INFO CTS-0010]  Clock net "memBlock/inner_prefetcherOpt.pht.pht_ram.array.RW0_clk" has 5 sinks.
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_3.tag_arrays_1.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_3.tag_arrays_0.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_2.tag_arrays_1.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_2.tag_arrays_0.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_1.tag_arrays_1.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_1.tag_arrays_0.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_0.tag_arrays_1.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.tagArray.array_0.tag_arrays_0.tag_array.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_7.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_7.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_7.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_7.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_6.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_6.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_6.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_6.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_5.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_5.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_5.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_5.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_4.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_4.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_4.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_4.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_3.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_3.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_3.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_3.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_2.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_2.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_2.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_2.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_1.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_1.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_1.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_1.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_0.data_bank_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_0.data_bank_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_0.data_bank_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "memBlock\/inner_dcache\/dcache.bankedDataArray.data_banks_0_0.data_bank_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_icache\/metaArray.tagArrays_1.array_0_1_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_icache\/metaArray.tagArrays_1.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_icache\/metaArray.tagArrays_0.array_0_1_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_icache\/metaArray.tagArrays_0.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_3.us.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_3.table_banks_3.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_3.table_banks_2.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_3.table_banks_1.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_3.table_banks_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_2.us.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_2.table_banks_3.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_2.table_banks_2.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_2.table_banks_1.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_2.table_banks_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_1.us.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_1.table_banks_3.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_1.table_banks_2.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_1.table_banks_1.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_1.table_banks_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_0.us.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_0.table_banks_3.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_0.table_banks_2.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_0.table_banks_1.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.tables_0.table_banks_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_3.table_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_3.table_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_2.table_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_2.table_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_1.table_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_1.table_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_0.table_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.scTables_0.table_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.bt.bt_1.array.array_1_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.bt.bt_1.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.bt.bt_0.array.array_1_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.tage.bt.bt_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_4.table_0.array.array_0_0_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_4.table_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_3.table_0.array.array_0_0_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_3.table_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_2.table_0.array.array_0_0_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_2.table_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_1.table_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ittage.tables_0.table_0.array.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_7.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_6.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_5.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_4.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_3.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_2.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_1.array.RW0_clk" has 1 sinks. Skipping...
+[WARNING CTS-0041] Net "frontend\/inner_bpu\/predictors.ftb.ftbBank.ftb.array_0_0_0.array.RW0_clk" has 1 sinks. Skipping...
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_4.ClockGate_1.Q" has 9463 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_4.ClockGate.Q" has 2303 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_3.ClockGate.Q" has 3373 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_2.ClockGate_2.Q" has 460 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_2.ClockGate_1.Q" has 698 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_2.ClockGate.Q" has 3240 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_1.ClockGate_2.Q" has 1691 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_1.ClockGate_1.Q" has 2080 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus_1.ClockGate.Q" has 3373 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus.ClockGate_4.Q" has 460 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus.ClockGate_3.Q" has 2299 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus.ClockGate_2.Q" has 1667 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus.ClockGate_1.Q" has 698 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_vfExuBlock/exus.ClockGate.Q" has 3240 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus_7.ClockGate_2.Q" has 1450 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus_7.ClockGate_1.Q" has 106 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus_7.ClockGate.Q" has 20179 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus_5.ClockGate.Q" has 142 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus_2.Bku.clmulModule.clock" has 1359 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus_2.ClockGate.Q" has 2528 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus.Bku.clmulModule.clock" has 1359 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_intExuBlock/exus.ClockGate.Q" has 2528 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus_4.ClockGate_1.Q" has 1446 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus_4.ClockGate.Q" has 963 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus_3.ClockGate.Q" has 665 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus_2.ClockGate_1.Q" has 1446 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus_2.ClockGate.Q" has 963 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus_1.ClockGate.Q" has 665 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus.ClockGate_2.Q" has 1446 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus.ClockGate_1.Q" has 494 sinks.
+[INFO CTS-0010]  Clock net "backend/inner_fpExuBlock/exus.ClockGate.Q" has 963 sinks.
+[INFO CTS-0008] TritonCTS found 37 clock nets.
+[INFO CTS-0097] Characterization used 3 buffer(s) types.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clock.
+[INFO CTS-0028]  Total number of sinks: 127.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(1144295, 141260), (10612755, 10999660)].
+[INFO CTS-0024]  Normalized sink region: [(81.7354, 10.09), (758.054, 785.69)].
+[INFO CTS-0025]     Width:  676.3186.
+[INFO CTS-0026]     Height: 775.6000.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 64
+    Sub-region size: 676.3186 X 387.8000
+[INFO CTS-0034]     Segment length (rounded): 194.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 32
+    Sub-region size: 338.1593 X 387.8000
+[INFO CTS-0034]     Segment length (rounded): 170.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 338.1593 X 193.9000
+[INFO CTS-0034]     Segment length (rounded): 96.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 169.0796 X 193.9000
+[INFO CTS-0034]     Segment length (rounded): 84.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 127.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clock_regs.
+[INFO CTS-0028]  Total number of sinks: 605190.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 31475.
+[INFO CTS-0024]  Normalized sink region: [(4.17677, 3.99512), (855.903, 855.88)].
+[INFO CTS-0025]     Width:  851.7266.
+[INFO CTS-0026]     Height: 851.8849.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 15738
+    Sub-region size: 851.7266 X 425.9424
+[INFO CTS-0034]     Segment length (rounded): 212.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 7869
+    Sub-region size: 425.8633 X 425.9424
+[INFO CTS-0034]     Segment length (rounded): 212.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 3935
+    Sub-region size: 425.8633 X 212.9712
+[INFO CTS-0034]     Segment length (rounded): 106.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 1968
+    Sub-region size: 212.9316 X 212.9712
+[INFO CTS-0034]     Segment length (rounded): 106.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 984
+    Sub-region size: 212.9316 X 106.4856
+[INFO CTS-0034]     Segment length (rounded): 54.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 492
+    Sub-region size: 106.4658 X 106.4856
+[INFO CTS-0034]     Segment length (rounded): 54.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 246
+    Sub-region size: 106.4658 X 53.2428
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 8
+    Direction: Horizontal
+    Sinks per sub-region: 123
+    Sub-region size: 53.2329 X 53.2428
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 9
+    Direction: Vertical
+    Sinks per sub-region: 62
+    Sub-region size: 53.2329 X 26.6214
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 10
+    Direction: Horizontal
+    Sinks per sub-region: 31
+    Sub-region size: 26.6165 X 26.6214
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 11
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 26.6165 X 13.3107
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 12
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 13.3082 X 13.3107
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 31475.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net memBlock\/inner_ptw\/ptw.cache.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 4723.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 214.
+[INFO CTS-0024]  Normalized sink region: [(237.827, 110.9), (292.696, 156.685)].
+[INFO CTS-0025]     Width:  54.8695.
+[INFO CTS-0026]     Height: 45.7855.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 107
+    Sub-region size: 27.4348 X 45.7855
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 54
+    Sub-region size: 27.4348 X 22.8927
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 27
+    Sub-region size: 13.7174 X 22.8927
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 13.7174 X 11.4464
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 214.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net memBlock\/inner_ptw\/ptw.cache.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 1904.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 85.
+[INFO CTS-0024]  Normalized sink region: [(9.65786, 79.79), (840.782, 104.62)].
+[INFO CTS-0025]     Width:  831.1242.
+[INFO CTS-0026]     Height: 24.8298.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 43
+    Sub-region size: 415.5621 X 24.8298
+[INFO CTS-0034]     Segment length (rounded): 208.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 22
+    Sub-region size: 415.5621 X 12.4149
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 207.7811 X 12.4149
+[INFO CTS-0034]     Segment length (rounded): 104.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 85.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net memBlock\/inner_ptw\/ptw.bitmapcache.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 376.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 19.
+[INFO CTS-0024]  Normalized sink region: [(692.053, 68.8154), (762.214, 78.3109)].
+[INFO CTS-0025]     Width:  70.1614.
+[INFO CTS-0026]     Height: 9.4955.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 10
+    Sub-region size: 35.0807 X 9.4955
+[INFO CTS-0034]     Segment length (rounded): 18.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 19.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net memBlock\/inner_prefetcherOpt.pht.pht_ram.array.RW0_clk.
+[INFO CTS-0028]  Total number of sinks: 5.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(9088470, 1076180), (9525030, 1076180)].
+[INFO CTS-0024]  Normalized sink region: [(649.176, 76.87), (680.359, 76.87)].
+[INFO CTS-0025]     Width:  31.1829.
+[INFO CTS-0026]     Height: 0.0000.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 3
+    Sub-region size: 15.5914 X 0.0000
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 5.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_4.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 9463.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 480.
+[INFO CTS-0024]  Normalized sink region: [(402.325, 597.632), (624.684, 855.365)].
+[INFO CTS-0025]     Width:  222.3589.
+[INFO CTS-0026]     Height: 257.7329.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 240
+    Sub-region size: 222.3589 X 128.8665
+[INFO CTS-0034]     Segment length (rounded): 64.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 120
+    Sub-region size: 111.1795 X 128.8665
+[INFO CTS-0034]     Segment length (rounded): 56.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 60
+    Sub-region size: 111.1795 X 64.4332
+[INFO CTS-0034]     Segment length (rounded): 32.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 30
+    Sub-region size: 55.5897 X 64.4332
+[INFO CTS-0034]     Segment length (rounded): 28.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 15
+    Sub-region size: 55.5897 X 32.2166
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 27.7949 X 32.2166
+[INFO CTS-0034]     Segment length (rounded): 14.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 480.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_4.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 2303.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 159.
+[INFO CTS-0024]  Normalized sink region: [(405.433, 597.8), (639.467, 807.666)].
+[INFO CTS-0025]     Width:  234.0339.
+[INFO CTS-0026]     Height: 209.8661.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 80
+    Sub-region size: 117.0169 X 209.8661
+[INFO CTS-0034]     Segment length (rounded): 58.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 40
+    Sub-region size: 117.0169 X 104.9331
+[INFO CTS-0034]     Segment length (rounded): 52.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 20
+    Sub-region size: 58.5085 X 104.9331
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 58.5085 X 52.4665
+[INFO CTS-0034]     Segment length (rounded): 26.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 159.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_3.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 3373.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 177.
+[INFO CTS-0024]  Normalized sink region: [(576.584, 709.972), (650.579, 767.757)].
+[INFO CTS-0025]     Width:  73.9949.
+[INFO CTS-0026]     Height: 57.7850.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 89
+    Sub-region size: 36.9974 X 57.7850
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 45
+    Sub-region size: 36.9974 X 28.8925
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 23
+    Sub-region size: 18.4987 X 28.8925
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 12
+    Sub-region size: 18.4987 X 14.4462
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 177.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_2.ClockGate_2.Q.
+[INFO CTS-0028]  Total number of sinks: 460.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 23.
+[INFO CTS-0024]  Normalized sink region: [(703.424, 679.667), (738.611, 698.209)].
+[INFO CTS-0025]     Width:  35.1873.
+[INFO CTS-0026]     Height: 18.5424.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 17.5936 X 18.5424
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 23.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_2.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 698.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 37.
+[INFO CTS-0024]  Normalized sink region: [(719.672, 696.039), (752.765, 722.238)].
+[INFO CTS-0025]     Width:  33.0931.
+[INFO CTS-0026]     Height: 26.1994.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 19
+    Sub-region size: 16.5466 X 26.1994
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 16.5466 X 13.0997
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 37.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_2.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 3240.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 169.
+[INFO CTS-0024]  Normalized sink region: [(727.607, 647.274), (822.323, 713.699)].
+[INFO CTS-0025]     Width:  94.7166.
+[INFO CTS-0026]     Height: 66.4254.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 85
+    Sub-region size: 47.3583 X 66.4254
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 43
+    Sub-region size: 47.3583 X 33.2127
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 22
+    Sub-region size: 23.6791 X 33.2127
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 23.6791 X 16.6063
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 169.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_1.ClockGate_2.Q.
+[INFO CTS-0028]  Total number of sinks: 1691.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 83.
+[INFO CTS-0024]  Normalized sink region: [(475.736, 672.28), (534.831, 703.867)].
+[INFO CTS-0025]     Width:  59.0957.
+[INFO CTS-0026]     Height: 31.5869.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 42
+    Sub-region size: 29.5478 X 31.5869
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 21
+    Sub-region size: 29.5478 X 15.7935
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 11
+    Sub-region size: 14.7739 X 15.7935
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 83.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_1.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 2080.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 105.
+[INFO CTS-0024]  Normalized sink region: [(444.826, 691.545), (487.017, 743.667)].
+[INFO CTS-0025]     Width:  42.1910.
+[INFO CTS-0026]     Height: 52.1218.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 53
+    Sub-region size: 42.1910 X 26.0609
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 27
+    Sub-region size: 21.0955 X 26.0609
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 21.0955 X 13.0304
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 105.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus_1.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 3373.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 173.
+[INFO CTS-0024]  Normalized sink region: [(477.149, 709.323), (556.121, 769.614)].
+[INFO CTS-0025]     Width:  78.9726.
+[INFO CTS-0026]     Height: 60.2915.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 87
+    Sub-region size: 39.4863 X 60.2915
+[INFO CTS-0034]     Segment length (rounded): 20.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 44
+    Sub-region size: 39.4863 X 30.1458
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 22
+    Sub-region size: 19.7431 X 30.1458
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 19.7431 X 15.0729
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 173.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus.ClockGate_4.Q.
+[INFO CTS-0028]  Total number of sinks: 460.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 26.
+[INFO CTS-0024]  Normalized sink region: [(677.092, 748.114), (704.678, 778.004)].
+[INFO CTS-0025]     Width:  27.5855.
+[INFO CTS-0026]     Height: 29.8895.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 13
+    Sub-region size: 27.5855 X 14.9448
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 26.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus.ClockGate_3.Q.
+[INFO CTS-0028]  Total number of sinks: 2299.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 115.
+[INFO CTS-0024]  Normalized sink region: [(651.835, 704.914), (722.437, 757.543)].
+[INFO CTS-0025]     Width:  70.6024.
+[INFO CTS-0026]     Height: 52.6293.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 58
+    Sub-region size: 35.3012 X 52.6293
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 29
+    Sub-region size: 35.3012 X 26.3146
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 15
+    Sub-region size: 17.6506 X 26.3146
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 8
+    Sub-region size: 17.6506 X 13.1573
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 115.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus.ClockGate_2.Q.
+[INFO CTS-0028]  Total number of sinks: 1667.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 97.
+[INFO CTS-0024]  Normalized sink region: [(650.129, 786.811), (724.977, 839.143)].
+[INFO CTS-0025]     Width:  74.8478.
+[INFO CTS-0026]     Height: 52.3319.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 49
+    Sub-region size: 37.4239 X 52.3319
+[INFO CTS-0034]     Segment length (rounded): 18.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 25
+    Sub-region size: 37.4239 X 26.1660
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 13
+    Sub-region size: 18.7119 X 26.1660
+[INFO CTS-0034]     Segment length (rounded): 10.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 97.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 698.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 38.
+[INFO CTS-0024]  Normalized sink region: [(645.229, 756.025), (683.319, 784.68)].
+[INFO CTS-0025]     Width:  38.0903.
+[INFO CTS-0026]     Height: 28.6553.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 19
+    Sub-region size: 19.0452 X 28.6553
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 19.0452 X 14.3276
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 38.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_vfExuBlock\/exus.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 3240.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 156.
+[INFO CTS-0024]  Normalized sink region: [(713.087, 746.049), (767.168, 845.32)].
+[INFO CTS-0025]     Width:  54.0804.
+[INFO CTS-0026]     Height: 99.2711.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 78
+    Sub-region size: 54.0804 X 49.6356
+[INFO CTS-0034]     Segment length (rounded): 24.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 39
+    Sub-region size: 27.0402 X 49.6356
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 20
+    Sub-region size: 27.0402 X 24.8178
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 10
+    Sub-region size: 13.5201 X 24.8178
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 156.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus_7.ClockGate_2.Q.
+[INFO CTS-0028]  Total number of sinks: 1450.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 55.
+[INFO CTS-0024]  Normalized sink region: [(252.628, 267.506), (304.528, 520.878)].
+[INFO CTS-0025]     Width:  51.8995.
+[INFO CTS-0026]     Height: 253.3718.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 28
+    Sub-region size: 51.8995 X 126.6859
+[INFO CTS-0034]     Segment length (rounded): 64.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 14
+    Sub-region size: 25.9497 X 126.6859
+[INFO CTS-0034]     Segment length (rounded): 12.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 55.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus_7.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 106.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(3516710, 3770340), (5009350, 7300830)].
+[INFO CTS-0024]  Normalized sink region: [(251.194, 269.31), (357.811, 521.488)].
+[INFO CTS-0025]     Width:  106.6171.
+[INFO CTS-0026]     Height: 252.1779.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 53
+    Sub-region size: 106.6171 X 126.0889
+[INFO CTS-0034]     Segment length (rounded): 64.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 27
+    Sub-region size: 53.3086 X 126.0889
+[INFO CTS-0034]     Segment length (rounded): 26.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 14
+    Sub-region size: 53.3086 X 63.0445
+[INFO CTS-0034]     Segment length (rounded): 32.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 106.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus_7.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 20179.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 920.
+[INFO CTS-0024]  Normalized sink region: [(242.102, 260.759), (404.722, 521.054)].
+[INFO CTS-0025]     Width:  162.6195.
+[INFO CTS-0026]     Height: 260.2952.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 460
+    Sub-region size: 162.6195 X 130.1476
+[INFO CTS-0034]     Segment length (rounded): 66.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 230
+    Sub-region size: 81.3097 X 130.1476
+[INFO CTS-0034]     Segment length (rounded): 40.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 115
+    Sub-region size: 81.3097 X 65.0738
+[INFO CTS-0034]     Segment length (rounded): 32.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 58
+    Sub-region size: 40.6549 X 65.0738
+[INFO CTS-0034]     Segment length (rounded): 20.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 29
+    Sub-region size: 40.6549 X 32.5369
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 15
+    Sub-region size: 20.3274 X 32.5369
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 7
+    Direction: Vertical
+    Sinks per sub-region: 8
+    Sub-region size: 20.3274 X 16.2684
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 920.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus_5.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 142.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0023]  Original sink region: [(3187620, 8414980), (3311880, 8737540)].
+[INFO CTS-0024]  Normalized sink region: [(227.687, 601.07), (236.563, 624.11)].
+[INFO CTS-0025]     Width:  8.8757.
+[INFO CTS-0026]     Height: 23.0400.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 71
+    Sub-region size: 8.8757 X 11.5200
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 36
+    Sub-region size: 4.4379 X 11.5200
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 18
+    Sub-region size: 4.4379 X 5.7600
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 9
+    Sub-region size: 2.2189 X 5.7600
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 142.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus_2.Bku.clmulModule.clock.
+[INFO CTS-0028]  Total number of sinks: 1359.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 78.
+[INFO CTS-0024]  Normalized sink region: [(215.722, 553.252), (259.653, 601.353)].
+[INFO CTS-0025]     Width:  43.9307.
+[INFO CTS-0026]     Height: 48.1014.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 39
+    Sub-region size: 43.9307 X 24.0507
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 20
+    Sub-region size: 21.9654 X 24.0507
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 21.9654 X 12.0253
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 78.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus_2.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 2528.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 125.
+[INFO CTS-0024]  Normalized sink region: [(188.231, 561.302), (226.917, 618.171)].
+[INFO CTS-0025]     Width:  38.6857.
+[INFO CTS-0026]     Height: 56.8698.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 63
+    Sub-region size: 38.6857 X 28.4349
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 32
+    Sub-region size: 19.3429 X 28.4349
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 16
+    Sub-region size: 19.3429 X 14.2175
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 8
+    Sub-region size: 9.6714 X 14.2175
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 125.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus.Bku.clmulModule.clock.
+[INFO CTS-0028]  Total number of sinks: 1359.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 77.
+[INFO CTS-0024]  Normalized sink region: [(189.11, 326.943), (240.33, 367.18)].
+[INFO CTS-0025]     Width:  51.2197.
+[INFO CTS-0026]     Height: 40.2366.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 39
+    Sub-region size: 25.6098 X 40.2366
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 20
+    Sub-region size: 25.6098 X 20.1183
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 10
+    Sub-region size: 12.8049 X 20.1183
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 77.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_intExuBlock\/exus.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 2528.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 119.
+[INFO CTS-0024]  Normalized sink region: [(241.089, 341.472), (304.87, 376.89)].
+[INFO CTS-0025]     Width:  63.7813.
+[INFO CTS-0026]     Height: 35.4188.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 60
+    Sub-region size: 31.8907 X 35.4188
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 30
+    Sub-region size: 31.8907 X 17.7094
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 15
+    Sub-region size: 15.9453 X 17.7094
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 8
+    Sub-region size: 15.9453 X 8.8547
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 119.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus_4.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 1446.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 75.
+[INFO CTS-0024]  Normalized sink region: [(195.182, 620.55), (233.224, 660.335)].
+[INFO CTS-0025]     Width:  38.0428.
+[INFO CTS-0026]     Height: 39.7853.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 38
+    Sub-region size: 38.0428 X 19.8927
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 19
+    Sub-region size: 19.0214 X 19.8927
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 19.0214 X 9.9463
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 75.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus_4.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 963.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 45.
+[INFO CTS-0024]  Normalized sink region: [(169.831, 610.749), (196.417, 656.291)].
+[INFO CTS-0025]     Width:  26.5858.
+[INFO CTS-0026]     Height: 45.5419.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 23
+    Sub-region size: 26.5858 X 22.7710
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 13.2929 X 22.7710
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 45.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus_3.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 665.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 35.
+[INFO CTS-0024]  Normalized sink region: [(147.056, 586.891), (260.479, 625.724)].
+[INFO CTS-0025]     Width:  113.4226.
+[INFO CTS-0026]     Height: 38.8329.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 18
+    Sub-region size: 56.7113 X 38.8329
+[INFO CTS-0034]     Segment length (rounded): 28.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 9
+    Sub-region size: 56.7113 X 19.4164
+[INFO CTS-0034]     Segment length (rounded): 10.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 35.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus_2.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 1446.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 30 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 76.
+[INFO CTS-0024]  Normalized sink region: [(96.3736, 639.899), (135.756, 687.68)].
+[INFO CTS-0025]     Width:  39.3829.
+[INFO CTS-0026]     Height: 47.7805.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 38
+    Sub-region size: 39.3829 X 23.8902
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 19
+    Sub-region size: 19.6914 X 23.8902
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 10
+    Sub-region size: 19.6914 X 11.9451
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 76.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus_2.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 963.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 48.
+[INFO CTS-0024]  Normalized sink region: [(139.233, 629.567), (166.81, 658.683)].
+[INFO CTS-0025]     Width:  27.5768.
+[INFO CTS-0026]     Height: 29.1168.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 24
+    Sub-region size: 27.5768 X 14.5584
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 13.7884 X 14.5584
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 48.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus_1.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 665.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 45.
+[INFO CTS-0024]  Normalized sink region: [(210.809, 602.901), (334.422, 709.466)].
+[INFO CTS-0025]     Width:  123.6131.
+[INFO CTS-0026]     Height: 106.5646.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 23
+    Sub-region size: 61.8065 X 106.5646
+[INFO CTS-0034]     Segment length (rounded): 30.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 12
+    Sub-region size: 61.8065 X 53.2823
+[INFO CTS-0034]     Segment length (rounded): 26.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 45.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus.ClockGate_2.Q.
+[INFO CTS-0028]  Total number of sinks: 1446.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 77.
+[INFO CTS-0024]  Normalized sink region: [(235.871, 683.642), (289.321, 730.966)].
+[INFO CTS-0025]     Width:  53.4504.
+[INFO CTS-0026]     Height: 47.3231.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 39
+    Sub-region size: 26.7252 X 47.3231
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 20
+    Sub-region size: 26.7252 X 23.6616
+[INFO CTS-0034]     Segment length (rounded): 12.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 10
+    Sub-region size: 13.3626 X 23.6616
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 77.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus.ClockGate_1.Q.
+[INFO CTS-0028]  Total number of sinks: 494.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 10 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 26.
+[INFO CTS-0024]  Normalized sink region: [(292.072, 683.672), (324.685, 711.804)].
+[INFO CTS-0025]     Width:  32.6127.
+[INFO CTS-0026]     Height: 28.1315.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 13
+    Sub-region size: 16.3064 X 28.1315
+[INFO CTS-0034]     Segment length (rounded): 8.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 26.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 237 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net backend\/inner_fpExuBlock\/exus.ClockGate.Q.
+[INFO CTS-0028]  Total number of sinks: 963.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 14000  dbu (7 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 43.
+[INFO CTS-0024]  Normalized sink region: [(262.654, 681.608), (301.18, 701.872)].
+[INFO CTS-0025]     Width:  38.5257.
+[INFO CTS-0026]     Height: 20.2640.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 22
+    Sub-region size: 19.2629 X 20.2640
+[INFO CTS-0034]     Segment length (rounded): 10.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 11
+    Sub-region size: 19.2629 X 10.1320
+[INFO CTS-0034]     Segment length (rounded): 6.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 43.
+[INFO CTS-0018]     Created 105 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 18.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 18.
+[INFO CTS-0015]     Created 105 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:2, 5:1, 6:3, 7:1, 8:2, 9:4, 10:1, 13:1, 14:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 37283 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 29.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 30.
+[INFO CTS-0015]     Created 37283 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:5, 2:101, 3:254, 4:513, 5:468, 6:552, 7:485, 8:500, 9:491, 10:528, 11:516, 12:713, 13:805, 14:1076, 15:1485, 16:2096, 17:2716, 18:3188, 19:3555, 20:3639, 21:3350, 22:2790, 23:2143, 24:1439, 25:1004, 26:614, 27:313, 28:140, 29:51, 30:23, 31:6, 32:3..
+[INFO CTS-0017]     Max level of the clock tree: 12.
+[INFO CTS-0018]     Created 235 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 235 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 9:1, 10:1, 12:4, 13:1, 14:6, 15:7, 16:5, 17:8, 18:8, 19:12, 20:18, 21:34, 22:27, 23:32, 24:26, 25:14, 26:13, 27:4, 28:7, 29:1, 31:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 129 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 11.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 12.
+[INFO CTS-0015]     Created 129 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:17, 3:2, 4:2, 5:1, 6:2, 7:1, 8:4, 9:3, 10:3, 11:3, 12:1, 13:1, 16:1, 17:1, 18:1, 20:3, 21:1, 23:1, 27:1, 28:2, 30:2, 31:1, 32:5, 33:4, 34:3, 36:3, 37:3, 38:1, 39:6, 40:3, 41:1, 42:2, 43:1, 44:4, 45:1, 46:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 22 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 22 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:2, 7:1, 9:1, 10:3, 11:1, 18:1, 19:2, 21:1, 24:1, 25:1, 28:2, 29:2, 31:2, 32:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 3 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 3 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 3:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 609 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 9.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 9.
+[INFO CTS-0015]     Created 609 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:3, 4:9, 5:5, 6:14, 7:7, 8:14, 9:8, 10:9, 11:6, 12:7, 13:6, 14:10, 15:16, 16:23, 17:29, 18:57, 19:50, 20:62, 21:59, 22:46, 23:32, 24:24, 25:32, 26:14, 27:2..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0018]     Created 192 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 7.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 7.
+[INFO CTS-0015]     Created 192 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 4:2, 5:2, 6:2, 7:5, 8:1, 9:9, 10:10, 11:10, 12:10, 13:17, 14:19, 15:22, 16:17, 17:17, 18:13, 19:8, 20:7, 23:1, 24:1, 25:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 198 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 198 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 7:4, 8:1, 9:3, 10:3, 11:7, 12:4, 13:5, 14:10, 15:11, 16:12, 17:11, 18:17, 19:18, 20:16, 21:17, 22:18, 23:13, 24:10, 25:4, 26:3, 27:2, 28:1, 29:1, 30:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 26 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 26 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 10:3, 12:1, 13:2, 16:1, 18:2, 20:3, 21:2, 22:2, 23:4, 24:3, 26:1, 27:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 42 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 42 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:1, 9:1, 10:3, 12:2, 13:2, 14:2, 15:2, 16:4, 17:2, 19:5, 20:1, 21:5, 22:2, 23:3, 24:3, 25:2, 27:1..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 190 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 190 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:1, 6:3, 7:2, 8:3, 9:4, 10:6, 11:6, 12:7, 13:5, 14:7, 15:8, 16:7, 17:7, 18:11, 19:17, 20:11, 21:18, 22:14, 23:17, 24:16, 25:8, 26:5, 27:1, 29:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 92 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 92 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:1, 9:2, 10:2, 11:3, 12:2, 13:2, 14:4, 16:4, 17:3, 18:7, 19:15, 20:5, 21:10, 22:4, 23:8, 24:8, 25:4, 26:2, 27:3, 28:2..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 118 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 118 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:1, 9:1, 10:2, 11:1, 12:3, 13:3, 14:4, 15:6, 16:4, 17:13, 18:7, 19:6, 20:12, 21:10, 22:10, 23:13, 24:8, 25:5, 26:3, 27:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 194 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 194 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:2, 8:1, 9:2, 10:4, 11:8, 12:9, 13:7, 14:10, 15:6, 16:6, 17:10, 18:19, 19:19, 20:12, 21:14, 22:11, 23:19, 24:10, 25:5, 26:6, 27:6, 28:1, 29:2..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 29 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 29 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 12:2, 13:1, 14:4, 15:3, 16:1, 17:3, 18:1, 19:6, 20:3, 21:1, 22:1, 23:2..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 136 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 136 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 4:1, 5:4, 6:3, 7:3, 8:1, 9:3, 10:3, 11:3, 12:3, 13:2, 14:4, 15:3, 16:4, 17:7, 18:7, 19:7, 20:5, 21:13, 22:13, 23:18, 24:12, 25:5, 26:3, 27:3..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 110 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 110 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 7:1, 8:1, 9:3, 10:4, 11:6, 12:9, 13:6, 14:4, 15:4, 16:9, 17:9, 18:8, 19:6, 20:11, 21:8, 22:8, 23:2, 24:4, 25:1, 28:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 43 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 43 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:1, 7:1, 8:1, 9:1, 10:1, 11:4, 13:2, 14:2, 15:1, 17:1, 18:5, 19:6, 20:3, 21:4, 22:3, 23:1, 24:3, 28:1, 29:1..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 177 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 177 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 6:2, 7:2, 8:1, 9:6, 10:5, 11:4, 12:7, 13:6, 14:3, 15:4, 16:6, 17:7, 18:9, 19:4, 20:10, 21:11, 22:15, 23:18, 24:16, 25:11, 26:4, 27:9, 28:7, 29:4..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 64 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 5.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 64 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 7:1, 8:2, 10:1, 12:1, 14:1, 17:1, 21:4, 23:1, 25:4, 26:8, 27:7, 28:6, 29:3, 30:6, 31:5, 32:2, 33:3, 34:1, 36:1..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 17 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 5.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 5.
+[INFO CTS-0015]     Created 17 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:1, 9:1, 10:2, 15:1, 16:2, 22:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 1145 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 9.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 9.
+[INFO CTS-0015]     Created 1145 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:6, 4:18, 5:14, 6:19, 7:21, 8:23, 9:17, 10:22, 11:5, 12:3, 13:6, 14:5, 15:9, 16:10, 17:14, 18:28, 19:57, 20:88, 21:110, 22:126, 23:154, 24:119, 25:84, 26:46, 27:20, 28:15, 29:5, 30:3, 31:1..
+[INFO CTS-0017]     Max level of the clock tree: 7.
+[INFO CTS-0018]     Created 17 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 2.
+[INFO CTS-0015]     Created 17 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 6:1, 7:2, 8:2, 9:5, 10:3, 11:1, 16:1..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 91 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 91 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:1, 8:2, 9:1, 10:3, 11:2, 12:2, 13:7, 14:7, 15:4, 16:15, 17:3, 18:9, 19:8, 20:7, 21:6, 22:1, 23:4, 24:4..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 146 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 146 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:1, 6:3, 7:2, 8:5, 9:2, 10:3, 12:3, 14:1, 15:1, 16:4, 17:7, 18:13, 19:15, 20:22, 21:20, 22:16, 23:12, 24:6, 25:3, 27:2..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 90 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 90 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:4, 9:3, 10:3, 11:1, 12:3, 13:4, 14:2, 15:5, 16:11, 17:11, 18:7, 19:10, 20:7, 21:2, 22:3, 23:1, 24:6, 25:1, 26:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 144 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 144 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:1, 5:2, 6:2, 7:1, 8:4, 9:7, 15:2, 16:3, 17:6, 18:6, 19:8, 20:14, 21:18, 22:20, 23:17, 24:16, 25:4, 26:2, 27:2..
+[INFO CTS-0017]     Max level of the clock tree: 4.
+[INFO CTS-0018]     Created 88 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 88 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:3, 9:5, 10:2, 12:1, 13:3, 14:2, 15:3, 16:6, 17:4, 18:5, 19:6, 20:7, 21:15, 22:9, 23:5, 24:5, 26:2..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 50 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 50 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 10:2, 11:1, 12:1, 13:5, 16:4, 17:1, 19:4, 20:3, 21:2, 22:4, 23:6, 24:2, 25:3, 26:7, 27:3, 29:1..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 42 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 42 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:2, 7:1, 8:2, 9:1, 10:2, 12:1, 15:1, 16:3, 17:1, 18:4, 19:1, 21:5, 22:4, 23:4, 24:5, 25:2..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 89 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 89 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:1, 7:1, 8:1, 9:3, 10:2, 11:2, 12:3, 13:1, 14:2, 15:4, 16:3, 17:8, 18:10, 19:9, 20:10, 21:5, 22:9, 23:2, 24:2, 25:1, 26:1, 27:2, 28:1, 30:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 53 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 53 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:1, 12:1, 13:1, 15:2, 16:5, 17:9, 18:3, 19:5, 20:7, 21:3, 22:2, 23:5, 24:3, 25:2, 26:1, 28:2..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 52 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 52 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 6:1, 7:1, 8:1, 9:3, 10:2, 11:5, 12:3, 13:1, 14:1, 15:5, 16:9, 17:3, 18:5, 19:4, 20:2, 22:1, 23:1..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0018]     Created 90 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 90 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 6:5, 8:2, 9:1, 10:4, 11:2, 13:4, 14:1, 15:3, 16:5, 17:5, 18:4, 19:11, 20:8, 21:4, 22:11, 23:6, 24:4, 25:2, 26:2, 27:1..
+[INFO CTS-0017]     Max level of the clock tree: 3.
+[INFO CTS-0018]     Created 29 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 29 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 10:2, 12:1, 13:2, 14:2, 15:2, 16:1, 18:3, 19:1, 20:1, 21:7, 23:1, 24:1, 25:3, 26:1..
+[INFO CTS-0017]     Max level of the clock tree: 1.
+[INFO CTS-0018]     Created 48 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 48 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 8:1, 10:2, 11:1, 12:1, 13:2, 14:1, 15:1, 19:2, 20:4, 21:5, 22:5, 23:5, 24:4, 25:4, 26:1, 27:2, 28:1, 29:2, 30:3..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0098] Clock net "clock"
+[INFO CTS-0099]  Sinks 128
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 7686.81 um
+[INFO CTS-0102]  Path depth 18 - 18
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "clock_regs"
+[INFO CTS-0099]  Sinks 635083
+[INFO CTS-0100]  Leaf buffers 31471
+[INFO CTS-0101]  Average sink wire length 5937.65 um
+[INFO CTS-0102]  Path depth 28 - 30
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "memBlock\/inner_ptw\/ptw.cache.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 4927
+[INFO CTS-0100]  Leaf buffers 214
+[INFO CTS-0101]  Average sink wire length 421.10 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "memBlock\/inner_ptw\/ptw.cache.ClockGate.Q"
+[INFO CTS-0099]  Sinks 1976
+[INFO CTS-0100]  Leaf buffers 84
+[INFO CTS-0101]  Average sink wire length 3775.06 um
+[INFO CTS-0102]  Path depth 11 - 12
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "memBlock\/inner_ptw\/ptw.bitmapcache.ClockGate.Q"
+[INFO CTS-0099]  Sinks 394
+[INFO CTS-0100]  Leaf buffers 19
+[INFO CTS-0101]  Average sink wire length 560.91 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "memBlock\/inner_prefetcherOpt.pht.pht_ram.array.RW0_clk"
+[INFO CTS-0099]  Sinks 6
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 194.88 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_4.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 9905
+[INFO CTS-0100]  Leaf buffers 480
+[INFO CTS-0101]  Average sink wire length 1986.07 um
+[INFO CTS-0102]  Path depth 8 - 9
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_4.ClockGate.Q"
+[INFO CTS-0099]  Sinks 2454
+[INFO CTS-0100]  Leaf buffers 159
+[INFO CTS-0101]  Average sink wire length 1822.44 um
+[INFO CTS-0102]  Path depth 6 - 7
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_3.ClockGate.Q"
+[INFO CTS-0099]  Sinks 3544
+[INFO CTS-0100]  Leaf buffers 177
+[INFO CTS-0101]  Average sink wire length 630.50 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_2.ClockGate_2.Q"
+[INFO CTS-0099]  Sinks 482
+[INFO CTS-0100]  Leaf buffers 23
+[INFO CTS-0101]  Average sink wire length 281.95 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_2.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 733
+[INFO CTS-0100]  Leaf buffers 37
+[INFO CTS-0101]  Average sink wire length 296.59 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_2.ClockGate.Q"
+[INFO CTS-0099]  Sinks 3404
+[INFO CTS-0100]  Leaf buffers 169
+[INFO CTS-0101]  Average sink wire length 635.67 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_1.ClockGate_2.Q"
+[INFO CTS-0099]  Sinks 1773
+[INFO CTS-0100]  Leaf buffers 83
+[INFO CTS-0101]  Average sink wire length 442.02 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_1.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 2181
+[INFO CTS-0100]  Leaf buffers 105
+[INFO CTS-0101]  Average sink wire length 481.25 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus_1.ClockGate.Q"
+[INFO CTS-0099]  Sinks 3542
+[INFO CTS-0100]  Leaf buffers 173
+[INFO CTS-0101]  Average sink wire length 874.15 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus.ClockGate_4.Q"
+[INFO CTS-0099]  Sinks 485
+[INFO CTS-0100]  Leaf buffers 26
+[INFO CTS-0101]  Average sink wire length 252.07 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus.ClockGate_3.Q"
+[INFO CTS-0099]  Sinks 2408
+[INFO CTS-0100]  Leaf buffers 115
+[INFO CTS-0101]  Average sink wire length 697.76 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus.ClockGate_2.Q"
+[INFO CTS-0099]  Sinks 1760
+[INFO CTS-0100]  Leaf buffers 97
+[INFO CTS-0101]  Average sink wire length 752.19 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 735
+[INFO CTS-0100]  Leaf buffers 38
+[INFO CTS-0101]  Average sink wire length 317.59 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_vfExuBlock\/exus.ClockGate.Q"
+[INFO CTS-0099]  Sinks 3389
+[INFO CTS-0100]  Leaf buffers 156
+[INFO CTS-0101]  Average sink wire length 571.87 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus_7.ClockGate_2.Q"
+[INFO CTS-0099]  Sinks 1503
+[INFO CTS-0100]  Leaf buffers 55
+[INFO CTS-0101]  Average sink wire length 1222.07 um
+[INFO CTS-0102]  Path depth 4 - 5
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus_7.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 110
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 2147.48 um
+[INFO CTS-0102]  Path depth 5 - 5
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus_7.ClockGate.Q"
+[INFO CTS-0099]  Sinks 21016
+[INFO CTS-0100]  Leaf buffers 920
+[INFO CTS-0101]  Average sink wire length 1874.77 um
+[INFO CTS-0102]  Path depth 8 - 9
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus_5.ClockGate.Q"
+[INFO CTS-0099]  Sinks 157
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 175.76 um
+[INFO CTS-0102]  Path depth 2 - 2
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus_2.Bku.clmulModule.clock"
+[INFO CTS-0099]  Sinks 1432
+[INFO CTS-0100]  Leaf buffers 78
+[INFO CTS-0101]  Average sink wire length 552.43 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus_2.ClockGate.Q"
+[INFO CTS-0099]  Sinks 2648
+[INFO CTS-0100]  Leaf buffers 125
+[INFO CTS-0101]  Average sink wire length 415.21 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus.Bku.clmulModule.clock"
+[INFO CTS-0099]  Sinks 1432
+[INFO CTS-0100]  Leaf buffers 77
+[INFO CTS-0101]  Average sink wire length 488.58 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_intExuBlock\/exus.ClockGate.Q"
+[INFO CTS-0099]  Sinks 2638
+[INFO CTS-0100]  Leaf buffers 119
+[INFO CTS-0101]  Average sink wire length 410.89 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus_4.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 1517
+[INFO CTS-0100]  Leaf buffers 75
+[INFO CTS-0101]  Average sink wire length 426.61 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus_4.ClockGate.Q"
+[INFO CTS-0099]  Sinks 1007
+[INFO CTS-0100]  Leaf buffers 45
+[INFO CTS-0101]  Average sink wire length 408.04 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus_3.ClockGate.Q"
+[INFO CTS-0099]  Sinks 696
+[INFO CTS-0100]  Leaf buffers 35
+[INFO CTS-0101]  Average sink wire length 512.09 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus_2.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 1518
+[INFO CTS-0100]  Leaf buffers 76
+[INFO CTS-0101]  Average sink wire length 392.41 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus_2.ClockGate.Q"
+[INFO CTS-0099]  Sinks 1008
+[INFO CTS-0100]  Leaf buffers 48
+[INFO CTS-0101]  Average sink wire length 282.39 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus_1.ClockGate.Q"
+[INFO CTS-0099]  Sinks 708
+[INFO CTS-0100]  Leaf buffers 45
+[INFO CTS-0101]  Average sink wire length 1071.71 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus.ClockGate_2.Q"
+[INFO CTS-0099]  Sinks 1517
+[INFO CTS-0100]  Leaf buffers 77
+[INFO CTS-0101]  Average sink wire length 560.79 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus.ClockGate_1.Q"
+[INFO CTS-0099]  Sinks 519
+[INFO CTS-0100]  Leaf buffers 26
+[INFO CTS-0101]  Average sink wire length 304.32 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO CTS-0098] Clock net "backend\/inner_fpExuBlock\/exus.ClockGate.Q"
+[INFO CTS-0099]  Sinks 1005
+[INFO CTS-0100]  Leaf buffers 43
+[INFO CTS-0101]  Average sink wire length 270.84 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 33668
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0046] Found 34533 endpoints with hold violations.
+[WARNING RSZ-0064] Unable to repair all hold checks within margin.
+[INFO RSZ-0032] Inserted 114429 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement    1636940.7 u
+average displacement        0.2 u
+max displacement          124.5 u
+original HPWL        252962264.2 u
+legalized HPWL       254087206.0 u
+delta HPWL                    0 %
+
+Clock core
+   3.90 source latency memBlock/inner_ptw/ptw.cache.l0.array_0_0_0.array.mem_0/clk ^
+  -1.69 target latency memBlock/inner_ptw/_562717_/CK ^
+   0.10 clock uncertainty
+   0.00 CRPR
+--------------
+   2.31 setup skew
+
+	Command being timed: "/home-ssd/home/liangziqi/gemwhu-outer4-07-20261127/route-portable/openroad -threads 8 -no_init -no_splash -exit /home-ssd/home/liangziqi/gemwhu-outer4-07-20261127/physical-control-split/physical.tcl"
+	User time (seconds): 37095.61
+	System time (seconds): 20040.59
+	Percent of CPU this job got: 412%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:50:55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 44431032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9262
+	Minor (reclaiming a frame) page faults: 194705983
+	Voluntary context switches: 3347510604
+	Involuntary context switches: 3757296
+	Swaps: 0
+	File system inputs: 345872
+	File system outputs: 7424264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

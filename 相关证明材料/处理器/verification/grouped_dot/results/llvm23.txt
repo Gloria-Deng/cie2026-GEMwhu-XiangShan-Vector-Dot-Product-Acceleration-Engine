@@ -1,0 +1,253 @@
+$ <WORK>/llvm23-bin/llvm-mc --version
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+Debian LLVM version 23.1.6
+  Optimized build.
+
+  Registered Targets:
+    aarch64     - AArch64 (little endian)
+    aarch64_32  - AArch64 (little endian ILP32)
+    aarch64_be  - AArch64 (big endian)
+    amdgcn      - legacy name for amdgpu
+    amdgpu      - AMDGPU gfx6+
+    arm         - ARM
+    arm64       - ARM64 (little endian)
+    arm64_32    - ARM64 (little endian ILP32)
+    armeb       - ARM (big endian)
+    avr         - Atmel AVR Microcontroller
+    bpf         - BPF (host endian)
+    bpfeb       - BPF (big endian)
+    bpfel       - BPF (little endian)
+    hexagon     - Hexagon
+    lanai       - Lanai
+    loongarch32 - 32-bit LoongArch
+    loongarch64 - 64-bit LoongArch
+    m68k        - Motorola 68000 family
+    mips        - MIPS (32-bit big endian)
+    mips64      - MIPS (64-bit big endian)
+    mips64el    - MIPS (64-bit little endian)
+    mipsel      - MIPS (32-bit little endian)
+    msp430      - MSP430 [experimental]
+    nvptx       - NVIDIA PTX 32-bit
+    nvptx64     - NVIDIA PTX 64-bit
+    ppc32       - PowerPC 32
+    ppc32le     - PowerPC 32 LE
+    ppc64       - PowerPC 64
+    ppc64le     - PowerPC 64 LE
+    r600        - AMD GPUs HD2XXX-HD6XXX
+    riscv32     - 32-bit RISC-V
+    riscv32be   - 32-bit big endian RISC-V
+    riscv64     - 64-bit RISC-V
+    riscv64be   - 64-bit big endian RISC-V
+    sparc       - Sparc
+    sparcel     - Sparc LE
+    sparcv9     - Sparc V9
+    spirv       - SPIR-V Logical
+    spirv32     - SPIR-V 32-bit
+    spirv64     - SPIR-V 64-bit
+    systemz     - SystemZ
+    thumb       - Thumb
+    thumbeb     - Thumb (big endian)
+    ve          - VE
+    wasm32      - WebAssembly 32-bit
+    wasm64      - WebAssembly 64-bit
+    x86         - 32-bit X86: Pentium-Pro and above
+    x86-64      - 64-bit X86: EM64T and AMD64
+    xcore       - XCore
+    xtensa      - Xtensa 32
+$ <WORK>/llvm23-bin/llvm-objdump --version
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump: /lib64/libcurl.so.4: no version information available (required by <WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump)
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+Debian LLVM version 23.1.6
+  Optimized build.
+
+
+  Registered Targets:
+    aarch64     - AArch64 (little endian)
+    aarch64_32  - AArch64 (little endian ILP32)
+    aarch64_be  - AArch64 (big endian)
+    amdgcn      - legacy name for amdgpu
+    amdgpu      - AMDGPU gfx6+
+    arm         - ARM
+    arm64       - ARM64 (little endian)
+    arm64_32    - ARM64 (little endian ILP32)
+    armeb       - ARM (big endian)
+    avr         - Atmel AVR Microcontroller
+    bpf         - BPF (host endian)
+    bpfeb       - BPF (big endian)
+    bpfel       - BPF (little endian)
+    hexagon     - Hexagon
+    lanai       - Lanai
+    loongarch32 - 32-bit LoongArch
+    loongarch64 - 64-bit LoongArch
+    m68k        - Motorola 68000 family
+    mips        - MIPS (32-bit big endian)
+    mips64      - MIPS (64-bit big endian)
+    mips64el    - MIPS (64-bit little endian)
+    mipsel      - MIPS (32-bit little endian)
+    msp430      - MSP430 [experimental]
+    nvptx       - NVIDIA PTX 32-bit
+    nvptx64     - NVIDIA PTX 64-bit
+    ppc32       - PowerPC 32
+    ppc32le     - PowerPC 32 LE
+    ppc64       - PowerPC 64
+    ppc64le     - PowerPC 64 LE
+    r600        - AMD GPUs HD2XXX-HD6XXX
+    riscv32     - 32-bit RISC-V
+    riscv32be   - 32-bit big endian RISC-V
+    riscv64     - 64-bit RISC-V
+    riscv64be   - 64-bit big endian RISC-V
+    sparc       - Sparc
+    sparcel     - Sparc LE
+    sparcv9     - Sparc V9
+    spirv       - SPIR-V Logical
+    spirv32     - SPIR-V 32-bit
+    spirv64     - SPIR-V 64-bit
+    systemz     - SystemZ
+    thumb       - Thumb
+    thumbeb     - Thumb (big endian)
+    ve          - VE
+    wasm32      - WebAssembly 32-bit
+    wasm64      - WebAssembly 64-bit
+    x86         - 32-bit X86: Pentium-Pro and above
+    x86-64      - 64-bit X86: EM64T and AMD64
+    xcore       - XCore
+    xtensa      - Xtensa 32
+$ <WORK>/llvm23-bin/llvm-mc --triple=riscv64 --mattr=+experimental-zvdot4a8i --show-encoding <WORK>/output/llvm23/0.0.1.s
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+<WORK>/output/llvm23/0.0.1.s:1:1: error: unrecognized instruction mnemonic
+vqdot.vv v8, v16, v24
+^
+<WORK>/output/llvm23/0.0.1.s:2:1: error: unrecognized instruction mnemonic
+vqdot.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm23/0.0.1.s:3:1: error: unrecognized instruction mnemonic
+vqdot.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.0.1.s:4:1: error: unrecognized instruction mnemonic
+vqdot.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm23/0.0.1.s:5:1: error: unrecognized instruction mnemonic
+vqdotu.vv v8, v16, v24
+^
+<WORK>/output/llvm23/0.0.1.s:6:1: error: unrecognized instruction mnemonic
+vqdotu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm23/0.0.1.s:7:1: error: unrecognized instruction mnemonic
+vqdotu.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.0.1.s:8:1: error: unrecognized instruction mnemonic
+vqdotu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm23/0.0.1.s:9:1: error: unrecognized instruction mnemonic
+vqdotsu.vv v8, v16, v24
+^
+<WORK>/output/llvm23/0.0.1.s:10:1: error: unrecognized instruction mnemonic
+vqdotsu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm23/0.0.1.s:11:1: error: unrecognized instruction mnemonic
+vqdotsu.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.0.1.s:12:1: error: unrecognized instruction mnemonic
+vqdotsu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm23/0.0.1.s:13:1: error: unrecognized instruction mnemonic
+vqdotus.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.0.1.s:14:1: error: unrecognized instruction mnemonic
+vqdotus.vx v8, v16, a4, v0.t
+^
+$ <WORK>/llvm23-bin/llvm-mc --triple=riscv64 --show-encoding <WORK>/output/llvm23/0.7.s
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+<WORK>/output/llvm23/0.7.s:1:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4a.vv v8, v16, v24
+^
+<WORK>/output/llvm23/0.7.s:2:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4a.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm23/0.7.s:3:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4a.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.7.s:4:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4a.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm23/0.7.s:5:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4au.vv v8, v16, v24
+^
+<WORK>/output/llvm23/0.7.s:6:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4au.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm23/0.7.s:7:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4au.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.7.s:8:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4au.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm23/0.7.s:9:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4asu.vv v8, v16, v24
+^
+<WORK>/output/llvm23/0.7.s:10:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4asu.vv v8, v16, v24, v0.t
+^
+<WORK>/output/llvm23/0.7.s:11:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4asu.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.7.s:12:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4asu.vx v8, v16, a4, v0.t
+^
+<WORK>/output/llvm23/0.7.s:13:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4aus.vx v8, v16, a4
+^
+<WORK>/output/llvm23/0.7.s:14:1: error: instruction requires the following: 'Zvdot4a8i' (Vector 4-element Dot Product of packed 8-bit Integers)
+vdot4aus.vx v8, v16, a4, v0.t
+^
+$ <WORK>/llvm23-bin/llvm-mc --triple=riscv64 --mattr=+experimental-zvdot4a8i --filetype=obj <WORK>/output/llvm23/0.7.s -o <WORK>/output/llvm23/0.7.o
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+$ <WORK>/llvm23-bin/llvm-objdump -d --mattr=+experimental-zvdot4a8i <WORK>/output/llvm23/0.7.o
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump: /lib64/libcurl.so.4: no version information available (required by <WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump)
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+
+<WORK>/output/llvm23/0.7.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b30c2457     	vdot4a.vv	v8, v16, v24
+       4: b10c2457     	vdot4a.vv	v8, v16, v24, v0.t
+       8: b3076457     	vdot4a.vx	v8, v16, a4
+       c: b1076457     	vdot4a.vx	v8, v16, a4, v0.t
+      10: a30c2457     	vdot4au.vv	v8, v16, v24
+      14: a10c2457     	vdot4au.vv	v8, v16, v24, v0.t
+      18: a3076457     	vdot4au.vx	v8, v16, a4
+      1c: a1076457     	vdot4au.vx	v8, v16, a4, v0.t
+      20: ab0c2457     	vdot4asu.vv	v8, v16, v24
+      24: a90c2457     	vdot4asu.vv	v8, v16, v24, v0.t
+      28: ab076457     	vdot4asu.vx	v8, v16, a4
+      2c: a9076457     	vdot4asu.vx	v8, v16, a4, v0.t
+      30: bb076457     	vdot4aus.vx	v8, v16, a4
+      34: b9076457     	vdot4aus.vx	v8, v16, a4, v0.t
+$ <WORK>/llvm23-bin/llvm-mc --triple=riscv64 --filetype=obj <WORK>/output/llvm23/machine-words.s -o <WORK>/output/llvm23/machine-words.o
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-mc: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+$ <WORK>/llvm23-bin/llvm-objdump -d --mattr=+experimental-zvdot4a8i <WORK>/output/llvm23/machine-words.o
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump: /lib64/libcurl.so.4: no version information available (required by <WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump)
+<WORK>/llvm23-debian/usr/lib/llvm-23/bin/llvm-objdump: /lib64/libtinfo.so.6: no version information available (required by <WORK>/llvm21-focal/usr/lib/x86_64-linux-gnu/libedit.so.2)
+
+<WORK>/output/llvm23/machine-words.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+       0: b30c2457     	vdot4a.vv	v8, v16, v24
+       4: b10c2457     	vdot4a.vv	v8, v16, v24, v0.t
+       8: b3076457     	vdot4a.vx	v8, v16, a4
+       c: b1076457     	vdot4a.vx	v8, v16, a4, v0.t
+      10: a30c2457     	vdot4au.vv	v8, v16, v24
+      14: a10c2457     	vdot4au.vv	v8, v16, v24, v0.t
+      18: a3076457     	vdot4au.vx	v8, v16, a4
+      1c: a1076457     	vdot4au.vx	v8, v16, a4, v0.t
+      20: ab0c2457     	vdot4asu.vv	v8, v16, v24
+      24: a90c2457     	vdot4asu.vv	v8, v16, v24, v0.t
+      28: ab076457     	vdot4asu.vx	v8, v16, a4
+      2c: a9076457     	vdot4asu.vx	v8, v16, a4, v0.t
+      30: bb076457     	vdot4aus.vx	v8, v16, a4
+      34: b9076457     	vdot4aus.vx	v8, v16, a4, v0.t
+LLVM_MACHINE_WORDS_PASS count=14

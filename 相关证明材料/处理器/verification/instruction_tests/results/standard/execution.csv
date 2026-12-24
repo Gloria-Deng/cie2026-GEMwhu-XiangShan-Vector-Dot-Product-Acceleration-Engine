@@ -1,0 +1,2 @@
+program,profile,nemu,rtl,difftest,nemu_seconds,rtl_seconds,instructions,cycles
+I-add-00,general,pass,pass,pass,0.048,237.576,4306,25404

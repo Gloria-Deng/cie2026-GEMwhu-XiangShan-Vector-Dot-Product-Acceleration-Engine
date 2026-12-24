@@ -1,0 +1,20 @@
+Design wakeup_dual_simple_decode
+Kunshan Slurm job 129836362, node k14r3n18
+32 allocated CPUs, 112000M requested memory
+Start 2026-12-02 22:02:37; end 2026-12-05 06:02:38 China Standard Time
+State TIMEOUT; elapsed 56:00:01; maximum batch RSS 111193932 KiB
+
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 60% with 14833119 violations.
+    Completing 70% with 16780073 violations.
+    Completing 80% with 17489826 violations.
+
+First-iteration regions started: 35973
+First-iteration regions with a completion line: 35969 of 42025 (85.59%)
+Counts are based on start DR worker and time (INIT/ROUTE/POST) lines.
+The progress messages above report intermediate design-rule violations.
+
+Slurm ended the job at its configured time limit. No complete iteration
+database, detailed.odb, final.odb, or postroute-clock.csv was present.

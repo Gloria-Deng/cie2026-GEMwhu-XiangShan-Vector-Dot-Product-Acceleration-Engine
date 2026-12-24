@@ -1,0 +1,988 @@
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                2000
+Number of layers:     21
+Number of macros:     144
+Number of vias:       37
+Number of viarulegen: 19
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net _memBlock_io_inner_hc_perfEvents_0_value[0] has 891 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net io_dft_cgen has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net io_dft_ram_hold has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107327_ has 132 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107551_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107552_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107557_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107558_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107563_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107564_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107606_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_107610_ has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109641_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109642_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109643_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109644_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109645_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109646_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109647_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109648_ has 149 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109668_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109671_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109672_ has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109690_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109691_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109692_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109694_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109695_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_ctrlBlock/rob/_109696_ has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_fpExuBlock/_115925_ has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_fpExuBlock/_131352_ has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_fpExuBlock/exus_2.Fmac.fma.io_fire has 178 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intExuBlock/_088800_ has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intExuBlock/_226194_ has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intExuBlock/_226665_ has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intExuBlock/_227475_ has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/IssueQueueAluBrhJmpI2fVsetriwiVsetriwvfI2v.entries.enqEntries_1.enqDelayValidRegNext has 140 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/IssueQueueAluCsrFenceDiv.entries.enqEntries_0.enqDelayValidRegNext has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/IssueQueueAluMulBkuBrhJmp.entries.enqEntries_1.enqDelayValidRegNext has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070249_ has 196 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070250_ has 189 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070251_ has 197 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070256_ has 162 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070257_ has 177 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070258_ has 193 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_intScheduler/_070259_ has 219 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_memScheduler/_090239_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_memScheduler/_090240_ has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_memScheduler/_090241_ has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_memScheduler/_090243_ has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_memScheduler/_090244_ has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_memScheduler/_090245_ has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0066115_ has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0095102_ has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0105694_ has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0112750_ has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0117292_ has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0180652_ has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0233855_ has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0233856_ has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0570778_ has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0590963_ has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0607074_ has 142 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0607577_ has 211 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0607629_ has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0607816_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0609032_ has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0609562_ has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0610747_ has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0610947_ has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/_0614894_ has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/exus_2.Vdot.dot.io_fire has 133 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net backend/inner_vfExuBlock/exus_4.Vidiv.mgu.io_in_info_dstMask has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/_169510_ has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/_169511_ has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/_inner_bpu_io_bpu_to_ftq_resp_bits_s1_full_pred_3_hit has 152 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/_inner_ifu_io_ftqInter_toFtq_pdWb_bits_misOffset_bits[1] has 189 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/_116047_ has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/_116143_ has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/_121663_ has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/_121689_ has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/_121729_ has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/_141742_ has 239 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_bpu/predictors.ittage.updateMask_1 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_icache/_029176_ has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net frontend/inner_icache/_029177_ has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/_076865_ has 139 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/_130544_ has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/_136205_ has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/_166094_ has 166 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/_inner_lsq_io_ncOut_0_bits_vecActive has 344 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_LoadUnit_0/_09395_ has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_LoadUnit_0/s0_sel_src_isnc has 229 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_062897_ has 146 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_062899_ has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_070221_ has 244 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_070230_ has 244 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_070240_ has 244 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_070246_ has 244 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/_322009_ has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dcache/dcache.atomic_resp_valid has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dtlb_ld_tlb_ld/_013462_ has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dtlb_ld_tlb_ld/_013463_ has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dtlb_prefetch_tlb_prefetch/_010967_ has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dtlb_prefetch_tlb_prefetch/_010968_ has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dtlb_st_tlb_st/_11734_ has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_dtlb_st_tlb_st/_11735_ has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_lsq/loadQueue/loadQueueRAR/_32158_ has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_lsq/storeQueue/_000058_ has 170 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_lsq/storeQueue/_000063_ has 170 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_lsq/storeQueue/_000068_ has 170 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_lsq/storeQueue/_094006_ has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_lsq/storeQueue/_094309_ has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_060452_ has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_060534_ has 385 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_067999_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068001_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068012_ has 141 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068020_ has 148 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068030_ has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068041_ has 141 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068049_ has 139 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068061_ has 145 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068265_ has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068268_ has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_068271_ has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_229653_ has 135 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_ptw/_232646_ has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_vlMergeBuffer/_011551_ has 165 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net memBlock/inner_vlMergeBuffer/_011562_ has 210 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net60507 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net60508 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net60527 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net60528 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net61568 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net61569 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net61570 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net61571 has 150 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net61573 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net62817 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64446 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64471 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64506 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64523 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64531 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64559 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64577 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64581 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64596 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64613 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64619 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64625 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64647 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64657 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64679 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64694 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64934 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net64935 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net65233 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net67958 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net67959 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net77321 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net80609 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net80614 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net80705 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net80711 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net85005 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net85008 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net85026 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net86187 has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net91978 has 121 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net92393 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net92394 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net92701 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98896 has 186 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98897 has 184 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98898 has 163 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98900 has 139 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98901 has 166 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98902 has 157 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98903 has 150 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98904 has 153 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98905 has 169 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net98906 has 161 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net99706 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net102871 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net102873 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net102890 has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net102919 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net105400 has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net106217 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net106243 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107235 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107238 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107246 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107253 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107413 has 177 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107414 has 188 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107415 has 211 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107416 has 152 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107417 has 175 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107418 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107419 has 193 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107420 has 172 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107423 has 178 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107486 has 153 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107487 has 173 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107490 has 167 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107491 has 187 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107492 has 182 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107493 has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107494 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107495 has 184 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107497 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107498 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107499 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net107662 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net110813 has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net112938 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net116937 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net116942 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net116947 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net116981 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net116995 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net117004 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net120480 has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net120481 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net120482 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net126884 has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net126885 has 129 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net126890 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net126922 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net128358 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net144280 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net144801 has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net144802 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net144803 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net144804 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net148846 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net149247 has 116 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net156952 has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net157372 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net157374 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net158765 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net159529 has 164 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net160315 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net162376 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net162858 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net163954 has 169 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net163955 has 137 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net165719 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net167766 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net168073 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net168074 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net168075 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net169760 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net169763 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net169765 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net169766 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171145 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171147 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171148 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171149 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171151 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171156 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171159 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171378 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171383 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171519 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net171921 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172004 has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172005 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172063 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172065 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172420 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172421 has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172752 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172755 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net172756 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net177809 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net178431 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net178453 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net178502 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179422 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179438 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179439 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179441 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179442 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179446 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179449 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179450 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179454 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179579 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net179738 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180017 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180062 has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180066 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180075 has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180076 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180077 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180078 has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180083 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180084 has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180085 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180088 has 121 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180090 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180095 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180097 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180100 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180102 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180134 has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180135 has 124 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180137 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180139 has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180140 has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180141 has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180143 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180148 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180153 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180154 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net180156 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net181822 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net181824 has 134 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net181825 has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net181852 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net187918 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net190047 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net190049 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net190050 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net190051 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net190055 has 121 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net190056 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net192702 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net192777 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net195322 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net201823 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net209965 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net210645 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net211830 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net212071 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net212568 has 107 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net212569 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net212571 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net212577 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net212587 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net213008 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net230122 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net230145 has 160 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net230483 has 139 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net230488 has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net233909 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net234092 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net237202 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net238536 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net239556 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net243226 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net243951 has 127 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244021 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244188 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244197 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244198 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244199 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244200 has 136 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244223 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244248 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244522 has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net244717 has 122 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net245561 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net245827 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net245850 has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net256987 has 112 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net257014 has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net257020 has 126 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net262642 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net262644 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net262653 has 104 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net262657 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net269952 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net275243 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net275342 has 152 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net276351 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net277225 has 125 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net277286 has 137 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net277578 has 105 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net277700 has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net277711 has 106 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net278056 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net278972 has 183 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net282844 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net283099 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net283148 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290708 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290711 has 119 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290712 has 114 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290713 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290714 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290717 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net290720 has 103 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net298263 has 108 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net298644 has 111 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net301258 has 102 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net301272 has 109 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303634 has 131 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303635 has 110 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303638 has 113 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303639 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303640 has 120 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303642 has 118 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303643 has 117 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303646 has 115 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303648 has 130 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net303649 has 123 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net392874 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net392878 has 101 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net net417392 has 122 pins which may impact routing performance. Consider optimization.
+
+Design:                   XSCore
+Die area:                 ( 0 0 ) ( 12040000 12040000 )
+Number of track patterns: 20
+Number of DEF vias:       0
+Number of components:     7034074
+Number of terminals:      4564
+Number of snets:          2
+Number of nets:           7703114
+
+[INFO DRT-0167] List of default vias:
+  Layer via2
+    default via: via2_5
+  Layer via3
+    default via: via3_2
+  Layer via4
+    default via: via4_0
+  Layer via5
+    default via: via5_0
+  Layer via6
+    default via: via6_0
+  Layer via7
+    default via: via7_0
+  Layer via8
+    default via: via8_0
+  Layer via9
+    default via: via9_0
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+  Complete 200000 instances.
+  Complete 300000 instances.
+  Complete 400000 instances.
+  Complete 500000 instances.
+  Complete 600000 instances.
+  Complete 700000 instances.
+  Complete 800000 instances.
+  Complete 900000 instances.
+  Complete 1000000 instances.
+  Complete 2000000 instances.
+  Complete 3000000 instances.
+  Complete 4000000 instances.
+  Complete 5000000 instances.
+  Complete 6000000 instances.
+  Complete 7000000 instances.
+[INFO DRT-0164] Number of unique instances = 282.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0018]   Complete 200000 insts.
+[INFO DRT-0018]   Complete 300000 insts.
+[INFO DRT-0018]   Complete 400000 insts.
+[INFO DRT-0018]   Complete 500000 insts.
+[INFO DRT-0018]   Complete 600000 insts.
+[INFO DRT-0018]   Complete 700000 insts.
+[INFO DRT-0018]   Complete 800000 insts.
+[INFO DRT-0018]   Complete 900000 insts.
+[INFO DRT-0019]   Complete 1000000 insts.
+[INFO DRT-0019]   Complete 2000000 insts.
+[INFO DRT-0019]   Complete 3000000 insts.
+[INFO DRT-0019]   Complete 4000000 insts.
+[INFO DRT-0019]   Complete 5000000 insts.
+[INFO DRT-0019]   Complete 6000000 insts.
+[INFO DRT-0019]   Complete 7000000 insts.
+[INFO DRT-0024]   Complete active.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete metal1.
+[INFO DRT-0024]   Complete via1.
+[INFO DRT-0024]   Complete metal2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete metal3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete metal4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete metal5.
+[INFO DRT-0024]   Complete via5.
+[INFO DRT-0024]   Complete metal6.
+[INFO DRT-0024]   Complete via6.
+[INFO DRT-0024]   Complete metal7.
+[INFO DRT-0024]   Complete via7.
+[INFO DRT-0024]   Complete metal8.
+[INFO DRT-0024]   Complete via8.
+[INFO DRT-0024]   Complete metal9.
+[INFO DRT-0024]   Complete via9.
+[INFO DRT-0024]   Complete metal10.
+[INFO DRT-0033] active shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] metal1 shape region query size = 162069318.
+[INFO DRT-0033] via1 shape region query size = 1321200.
+[INFO DRT-0033] metal2 shape region query size = 881037.
+[INFO DRT-0033] via2 shape region query size = 1321200.
+[INFO DRT-0033] metal3 shape region query size = 954378.
+[INFO DRT-0033] via3 shape region query size = 1321200.
+[INFO DRT-0033] metal4 shape region query size = 561457.
+[INFO DRT-0033] via4 shape region query size = 598912.
+[INFO DRT-0033] metal5 shape region query size = 183172.
+[INFO DRT-0033] via5 shape region query size = 706096.
+[INFO DRT-0033] metal6 shape region query size = 132400.
+[INFO DRT-0033] via6 shape region query size = 251680.
+[INFO DRT-0033] metal7 shape region query size = 52840.
+[INFO DRT-0033] via7 shape region query size = 0.
+[INFO DRT-0033] metal8 shape region query size = 0.
+[INFO DRT-0033] via8 shape region query size = 0.
+[INFO DRT-0033] metal9 shape region query size = 0.
+[INFO DRT-0033] via9 shape region query size = 0.
+[INFO DRT-0033] metal10 shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0076]   Complete 3000 pins.
+[INFO DRT-0076]   Complete 4000 pins.
+[INFO DRT-0076]   Complete 5000 pins.
+[INFO DRT-0076]   Complete 6000 pins.
+[INFO DRT-0076]   Complete 7000 pins.
+[INFO DRT-0076]   Complete 8000 pins.
+[INFO DRT-0076]   Complete 9000 pins.
+[INFO DRT-0076]   Complete 10000 pins.
+[INFO DRT-0078]   Complete 15002 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 187 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0082]   Complete 200000 groups.
+[INFO DRT-0082]   Complete 300000 groups.
+[INFO DRT-0082]   Complete 400000 groups.
+[INFO DRT-0082]   Complete 500000 groups.
+[INFO DRT-0082]   Complete 600000 groups.
+[INFO DRT-0082]   Complete 700000 groups.
+[INFO DRT-0082]   Complete 800000 groups.
+[INFO DRT-0082]   Complete 900000 groups.
+[INFO DRT-0082]   Complete 1000000 groups.
+[INFO DRT-0082]   Complete 1100000 groups.
+[INFO DRT-0082]   Complete 1200000 groups.
+[INFO DRT-0082]   Complete 1300000 groups.
+[INFO DRT-0082]   Complete 1400000 groups.
+[INFO DRT-0082]   Complete 1500000 groups.
+[INFO DRT-0082]   Complete 1600000 groups.
+[INFO DRT-0082]   Complete 1700000 groups.
+[INFO DRT-0082]   Complete 1800000 groups.
+[INFO DRT-0082]   Complete 1900000 groups.
+[INFO DRT-0082]   Complete 2000000 groups.
+[INFO DRT-0084]   Complete 2002689 groups.
+#scanned instances     = 7034074
+#unique  instances     = 282
+#stdCellGenAp          = 7279
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 4985
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 26117286
+#instTermValidViaApCnt = 0
+#macroGenAp            = 18372
+#macroValidPlanarAp    = 18372
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 55:59:06, elapsed time = 01:46:26, memory = 33289.66 (MB), peak = 38495.45 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+[INFO DRT-0156] guideIn read 800000 guides.
+[INFO DRT-0156] guideIn read 900000 guides.
+[INFO DRT-0156] guideIn read 1000000 guides.
+[INFO DRT-0156] guideIn read 2000000 guides.
+[INFO DRT-0156] guideIn read 3000000 guides.
+[INFO DRT-0156] guideIn read 4000000 guides.
+[INFO DRT-0156] guideIn read 5000000 guides.
+[INFO DRT-0156] guideIn read 6000000 guides.
+[INFO DRT-0156] guideIn read 7000000 guides.
+[INFO DRT-0156] guideIn read 8000000 guides.
+[INFO DRT-0156] guideIn read 9000000 guides.
+[INFO DRT-0156] guideIn read 10000000 guides.
+[INFO DRT-0156] guideIn read 11000000 guides.
+[INFO DRT-0156] guideIn read 12000000 guides.
+[INFO DRT-0156] guideIn read 13000000 guides.
+[INFO DRT-0156] guideIn read 14000000 guides.
+[INFO DRT-0156] guideIn read 15000000 guides.
+[INFO DRT-0156] guideIn read 16000000 guides.
+[INFO DRT-0156] guideIn read 17000000 guides.
+[INFO DRT-0156] guideIn read 18000000 guides.
+[INFO DRT-0156] guideIn read 19000000 guides.
+[INFO DRT-0156] guideIn read 20000000 guides.
+[INFO DRT-0156] guideIn read 21000000 guides.
+[INFO DRT-0156] guideIn read 22000000 guides.
+[INFO DRT-0156] guideIn read 23000000 guides.
+[INFO DRT-0156] guideIn read 24000000 guides.
+[INFO DRT-0156] guideIn read 25000000 guides.
+[INFO DRT-0156] guideIn read 26000000 guides.
+[INFO DRT-0156] guideIn read 27000000 guides.
+[INFO DRT-0156] guideIn read 28000000 guides.
+[INFO DRT-0156] guideIn read 29000000 guides.
+[INFO DRT-0156] guideIn read 30000000 guides.
+[INFO DRT-0156] guideIn read 31000000 guides.
+[INFO DRT-0156] guideIn read 32000000 guides.
+[INFO DRT-0156] guideIn read 33000000 guides.
+[INFO DRT-0156] guideIn read 34000000 guides.
+[INFO DRT-0156] guideIn read 35000000 guides.
+[INFO DRT-0156] guideIn read 36000000 guides.
+[INFO DRT-0156] guideIn read 37000000 guides.
+[INFO DRT-0156] guideIn read 38000000 guides.
+[INFO DRT-0156] guideIn read 39000000 guides.
+[INFO DRT-0156] guideIn read 40000000 guides.
+[INFO DRT-0156] guideIn read 41000000 guides.
+[INFO DRT-0156] guideIn read 42000000 guides.
+[INFO DRT-0156] guideIn read 43000000 guides.
+[INFO DRT-0156] guideIn read 44000000 guides.
+[INFO DRT-0156] guideIn read 45000000 guides.
+[INFO DRT-0156] guideIn read 46000000 guides.
+[INFO DRT-0156] guideIn read 47000000 guides.
+[INFO DRT-0156] guideIn read 48000000 guides.
+[INFO DRT-0156] guideIn read 49000000 guides.
+[INFO DRT-0156] guideIn read 50000000 guides.
+[INFO DRT-0156] guideIn read 51000000 guides.
+[INFO DRT-0156] guideIn read 52000000 guides.
+[INFO DRT-0156] guideIn read 53000000 guides.
+[INFO DRT-0156] guideIn read 54000000 guides.
+[INFO DRT-0156] guideIn read 55000000 guides.
+[INFO DRT-0156] guideIn read 56000000 guides.
+[INFO DRT-0156] guideIn read 57000000 guides.
+[INFO DRT-0156] guideIn read 58000000 guides.
+[INFO DRT-0156] guideIn read 59000000 guides.
+[INFO DRT-0156] guideIn read 60000000 guides.
+[INFO DRT-0156] guideIn read 61000000 guides.
+[INFO DRT-0156] guideIn read 62000000 guides.
+[INFO DRT-0156] guideIn read 63000000 guides.
+[INFO DRT-0156] guideIn read 64000000 guides.
+[INFO DRT-0156] guideIn read 65000000 guides.
+[INFO DRT-0156] guideIn read 66000000 guides.
+[INFO DRT-0156] guideIn read 67000000 guides.
+[INFO DRT-0156] guideIn read 68000000 guides.
+[INFO DRT-0156] guideIn read 69000000 guides.
+[INFO DRT-0156] guideIn read 70000000 guides.
+[INFO DRT-0156] guideIn read 71000000 guides.
+[INFO DRT-0156] guideIn read 72000000 guides.
+[INFO DRT-0156] guideIn read 73000000 guides.
+[INFO DRT-0156] guideIn read 74000000 guides.
+[INFO DRT-0156] guideIn read 75000000 guides.
+[INFO DRT-0156] guideIn read 76000000 guides.
+[INFO DRT-0156] guideIn read 77000000 guides.
+[INFO DRT-0156] guideIn read 78000000 guides.
+[INFO DRT-0156] guideIn read 79000000 guides.
+[INFO DRT-0156] guideIn read 80000000 guides.
+[INFO DRT-0156] guideIn read 81000000 guides.
+[INFO DRT-0156] guideIn read 82000000 guides.
+[INFO DRT-0156] guideIn read 83000000 guides.
+[INFO DRT-0156] guideIn read 84000000 guides.
+[INFO DRT-0156] guideIn read 85000000 guides.
+[INFO DRT-0156] guideIn read 86000000 guides.
+[INFO DRT-0156] guideIn read 87000000 guides.
+[INFO DRT-0156] guideIn read 88000000 guides.
+[INFO DRT-0156] guideIn read 89000000 guides.
+[INFO DRT-0156] guideIn read 90000000 guides.
+[INFO DRT-0156] guideIn read 91000000 guides.
+[INFO DRT-0156] guideIn read 92000000 guides.
+[INFO DRT-0156] guideIn read 93000000 guides.
+[INFO DRT-0156] guideIn read 94000000 guides.
+[INFO DRT-0156] guideIn read 95000000 guides.
+[INFO DRT-0156] guideIn read 96000000 guides.
+[INFO DRT-0156] guideIn read 97000000 guides.
+[INFO DRT-0156] guideIn read 98000000 guides.
+[INFO DRT-0156] guideIn read 99000000 guides.
+[INFO DRT-0156] guideIn read 100000000 guides.
+[INFO DRT-0156] guideIn read 101000000 guides.
+[INFO DRT-0156] guideIn read 102000000 guides.
+[INFO DRT-0156] guideIn read 103000000 guides.
+[INFO DRT-0156] guideIn read 104000000 guides.
+[INFO DRT-0156] guideIn read 105000000 guides.
+[INFO DRT-0156] guideIn read 106000000 guides.
+[INFO DRT-0156] guideIn read 107000000 guides.
+[INFO DRT-0156] guideIn read 108000000 guides.
+[INFO DRT-0156] guideIn read 109000000 guides.
+[INFO DRT-0156] guideIn read 110000000 guides.
+[INFO DRT-0156] guideIn read 111000000 guides.
+[INFO DRT-0156] guideIn read 112000000 guides.
+[INFO DRT-0156] guideIn read 113000000 guides.
+[INFO DRT-0156] guideIn read 114000000 guides.
+[INFO DRT-0156] guideIn read 115000000 guides.
+[INFO DRT-0156] guideIn read 116000000 guides.
+[INFO DRT-0156] guideIn read 117000000 guides.
+[INFO DRT-0156] guideIn read 118000000 guides.
+[INFO DRT-0156] guideIn read 119000000 guides.
+[INFO DRT-0156] guideIn read 120000000 guides.
+[INFO DRT-0156] guideIn read 121000000 guides.
+
+[INFO DRT-0157] Number of guides:     121342038
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 2112 STEP 5700 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 2112 STEP 5700 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0026]   Complete 600000 origin guides.
+[INFO DRT-0026]   Complete 700000 origin guides.
+[INFO DRT-0026]   Complete 800000 origin guides.
+[INFO DRT-0026]   Complete 900000 origin guides.
+[INFO DRT-0027]   Complete 1000000 origin guides.
+[INFO DRT-0027]   Complete 2000000 origin guides.
+[INFO DRT-0027]   Complete 3000000 origin guides.
+[INFO DRT-0027]   Complete 4000000 origin guides.
+[INFO DRT-0027]   Complete 5000000 origin guides.
+[INFO DRT-0027]   Complete 6000000 origin guides.
+[INFO DRT-0027]   Complete 7000000 origin guides.
+[INFO DRT-0027]   Complete 8000000 origin guides.
+[INFO DRT-0027]   Complete 9000000 origin guides.
+[INFO DRT-0027]   Complete 10000000 origin guides.
+[INFO DRT-0027]   Complete 11000000 origin guides.
+[INFO DRT-0027]   Complete 12000000 origin guides.
+[INFO DRT-0027]   Complete 13000000 origin guides.
+[INFO DRT-0027]   Complete 14000000 origin guides.
+[INFO DRT-0027]   Complete 15000000 origin guides.
+[INFO DRT-0027]   Complete 16000000 origin guides.
+[INFO DRT-0027]   Complete 17000000 origin guides.
+[INFO DRT-0027]   Complete 18000000 origin guides.
+[INFO DRT-0027]   Complete 19000000 origin guides.
+[INFO DRT-0027]   Complete 20000000 origin guides.
+[INFO DRT-0027]   Complete 21000000 origin guides.
+[INFO DRT-0027]   Complete 22000000 origin guides.
+[INFO DRT-0027]   Complete 23000000 origin guides.
+[INFO DRT-0027]   Complete 24000000 origin guides.
+[INFO DRT-0027]   Complete 25000000 origin guides.
+[INFO DRT-0027]   Complete 26000000 origin guides.
+[INFO DRT-0027]   Complete 27000000 origin guides.
+[INFO DRT-0027]   Complete 28000000 origin guides.
+[INFO DRT-0027]   Complete 29000000 origin guides.
+[INFO DRT-0027]   Complete 30000000 origin guides.
+[INFO DRT-0027]   Complete 31000000 origin guides.
+[INFO DRT-0027]   Complete 32000000 origin guides.
+[INFO DRT-0027]   Complete 33000000 origin guides.
+[INFO DRT-0027]   Complete 34000000 origin guides.
+[INFO DRT-0027]   Complete 35000000 origin guides.
+[INFO DRT-0027]   Complete 36000000 origin guides.
+[INFO DRT-0027]   Complete 37000000 origin guides.
+[INFO DRT-0027]   Complete 38000000 origin guides.
+[INFO DRT-0027]   Complete 39000000 origin guides.
+[INFO DRT-0027]   Complete 40000000 origin guides.
+[INFO DRT-0027]   Complete 41000000 origin guides.
+[INFO DRT-0027]   Complete 42000000 origin guides.
+[INFO DRT-0027]   Complete 43000000 origin guides.
+[INFO DRT-0027]   Complete 44000000 origin guides.
+[INFO DRT-0027]   Complete 45000000 origin guides.
+[INFO DRT-0027]   Complete 46000000 origin guides.
+[INFO DRT-0027]   Complete 47000000 origin guides.
+[INFO DRT-0027]   Complete 48000000 origin guides.
+[INFO DRT-0027]   Complete 49000000 origin guides.
+[INFO DRT-0027]   Complete 50000000 origin guides.
+[INFO DRT-0027]   Complete 51000000 origin guides.
+[INFO DRT-0027]   Complete 52000000 origin guides.
+[INFO DRT-0027]   Complete 53000000 origin guides.
+[INFO DRT-0027]   Complete 54000000 origin guides.
+[INFO DRT-0027]   Complete 55000000 origin guides.
+[INFO DRT-0027]   Complete 56000000 origin guides.
+[INFO DRT-0027]   Complete 57000000 origin guides.
+[INFO DRT-0027]   Complete 58000000 origin guides.
+[INFO DRT-0027]   Complete 59000000 origin guides.
+[INFO DRT-0027]   Complete 60000000 origin guides.
+[INFO DRT-0027]   Complete 61000000 origin guides.
+[INFO DRT-0027]   Complete 62000000 origin guides.
+[INFO DRT-0027]   Complete 63000000 origin guides.
+[INFO DRT-0027]   Complete 64000000 origin guides.
+[INFO DRT-0027]   Complete 65000000 origin guides.
+[INFO DRT-0027]   Complete 66000000 origin guides.
+[INFO DRT-0027]   Complete 67000000 origin guides.
+[INFO DRT-0027]   Complete 68000000 origin guides.
+[INFO DRT-0027]   Complete 69000000 origin guides.
+[INFO DRT-0027]   Complete 70000000 origin guides.
+[INFO DRT-0027]   Complete 71000000 origin guides.
+[INFO DRT-0027]   Complete 72000000 origin guides.
+[INFO DRT-0027]   Complete 73000000 origin guides.
+[INFO DRT-0027]   Complete 74000000 origin guides.
+[INFO DRT-0027]   Complete 75000000 origin guides.
+[INFO DRT-0027]   Complete 76000000 origin guides.
+[INFO DRT-0027]   Complete 77000000 origin guides.
+[INFO DRT-0027]   Complete 78000000 origin guides.
+[INFO DRT-0027]   Complete 79000000 origin guides.
+[INFO DRT-0027]   Complete 80000000 origin guides.
+[INFO DRT-0027]   Complete 81000000 origin guides.
+[INFO DRT-0027]   Complete 82000000 origin guides.
+[INFO DRT-0027]   Complete 83000000 origin guides.
+[INFO DRT-0027]   Complete 84000000 origin guides.
+[INFO DRT-0027]   Complete 85000000 origin guides.
+[INFO DRT-0027]   Complete 86000000 origin guides.
+[INFO DRT-0027]   Complete 87000000 origin guides.
+[INFO DRT-0027]   Complete 88000000 origin guides.
+[INFO DRT-0027]   Complete 89000000 origin guides.
+[INFO DRT-0027]   Complete 90000000 origin guides.
+[INFO DRT-0027]   Complete 91000000 origin guides.
+[INFO DRT-0027]   Complete 92000000 origin guides.
+[INFO DRT-0027]   Complete 93000000 origin guides.
+[INFO DRT-0027]   Complete 94000000 origin guides.
+[INFO DRT-0027]   Complete 95000000 origin guides.
+[INFO DRT-0027]   Complete 96000000 origin guides.
+[INFO DRT-0027]   Complete 97000000 origin guides.
+[INFO DRT-0027]   Complete 98000000 origin guides.
+[INFO DRT-0027]   Complete 99000000 origin guides.
+[INFO DRT-0027]   Complete 100000000 origin guides.
+[INFO DRT-0027]   Complete 101000000 origin guides.
+[INFO DRT-0027]   Complete 102000000 origin guides.
+[INFO DRT-0027]   Complete 103000000 origin guides.
+[INFO DRT-0027]   Complete 104000000 origin guides.
+[INFO DRT-0027]   Complete 105000000 origin guides.
+[INFO DRT-0027]   Complete 106000000 origin guides.
+[INFO DRT-0027]   Complete 107000000 origin guides.
+[INFO DRT-0027]   Complete 108000000 origin guides.
+[INFO DRT-0027]   Complete 109000000 origin guides.
+[INFO DRT-0027]   Complete 110000000 origin guides.
+[INFO DRT-0027]   Complete 111000000 origin guides.
+[INFO DRT-0027]   Complete 112000000 origin guides.
+[INFO DRT-0027]   Complete 113000000 origin guides.
+[INFO DRT-0027]   Complete 114000000 origin guides.
+[INFO DRT-0027]   Complete 115000000 origin guides.
+[INFO DRT-0027]   Complete 116000000 origin guides.
+[INFO DRT-0027]   Complete 117000000 origin guides.
+[INFO DRT-0027]   Complete 118000000 origin guides.
+[INFO DRT-0027]   Complete 119000000 origin guides.
+[INFO DRT-0027]   Complete 120000000 origin guides.
+[INFO DRT-0027]   Complete 121000000 origin guides.
+[INFO DRT-0028]   Complete active.
+[INFO DRT-0028]   Complete Fr_VIA.
+[INFO DRT-0028]   Complete metal1.
+[INFO DRT-0028]   Complete via1.
+[INFO DRT-0028]   Complete metal2.
+[INFO DRT-0028]   Complete via2.
+[INFO DRT-0028]   Complete metal3.
+[INFO DRT-0028]   Complete via3.
+[INFO DRT-0028]   Complete metal4.
+[INFO DRT-0028]   Complete via4.
+[INFO DRT-0028]   Complete metal5.
+[INFO DRT-0028]   Complete via5.
+[INFO DRT-0028]   Complete metal6.
+[INFO DRT-0028]   Complete via6.
+[INFO DRT-0028]   Complete metal7.
+[INFO DRT-0028]   Complete via7.
+[INFO DRT-0028]   Complete metal8.
+[INFO DRT-0028]   Complete via8.
+[INFO DRT-0028]   Complete metal9.
+[INFO DRT-0028]   Complete via9.
+[INFO DRT-0028]   Complete metal10.
+  complete 100000 nets.
+  complete 200000 nets.
+  complete 300000 nets.
+  complete 400000 nets.
+  complete 500000 nets.
+  complete 600000 nets.
+  complete 700000 nets.
+  complete 800000 nets.
+  complete 900000 nets.
+  complete 1000000 nets.
+  complete 2000000 nets.
+  complete 3000000 nets.
+  complete 4000000 nets.
+  complete 5000000 nets.
+  complete 6000000 nets.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0029]   Complete 100000 nets (guide).
+[INFO DRT-0029]   Complete 200000 nets (guide).
+[INFO DRT-0029]   Complete 300000 nets (guide).
+[INFO DRT-0029]   Complete 400000 nets (guide).
+[INFO DRT-0029]   Complete 500000 nets (guide).
+[INFO DRT-0029]   Complete 600000 nets (guide).
+[INFO DRT-0029]   Complete 700000 nets (guide).
+[INFO DRT-0029]   Complete 800000 nets (guide).
+[INFO DRT-0029]   Complete 900000 nets (guide).
+[INFO DRT-0030]   Complete 1000000 nets (guide).
+[INFO DRT-0030]   Complete 2000000 nets (guide).
+[INFO DRT-0030]   Complete 3000000 nets (guide).
+[INFO DRT-0030]   Complete 4000000 nets (guide).
+[INFO DRT-0030]   Complete 5000000 nets (guide).
+[INFO DRT-0030]   Complete 6000000 nets (guide).
+[INFO DRT-0030]   Complete 7000000 nets (guide).
+[INFO DRT-0035]   Complete active (guide).
+[INFO DRT-0035]   Complete Fr_VIA (guide).
+[INFO DRT-0035]   Complete metal1 (guide).
+[INFO DRT-0035]   Complete via1 (guide).
+[INFO DRT-0035]   Complete metal2 (guide).
+[INFO DRT-0035]   Complete via2 (guide).
+[INFO DRT-0035]   Complete metal3 (guide).
+[INFO DRT-0035]   Complete via3 (guide).
+[INFO DRT-0035]   Complete metal4 (guide).
+[INFO DRT-0035]   Complete via4 (guide).
+[INFO DRT-0035]   Complete metal5 (guide).
+[INFO DRT-0035]   Complete via5 (guide).
+[INFO DRT-0035]   Complete metal6 (guide).
+[INFO DRT-0035]   Complete via6 (guide).
+[INFO DRT-0035]   Complete metal7 (guide).
+[INFO DRT-0035]   Complete via7 (guide).
+[INFO DRT-0035]   Complete metal8 (guide).
+[INFO DRT-0035]   Complete via8 (guide).
+[INFO DRT-0035]   Complete metal9 (guide).
+[INFO DRT-0035]   Complete via9 (guide).
+[INFO DRT-0035]   Complete metal10 (guide).
+[INFO DRT-0036] active guide region query size = 0.
+[INFO DRT-0036] FR_VIA guide region query size = 0.
+[INFO DRT-0036] metal1 guide region query size = 23181464.
+[INFO DRT-0036] via1 guide region query size = 0.
+[INFO DRT-0036] metal2 guide region query size = 21705700.
+[INFO DRT-0036] via2 guide region query size = 0.
+[INFO DRT-0036] metal3 guide region query size = 20342367.
+[INFO DRT-0036] via3 guide region query size = 0.
+[INFO DRT-0036] metal4 guide region query size = 13272502.
+[INFO DRT-0036] via4 guide region query size = 0.
+[INFO DRT-0036] metal5 guide region query size = 7930426.
+[INFO DRT-0036] via5 guide region query size = 0.
+[INFO DRT-0036] metal6 guide region query size = 4510443.
+[INFO DRT-0036] via6 guide region query size = 0.
+[INFO DRT-0036] metal7 guide region query size = 962621.
+[INFO DRT-0036] via7 guide region query size = 0.
+[INFO DRT-0036] metal8 guide region query size = 499919.
+[INFO DRT-0036] via8 guide region query size = 0.
+[INFO DRT-0036] metal9 guide region query size = 60789.
+[INFO DRT-0036] via9 guide region query size = 0.
+[INFO DRT-0036] metal10 guide region query size = 30590.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:18:38, elapsed time = 00:06:03, memory = 73056.14 (MB), peak = 74031.70 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 40019154 vertical wires in 43 frboxes and 52477667 horizontal wires in 43 frboxes.
+[INFO DRT-0186] Done with 19884216 vertical wires in 43 frboxes and 19016565 horizontal wires in 43 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 19:29:20, elapsed time = 03:46:35, memory = 106620.43 (MB), peak = 108079.84 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:04:34, elapsed time = 00:04:34, memory = 126738.63 (MB), peak = 126738.63 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 2309445 violations.
+    elapsed time = 02:08:59, memory = 139012.41 (MB).
+    Completing 20% with 6702856 violations.
+    elapsed time = 04:22:53, memory = 144585.10 (MB).
+Command terminated by signal 9
+	Command being timed: "/work/home/acsb1sul9j/gemwhu-outer4-07-20261201/runtime/openroad -threads 32 -no_init -no_splash -exit /work/home/acsb1sul9j/gemwhu-outer4-07-20261201/control/physical_split.tcl"
+	User time (seconds): 709953.18
+	System time (seconds): 6162.57
+	Percent of CPU this job got: 1940%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:15:12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 148480956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 104
+	Minor (reclaiming a frame) page faults: 2477165014
+	Voluntary context switches: 18873273
+	Involuntary context switches: 40161832
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

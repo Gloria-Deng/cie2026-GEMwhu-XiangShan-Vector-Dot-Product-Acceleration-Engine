@@ -1,0 +1,8 @@
+case|job|partition|node
+prefill_03_auto|1148314.0:2|dg83|c6n009
+prefill_03_dot|1148314.0:0|dg83|c6n009
+prefill_03_outer|1147597.0:1|dg97|c8n031
+prefill_04_auto|1147588.0:2|dg83|c6n009
+prefill_04_dot|1147588.0:0|dg83|c6n009
+prefill_04_outer|1147588.0:1|dg83|c6n009
+prefill_04_outer_cold|1147588.0:3|dg83|c6n009

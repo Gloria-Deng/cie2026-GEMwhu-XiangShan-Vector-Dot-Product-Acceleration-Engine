@@ -1,0 +1,2 @@
+model,context,windows,scored_tokens,ppl,nll,gguf_bytes
+llama_iq4_nl,128,1880,118440,4.672561,182599.8128629479,19077344

@@ -1,0 +1,10 @@
+method,tokens,rows,columns,matched_fp32,nemu_instructions
+outer4_pack,0,768,288,0,137084
+outer4_ggml,1,768,288,1536,323100
+outer4_first,1,768,288,768,174994
+outer4_ggml,4,768,288,6144,562338
+outer4_first,4,768,288,3072,294088
+outer4_ggml,8,768,288,12288,1013178
+outer4_first,8,768,288,6144,493779
+outer4_ggml,16,768,288,24576,1823418
+outer4_first,16,768,288,12288,893161

@@ -1,0 +1,8 @@
+4654490            hpxg  COMPLETED   00:18:22      0:0           n0369 
+Q8_COLUMNS=256
+Q8_RVV_CYCLES=31806
+Q8_AUTO_CYCLES=14942
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x800005b8
+Core-0 instrCnt = 187,484, cycleCnt = 117,128, IPC = 1.600676
+Host time spent: 1,101,686ms

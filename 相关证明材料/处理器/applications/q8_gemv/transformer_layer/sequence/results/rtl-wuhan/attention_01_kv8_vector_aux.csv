@@ -1,0 +1,9 @@
+case,cache,method,context,batch,new_tokens,name,cycles_or_count
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,cycles,13567
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,kv_bytes_per_token,816
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,rope,61
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,cache_write,5355
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,query_quant,3300
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,score,1341
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,softmax,906
+attention_01_kv8_vector_aux,kv8,dot,1,1,0,value,1806

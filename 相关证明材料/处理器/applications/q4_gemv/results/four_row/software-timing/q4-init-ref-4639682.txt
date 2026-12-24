@@ -1,0 +1,9 @@
+make: Entering directory '/tmp02/chensiyuan/gemwhu-q4-four-20261126/quick-init-ref/NEMU'
+Makefile:40: You have set CONFIG_FLASH_IMG_PATH option, but the specified path '""' does not exist!
+make: Leaving directory '/tmp02/chensiyuan/gemwhu-q4-four-20261126/quick-init-ref/NEMU'
+four_init_native_once_nemu: 864 FP32 rows passed
+four_init_bits_once_nemu: 864 FP32 rows passed
+four_init_table_once_nemu: 864 FP32 rows passed
+four_init_native_once_nemu: 864 FP32 rows passed
+four_init_bits_once_nemu: 864 FP32 rows passed
+four_init_table_once_nemu: 864 FP32 rows passed

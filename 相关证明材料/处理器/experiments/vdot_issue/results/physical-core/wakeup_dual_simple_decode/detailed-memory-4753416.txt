@@ -1,0 +1,8 @@
+Ordinary-decode XSCore, Slurm 4753416, OpenROAD 26Q2-1164-g08f67ee5ec
+Detailed route consumed the saved pin-access.odb (8014715767 bytes).
+Requested resources: 16 threads and 90000 MB.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:09:59, elapsed time = 00:05:22, memory = 66287.08 (MB), peak = 67255.30 (MB)
+[INFO DRT-0181] Start track assignment.
+4753416.batch|OUT_OF_MEMORY|00:24:44|89394920K
+The saved pin-access.odb remains available.

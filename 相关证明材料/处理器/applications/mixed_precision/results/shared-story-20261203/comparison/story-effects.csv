@@ -1,0 +1,6 @@
+comparison,before,after,saved_cycles,saved_percent,speed_ratio,vocabulary_saved,layer_projection_saved
+custom_with_full,rvv-full,custom-full,6348462,53.61943260613118,2.1560753914627457,3851083,2498266
+custom_with_legal,rvv-legal,custom-legal,2564740,51.80698457227535,2.0749894795433703,48089,2515420
+legal_with_rvv,rvv-full,rvv-legal,6889285,58.187251142391716,2.391615063160429,6918674,-29643
+legal_with_custom,custom-full,custom-legal,3105563,56.55330316125733,2.3016709502948243,3115680,-12489
+combined,rvv-full,custom-legal,9454025,79.84917549229708,4.9625760951753435,6966763,2485777

@@ -1,0 +1,111 @@
+--- a/src/db/Database.cpp
++++ b/src/db/Database.cpp
+@@ -1,4 +1,5 @@
+ #include "Database.h"
++#include "RouteGuideQuery.h"
+ #include "rsyn/io/parser/lef_def/DEFControlParser.h"
+ #include "single_net/PinTapConnector.h"
+ 
+@@ -567,6 +568,7 @@
+         log() << std::endl;
+     }
+     for (auto& net : nets) {
++        if (net.routeGuides.size() <= directGuideQueryLimit) continue;
+         net.routeGuideRTrees.resize(getLayerNum());
+         vector<vector<std::pair<boostBox, int>>> rtreeItems;
+         rtreeItems.resize(getLayerNum());
+--- /dev/null
++++ b/src/db/RouteGuideQuery.h
+@@ -0,0 +1,32 @@
++#pragma once
++
++#include "Net.h"
++
++namespace db {
++
++// A packed RTree stores at most 32 values in one leaf in input order.
++constexpr std::size_t directGuideQueryLimit = 32;
++
++inline void appendIntersectingRouteGuides(const Net& net,
++                                          const BoxOnLayer& query,
++                                          std::vector<int>& indices) {
++    const boostBox queryBox(boostPoint(query.x.low, query.y.low),
++                            boostPoint(query.x.high, query.y.high));
++    if (net.routeGuideRTrees.empty()) {
++        for (std::size_t i = 0; i < net.routeGuides.size(); i++) {
++            const auto& guide = net.routeGuides[i];
++            if (guide.layerIdx != query.layerIdx) continue;
++            const boostBox guideBox(boostPoint(guide.x.low, guide.y.low),
++                                    boostPoint(guide.x.high, guide.y.high));
++            if (bg::intersects(guideBox, queryBox)) indices.push_back(i);
++        }
++        return;
++    }
++
++    std::vector<std::pair<boostBox, int>> matches;
++    net.routeGuideRTrees[query.layerIdx].query(bgi::intersects(queryBox),
++                                               std::back_inserter(matches));
++    for (const auto& match : matches) indices.push_back(match.second);
++}
++
++}  // namespace db
+--- a/src/single_net/LocalNet.cpp
++++ b/src/single_net/LocalNet.cpp
+@@ -1,4 +1,5 @@
+ #include "LocalNet.h"
++#include "db/RouteGuideQuery.h"
+ 
+ void LocalNet::initGridBoxes() {
+     // rangeSearch & slice routeGuides
+@@ -31,16 +32,7 @@
+ void LocalNet::getRouteGuideMapping() {
+     dbRouteGuideIdxes.resize(gridRouteGuides.size());
+     for (unsigned i = 0; i < dbRouteGuideIdxes.size(); i++) {
+-        const db::BoxOnLayer& routeGuide = routeGuides[i];
+-        boostBox query_box(boostPoint(routeGuide.x.low, routeGuide.y.low), boostPoint(routeGuide.x.high, routeGuide.y.high));
+-        std::vector<std::pair<boostBox, int>> results;
+-        dbNet.routeGuideRTrees[routeGuide.layerIdx].query(bgi::intersects(query_box), std::back_inserter(results));
+-
+-        dbRouteGuideIdxes.reserve(results.size());
+-
+-        for (const auto& v : results) {
+-            dbRouteGuideIdxes[i].push_back(v.second);
+-        }
++        db::appendIntersectingRouteGuides(dbNet, routeGuides[i], dbRouteGuideIdxes[i]);
+     }
+ }
+ 
+--- a/src/single_net/UpdateDB.cpp
++++ b/src/single_net/UpdateDB.cpp
+@@ -1,4 +1,5 @@
+ #include "UpdateDB.h"
++#include "db/RouteGuideQuery.h"
+ 
+ void UpdateDB::commitRouteResult(LocalNet &localNet, db::Net &dbNet) {
+     // update db::Net
+@@ -60,12 +61,11 @@
+             hasVio = true;
+             auto uLoc = database.getLoc(edge.u);
+             auto vLoc = database.getLoc(edge.v);
+-            std::vector<std::pair<boostBox, int>> relatedGuides;
++            std::vector<int> relatedGuides;
+             auto checkBox = [&](const db::BoxOnLayer& boxOnLayer) {
+                 auto box = boxOnLayer;
+                 database.expandBox(box, db::rrrIterSetting.defaultGuideExpand);
+-                boostBox query_box(boostPoint(box.x.low, box.y.low), boostPoint(box.x.high, box.y.high));
+-                dbNet.routeGuideRTrees[box.layerIdx].query(bgi::intersects(query_box), std::back_inserter(relatedGuides));
++                db::appendIntersectingRouteGuides(dbNet, box, relatedGuides);
+             };
+             if (edge.u.layerIdx != edge.v.layerIdx) {
+                 checkBox({edge.u.layerIdx, uLoc, uLoc});
+@@ -74,8 +74,8 @@
+             else {
+                 checkBox({edge.u.layerIdx, uLoc, vLoc});
+             }
+-            for (const auto& guide : relatedGuides) {
+-                ++dbNet.routeGuideVios[guide.second];
++            for (int guide : relatedGuides) {
++                ++dbNet.routeGuideVios[guide];
+             }
+         }
+     };

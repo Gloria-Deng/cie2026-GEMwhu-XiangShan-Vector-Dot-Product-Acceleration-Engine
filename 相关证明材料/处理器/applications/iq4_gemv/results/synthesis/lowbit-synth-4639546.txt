@@ -1,0 +1,29 @@
+=============== vdot.runMain vdot.VDotAccMain /p...ir-sum --carry-save --packed-q4 ===============
+==================================================================================================
+[build.sc-62/66] compile
+[build.sc-62] [info] compiling 1 Scala source to /project/chensiyuan/vdot/gemwhu-lowbit-02-20261126/rtl/chisel/vdot/out/mill-build/compile.dest/classes ...
+[build.sc-62] [info] done compiling
+[59/66] vdot.compile
+[59] [info] compiling 4 Scala sources to /project/chensiyuan/vdot/gemwhu-lowbit-02-20261126/rtl/chisel/vdot/out/vdot/compile.dest/classes ...
+[59] [warn] 21 feature warnings; re-run with -feature for details
+[59] [warn] one warning found
+[59] [info] done compiling
+[66/66] =============== vdot.runMain vdot.VDotAccM... --carry-save --packed-q4 =============== 27s
+==================================================================================================
+=============== vdot.runMain vdot.VDotAccMain /p...y-save --packed-q4 --packed-iq4 ===============
+==================================================================================================
+[66/66] =============== vdot.runMain vdot.VDotAccM...e --packed-q4 --packed-iq4 =============== 4s
+==================================================================================================
+=============== vdot.runMain vdot.VDotAccMain /p...--carry-save --ternary-multiply ===============
+==================================================================================================
+[66/66] =============== vdot.runMain vdot.VDotAccM...ry-save --ternary-multiply =============== 4s
+==================================================================================================
+=============== vdot.runMain vdot.VDotAccMain /p...m --carry-save --ternary-bypass ===============
+==================================================================================================
+[66/66] =============== vdot.runMain vdot.VDotAccM...arry-save --ternary-bypass =============== 4s
+==================================================================================================
+SYNTH_TARGET_PASS q4_compare_packed cells=9072
+SYNTH_TARGET_PASS iq4_compare_packed cells=9686
+SYNTH_TARGET_PASS tq2_multiply cells=2519
+SYNTH_TARGET_PASS tq2_bypass cells=2009
+SYNTH_PASS targets=4 output=/project/chensiyuan/vdot/gemwhu-lowbit-02-20261126/synthesis/mapped

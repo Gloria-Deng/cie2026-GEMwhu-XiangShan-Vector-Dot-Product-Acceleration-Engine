@@ -1,0 +1,71 @@
+Slurm 1780899  Kunminghu V2 (mtval fix from job 1780439)  NEMU reference from task 12
+Original images copied byte for byte from output/projection to output/projection-mtval-fixed-1780899
+IMAGE PASS pc=0x800000d0 instructions=18856
+
+grouped-first-1.txt
+pack=0x0000000000007ace
+grouped=0x00000000000008f1
+rvv=0x0000000000018c3f
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 19,577, cycleCnt = 149,048, IPC = 0.131347
+
+grouped-first-2.txt
+pack=0x0000000000007ace
+grouped=0x00000000000008f1
+rvv=0x0000000000018c3f
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 19,577, cycleCnt = 149,048, IPC = 0.131347
+
+grouped-first-3.txt
+pack=0x0000000000007ace
+grouped=0x00000000000008f1
+rvv=0x0000000000018c3f
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 19,577, cycleCnt = 149,048, IPC = 0.131347
+
+rvv-first-1.txt
+pack=0x0000000000007ace
+grouped=0x0000000000000883
+rvv=0x0000000000018d66
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 19,577, cycleCnt = 149,255, IPC = 0.131165
+
+rvv-first-2.txt
+pack=0x0000000000007ace
+grouped=0x0000000000000883
+rvv=0x0000000000018d66
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 19,577, cycleCnt = 149,255, IPC = 0.131165
+
+rvv-first-3.txt
+pack=0x0000000000007ace
+grouped=0x0000000000000883
+rvv=0x0000000000018d66
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 19,577, cycleCnt = 149,255, IPC = 0.131165
+
+Slurm 1780900  Kunminghu V2 (mtval fix from job 1780439)  NEMU reference from task 12
+Original images copied byte for byte from output/projection-word to output/projection-word-mtval-fixed-1780900
+IMAGE PASS pc=0x800000d0 instructions=25312
+
+grouped-first-1.txt
+pack=0x0000000000000987
+grouped=0x00000000000008a1
+rvv=0x0000000000002194
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 26,033, cycleCnt = 27,083, IPC = 0.961230
+
+rvv-first-1.txt
+pack=0x0000000000000987
+grouped=0x00000000000008a6
+rvv=0x0000000000002214
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 26,033, cycleCnt = 27,201, IPC = 0.957060

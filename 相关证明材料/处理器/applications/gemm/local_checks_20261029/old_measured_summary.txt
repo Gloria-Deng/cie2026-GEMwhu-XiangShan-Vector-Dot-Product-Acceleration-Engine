@@ -1,0 +1,5 @@
+MEASURED_GEMM_PASS programs=12 executions=36 groups=12 original_outputs_read_locally=0
+recorded_local_files PASS files=36
+measured_source_correspondence PASS current_interface=exact recorded_programs=12
+measurements_recomputed PASS programs=12 executions=36 repeats=3 groups=12 grid=8
+remote_completion_record PASS checks=75; original_outputs_read_locally=0

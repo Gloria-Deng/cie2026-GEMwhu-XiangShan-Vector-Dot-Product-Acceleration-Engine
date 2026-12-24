@@ -1,0 +1,9 @@
+Ordinary-decode XSCore, Slurm 4766319, OpenROAD 26Q2-1164-g08f67ee5ec
+The detailed router read the compact pin-access.odb and used one thread with jemalloc 5.3.0.
+[INFO DRT-0267] cpu time = 00:06:44, elapsed time = 00:06:45, memory = 58364.96 (MB), peak = 59333.20 (MB)
+[INFO DRT-0181] Start track assignment.
+Completed 29 vertical panels and 13 horizontal panels in initial track assignment.
+Last horizontal panel started: (0, 2730) (6020, 2940).
+Sampled Slurm MaxRSS reached 89393000K before the failed allocation.
+4766319|NODE_FAIL|01:39:10|n0365
+Slurm requeued the job. The pending retry was held while the smaller batches were tested.

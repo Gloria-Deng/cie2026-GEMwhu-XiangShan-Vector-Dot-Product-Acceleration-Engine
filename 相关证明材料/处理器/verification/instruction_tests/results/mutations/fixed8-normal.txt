@@ -1,0 +1,3 @@
+[1;34m[/tmp02/chensiyuan/gemwhu-task05-20261127/q4-build-4642740/NEMU/src/isa/riscv64/include/../instr/rvv/vcompute.h:277,exec_vdot_common] vdot.vv is defined unmasked, but vm=0[0m
+[1;34m[/tmp02/chensiyuan/gemwhu-task05-20261127/q4-build-4642740/NEMU/src/isa/riscv64/include/../instr/rvv/vcompute.h:273,exec_vdot_common] vdot.vv requires SEW=8, vtype.vsew=1[0m
+IMAGE PASS pc=0x8000604c instructions=1125

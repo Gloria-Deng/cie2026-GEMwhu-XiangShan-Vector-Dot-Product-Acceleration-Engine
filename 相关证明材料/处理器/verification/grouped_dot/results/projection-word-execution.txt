@@ -1,0 +1,17 @@
+IMAGE PASS pc=0x800000d0 instructions=25312
+
+grouped-first-1.txt
+pack=0x0000000000000987
+grouped=0x00000000000008a1
+rvv=0x0000000000002194
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 26,033, cycleCnt = 27,083, IPC = 0.961230
+
+rvv-first-1.txt
+pack=0x0000000000000987
+grouped=0x00000000000008a6
+rvv=0x0000000000002214
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x8000010c
+Core-0 instrCnt = 26,033, cycleCnt = 27,201, IPC = 0.957060

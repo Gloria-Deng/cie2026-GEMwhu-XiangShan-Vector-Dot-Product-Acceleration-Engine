@@ -1,0 +1,7 @@
+order,seed,pack_cycles,grouped_cycles,rvv_cycles
+grouped-first,1,31438,2289,101439
+grouped-first,2,31438,2289,101439
+grouped-first,3,31438,2289,101439
+rvv-first,1,31438,2179,101734
+rvv-first,2,31438,2179,101734
+rvv-first,3,31438,2179,101734

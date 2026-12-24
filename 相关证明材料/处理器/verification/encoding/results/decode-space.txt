@@ -1,0 +1,10 @@
+Mode: general, Q4_0 initialization separately installed in XiangShan and NEMU
+32-bit declarations reviewed: XiangShan 25, imported Rocket 843, NEMU top-level 31
+custom-0 funct6=0: 0x0200200b vdotq4lo    XiangShan=1 NEMU=1
+custom-0 funct6=1: 0x0600200b vdotq4hi    XiangShan=1 NEMU=1
+custom-0 funct6=2: 0x0a00200b vdotiq4lo   XiangShan=1 NEMU=1
+custom-0 funct6=3: 0x0e00200b vdotiq4hi   XiangShan=1 NEMU=1
+custom-0 funct6=4: 0x1200200b vdotq4init  XiangShan=1 NEMU=1
+custom-0 funct6=5: 0x1600200b vdot        XiangShan=1 NEMU=1
+custom-0 funct6=6: 0x1a00200b vdotacc     XiangShan=1 NEMU=1
+Draft vdot4a.vv XiangShan pattern matches: []

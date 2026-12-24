@@ -1,0 +1,21 @@
+case,type,expected_pc,last_committed_pc,native_instructions,dut_cycles,status
+corpus_vl8_ta1,functional,0x80000088,0x80000088,15978,62620,PASS
+scope_vl0_ta0,functional,0x80000088,0x80000088,2922,15178,PASS
+scope_vl1_ta1,functional,0x80000088,0x80000088,2922,15178,PASS
+scope_vl4_ta0,functional,0x80000088,0x80000088,2922,15178,PASS
+scope_vl8_ta0,functional,0x80000088,0x80000088,2922,15178,PASS
+scope_vl16_ta1,functional,0x80000088,0x80000088,2922,15178,PASS
+alias_v0,functional,0x80000088,0x80000088,2922,15260,PASS
+alias_v8,functional,0x80000088,0x80000088,2922,15178,PASS
+alias_v9,functional,0x80000088,0x80000088,2922,15178,PASS
+vadd_full_register,vadd,0x80000088,0x80000088,202,5162,PASS
+illegal_sew,illegal,0x8000005c,0x8000005c,20,4377,PASS
+illegal_lmul,illegal,0x8000005c,0x8000005c,20,4377,PASS
+illegal_fractional_lmul,illegal,0x8000005c,0x8000005c,20,4377,PASS
+illegal_mask,illegal,0x8000005c,0x8000005c,20,4377,PASS
+illegal_restart,illegal,0x80000064,0x80000064,22,4409,PASS
+illegal_vill,illegal,0x8000005c,0x8000005c,20,4377,PASS
+bench_independent_vdot_n16,benchmark,"[0x800000c8, 0x800400c8)",0x80000110,92,4609,PASS
+bench_independent_baseline_n16,benchmark,"[0x800000d8, 0x800400d8)",0x80000140,156,4674,PASS
+bench_dependent_vdot_n16,benchmark,"[0x800000c4, 0x800400c4)",0x80000150,106,4746,PASS
+bench_dependent_baseline_n16,benchmark,"[0x800000d4, 0x800400d4)",0x800001cc,170,4955,PASS

@@ -1,0 +1,6 @@
+32 committed 4x4 instructions, 128 INT32 words equal to NEMU
+4 initializations without an old destination, 28 old destinations match the preceding grouped result
+result_cycle [(2, 32)]
+write_cycle [(3, 32)]
+cycles with two 4x4 issues: 12
+first 4x4 dispatch and final commit: 4271 4377

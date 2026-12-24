@@ -1,0 +1,6 @@
+threads=16 method=ggml_rvv pc=0x80003844 Guest cycle spent=31,956 Host time spent=10,156
+threads=16 method=ggml_vdotacc pc=0x800034ec Guest cycle spent=23,405 Host time spent=7,305
+threads=8 method=ggml_rvv pc=0x80003844 Guest cycle spent=31,956 Host time spent=23,211
+threads=8 method=ggml_vdotacc pc=0x800034ec Guest cycle spent=23,405 Host time spent=10,872
+threads=1 method=ggml_rvv pc=0x80003844 Guest cycle spent=31,956 Host time spent=113,304
+threads=1 method=ggml_vdotacc pc=0x800034ec Guest cycle spent=23,405 Host time spent=79,777

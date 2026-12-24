@@ -1,0 +1,7 @@
+threads,method,simulated_cycles,host_ms
+1,ggml_rvv,31956,113304
+1,ggml_vdotacc,23405,79777
+8,ggml_rvv,31956,23211
+8,ggml_vdotacc,23405,10872
+16,ggml_rvv,31956,10156
+16,ggml_vdotacc,23405,7305

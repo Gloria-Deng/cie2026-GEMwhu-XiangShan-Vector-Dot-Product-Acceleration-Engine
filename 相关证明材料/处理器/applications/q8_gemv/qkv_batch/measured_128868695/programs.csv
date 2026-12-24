@@ -1,0 +1,12 @@
+name,method,tokens,image,ok_pc,bad_pc
+rvv_pack_00,rvv_pack,0,rvv_pack_00.bin,0x80000040,0x80000034
+rvv_outer_01,rvv_outer,1,rvv_outer_01.bin,0x80000040,0x80000034
+dot16_01,dot16,1,dot16_01.bin,0x80000040,0x80000034
+rvv_outer_02,rvv_outer,2,rvv_outer_02.bin,0x80000040,0x80000034
+dot16_02,dot16,2,dot16_02.bin,0x80000040,0x80000034
+rvv_outer_04,rvv_outer,4,rvv_outer_04.bin,0x80000040,0x80000034
+dot16_04,dot16,4,dot16_04.bin,0x80000040,0x80000034
+rvv_outer_08,rvv_outer,8,rvv_outer_08.bin,0x80000040,0x80000034
+dot16_08,dot16,8,dot16_08.bin,0x80000040,0x80000034
+rvv_outer_16,rvv_outer,16,rvv_outer_16.bin,0x80000040,0x80000034
+dot16_16,dot16,16,dot16_16.bin,0x80000040,0x80000034

@@ -1,0 +1,96 @@
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 237
+[INFO GRT-0004] Blockages: 45673
+[INFO GRT-0019] Found 42452 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 891
+Design statistics
+Nets:                7703114
+Special nets:        2
+Routing layers:      10
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal   90773000      90773000          0.00%
+metal2     Vertical     63358225      57022402          10.00%
+metal3     Horizontal   86238470      77614623          10.00%
+metal4     Vertical     41569666      37412699          10.00%
+metal5     Horizontal   44191352      39772217          10.00%
+metal6     Vertical     44196828      39777145          10.00%
+metal7     Horizontal   12116423      10904780          10.00%
+metal8     Vertical     15883164      14294848          10.00%
+metal9     Horizontal    7941582       7147424          10.00%
+metal10    Vertical      7941582       7147424          10.00%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Nets with overflow: 3721107.
+Stage 2: Pattern routing with detours.
+Nets with overflow: 3130410.
+Stage 3: Maze routing on sparsified graph.
+Nets with overflow: 3753807.
+Routing statistics
+Wire length:           1722805796
+Total via count:       93774286
+Total overflow:        7669861
+Min resource:          -23.00000001490116
+Bottleneck:            (3, 692, 266)
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1        90773000             0            0.00%             0 /  0 /  0
+metal2        57022402             0            0.00%             0 /  0 /  0
+metal3        77614623       41523829           53.50%            18 /  0 / 722547
+metal4        37412699       25603308           68.43%             0 / 23 / 3337846
+metal5        39772217       15281917           38.42%             6 /  0 / 92357
+metal6        39777145       27320038           68.68%             0 / 23 / 3406970
+metal7        10904780        609326            5.59%             1 /  0 / 541
+metal8        14294848       4287615           29.99%             0 /  4 / 109365
+metal9         7147424            20            0.00%             0 /  0 /  0
+metal10        7147424        227431            3.18%             0 /  1 / 236
+---------------------------------------------------------------------------------------
+Total        381866562       114853484           30.08%            25 / 51 / 7669862
+
+[INFO GRT-0018] Total wirelength: 403462692 um
+[INFO GRT-0014] Routed nets: 6913176
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 13:59:56
+	Command being timed: "/work/home/acsb1sul9j/gemwhu-outer4-07-20261201/runtime/openroad -threads 28 -no_init -no_splash -exit /work/home/acsb1sul9j/gemwhu-outer4-07-20261201/control/physical_split.tcl"
+	User time (seconds): 49262.54
+	System time (seconds): 1473.94
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:05:48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 81774176
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 216
+	Minor (reclaiming a frame) page faults: 654024185
+	Voluntary context switches: 1595
+	Involuntary context switches: 57270
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

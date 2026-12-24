@@ -1,0 +1,7 @@
+model=stories15M-q4_0.gguf
+weights=blk.0.attn_q.weight,blk.0.attn_k.weight,blk.0.attn_v.weight
+dimensions=864x288
+q4_payload_and_scales_bytes=139968
+input=token_embd.weight[1] after layer-0 RMSNorm, quantized to Q8_0
+rms_epsilon=9.999999747378752e-06
+output_order=Q,K,V

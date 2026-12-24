@@ -1,0 +1,12 @@
+Ordinary-decode XSCore, Slurm 4763414, OpenROAD 26Q2-1164-g08f67ee5ec
+The detailed router read the compact pin-access.odb (7308742582 bytes).
+Allocated 16 CPUs and 90000 MB, ran OpenROAD with 4 threads and jemalloc 5.3.0.
+The first allocation on n0348 ended with NODE_FAIL after 00:22:54, during track assignment.
+Slurm requeued 4763414 and allocated n0365 for the next attempt.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:06:55, elapsed time = 00:04:34, memory = 58365.52 (MB), peak = 59333.82 (MB)
+[INFO DRT-0181] Start track assignment.
+A read-only sample on n0365 found 20 completed panels in one direction of initial track assignment after 00:21:52 of elapsed process time.
+Command terminated by signal 9
+4763414.batch|OUT_OF_MEMORY|0:125|00:29:46|89393924K
+Both compact pin access files remain available.

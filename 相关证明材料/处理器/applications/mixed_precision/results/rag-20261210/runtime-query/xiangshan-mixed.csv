@@ -1,0 +1,2 @@
+query,context,top_card,second_card,top_score,second_score,candidate_tokens,next_id,next_text,retrieval_cycles,next_token_cycles,total_cycles,committed_instructions,fp32_scores_matching
+read a book by the pond,7,classroom,pond,6400,3200,91,9427,fish,67369,2133870,2628302,4947889,91

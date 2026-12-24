@@ -1,0 +1,9 @@
+layout,order,seed,before_job,after_job,pack_cycles_before,grouped_cycles_before,rvv_cycles_before,pack_cycles_after,grouped_cycles_after,rvv_cycles_after,pack_cycles_delta,grouped_cycles_delta,rvv_cycles_delta
+segmented,grouped-first,1,1780347,1780899,31438,2289,101439,31438,2289,101439,0,0,0
+segmented,grouped-first,2,1780347,1780899,31438,2289,101439,31438,2289,101439,0,0,0
+segmented,grouped-first,3,1780347,1780899,31438,2289,101439,31438,2289,101439,0,0,0
+segmented,rvv-first,1,1780347,1780899,31438,2179,101734,31438,2179,101734,0,0,0
+segmented,rvv-first,2,1780347,1780899,31438,2179,101734,31438,2179,101734,0,0,0
+segmented,rvv-first,3,1780347,1780899,31438,2179,101734,31438,2179,101734,0,0,0
+word,grouped-first,1,1780379,1780900,2439,2209,8596,2439,2209,8596,0,0,0
+word,rvv-first,1,1780379,1780900,2439,2214,8724,2439,2214,8724,0,0,0

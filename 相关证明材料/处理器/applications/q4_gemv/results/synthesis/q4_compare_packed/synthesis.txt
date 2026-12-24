@@ -1,0 +1,1158 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.69+ (git sha1 9f09efcdb-dirty, Release, GNU /home/conda/feedstock_root/build_artifacts/bld/rattler-build_yosys_1788957668/build_env/bin/x86_64-conda-linux-gnu-c++ 15.3.0) [github.com/conda-forge/yosys-feedstock at main]
+
+-- Executing script file `/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/synth.ys' --
+
+1. Executing Verilog-2005 frontend: /project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v
+Parsing SystemVerilog input from `/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v' to AST representation.
+Generating RTLIL representation for module `\VDotAccUnit'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \VDotAccUnit
+
+2.2. Analyzing design hierarchy..
+Top module:  \VDotAccUnit
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123 in module VDotAccUnit.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+     1/11: $0\validS1[0:0]
+     2/11: $0\result[31:0]
+     3/11: $0\addendS1[31:0]
+     4/11: $0\pairs_7[16:0]
+     5/11: $0\pairs_6[16:0]
+     6/11: $0\pairs_5[16:0]
+     7/11: $0\pairs_4[16:0]
+     8/11: $0\pairs_3[16:0]
+     9/11: $0\pairs_2[16:0]
+    10/11: $0\pairs_1[16:0]
+    11/11: $0\pairs_0[16:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\VDotAccUnit.\pairs_0' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$165' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_1' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$166' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_2' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$167' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_3' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$168' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_4' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$169' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_5' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$170' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_6' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$171' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_7' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$172' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\addendS1' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$173' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\validS1' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$174' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\result' using process `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+  created $dff cell `$procdff$175' with positive edge clock.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+Removing empty process `VDotAccUnit.$proc$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:112$123'.
+Cleaned up 3 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+<suppressed ~24 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 162 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~96 debug messages>
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 162 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$165 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124_Y, Q = \pairs_0).
+Adding EN signal on $procdff$166 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125_Y, Q = \pairs_1).
+Adding EN signal on $procdff$167 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126_Y, Q = \pairs_2).
+Adding EN signal on $procdff$168 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127_Y, Q = \pairs_3).
+Adding EN signal on $procdff$169 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128_Y, Q = \pairs_4).
+Adding EN signal on $procdff$170 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129_Y, Q = \pairs_5).
+Adding EN signal on $procdff$171 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130_Y, Q = \pairs_6).
+Adding EN signal on $procdff$172 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131_Y, Q = \pairs_7).
+Adding EN signal on $procdff$173 ($dff) from module VDotAccUnit (D = $sub$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:122$133_Y, Q = \addendS1).
+Adding SRST signal on $procdff$174 ($dff) from module VDotAccUnit (D = \io_fire, Q = \validS1, rval = 1'0).
+Adding EN signal on $procdff$175 ($dff) from module VDotAccUnit (D = $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:125$141_Y, Q = \result).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+Removed 11 unused cells and 125 unused wires.
+<suppressed ~12 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 151 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+5.16. Finished fast OPT passes. (There is nothing left to do.)
+
+6. Executing JSON backend.
+
+7. Executing SYNTH pass.
+
+7.1. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1.1. Analyzing design hierarchy..
+Top module:  \VDotAccUnit
+
+7.1.2. Analyzing design hierarchy..
+Top module:  \VDotAccUnit
+Removed 0 unused modules.
+
+7.2. Executing PROC pass (convert processes to netlists).
+
+7.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+7.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+7.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+7.2.4. Executing PROC_INIT pass (extract init attributes).
+
+7.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+7.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+7.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+7.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+7.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+7.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+7.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+7.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.5. Executing CHECK pass (checking for obvious problems).
+Checking module VDotAccUnit...
+Found and reported 0 problems.
+
+7.6. Executing OPT pass (performing simple optimizations).
+
+7.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 151 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+7.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+7.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 151 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+7.7. Executing FSM pass (extract and optimize FSM).
+
+7.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+7.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+7.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+7.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+7.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+7.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+7.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7.8. Executing OPT pass (performing simple optimizations).
+
+7.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 151 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+7.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+7.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 151 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+7.9. Executing WREDUCE pass (reducing word size of cells).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 ($mul).
+Converting cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 ($mul).
+Removed top 8 bits (of 16) from port B of cell VDotAccUnit.$mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 ($mul).
+Removed top 2 bits (of 19) from port A of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$95 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$95 ($and).
+Removed top 1 bits (of 19) from port Y of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$95 ($and).
+Removed top 2 bits (of 19) from port A of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$96 ($and).
+Removed top 2 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$96 ($and).
+Removed top 2 bits (of 19) from port Y of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$96 ($and).
+Removed top 1 bits (of 19) from port A of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$97 ($or).
+Removed top 2 bits (of 19) from port B of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$97 ($or).
+Removed top 1 bits (of 19) from port Y of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$97 ($or).
+Removed top 1 bits (of 19) from port A of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$98 ($and).
+Removed top 2 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$98 ($and).
+Removed top 1 bits (of 19) from port Y of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$98 ($and).
+Removed top 1 bits (of 19) from port A of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$99 ($or).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$99 ($or).
+Removed top 1 bits (of 19) from port Y of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$99 ($or).
+Removed top 3 bits (of 20) from port A of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$100 ($xor).
+Removed top 2 bits (of 20) from port B of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$100 ($xor).
+Removed top 2 bits (of 20) from port Y of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$100 ($xor).
+Removed top 2 bits (of 20) from port A of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$101 ($xor).
+Removed top 3 bits (of 20) from port B of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$101 ($xor).
+Removed top 2 bits (of 20) from port Y of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$101 ($xor).
+Removed top 1 bits (of 19) from port A of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$109 ($and).
+Removed top 1 bits (of 19) from port A of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$110 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$110 ($and).
+Removed top 1 bits (of 19) from port Y of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$110 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$111 ($or).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$112 ($and).
+Removed top 2 bits (of 20) from port A of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$114 ($xor).
+Removed top 1 bits (of 20) from port B of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$114 ($xor).
+Removed top 1 bits (of 20) from port Y of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$114 ($xor).
+Removed top 1 bits (of 20) from port A of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$115 ($xor).
+Removed top 2 bits (of 20) from port B of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$115 ($xor).
+Removed top 1 bits (of 20) from port Y of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$115 ($xor).
+Removed top 1 bits (of 20) from port A of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:110$116 ($xor).
+Removed top 2 bits (of 20) from port B of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:110$117 ($xor).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:111$119 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:111$121 ($and).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130 ($add).
+Converting cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131 ($add) from unsigned to signed.
+Removed top 1 bits (of 17) from port A of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131 ($add).
+Removed top 1 bits (of 17) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131 ($add).
+Removed top 12 bits (of 32) from port B of cell VDotAccUnit.$sub$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:122$133 ($sub).
+Removed top 12 bits (of 32) from port A of cell VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:125$135 ($xor).
+Removed top 11 bits (of 32) from port B of cell VDotAccUnit.$add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:125$141 ($add).
+Removed top 1 bits (of 19) from wire VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:106$110_Y.
+Removed top 1 bits (of 19) from wire VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$95_Y.
+Removed top 2 bits (of 19) from wire VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$96_Y.
+Removed top 1 bits (of 19) from wire VDotAccUnit.$and$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$98_Y.
+Removed top 1 bits (of 19) from wire VDotAccUnit.$or$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:99$97_Y.
+Removed top 2 bits (of 20) from wire VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:100$100_Y.
+Removed top 1 bits (of 20) from wire VDotAccUnit.$xor$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:107$114_Y.
+Removed top 1 bits (of 19) from wire VDotAccUnit._GEN_10.
+Removed top 1 bits (of 19) from wire VDotAccUnit._GEN_12.
+Removed top 1 bits (of 19) from wire VDotAccUnit._GEN_4.
+Removed top 1 bits (of 20) from wire VDotAccUnit._sums_T_17.
+Removed top 2 bits (of 20) from wire VDotAccUnit._sums_T_9.
+Removed top 1 bits (of 19) from wire VDotAccUnit.sums_carry_2.
+
+7.10. Executing PEEPOPT pass (run peephole optimizers).
+
+7.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+7.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module VDotAccUnit:
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131 ($add).
+  creating $macc model for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:125$141 ($add).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 ($mul).
+  creating $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 ($mul).
+  creating $macc model for $sub$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:122$133 ($sub).
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124.
+  merging $macc model for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 into $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124.
+  creating $alu model for $macc $sub$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:122$133.
+  creating $alu model for $macc $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:125$141.
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:121$131: $auto$alumacc.cc:399:replace_macc$248
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:120$130: $auto$alumacc.cc:399:replace_macc$249
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:119$129: $auto$alumacc.cc:399:replace_macc$250
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:118$128: $auto$alumacc.cc:399:replace_macc$251
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:117$127: $auto$alumacc.cc:399:replace_macc$252
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:116$126: $auto$alumacc.cc:399:replace_macc$253
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:115$125: $auto$alumacc.cc:399:replace_macc$254
+  creating $macc cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:114$124: $auto$alumacc.cc:399:replace_macc$255
+  creating $alu cell for $add$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:125$141: $auto$alumacc.cc:548:replace_alu$256
+  creating $alu cell for $sub$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:122$133: $auto$alumacc.cc:548:replace_alu$259
+  created 2 $alu and 8 $macc cells.
+
+7.13. Executing SHARE pass (SAT-based resource sharing).
+Found 16 cells in module VDotAccUnit that may be considered for resource sharing.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 ($mul):
+    Found cell that is never activated: $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4
+    Cell is never active. Sharing is pointless, we simply remove it.
+Removing 16 cells in module VDotAccUnit:
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:38$4 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:41$8 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:44$12 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:47$16 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:50$20 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:53$24 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:56$28 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:59$32 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:62$37 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:65$42 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:68$47 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:71$52 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:74$57 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:77$62 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:80$67 ($mul).
+  Removing cell $mul$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:83$72 ($mul).
+
+7.14. Executing OPT pass (performing simple optimizations).
+
+7.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 135 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+7.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+7.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 135 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+7.15. Executing MEMORY pass.
+
+7.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+7.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+7.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+7.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+7.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+7.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+7.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+7.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.17. Executing OPT pass (performing simple optimizations).
+
+7.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+<suppressed ~287 debug messages>
+
+7.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 154 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+Removed 19 unused cells and 109 unused wires.
+<suppressed ~20 debug messages>
+
+7.17.5. Finished fast OPT passes.
+
+7.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+7.19. Executing OPT pass (performing simple optimizations).
+
+7.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 135 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+7.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+7.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 135 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.19.6. Executing OPT_SHARE pass.
+
+7.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$232 ($dffe) from module VDotAccUnit (D = \io_oldVd [18:0], Q = \addendS1 [18:0], rval = 19'0000000000000000000).
+
+7.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.19.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.19.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotAccUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+7.19.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotAccUnit.
+Performed a total of 0 changes.
+
+7.19.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 136 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Removed a total of 0 cells.
+
+7.19.14. Executing OPT_SHARE pass.
+
+7.19.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.19.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+
+7.19.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+
+7.19.18. Finished fast OPT passes. (There is nothing left to do.)
+
+7.20. Executing TECHMAP pass (map to technology primitives).
+
+7.20.1. Executing Verilog-2005 frontend: /project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$c15aee48e26a714a5f3d013cd387ce60c26c192c\_90_alu for cells of type $alu.
+Using template $paramod$c9a7bafd5440f44ab3df72ebd51ffe4acc7b83da\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \products_weight * \io_vs2 [7:0] (8x8 bits, signed)
+  add \products_weight_1 * \io_vs2 [15:8] (8x8 bits, signed)
+  add \products_weight_2 * \io_vs2 [23:16] (8x8 bits, signed)
+  add \products_weight_3 * \io_vs2 [31:24] (8x8 bits, signed)
+  add \products_weight_4 * \io_vs2 [39:32] (8x8 bits, signed)
+  add \products_weight_5 * \io_vs2 [47:40] (8x8 bits, signed)
+  add \products_weight_6 * \io_vs2 [55:48] (8x8 bits, signed)
+  add \products_weight_7 * \io_vs2 [63:56] (8x8 bits, signed)
+  add \products_enabledA * \io_vs2 [71:64] (8x8 bits, signed)
+  add \products_enabledA_1 * \io_vs2 [79:72] (8x8 bits, signed)
+  add \products_enabledA_2 * \io_vs2 [87:80] (8x8 bits, signed)
+  add \products_enabledA_3 * \io_vs2 [95:88] (8x8 bits, signed)
+  add \products_enabledA_4 * \io_vs2 [103:96] (8x8 bits, signed)
+  add \products_enabledA_5 * \io_vs2 [111:104] (8x8 bits, signed)
+  add \products_enabledA_6 * \io_vs2 [119:112] (8x8 bits, signed)
+  add \products_enabledA_7 * \io_vs2 [127:120] (8x8 bits, signed)
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod$3bb72ad0665cdca279bbc49ed6a39f403f16497f\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011111 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2361 debug messages>
+
+7.21. Executing OPT pass (performing simple optimizations).
+
+7.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotAccUnit.
+<suppressed ~4761 debug messages>
+
+7.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotAccUnit'.
+Computing hashes of 11971 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 11267 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10883 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10595 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10435 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10275 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10211 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10171 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+Computing hashes of 10163 cells of `\VDotAccUnit'.
+Finding duplicate cells in `\VDotAccUnit'.
+<suppressed ~5424 debug messages>
+Removed a total of 1808 cells.
+
+7.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotAccUnit..
+Removed 349 unused cells and 1766 unused wires.
+<suppressed ~350 debug messages>
+
+7.21.5. Finished fast OPT passes.
+
+7.22. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `VDotAccUnit'. Setting top module to VDotAccUnit.
+
+7.22.1. Analyzing design hierarchy..
+Top module:  \VDotAccUnit
+
+7.22.2. Analyzing design hierarchy..
+Top module:  \VDotAccUnit
+Removed 0 unused modules.
+
+7.23. Printing statistics.
+
+=== VDotAccUnit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1430 wires
+    16784 wire bits
+       98 public wires
+     1571 public wire bits
+       11 ports
+      423 port bits
+     9814 cells
+     4402   $_AND_
+      181   $_DFFE_PP_
+      269   $_MUX_
+      165   $_NOT_
+     1613   $_OR_
+       19   $_SDFFCE_PN0P_
+        1   $_SDFF_PP0_
+     3164   $_XOR_
+
+7.24. Executing CHECK pass (checking for obvious problems).
+Checking module VDotAccUnit...
+Found and reported 0 problems.
+
+8. Executing LTP pass (find longest path).
+
+Longest topological path in VDotAccUnit (length=31):
+    0: \io_vs1 [127]
+    1: $ternary$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:81$68_Y [3] (via $auto$simplemap.cc:298:simplemap_mux$2224)
+    2: \_products_weight_signed_T_30 [3] (via $auto$simplemap.cc:46:simplemap_not$1969)
+    3: $ternary$/project/chensiyuan/vdot/q4-stories15m-20261125/q4-synth-4570115/mapped/q4_compare_packed/converted.v:82$70_Y [3] (via $auto$simplemap.cc:298:simplemap_mux$2228)
+    4: \products_enabledA_7 [3] (via $auto$simplemap.cc:298:simplemap_mux$2236)
+    5: $auto$maccmap.cc:114:fulladd$1745.B [6] (via $auto$simplemap.cc:106:simplemap_bitop$2672)
+    6: $auto$maccmap.cc:114:fulladd$1745.t1 [6] (via $auto$simplemap.cc:106:simplemap_bitop$5701)
+    7: $auto$maccmap.cc:114:fulladd$1745.t3 [6] (via $auto$simplemap.cc:106:simplemap_bitop$5667)
+    8: $auto$maccmap.cc:114:fulladd$1745.X [6] (via $auto$simplemap.cc:106:simplemap_bitop$5633)
+    9: $auto$maccmap.cc:114:fulladd$1763.t1 [7] (via $auto$simplemap.cc:106:simplemap_bitop$5787)
+   10: $auto$maccmap.cc:114:fulladd$1763.Y [7] (via $auto$simplemap.cc:106:simplemap_bitop$5736)
+   11: $auto$maccmap.cc:114:fulladd$1772.t3 [7] (via $auto$simplemap.cc:106:simplemap_bitop$6348)
+   12: $auto$maccmap.cc:114:fulladd$1772.X [7] (via $auto$simplemap.cc:106:simplemap_bitop$6314)
+   13: $auto$maccmap.cc:114:fulladd$1778.t1 [8] (via $auto$simplemap.cc:106:simplemap_bitop$6468)
+   14: $auto$maccmap.cc:114:fulladd$1778.t3 [8] (via $auto$simplemap.cc:106:simplemap_bitop$6434)
+   15: $auto$maccmap.cc:114:fulladd$1778.X [8] (via $auto$simplemap.cc:106:simplemap_bitop$6400)
+   16: $auto$maccmap.cc:114:fulladd$1784.t1 [9] (via $auto$simplemap.cc:106:simplemap_bitop$6554)
+   17: $auto$maccmap.cc:114:fulladd$1784.t3 [9] (via $auto$simplemap.cc:106:simplemap_bitop$6520)
+   18: $auto$maccmap.cc:114:fulladd$1784.X [9] (via $auto$simplemap.cc:106:simplemap_bitop$6486)
+   19: $auto$maccmap.cc:114:fulladd$1787.t1 [10] (via $auto$simplemap.cc:106:simplemap_bitop$6640)
+   20: $auto$maccmap.cc:114:fulladd$1787.t3 [10] (via $auto$simplemap.cc:106:simplemap_bitop$6606)
+   21: $auto$maccmap.cc:114:fulladd$1787.X [10] (via $auto$simplemap.cc:106:simplemap_bitop$6572)
+   22: $auto$maccmap.cc:240:synth$1788.P [11] (via $auto$simplemap.cc:106:simplemap_bitop$17141)
+   23: $techmap$auto$maccmap.cc:240:synth$1788.lcu.$and$/project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v:241$6685_Y (via $auto$simplemap.cc:106:simplemap_bitop$17194)
+   24: $techmap$auto$maccmap.cc:240:synth$1788.lcu.$and$/project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v:241$6700_Y (via $auto$simplemap.cc:106:simplemap_bitop$17179)
+   25: $techmap$auto$maccmap.cc:240:synth$1788.lcu.$and$/project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v:248$6713_Y (via $auto$simplemap.cc:106:simplemap_bitop$17166)
+   26: $auto$maccmap.cc:240:synth$1788.CO [11] (via $auto$simplemap.cc:106:simplemap_bitop$17165)
+   27: $techmap$auto$maccmap.cc:240:synth$1788.lcu.$and$/project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v:248$6722_Y (via $auto$simplemap.cc:106:simplemap_bitop$17157)
+   28: $auto$maccmap.cc:240:synth$1788.CO [13] (via $auto$simplemap.cc:106:simplemap_bitop$17156)
+   29: $techmap$auto$maccmap.cc:240:synth$1788.lcu.$and$/project/chensiyuan/vdot/tools/mamba-yosys/bin/../share/yosys/techmap.v:248$6743_Y (via $auto$simplemap.cc:106:simplemap_bitop$17161)
+   30: $auto$maccmap.cc:240:synth$1788.CO [14] (via $auto$simplemap.cc:106:simplemap_bitop$17164)
+   31: $auto$maccmap.cc:240:synth$1788.Y [15] (via $auto$simplemap.cc:106:simplemap_bitop$6662)
+   ff: \pairs_7 [15] (via $auto$ff.cc:337:slice$1840)
+
+9. Executing Liberty frontend: /project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+10. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  cell DLL_X1 (noninv, pins=3, area=2.66) is a direct match for cell type $_DLATCH_N_.
+  cell DLH_X1 (noninv, pins=3, area=2.66) is a direct match for cell type $_DLATCH_P_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff/dlatch cell: $_DFF_NN0_
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    unmapped dff/dlatch cell: $_DFFE_PP_
+    unmapped dff/dlatch cell: $_DFFSR_NNN_
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    \DLL_X1 _DLATCH_N_ (.D( D), .GN( E), .Q( Q));
+    \DLH_X1 _DLATCH_P_ (.D( D), .G( E), .Q( Q));
+    unmapped dff/dlatch cell: $_DLATCH_NN0_
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    unmapped dff/dlatch cell: $_DLATCH_PN0_
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+10.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF/DLATCH cells in module `\VDotAccUnit':
+  mapped 201 $_DFF_P_ cells to \DFF_X1 cells.
+
+11. Executing ABC pass (technology mapping using ABC).
+
+11.1. Extracting gate netlist of module `\VDotAccUnit' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache-59544/yosys_merged_35a52bb2.scl (1 files)
+
+11.1.1. Executed ABC.
+Extracted 9833 gates and 10337 wires to a netlist network with 503 inputs and 201 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep  9 2026 12:41:08)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-59544/yosys_merged_35a52bb2.scl 
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+11.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      325
+ABC RESULTS:           AND3_X1 cells:      207
+ABC RESULTS:           AND4_X1 cells:       11
+ABC RESULTS:         AOI211_X1 cells:       43
+ABC RESULTS:          AOI21_X1 cells:      695
+ABC RESULTS:         AOI221_X1 cells:        7
+ABC RESULTS:          AOI22_X1 cells:       65
+ABC RESULTS:            INV_X1 cells:      644
+ABC RESULTS:           MUX2_X1 cells:      161
+ABC RESULTS:          NAND2_X1 cells:     1511
+ABC RESULTS:          NAND3_X1 cells:      244
+ABC RESULTS:          NAND4_X1 cells:       17
+ABC RESULTS:           NOR2_X1 cells:      963
+ABC RESULTS:           NOR3_X1 cells:       98
+ABC RESULTS:           NOR4_X1 cells:       10
+ABC RESULTS:         OAI211_X1 cells:       25
+ABC RESULTS:          OAI21_X1 cells:      811
+ABC RESULTS:         OAI221_X1 cells:        1
+ABC RESULTS:          OAI22_X1 cells:       74
+ABC RESULTS:          OAI33_X1 cells:        8
+ABC RESULTS:            OR2_X1 cells:      325
+ABC RESULTS:            OR3_X1 cells:      136
+ABC RESULTS:            OR4_X1 cells:       12
+ABC RESULTS:          XNOR2_X1 cells:     1358
+ABC RESULTS:           XOR2_X1 cells:     1120
+ABC RESULTS:        internal signals:     9633
+ABC RESULTS:           input signals:      503
+ABC RESULTS:          output signals:      201
+Removing temp directory.
+Removing global temp directory.
+Removed 0 unused cells and 2110 unused wires.
+
+12. Executing CHECK pass (checking for obvious problems).
+Checking module VDotAccUnit...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.69+ (git sha1 9f09efcdb-dirty, Release, GNU /home/conda/feedstock_root/build_artifacts/bld/rattler-build_yosys_1788957668/build_env/bin/x86_64-conda-linux-gnu-c++ 15.3.0) [github.com/conda-forge/yosys-feedstock at main]",
+   "invocation": "stat -json -liberty \"/project/chensiyuan/vdot/semi_202611/c_n16/lib/NangateOpenCellLibrary_typical.lib\" ",
+   "modules": {
+      "\\VDotAccUnit": {
+         "num_wires":         9123,
+         "num_wire_bits":     10322,
+         "num_pub_wires":     59,
+         "num_pub_wire_bits": 1258,
+         "num_ports":         11,
+         "num_port_bits":     423,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         9072,
+         "num_submodules":       0,
+         "area":              10970.106000,
+         "sequential_area":    908.922000,
+         "num_cells_by_type": {
+            "AND2_X1": 325,
+            "AND3_X1": 207,
+            "AND4_X1": 11,
+            "AOI211_X1": 43,
+            "AOI21_X1": 695,
+            "AOI221_X1": 7,
+            "AOI22_X1": 65,
+            "DFF_X1": 201,
+            "INV_X1": 644,
+            "MUX2_X1": 161,
+            "NAND2_X1": 1511,
+            "NAND3_X1": 244,
+            "NAND4_X1": 17,
+            "NOR2_X1": 963,
+            "NOR3_X1": 98,
+            "NOR4_X1": 10,
+            "OAI211_X1": 25,
+            "OAI21_X1": 811,
+            "OAI221_X1": 1,
+            "OAI22_X1": 74,
+            "OAI33_X1": 8,
+            "OR2_X1": 325,
+            "OR3_X1": 136,
+            "OR4_X1": 12,
+            "XNOR2_X1": 1358,
+            "XOR2_X1": 1120
+         }
+      }
+   },
+      "design": {
+         "num_wires":         9123,
+         "num_wire_bits":     10322,
+         "num_pub_wires":     59,
+         "num_pub_wire_bits": 1258,
+         "num_ports":         11,
+         "num_port_bits":     423,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         9072,
+         "num_submodules":       0,
+         "area":              10970.106000,
+         "sequential_area":    908.922000,
+         "num_cells_by_type": {
+            "AND2_X1": 325,
+            "AND3_X1": 207,
+            "AND4_X1": 11,
+            "AOI211_X1": 43,
+            "AOI21_X1": 695,
+            "AOI221_X1": 7,
+            "AOI22_X1": 65,
+            "DFF_X1": 201,
+            "INV_X1": 644,
+            "MUX2_X1": 161,
+            "NAND2_X1": 1511,
+            "NAND3_X1": 244,
+            "NAND4_X1": 17,
+            "NOR2_X1": 963,
+            "NOR3_X1": 98,
+            "NOR4_X1": 10,
+            "OAI211_X1": 25,
+            "OAI21_X1": 811,
+            "OAI221_X1": 1,
+            "OAI22_X1": 74,
+            "OAI33_X1": 8,
+            "OR2_X1": 325,
+            "OR3_X1": 136,
+            "OR4_X1": 12,
+            "XNOR2_X1": 1358,
+            "XOR2_X1": 1120
+         }
+      }
+}
+
+13. Executing JSON backend.
+
+14. Executing Verilog backend.
+Dumping module `\VDotAccUnit'.

@@ -1,0 +1,4 @@
+method,qkv_cycles,layer_cycles,other_cycles,qkv_saved,qkv_saved_share_of_rvv_layer_percent,layer_saved,layer_reduction_percent,layer_speedup
+rvv,246715,1018345,771630,0,0.0000,0,0.0000,1.00000
+qkv_dot16,135000,907403,772403,111715,10.9703,110942,10.8943,1.12226
+all_dot16,134989,584635,449646,111726,10.9713,433710,42.5897,1.74185

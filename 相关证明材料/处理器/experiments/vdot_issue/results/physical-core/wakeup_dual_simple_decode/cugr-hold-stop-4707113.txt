@@ -1,0 +1,10 @@
+Slurm job 4707113, OpenROAD 26Q2-1164-g08f67ee5ec, Nangate45
+Requested memory: 90000 MB
+[INFO GRT-0014] Routed nets: 6803092
+[INFO GRT-0303] Global routing runtime = 06:42:47
+route-initial.guide: 4283328586 bytes
+route-initial.segments: 4953619788 bytes
+global-route.odb: 7608471862 bytes
+worst slack min -28.3987713
+[2026-12-01T03:37:43.236] error: Detected 1 oom_kill event in StepId=4707113.batch. Some of the step tasks have been OOM Killed.
+4707113.batch|OUT_OF_MEMORY|89394404K

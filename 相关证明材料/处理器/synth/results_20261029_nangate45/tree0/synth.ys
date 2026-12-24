@@ -1,0 +1,15 @@
+read_verilog -sv -DSYNTHESIS "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_nangate45/tree0/converted.v"
+hierarchy -check -top VDotUnit
+proc
+flatten
+opt
+write_json "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_nangate45/tree0/rtl.json"
+synth -top VDotUnit -noabc
+dfflibmap -liberty "/tmp/cie20261029-windows-nangate.lib"
+abc -liberty "/tmp/cie20261029-windows-nangate.lib" -D 10000
+clean
+check -assert
+tee -o stat.json stat -json -liberty "/tmp/cie20261029-windows-nangate.lib"
+ltp -noff
+write_json "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_nangate45/tree0/mapped.json"
+write_verilog -noattr -noexpr "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_nangate45/tree0/mapped.v"

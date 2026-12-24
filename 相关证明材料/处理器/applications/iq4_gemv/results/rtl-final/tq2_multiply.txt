@@ -1,0 +1,5 @@
+LOWBIT_PASS transactions=1538 pipeline_cycles=1539 latency=2 initiation_interval=1
+- tb/vdot_lowbit_tb.sv:67: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 15ns; walltime 0.116 s; speed 133.416 ns/s
+- Verilator: cpu 0.114 s on 1 threads; allocated 5 MB

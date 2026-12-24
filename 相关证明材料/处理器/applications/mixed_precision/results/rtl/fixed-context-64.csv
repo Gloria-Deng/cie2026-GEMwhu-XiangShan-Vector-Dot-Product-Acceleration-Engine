@@ -1,0 +1,3 @@
+model,context,predicted_cycles,measured_cycles,prediction_minus_measured,prediction_error_pct,top1,fixed_cycles,q8_0_cycles,measured_change_vs_q8_0_pct,same_top1_as_q8_0,input_token
+q8_0,64,5825017,5823779,1238,0.021,7113,599256,5823779,0.000,True,314
+mix_30,64,5944166,5936160,8006,0.135,17649,599256,5823779,1.930,False,314

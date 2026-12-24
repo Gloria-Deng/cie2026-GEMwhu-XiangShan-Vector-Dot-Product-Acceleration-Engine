@@ -1,0 +1,18 @@
+2026-12-04 04:19:18
+50491012|TIMEOUT|1-08:30:05|1-08:30:00|2026-12-02T19:47:50|2026-12-04T04:17:55|32||0:0
+50491012.batch|CANCELLED|1-08:30:36||2026-12-02T19:47:50|2026-12-04T04:18:26|32|109955416K|0:15
+50491012.extern|COMPLETED|1-08:30:05||2026-12-02T19:47:50|2026-12-04T04:17:55|32|11244K|0:0
+Track assignment batch 8 -> 4, detailed routing batch 1024 -> 128
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 3277451 violations.
+    Completing 20% with 5465051 violations.
+    Completing 30% with 5890727 violations.
+    Completing 40% with 10356339 violations.
+    Completing 50% with 11137980 violations.
+First iteration workers started=24059 finished=24056
+detailed.odb missing
+final.odb missing
+postroute-clock.csv missing
+postroute-area.csv missing

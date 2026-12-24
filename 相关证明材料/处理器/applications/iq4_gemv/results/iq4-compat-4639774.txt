@@ -1,0 +1,5 @@
+IMAGE PASS pc=0x80000140 instructions=79
+upstream_rvv_nemu: 864 FP32 rows passed
+software_split_nemu: 864 FP32 rows passed
+hardware_packed_nemu: 864 FP32 rows passed
+GGML_RVV_COMPILE_PASS enabled=0,1

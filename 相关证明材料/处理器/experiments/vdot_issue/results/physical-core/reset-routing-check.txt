@@ -1,0 +1,60 @@
+Ordinary-decode Slurm 4726235, OpenROAD 26Q2-1164-g08f67ee5ec
+Pin access: 2873440 groups completed.
+Top-level reset in detailed guide processing: 119129 attached pins, 1043003 graph nodes.
+Processed 51114 pins at 14:52:39. Switched both designs to balanced reset routing.
+
+The same Tcl phases on a Nangate45 sample:
+Reset original inputs preserved: 129 / 129
+Reset routed nets: 18, largest net has 16 loads
+Core clock terminals before and after reset buffering: 2 / 2
+Reset nets with guides: 18 / 18
+[INFO DRT-0199]   Number of violations = 0.
+Design routed: 1
+100% of 236 wires extracted
+worst slack max 9.5825291
+worst slack min 0.0626804
+
+Full-core connection inspection, Slurm 4746397:
+Both designs: top input reset is on _frontend_io_resetInFrontend.
+Both designs: net reset has 119129 input loads without an output pin or block terminal attached.
+Both mapped netlists assign io_resetInFrontend = reset in Frontend.
+Both mapped netlists assign io_resetInFrontendBypass_toL2Top = io_resetInFrontendBypass_fromFrontend in MemBlock.
+
+Sample with the same split, Slurm 4747157:
+Reset source _frontend_io_resetInFrontend drives reset through vdot_reset_source_buffer
+Reset original inputs preserved: 129 / 129
+Reset routed nets: 19, largest net has 16 loads
+Core clock terminals before and after reset buffering: 2 / 2
+Reset nets with guides: 19 / 19
+[INFO DRT-0199]   Number of violations = 0.
+Design routed: 1
+[INFO RCX-0442] 100% of 249 wires extracted
+worst slack max 9.5825415
+worst slack min 0.0626415
+
+Saving pin access in a separate OpenROAD process and resuming detailed routing produced the same 249 extracted wires, zero violations, and identical setup and hold slack on this sample.
+
+Ordinary-decode XSCore reset placement and global routing, Slurm 4747160:
+Reset original inputs preserved: 119129 / 119129
+Reset routed nets: 10273, largest net has 29 loads
+Core clock terminals before and after reset buffering: 2 / 2
+Total Placement Failures:          0
+Reset nets with guides: 10273 / 10273
+reset-routes.odb: 7590645967 bytes
+4747160.batch|COMPLETED|00:19:24|60751076K
+
+The two grid patterns remained 0, 1433, 8400 DBU after reset routing.
+The old unsplit reset net had 637074 guides, and the new reset root has 5 guides.
+Geometry and guide counts matched for the sampled clock, frontend control line, and two previously added constant nets.
+
+Late-forwarding XSCore reset placement and global routing:
+4747161.batch|COMPLETED|00:19:22|60283672K
+Total Placement Failures:          0
+Main tree input loads: 119128, and largest reset net fanout: 32.
+The initial 10264 reset nets all received global guides.
+4753558.batch|COMPLETED|00:02:24|13070136K
+The other original input backend/inner_vfExuBlock/_1237066_/A remains connected to clonenet_1_reset.
+4753615.batch|COMPLETED|00:02:31|27424220K
+Reset branch clonenet_1_reset is driven by clone_1_vdot_reset_source_buffer from _frontend_io_resetInFrontend
+Cloned reset nets with guides: 1 / 1
+reset-routes.odb: 7596208487 bytes

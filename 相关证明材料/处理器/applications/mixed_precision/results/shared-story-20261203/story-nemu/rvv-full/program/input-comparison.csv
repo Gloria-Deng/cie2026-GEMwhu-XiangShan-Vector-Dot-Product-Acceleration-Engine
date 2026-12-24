@@ -1,0 +1,2 @@
+model,context_capacity,new_tokens,prompt,tensor_matches,layer_route_matches,image_bytes,shared_classifier
+q8_0_shared,21,0,"1,9038,2501,263,931,29892,727,471,263,2217,7826,4257,6182,29889",56,42,17232768,1

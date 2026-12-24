@@ -1,0 +1,2 @@
+documents,scored_tokens,scores_compared,scores_differing,greedy_ppl,verifier_ppl,delta_ppl,verifier_ram_bytes
+8,128,4096000,0,3.111556053284644,3.111556053284644,0.0,20204672

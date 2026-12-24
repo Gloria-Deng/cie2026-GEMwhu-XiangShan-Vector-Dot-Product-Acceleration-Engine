@@ -1,0 +1,14 @@
+read_verilog -sv -DSYNTHESIS "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/ByteMaskTailGen.sv" "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/MaskExtractor.sv" "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/Mgu.sv" "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/UIntToContLow0s.sv" "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/UIntToContLow1s.sv" "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/VDotU.sv" "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/rtl/xs_soc_generated/VDotUnit.sv"
+hierarchy -check -top VDotU
+proc
+flatten
+opt
+write_json "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_generic_v2/VDotU/rtl.json"
+synth -top VDotU -noabc
+abc
+clean
+check -assert
+tee -o stat.json stat -json
+ltp -noff
+write_json "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_generic_v2/VDotU/mapped.json"
+write_verilog -noattr -noexpr "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/synth/results_20261029_generic_v2/VDotU/mapped.v"

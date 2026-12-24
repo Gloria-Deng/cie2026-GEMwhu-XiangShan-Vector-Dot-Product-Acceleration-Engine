@@ -1,0 +1,12 @@
+set -euo pipefail
+w=/tmp02/$USER/gemwhu-task06-20261127
+d="$w/first"
+a="$w/upstream-act4"
+t="/project/$USER/vdot/tools/riscv/xpack-riscv-none-elf-gcc-14.2.0-3/bin/riscv-none-elf-"
+s="$w/custom-sail/build/c_emulator/sail_riscv_sim"
+sed '0,/li t0, 0x600/s//li t0, 0x6600/' "$d/cases/first_general_fixed8.S" >"$d/check-fs.S"
+"${t}gcc" -I"$d/dut" -T"$a/config/sail/sail-rv64-max/link.ld" -O0 -mcmodel=medany -nostdlib \
+    -I"$d/act-env/env" -march=rv64gcv -mabi=lp64 -DSIGNATURE -DXLEN=64 -DTEST_FLEN=64 \
+    "$d/check-fs.S" -o "$d/check-fs.elf"
+"$s" --config "$d/dut/sail.json" --test-signature="$d/check-fs.sig" --signature-granularity 8 "$d/check-fs.elf"
+cat "$d/check-fs.sig"

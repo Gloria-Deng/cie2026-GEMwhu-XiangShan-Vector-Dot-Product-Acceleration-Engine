@@ -1,0 +1,13 @@
+method,table_bytes,table_address,weight_table_loads,input_table_loads,table_entries,weight_table_lines,input_table_lines,total_table_lines,input_fp32_bytes,weight_fp16_lines,input_fp16_lines
+hardware_packed,262144,0x800273e0,7776,7776,4404,588,8,588,0,2188,5
+row_table_once,262144,0x800273e0,7776,9,4404,588,8,588,36,2188,5
+four_table_once,262144,0x800273e0,7776,9,4404,588,8,588,36,2188,5
+row_bits_once,0,,0,0,0,0,0,0,36,2188,5
+four_bits_once,0,,0,0,0,0,0,0,36,2188,5
+row_native_once,0,,0,0,0,0,0,0,36,2188,5
+four_native_once,0,,0,0,0,0,0,0,36,2188,5
+four_vector_once,0,,0,0,0,0,0,0,36,2188,5
+four_init_bits_once,0,,0,0,0,0,0,0,36,2188,5
+four_init_native_once,0,,0,0,0,0,0,0,36,2188,5
+four_native_early_once,0,,0,0,0,0,0,0,36,2188,5
+four_init_native_early_once,0,,0,0,0,0,0,0,36,2188,5

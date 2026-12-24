@@ -1,0 +1,5 @@
+format,context,bytes,perplexity_report
+Q4_0,128,14469344,"0.06.638.891 I Final estimate: PPL = 3.8065 +/- 0.06854"
+Q4_0,256,14469344,"0.06.266.850 I Final estimate: PPL = 3.7259 +/- 0.06985"
+IQ4_NL,128,14469344,"0.06.614.731 I Final estimate: PPL = 3.5477 +/- 0.06540"
+IQ4_NL,256,14469344,"0.06.259.147 I Final estimate: PPL = 3.5007 +/- 0.06670"

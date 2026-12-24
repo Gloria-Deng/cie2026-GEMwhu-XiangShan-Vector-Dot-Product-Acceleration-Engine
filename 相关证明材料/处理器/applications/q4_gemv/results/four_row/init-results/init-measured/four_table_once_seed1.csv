@@ -1,0 +1,2 @@
+method,seed,cycles,matched_fp32,ok_pc,output,l1d_first_issue_misses
+four_table_once,1,69236,864,0x8000003c,four_table_once_seed1.txt,2268

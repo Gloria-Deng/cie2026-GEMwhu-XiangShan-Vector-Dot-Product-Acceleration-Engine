@@ -1,0 +1,491 @@
+2026-11-27T23:49:17+08:00
+WHU Slurm. KunminghuV2Config, NUM_CORES=1, physical top XSCore.
+synth_reference=4655098
+synth_late=4655683
+area_reference=4656022
+area_late=4655993
+route_reference=4650174
+route_late=4650175
+
+Synthesis and area history
+4650172                      FAILED   00:00:25      1:0 
+4650173                      FAILED   00:00:25      1:0 
+4650174                     PENDING   00:00:00      0:0 
+4650175                     PENDING   00:00:00      0:0 
+4655098                   COMPLETED   01:28:52      0:0 
+4655683                   COMPLETED   00:00:10      0:0 
+4655992                   COMPLETED   00:04:20      0:0 
+4655993                   COMPLETED   00:04:16      0:0 
+4656022                   COMPLETED   00:04:18      0:0 
+Initial inventory: STA-0164 reading very long structural-Verilog lines. Whitespace wrapping of the
+reference linked but reported two STA-0203 messages. Both clean reports use the same value-preserving
+constant-fill shortening in 4655993 and 4656022. No STA-0203 in either final inventory report.
+Clean inventory and identical memory mapping: core-inventory/reference and core-inventory/late.
+
+late_wakeup_dual_simple_decode
+  1008672589 bytes /tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-partitioned/late_wakeup_dual_simple_decode/mapped.v
+  135 bytes /tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-partitioned/late_wakeup_dual_simple_decode/inventory.csv
+  floorplan.odb pending
+  place.odb pending
+  cts.odb pending
+  global.odb pending
+  detailed.odb pending
+  routed.spef pending
+  postroute-area.csv pending
+  postroute-clock.csv pending
+  postroute-setup.rpt pending
+  postroute-hold.rpt pending
+standard_cells,standard_area_um2,macros,macro_area_um2,die_width_um,die_height_um
+6277814,10625713.6720,237,1619317.2940,0.0000,0.0000
+
+wakeup_dual_simple_decode
+  1006185035 bytes /tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-partitioned/wakeup_dual_simple_decode/mapped.v
+  135 bytes /tmp02/chensiyuan/gemwhu-issue-03-20261127/physical-partitioned/wakeup_dual_simple_decode/inventory.csv
+  floorplan.odb pending
+  place.odb pending
+  cts.odb pending
+  global.odb pending
+  detailed.odb pending
+  routed.spef pending
+  postroute-area.csv pending
+  postroute-clock.csv pending
+  postroute-setup.rpt pending
+  postroute-hold.rpt pending
+standard_cells,standard_area_um2,macros,macro_area_um2,die_width_um,die_height_um
+6269863,10617098.9960,237,1619317.2940,0.0000,0.0000
+
+Common Stories15M Q4_0 QKV, seed 1. Commit PCs: 0x80000048 and 0x800001ca.
+trace_reference=4656002
+trace_late=4656003
+counts_reference=4656053
+counts_late=4656054
+power_reference=4656149
+power_late=4656150
+
+4656002                      COMPLETED   00:17:01      0:0 
+4656003                      COMPLETED   00:16:51      0:0 
+4656053                      COMPLETED   00:01:53      0:0 
+4656054                      COMPLETED   00:01:53      0:0 
+4656149                        PENDING   00:00:00      0:0 
+4656150                        PENDING   00:00:00      0:0 
+
+reference
+start_tick,end_tick,start_commit_cycle,end_commit_cycle,ticks_per_cycle
+8794,117176,4345,58536,2
+Q4_CYCLES=54191
+Core 0: HIT GOOD TRAP at pc = 0x8000003c
+  983027984 bytes /tmp02/chensiyuan/gemwhu-edge-08-20261127/core-activity/reference/q4.fst
+  5635438 bytes /tmp02/chensiyuan/gemwhu-edge-08-20261127/core-activity/reference/catalog.tsv.gz
+  10943264 bytes /tmp02/chensiyuan/gemwhu-edge-08-20261127/core-activity/reference/counts.tsv.gz
+
+late
+start_tick,end_tick,start_commit_cycle,end_commit_cycle,ticks_per_cycle
+8794,116510,4345,58203,2
+Q4_CYCLES=53858
+Core 0: HIT GOOD TRAP at pc = 0x8000003c
+  974546965 bytes /tmp02/chensiyuan/gemwhu-edge-08-20261127/core-activity/late/q4.fst
+  5656290 bytes /tmp02/chensiyuan/gemwhu-edge-08-20261127/core-activity/late/catalog.tsv.gz
+  10959426 bytes /tmp02/chensiyuan/gemwhu-edge-08-20261127/core-activity/late/counts.tsv.gz
+
+4650174 vdot03-route-reference PENDING 0:00 (QOSMaxCpuPerUserLimit)
+4650175 vdot03-route-late PENDING 0:00 (QOSMaxCpuPerUserLimit)
+4656150 vdot08-power-late PENDING 0:00 (Dependency)
+4656149 vdot08-power-reference PENDING 0:00 (Dependency)
+
+2026-11-27T23:51:17+08:00
+Floorplan and routing are now scheduled separately. The former 4650174 and 4650175 were replaced before running.
+synth_reference=4655098
+synth_late=4655683
+area_reference=4656022
+area_late=4655993
+route_reference=4656186
+route_late=4656187
+floorplan_reference=4656180
+floorplan_late=4656181
+JobId=4656180
+JobState=PENDING
+Reason=QOSMaxCpuPerUserLimit
+Dependency=(null)
+NumCPUs=6
+JobId=4656181
+JobState=PENDING
+Reason=QOSMaxCpuPerUserLimit
+Dependency=(null)
+NumCPUs=6
+JobId=4656186
+JobState=PENDING
+Reason=Dependency
+Dependency=afterok:4656180(unfulfilled)
+NumCPUs=8
+JobId=4656187
+JobState=PENDING
+Reason=Dependency
+Dependency=afterok:4656181(unfulfilled)
+NumCPUs=8
+JobId=4656149
+JobState=PENDING
+Reason=Dependency
+Dependency=afterok:4656186(unfulfilled),afterok:4656187(unfulfilled)
+NumCPUs=7
+JobId=4656150
+JobState=PENDING
+Reason=Dependency
+Dependency=afterok:4656186(unfulfilled),afterok:4656187(unfulfilled)
+NumCPUs=7
+
+2026-11-27T23:56:21+08:00
+Pre-route activity-name verification on real synthesized ports and the common Q4_0 workload
+variant,queried_port_bits,known_activity_bits,transitioning_bits
+reference,54430,54430,25499
+late,54748,54748,25774
+active_account_cpus=14
+4656181 vdot03-floorplan-late PENDING 6 0:00 (QOSMaxCpuPerUserLimit)
+4656180 vdot03-floorplan-reference PENDING 6 0:00 (QOSMaxCpuPerUserLimit)
+4656187 vdot03-route-late PENDING 8 0:00 (Dependency)
+4656186 vdot03-route-reference PENDING 8 0:00 (Dependency)
+4656150 vdot08-power-late PENDING 7 0:00 (Dependency)
+4656149 vdot08-power-reference PENDING 7 0:00 (Dependency)
+
+2026-11-28T00:02:18+08:00
+Activity mapping on synthesized execution-block wire names and the same Q4_0 waveform, measured on WHU.
+variant,queried_nets,matched_bits,peak_before_kib,peak_after_kib
+reference,1330381,315879,637028,244452
+late,1332761,317015,638128,245380
+Each before/after activity output and summary matched byte for byte. Jobs 4656149 and 4656150 use the verified script.
+
+2026-11-28T00:05:54+08:00
+The queued post-route power entry and PPA report parser passed an end-to-end format check on the existing small routed diagnostic design. Both actual Q4_0 interval lengths matched their recorded cycle counts when the reports were joined. Diagnostic numbers are excluded from the XSCore comparison.
+Slurm estimated a floorplan start of 00:35 for 4656180 and 4656181 while reporting QOSMaxCpuPerUserLimit.
+
+2026-11-28T00:16:51+08:00
+Slurm now reports N/A for both floorplan start estimates. All six current jobs are still pending. The two routing jobs depend on their respective floorplans, and each power job depends on both routing jobs.
+
+2026-11-28T00:35:50+08:00
+Reference floorplan 4656180 started at 00:25:04 on n0367. OpenROAD confirmed the 6020 µm common die side, placed all 237 SRAM macros, assigned all 4562 I/O pins, and started inserting the power grid. The late floorplan and the routing and power jobs remain queued.
+
+2026-11-28T00:39:04+08:00
+Reference floorplan 4656180 completed at 00:38:56 with exit code 0. The run took 00:13:52 and used up to 21061208 KiB of memory. It wrote floorplan.odb (3580251016 bytes). Reference routing 4656186 has cleared its floorplan dependency and is waiting for scheduling priority. Late floorplan 4656181 is waiting for the per-user CPU allowance.
+
+2026-11-28T00:46:27+08:00
+Late floorplan 4656181 started at 00:39:15 on n0358. Unstarted routing jobs 4656186 and 4656187 were replaced by 4656543 and 4656544 to fit the available CPU allowance. Both replacements request six CPUs, 33000 MiB and five hours and run place, cts, global, detailed, final. Reference routing will read the completed floorplan. Late routing waits for 4656181. Power jobs 4656149 and 4656150 were updated and now both wait for successful completion of 4656543 and 4656544.
+
+2026-11-28T00:55:55+08:00
+Late floorplan 4656181 completed at 00:55:17 with exit code 0. The run took 00:16:02 and used up to 21084876 KiB of memory. It wrote floorplan.odb (3584471529 bytes). Both routing jobs cleared their floorplan dependencies and are waiting for the per-user CPU allowance, with 15 of 16 CPUs allocated to other work. Both power jobs still wait for both routes.
+
+2026-11-28T01:13:24+08:00
+The two completed floorplans have the same die side of 6020 µm. All 237 SRAM macro instance names, coordinates and orientations matched between the two OpenROAD outputs. Both reported 4562 I/O pins, 8540 endcaps and 97987 tapcells. Routing jobs 4656543 and 4656544 remain queued under the per-user CPU allowance.
+
+2026-11-28T02:10:13+08:00
+Slurm submissions for trace jobs 4656002 and 4656003 point to the same four_native_early_once.bin and the same NEMU library. The reference simulator and physical generation use the same XiangShan directory. The late simulator and physical generation use separate directories. Their complete src/main/scala trees matched by recursive comparison. The generated vector scheduler queue instances matched between simulation and physical RTL for each variant. Routing jobs 4656543 and 4656544 remain queued under the per-user CPU allowance.
+
+2026-11-28T03:55:53+08:00
+Both routing jobs remain queued for the per-user CPU allowance, with 16 of 16 CPUs allocated to running jobs and no predicted start. Neither routing job has started. Both floorplan.odb files are present. Power jobs 4656149 and 4656150 remain queued with dependencies on successful completion of both routes. The next execution step requires Slurm to allocate six CPUs to one of the submitted routing jobs.
+
+2026-11-28T09:54:30+08:00
+Reference routing job 4656543 started at 08:30:06 on n0358, loaded its completed floorplan and is running global placement. OpenROAD reported 6323914 movable instances and reached Nesterov iteration 300. Slurm measured peak job memory at 29921832 KiB. The late route 4656544 remains queued for CPU allowance, and both power jobs wait for both completed routes.
+
+2026-11-28T11:24:07+08:00
+Reference 4656543 stopped at 11:22:04 after 02:51:58. Slurm recorded OUT_OF_MEMORY and a task killed by the job memory limit of 33000 MiB. The most recent OpenROAD step was the first virtual timing-driven resize at global placement iteration 802. The sampled peak was 32776804 KiB. No place.odb was produced. The original OpenROAD output was retained as place-4656543.txt in the reference route directory.
+Late 4656544 started at 11:22:04 with the same 33000 MiB limit and was replaced after 00:01:41. The completed floorplan files are the inputs for new jobs 4661507 (reference) and 4661509 (late). Both request eight CPUs, 45000 MiB and 18 hours. Their stages are place, cts, global, detailed and final, with the same physical implementation script. Both are queued for the CPU allowance. Power jobs 4656149 and 4656150 now depend on both replacement routes.
+
+2026-11-28T13:59:55+08:00
+Reference rerun 4661507 started at 13:59:07 on n0343 with eight allocated CPUs and 45000 MiB. It read floorplan.odb and began global placement. Late rerun 4661509 remains queued. This partition caps memory at 5625 MiB per CPU, so reducing the requested CPU count does not reduce the eight-CPU requirement at 45000 MiB.
+
+2026-11-28T17:06:19+08:00
+Reference 4661507 stopped at 17:00:54 after 03:01:47 with OUT_OF_MEMORY at global placement iteration 802, during the same first virtual timing-driven resize. Slurm sampled a peak of 44697244 KiB and reported an OOM kill at the 45000 MiB limit. No place.odb was written. The previous OpenROAD output remains in place-4661507.txt. Late 4661509 started when the allocation was released and was canceled after 00:02:54.
+Paired route 4662876 runs both full XSCore implementations in sequence in a single allocation of eight CPUs, 45000 MiB and 24 hours. The physical-scaled directories contain links to each original floorplan.odb, inventory.csv and macro-types.txt. Global placement uses a 1024-by-1024 bin grid, reference HPWL 1.55e9 and the same 0.42 density with routability-driven placement. A new OpenROAD process reads place.odb, repairs the design and writes legalize.odb before CTS. The clock constraints, macro locations, CTS timing repair, routing and extracted timing procedures are shared between the variants. Superseded single reference submission 4662882 was canceled before it ran.
+Old power jobs 4656149 and 4656150 were removed after their route dependency failed. Paired power 4662895 waits for successful completion of 4662876. It reads both routed directories in physical-scaled, uses the existing Q4_0 activity directories, and writes the common-period comparison to core-ppa.csv.
+
+2026-11-29T05:10:26+08:00
+Global placement for both variants is running first as job 4667378 with six CPUs and 33750 MiB. It started at 03:47:53 on n0367. The floorplan in physical-scaled-place6 for each variant resolves to its original XSCore floorplan. The reference reached global placement iteration 500 and overflow 0.752 with sampled peak memory 24016044 KiB. Route job 4662876 waits for 4667378 to exit and reads its completed placement files. The same placement settings and six threads apply to both designs. Power 4662895 still waits for both routes from 4662876.
+
+2026-11-29T05:38:41+08:00
+Auxiliary placement 4667378 stopped at 05:37:36 after 01:49:43 with OUT_OF_MEMORY. It passed the overflow level that triggered the earlier timing-driven failures. The last output was the first routability iteration after global placement iteration 660 and overflow 0.305. Slurm sampled 33521916 KiB and reported an OOM kill at the 33750 MiB limit. No place.odb was produced.
+Paired route 4662876 started at 05:37:36 on n0360 with eight allocated CPUs and 45000 MiB. The common runner starts reference global placement from floorplan.odb since the earlier job did not produce a completed placed database. Both variants use six OpenROAD threads for global placement inside this allocation. Power job 4662895 retains its afterok dependency on 4662876.
+
+2026-11-29T07:20:36+08:00
+Paired route 4662876 stopped at 07:17:56 after 01:40:20 with OUT_OF_MEMORY during the first global-placement routability iteration. Slurm sampled 44696192 KiB and reported an OOM kill at the 45000 MiB limit. The reference reached iteration 660 and overflow 0.305 with the same wirelength as in 4667378. Neither run produced place.odb.
+Paired route 4667918 uses the same two full XSCore floorplans in physical-plain, with eight CPUs, 45000 MiB and 24 hours. Global placement uses density 0.42, bin grid count 1024 and reference HPWL 1.55e9. It writes place.odb before the separate legalize stage. The OpenROAD global-placement timing and congestion callbacks are disabled for both designs. The downstream timing repair, global and detailed routing and parasitic extraction stages are the same. Power 4667923 replaces 4662895 and depends on successful completion of 4667918. It reads the two physical-plain routed directories and the existing matched Q4_0 activity intervals.
+
+2026-11-29T07:21:49+08:00
+Global placement is also queued separately as paired job 4667924 with five CPUs and 28125 MiB. Route 4667918 waits for 4667924 to exit and reuses each successfully completed place.odb. If a placement did not finish, 4667918 performs that stage with five OpenROAD threads in its 45000 MiB allocation. Power remains dependent on the two routed outputs from 4667918.
+
+2026-11-29T09:57:59+08:00
+Auxiliary placement 4668547 started at 09:57:23 on n0369 using four CPUs and 22500 MiB. Both designs start from their original XSCore floorplans. The common global placement settings are density 0.40, bin grid count 512 and reference HPWL 1.55e9. The output directory is physical-plain-place4. Routes and power still use the queued 4667924, 4667918 and 4667923 sequence pending the result of the four-CPU placement.
+
+2026-11-29T10:17:38+08:00
+Four-CPU placement 4668547 stopped at 10:16:54 after 00:19:31 with OUT_OF_MEMORY just after the twentieth initial placement iteration. Slurm sampled 22347796 KiB and reported an OOM kill at the 22500 MiB limit. No place.odb was produced. Five-CPU placement 4667924 has been released from its hold. Route 4667918 still waits for it and power 4667923 still waits for both completed routes. The failed four-CPU output is retained in physical-plain-place4.
+
+2026-11-29T13:04:54+08:00
+Five-CPU placement 4667924 started at 13:02:23 on n0369 with 28125 MiB allocated. The reference loaded its original XSCore floorplan and began initial placement. Route 4667918 and power 4667923 remain queued with their established dependencies.
+
+2026-11-29T13:21:16+08:00
+Reference placement in 4667924 passed the initial placement stage and began Nesterov iteration 1 with a 1024-by-1024 bin grid. Slurm sampled peak job memory of 24034956 KiB, approximately 22.9 GiB. The process thus reached a memory level above the prior four-CPU allocation and remains running.
+
+2026-11-29T15:06:36+08:00
+Reference global placement completed at 14:59 in 4667924 with overflow 0.099847 and OpenROAD exit status 0. It wrote a 3580251016-byte place.odb and the placement completion file. The same job started global placement of the late design. The reference placed database was linked into physical-plain and job 4700066 began legalize, cts, global, detailed and final while the late placement continues. Late route 4700082 waits for 4667924 to exit. Both route jobs request eight CPUs, 45000 MiB and 18 hours and use the same downstream stages. Unstarted paired route 4667918 was removed. Power 4667923 now depends on successful completion of both 4700066 and 4700082.
+
+2026-11-29T16:00:58+08:00
+Reference route 4700066 stopped at 15:58:44 after 00:54:42 during repair_design in the legalize stage. Slurm recorded OUT_OF_MEMORY at 45000 MiB with peak sampled memory 44696480 KiB. The completed place.odb remains usable and no legalize.odb was produced. Job 4700242 resumes from place.odb, with eleven CPUs and 61875 MiB. Pending late route 4700082 was raised to the same memory and CPU allocation. Power 4667923 now waits for both 4700242 and 4700082.
+
+2026-11-29T16:05:38+08:00
+Slurm requeued reference 4700242 twice after failed batch launches on n0364. The job was released with n0364 excluded and started on n0367 at 16:05:14 with eleven allocated CPUs and 61875 MiB. The completed placement input and downstream power dependencies were retained.
+
+2026-11-29T16:56:19+08:00
+Placement job 4667924 completed at 16:55:27 after 03:53:04. Both OpenROAD runs reported exit status 0 and wrote place.odb. The reference and late final placement overflows are 0.099847 and 0.098564. OpenROAD peak resident memory was 23713520 and 23737456 KiB, respectively. Late place.odb is 3584471529 bytes. Late route 4700082 cleared its dependency and is waiting for the account CPU allowance while reference route 4700242 runs.
+
+2026-11-29T17:04:36+08:00
+Reference route 4700242 completed the legalize stage in 00:58:20, with OpenROAD exit status 0. It inserted 388355 buffers, resized 1420222 instances and wrote a 3734757804-byte legalize.odb. OpenROAD reported peak resident memory of 46583948 KiB for the stage. The next OpenROAD process started CTS at 17:03:34.
+
+2026-11-29T21:51:20+08:00
+The earlier reference CTS entered placement-based hold repair after reporting 42171 endpoints with hold violations at 17:32:46. It was stopped at 21:47:18, after a separate five-CPU job 4702475 generated and placed the reference clock tree from the same legalize.odb. Job 4702475 completed in 00:21:09 at 21:17:53 and wrote a 3764549604-byte cts.odb.
+Reference 4702651 started at 21:47:19 with eleven CPUs and 61875 MiB, reading that cts.odb. Its project directory is physical-postroute. The new flow writes the initial global routing segments to disk, estimates routed parasitics in the subsequent hold repair, updates routing, and keeps detailed routing and final extraction. Late 4702652 uses the same stages starting from the completed late place.odb and waits for 4702651. Power 4702661 replaces 4667923 and points to the two physical-postroute directories.
+
+2026-11-29T22:02:54+08:00
+Reference 4702651 stopped after 00:12:57 at the 61875 MiB job limit during initial global routing. Slurm recorded OUT_OF_MEMORY and peak sampled memory of 61457952 KiB. Its cts.odb was intact. Reference 4702690 started at 22:01:17 with 16 allocated CPUs and 90000 MiB, from the same cts.odb. Late 4702691 requests the same allocation and starts from its own completed place.odb after 4702690. The dependencies for paired power job 4702661 now point to 4702690 and 4702691.
+
+2026-11-29T22:19:01+08:00
+Reference 4702690 stopped after 00:14:04 with OUT_OF_MEMORY at the 90000 MiB limit. Its peak sampled memory was 89393924 KiB and no global routing database was written. Reference 4702792 and late 4702793 use the same 90000 MiB allocation and enlarge the FastRoute grid tiles from 2.1 to 6.3 µm by selecting every third metal3 Y track in the global router. The flow restores the original tracks before detailed routing and keeps the guides in OpenDB. A small Nangate45 route verified the segment reload, guide transfer and restoration, with zero detailed routing violations. Reference 4702792 is running on n0345 from cts.odb. Late 4702793 starts from place.odb after reference completion. Power 4702661 waits for both.
+
+2026-11-29T23:21:15+08:00
+Reference FastRoute completed routing resource initialization and entered overflow reduction. Its main process used 69241988 KiB RSS with no swap. The compute node showed repeated waits for Lustre reads and 103657918464 cumulative storage bytes read, with 3771579915 bytes read by file-descriptor calls. The same OpenROAD package was tested from the compute node's local disk. The running OpenROAD process was kept in place. Subsequent route phases load the node-local copy and use the existing shared result directories.
+
+2026-11-30T00:40:55+08:00
+Slurm records account cancellation of reference 4702792 after 02:21:09 during overflow reduction and cancellation of the unstarted late 4702793. Reference 4703667 started at 00:39:02 on n0360 from the same cts.odb. Late 4703668 waits for it, starts from its completed place.odb, and uses the same 90000 MiB allocation. The two jobs use the 6.3 µm FastRoute grid, explicitly set timing-prioritized nets to zero during global routing, load OpenROAD from node-local storage, and write to physical-route-unweighted. Power 4703681 points to the new route directories and depends on both successful runs. It requests 12 CPUs and 67500 MiB and reuses the two completed activity directories.
+
+2026-11-30T02:31:26+08:00
+Slurm records account cancellation of reference 4703667 after 01:49:44 in FastRoute overflow reduction and cancellation of its unstarted late 4703668. Reference 4704318 started at 02:28:46 on n0375 from the same cts.odb. Late 4704319 waits for it and starts from its own completed place.odb. The old OpenROAD build still reads the placement checkpoints and handles legalization and CTS, while OpenROAD 26Q2-1164-g08f67ee5ec uses CUGR from global routing onward in both builds. It writes the initial routing checkpoint before estimating routed parasitics and repairing hold timing in the same process. Power 4704326 reads the physical-cugr results with the same OpenROAD runtime and depends on both jobs, using 12 CPUs and 67500 MiB.
+
+2026-11-30T02:37:13+08:00
+Power Tcl now converts the FST transitions per cycle to transitions per second using the paired comparison period before applying the activity to routed driver pins. On the small Nangate45 route, 0.2 transitions per cycle at 10 ns becomes 20000000 transitions per second. With this rate, both OpenROAD builds reported identical internal power of 8.60083702e-08 W, switching power of 1.17933743e-08 W and total power of 1.41109126e-07 W. The paired power job uses the corrected Tcl.
+
+2026-11-30T10:20:33+08:00
+Reference 4704318 completed CUGR maze routing. Its reported counts of nets touching overflow after pattern routing, detour routing and maze routing were 4096259, 3926378 and 5094667. The maze route summary reported total overflow of 24434926. This is a global routing result. The process was still running while creating its route output. No route database, detailed routing result or extracted timing report had been written at this check.
+
+2026-11-30T11:02:49+08:00
+Reference 4704318 reported 6803092 globally routed nets and wrote a 5300876051-byte guide. The report shows zero metal2 demand despite the original signal routing minimum of metal2. The CUGR 26Q2-1164 source passes the one-based signal minimum into a zero-based layer range. On the same small Nangate45 design, a requested minimum of metal2 gave zero demand on metal1 and metal2. A requested minimum of metal1 gave zero demand on metal1 and 21 units on metal2. Detailed routing uses the original metal2 through metal10 range. The corrected pair 4707113 and 4707114 was submitted with held status while the earlier job was writing its initial route output. Both corrected jobs use a 4.2 µm global grid and the same technology and library constraints.
+
+2026-11-30T11:05:58+08:00
+The first CUGR reference job retained its initial guide, 6152467282-byte routing segments file and 8535946840-byte global-route.odb before Slurm recorded account cancellation after 08:36:35. Its unstarted late counterpart was cancelled. The corrected jobs were released. Reference 4707113 is pending under the 16-CPU account limit and late 4707114 depends on it. Power 4707283 waits for both. It loads the same OpenROAD runtime and reads results from physical-cugr-metal2 with the two existing workload activity records.
+
+2026-11-30T16:51:22+08:00
+The account released its running 16 CPUs. Slurm changed reference 4707113 from the account CPU limit to priority waiting and estimated a start time of 21:36:09. The corrected late and paired power jobs retain their completion dependencies.
+
+2026-11-30T17:18:34+08:00
+Slurm revised the start estimate for pending reference 4707113 to 2026-12-01 09:09:29. Trial submissions with the same CPU and memory request and 12, 16, 20 and 24 hour limits all returned the same estimated time for a new job. The existing 24-hour allocation request and downstream dependencies were retained.
+
+2026-11-30T20:30:26+08:00
+Corrected reference 4707113 started at 20:30:13 on n0373 and entered global routing from the completed reference clock tree. Corrected late 4707114 waits for reference completion and paired power 4707283 waits for both route jobs.
+
+2026-11-30T21:00:56+08:00
+Corrected reference 4707113 began CUGR maze routing after recording 3723066 nets touching overflow at the end of pattern routing and 3277558 at the end of detour routing. The prior CUGR run recorded 4096259 and 3926378 at the same stages. The corrected run uses both the metal2 layer-index compensation and the 4.2 µm grid. Its current peak sampled memory is 51521328 KiB.
+
+2026-12-01T03:18:34+08:00
+Corrected reference 4707113 finished CUGR global routing in 06:42:47. Its maze routing reported 4389808 nets touching overflow and total overflow of 11588896, down 52.6% from the previous run. The OpenROAD report shows 6803092 globally routed nets, metal2 demand of 19392691 and zero metal1 demand. It wrote the initial guide (4283328586 bytes), segments (4953619788 bytes) and global route database (7608471862 bytes). Slurm sampled peak memory of 89013232 KiB. The job is still running and the detailed routing and extracted results are pending. Late route 4707114 and paired power 4707283 retain their completion dependencies.
+
+2026-12-01T03:45:14+08:00
+Reference 4707113 reached the 90000 MiB limit after the initial global routing database was written. The last timing output was estimated hold slack of -28.3987713 ns. The hold repair did not write global.odb. Separate detailed routing job 4726114 restored the original metal3 tracks and read the initial database, then stopped because the non-special constant net backend/zero_ was classified GROUND. Late job 4726116 started from its own completed global placement and is scheduled to write a separate initial global route database. The paired power job 4707283 was redirected to wait for the replacement extracted results and will be updated again after the reference continuation is submitted.
+
+2026-12-01T03:54:00+08:00
+The reference global route database contains 37 empty non-special supply-typed nets and two connected non-special ground nets. frontend/inner_icache/zero_ has 2112 fakeram45_256x34 write-mask inputs and memBlock/inner_dcache/zero_ has 2304 fakeram45_256x95 write-mask inputs. Both have no instance output, top-level port or routing guides. The Nangate45 sample inserted a local constant driver per input and generated guides for the two new connections with selective global routing. An unrelated signal retained five guides and detailed routing finished with zero violations.
+
+2026-12-01T03:56:49+08:00
+The paired continuation uses the same local tie-cell and selective guide procedure in both builds. Reference detailed route 4726160 waits for late global route 4726116 to exit, and extraction 4726161 waits for reference detailed routing. Late detailed route 4726162 waits for its own global route and reference extraction, followed by extraction 4726163. Power 4707283 now waits for successful completion of both extraction jobs and still uses the existing matched Q4_0 activity.
+
+2026-12-01T04:23:16+08:00
+The reference tie stage completed from the preserved global routing database. It connected all 4416 SRAM constant inputs and reported guides for all 4416 new signal nets. The new route-ties.odb is 7594345049 bytes. Detailed routing, extraction and paired power remain scheduled. Late global route job 4726116 is still running its legalize phase.
+
+2026-12-01T04:26:50+08:00
+Reference job 4726235 reuses the completed route-ties.odb for detailed routing. Late 4726237 creates its own route-ties.odb and runs the same detailed router. The new extraction jobs are 4726236 and 4726238. Power 4707283 waits for both extraction jobs. Late global route job 4726116 remains the producer of the late global routing database.
+
+2026-12-01T05:03:41+08:00
+Late job 4726116 completed legalization, clock tree generation and clock tree placement. It wrote legalize.odb (3738713708 bytes) and cts.odb (3768493721 bytes). CUGR has started from that clock tree with the same compensated layer setting and 4.2 µm global routing grid as the reference.
+
+2026-12-01T05:33:17+08:00
+Late job 4726116 entered CUGR maze routing at 05:30:38. It reported 3708557 nets touching overflow after pattern routing and 3260391 after detour routing, compared with 3723066 and 3277558 for the reference under the same settings. Slurm sampled 51845788 KiB peak memory.
+
+2026-12-01T10:02:48+08:00
+Late CUGR maze routing reported 4358522 nets touching overflow and total overflow of 11404151. Reference total overflow under the same layer and grid settings was 11588896. The late job was still producing its global routing files.
+
+2026-12-01T10:47:25+08:00
+Late global route 4726116 completed successfully at 10:45:49. It wrote the guide (4286213044 bytes), segments (4957165893 bytes) and global route database (7614080586 bytes). The global router reported 6810956 routed nets and 05:38:11 runtime. Slurm sampled 86447556 KiB peak memory. Reference detailed routing 4726235 started on n0345 after its account CPU allowance cleared.
+
+2026-12-01T11:25:52+08:00
+The late tie stage completed and reported guides for all 4416 constant connections. The late route-ties.odb is 7599969982 bytes. Late detailed routing 4727459 now reads that database directly, followed by extraction 4727460. The power job 4707283 waits for reference extraction 4726236 and late extraction 4727460. Reference detailed routing 4726235 had passed the earlier constant-net error and processed more than 700000 pin access groups.
+
+2026-12-01T13:26:12+08:00
+Reference detailed route 4726235 completed pin access for 2873440 groups and 6929455 scanned instances. It reported zero standard-cell pins and zero macro pins without access points. The job proceeded to reading global route guides for detailed routing.
+
+2026-12-01T14:59:46+08:00
+Reference job 4726235 completed pin access and read the guide data, then spent more than an hour in guide processing after reaching the six-million-net progress message. Slurm recorded account cancellation at 14:53:28. The reset net originally had 119129 terminals. The new flow reuses both route-ties.odb files, constructs non-inverting reset branches with the same settings and updates only the reset guides. The small Nangate45 route retained 129 of 129 original reset inputs, split them over 18 routed nets and finished detailed routing with zero violations.
+Reference reset job 4740592 is running. The late reset job is 4740593. The detailed routing jobs are 4740595 and 4740597, followed by extraction 4740596 and 4740598. Paired power 4743608 uses physical-balanced-reset and waits for both extracted results.
+
+2026-12-01T15:14:33+08:00
+Physical inspection job 4746397 verified both builds. The top-level reset input is on _frontend_io_resetInFrontend, while the physical net named reset has 119129 instance inputs and no output or block terminal. The first reset-tree attempt therefore produced no new branches and was cancelled. The corrected process connects the two nets through a non-inverting BUF_X8 before synthesizing reset branches. Small implementation 4747157 kept all 129 reset inputs, guided all 19 new reset nets, reached zero detailed routing violations, reported the design routed and extracted parasitics.
+Reference preparation 4747160 is waiting for resources. Late preparation is 4747161, followed by detailed routing 4747162 and 4747164 and extraction 4747163 and 4747165. Paired power 4747180 uses physical-balanced-alias-reset and depends on both extraction jobs. Slurm estimated 16:20:03 for reference preparation at this check.
+
+2026-12-01T15:50:11+08:00
+Reference preparation 4747160 started at 15:35:14 on n0346. After connecting the physical reset input through the non-inverting bridge, the reset tree retained 119129 of 119129 original inputs. The revised reset has 10273 nets, with at most 29 loads on one net. The main clock root retained its two instance terminals. Selective global routing of the revised reset is in progress.
+
+2026-12-01T15:55:20+08:00
+Reference reset preparation 4747160 completed with exit status 0 after 00:19:24. All 10273 reset nets have guides, and reset-routes.odb is 7590645967 bytes. Late reset preparation 4747161 has started. Pin access now writes its own database before detailed routing, so retries can reuse the access points. Reference pin access, detailed routing and extraction are 4753415, 4753416 and 4753417. The late jobs are 4753418, 4753419 and 4753420. Paired power 4747180 now waits for extraction jobs 4753417 and 4753420.
+
+2026-12-01T16:23:14+08:00
+Late reset preparation 4747161 completed after 00:19:22. The initial reset-net name check counted 119128 of 119129 inputs. Job 4753558 identified the remaining input on clonenet_1_reset, driven by clone_1_vdot_reset_source_buffer. Job 4753615 confirmed the buffer input is connected to _frontend_io_resetInFrontend, classified the clone connection as a signal and generated its guide. The amended late reset-routes.odb is 7596208487 bytes. The reference pin access job 4753415 has started on n0346.
+
+2026-12-01T19:08:50+08:00
+Reference pin access job 4753415 completed in 02:40:22 with exit status 0. It processed 2877593 groups and scanned 6939727 instances. It reported zero standard-cell or macro pins without access points and wrote pin-access.odb (8014715767 bytes). Reference detailed routing 4753416 started at 19:02:51 and is reading the saved access points and guide data.
+
+2026-12-01T19:13:21+08:00
+Reference detailed route 4753416 reused pin-access.odb and completed guide post-processing in 00:05:22. The preceding route had not completed that stage after more than one hour. The revised design entered track assignment. Slurm sampled peak process memory of 75591044 KiB at this check.
+
+2026-12-01T19:31:24+08:00
+Reference 4753416 reached the 90000 MiB memory limit during track assignment after 00:24:44. Slurm sampled peak memory of 89394920 KiB. The completed pin-access.odb remains available. Both detailed routing retries use four OpenROAD threads and limit glibc heap arenas while retaining the same 90000 MiB allocation and physical routing rules. Reference and late detailed routes are now 4761404 and 4761406, followed by extraction 4761405 and 4761407. Paired power 4747180 was updated to those two extraction jobs.
+
+2026-12-01T20:18:27+08:00
+The reference guide compaction merged only same-layer rectangles whose union remains a rectangle. It preserved the 6817779 guided nets and reduced the guide count from 101573127 to 75425972. Two earlier attempts exhausted memory while creating Tcl wrappers for guides. Job 4761803 removed each wrapper after creation, preserving the database guide. It completed in 00:09:27 with 21172416 KiB peak sampled memory and saved physical-guide-compact/wakeup_dual_simple_decode/pin-access.odb (7308742582 bytes). The compact input is available if needed. The reference four-thread route and the late pin access jobs remain queued.
+
+2026-12-01T20:20:31+08:00
+Late pin access 4753418 started at 20:20:10 on n0348. Reference four-thread detailed routing still waits for the account CPU allowance. The late job reads the reset-routes.odb that includes the selectively routed cloned reset connection.
+
+2026-12-01T23:01:09+08:00
+Late pin access 4753418 completed in 02:40:39 with exit status 0. It handled 2886727 groups, scanned 6946966 instances and reported no standard-cell or macro pins without access points. The saved pin-access.odb is 8020710479 bytes. Reference four-thread detailed routing 4761404 began at 23:01:03 on n0348.
+
+2026-12-01T23:16:44+08:00
+Four-thread reference job 4761404 ended with OUT_OF_MEMORY after 00:13:08 as TritonRoute initialized the global routing pin index. Both pin-access databases remain intact. The matching retry uses compact guide geometry, four OpenROAD threads and jemalloc. Reference route 4763414 runs in physical-guide-compact and leads to extraction 4763415. Late guide compaction 4763429 precedes detailed route 4763430 and extraction 4763431. Replacement power 4763444 reads both outputs in physical-guide-compact and depends on both extraction jobs.
+
+2026-12-01T23:42:07+08:00
+Reference job 4763414 read the compact guide database, processed the guides in 00:04:34 and reached track assignment. Slurm recorded NODE_FAIL on n0348 at 23:38:33 after 00:22:54 and automatically requeued the same job. The compact pin-access database is available for the retry. Late guide compaction 4763429 started on n0356 at 23:38:40.
+
+2026-12-01T23:53:53+08:00
+Late guide compaction 4763429 completed with exit status 0 after 00:14:12. It reduced 101634740 guides to 75490388, preserving all 6825635 guided nets, and wrote pin-access.odb (7314812975 bytes). Both compact pin-access databases are available for detailed routing. Slurm shows the requeued reference job waiting for node resources.
+
+2026-12-02T03:14:54+08:00
+Slurm started the requeued reference detail job 4763414 at 03:14:08 on n0365. It resumed from the compact pin-access database. Reference extraction 4763415, late detailed route 4763430, late extraction 4763431 and paired power 4763444 retain their dependencies.
+
+2026-12-02T03:51:33+08:00
+Reference detail job 4763414 exhausted its 90000 MiB allocation during track assignment after 00:29:46. Slurm sampled 89393924 KiB peak resident memory. Its output is saved as detail-4763414.txt. Single-thread reference 4766319 started at 03:51:11 on n0365 using the same compact pin-access database and detailed-routing settings. Reference extraction is 4766320. Late detail is 4766322 and late extraction is 4766323. Paired power 4763444 now waits for 4766320 and 4766323. Independent small Nangate45 job 4766335 verified that reducing the track-assignment batch size from eight to two is supported by this OpenROAD build, then reached zero violations and extracted SPEF. The single-thread whole-core retry began with the original batch size.
+
+2026-12-02T04:55:47+08:00
+Single-thread reference 4766319 completed the first 29 vertical track assignment panels and two horizontal panels. Peak resident memory sampled by Slurm was 72424468 KiB after 01:04:37. The job continues the initial horizontal assignment.
+
+2026-12-02T05:31:53+08:00
+Reference detail 4766319 completed 42 panels and entered panel 43. The last available memory sample was 89393000 KiB. Slurm recorded NODE_FAIL on n0365 at 05:30:21 after 01:39:10 and requeued the job. The original output is saved as detail-4766319-first-node.txt. Both single-thread detail entries were set to use the two-panel setting verified by job 4766335.
+
+2026-12-02T05:33:51+08:00
+The paired comparison uses project jobs 4766339 and 4766341 in physical-batched-route. These jobs reuse the same compact pin-access inputs. They limit track assignment to one panel at a time and detailed routing to 64 panels per batch. Small Nangate45 job 4766336 verified the settings, reported zero violations and extracted parasitics. Reference extraction is 4766340 and late extraction is 4766342. Paired power 4766588 uses this route directory and depends on both extraction jobs. The alternate detail job 4766319 is held to avoid a duplicate reservation.
+
+2026-12-02T07:10:33+08:00
+Reference detailed routing 4766339 started at 07:10:04 on n0360. The job reported the active track assignment batch size of 1 and detailed routing batch size of 64 before reading the compact pin-access database.
+
+2026-12-02T08:49:43+08:00
+Reference detail 4766339 remained in track assignment after 01:39:39 of total job wall time, past the duration of the previous interrupted attempt. Slurm sampled 63712220 KiB peak resident memory at this check. The earlier job had sampled 89393000 KiB before the node stopped responding.
+
+2026-12-02T09:19:12+08:00
+Reference detail 4766339 completed initial track assignment for 32573613 vertical wire segments in 29 panels and 43664433 horizontal wire segments in 29 panels. At 02:09:09 of total job wall time, Slurm sampled 65507712 KiB peak resident memory. The job continued to the track repair pass.
+
+2026-12-02T14:50:05+08:00
+Reference detail 4766339 remained in the track repair pass after about 07:40 of total job wall time. The active OpenROAD process used 63499512 KiB of resident memory. A three-second CPU sample on n0360 included FlexTAWorker::modMinSpacingCostVia, showing that the process was still computing via spacing costs.
+
+2026-12-02T15:16:41+08:00
+Reference detail 4766339 completed track assignment and its repair pass, which reassigned 17872114 vertical wire segments and 12358329 horizontal wire segments. OpenROAD reported 07:58:12 for the track assignment stage. The job started detailed routing data preparation, and Slurm sampled 67493984 KiB peak resident memory at this check.
+
+2026-12-02T15:27:08+08:00
+Reference 4766339 completed routing data preparation in 00:01:44 and entered the first TritonRoute detailed-routing iteration. Slurm sampled peak resident memory of 82093220 KiB at 08:17:05 of total job wall time.
+
+2026-12-02T22:58:06+08:00
+Reference 4766339 remained in the first detailed routing iteration after about 15:48 of total job wall time. The OpenROAD process used 85131956 KiB of resident memory. A short CPU sample found the process in FlexGridGraph path search and expansion. Its 24-hour Slurm time limit is scheduled to end at 2026-12-03 07:10:04.
+
+2026-12-03T02:30:27+08:00
+Reference 4766339 reported 10% of the first detailed routing pass at 11:11:50 into that pass, with 3510845 violations in processed regions. Slurm sampled 87990116 KiB peak resident memory at 19:20:24 of total job wall time. The output is an in-progress count from the first pass.
+
+2026-12-03T02:37:19+08:00
+The saved global routing reports put 87.584% of reference overflow and 87.444% of late overflow on metal2 and metal3. The reference tool reported 18151410 units of demand on 14604199 units of metal3 capacity. Global routing used a temporary double metal3 track pitch to obtain the 4.2 um grid, then applied the platform's 0.5 resource adjustment to that layer. Job 4819409 is queued if 4766339 fails. It checks the existing 0.5 adjustment against 0.0 on the same small design and checks that existing pin access can be reused through detailed routing and extraction. The whole-core reroute command is prepared to reuse the paired placed designs and their saved pin access. Held jobs 4766319, 4766320, 4766322 and 4766323 were cancelled to release unused submission slots.
+
+2026-12-03T07:11:52+08:00
+Reference detailed routing 4766339 reached the 24-hour Slurm limit at 07:10. Its last reported progress was 10% of the first pass, and the job left the input pin-access database available. Slurm sampled a maximum resident memory of 89394376 KiB. Test 4819409 completed in eight seconds, restored the original physical metal3 tracks, reused the saved pin access, reduced detailed routing violations from 16 to zero, and extracted SPEF. Reference 4821573 was submitted for global rerouting with corrected metal3 capacity. Paired power 4766588 was cancelled because its extraction dependencies cannot complete on this route attempt.
+
+2026-12-03T07:25:47+08:00
+Reference global rerouting 4821573 cleared old guides from 7607758 nets and reported 29208399 available metal3 routing units, compared with 14604199 in the previous model. The new process had no clock constraints after loading the saved physical database. The job was cancelled after the resource report, and reference 4821623 was submitted with the original 10 ns clock, I/O constraints and propagated clock restored. It retains the 4.2 um global grid and the same placed design. In parallel with this investigation, the Dr. CU trial selected three small-design nets with non-sufficient metal overlap for replacement by TritonRoute and then reported zero detailed routing violations and a routed design. Full-design Dr. CU jobs 4821621 and 4821622 reuse the two compact-guide designs. Job 4821621 started exporting the ordinary decode design on n0334. Job 4821622 depends on its success.
+
+2026-12-03T07:32:53+08:00
+Dr. CU 4821621 exported a 2.0 GiB placement DEF and 3.1 GiB of compact guides, read the placed design and reported 7607756 nets and 25968656 pins. Jobs 4821636 and 4821637 wait for the two detailed runs to import wire geometry, repair reported rule issues with TritonRoute and extract SPEF. Paired activity-based power job 4821651 waits for both extraction jobs to complete. Its scripts now report worst slack and total negative slack for setup and hold at the common comparison period. The report format was verified with the small routed design. The three jobs with impossible dependencies on timed-out 4766339 were cancelled.
+
+2026-12-03T08:17:32+08:00
+Slurm requeued Dr. CU 4821621 after 00:51:46 on n0334. Its last report was construction of the wire occupancy map, and Slurm sampled 65820464 KiB peak resident memory. It left the input files and no routed DEF. The launcher now copies the Dr. CU executable and jemalloc to node-local storage before launch. The job number and dependent finishing and power jobs are unchanged. The corrected clock-constrained CUGR job 4821623 started on n0360 while 4821621 was returning to the queue.
+
+2026-12-03T08:40:11+08:00
+Reference global rerouting 4821623 reported 43520 clock nets and 29208399 units of metal3 capacity. The earlier reference CUGR run reported the same clock-net count, with 14604199 units of metal3 capacity. The new first and second global routing stages finished with 3007377 and 2371160 nets on overflowing edges. The corresponding earlier run reported 3723066 and 3277558 nets, respectively. The new third stage started at 00:22:47 elapsed. These figures are from intermediate global routing stages.
+
+2026-12-03T12:08:09+08:00
+The third global routing stage of reference 4821623 reported 3283434 nets on overflowing edges, 5637357 total overflow, 64981864 vias and 1926676411 wire-length units. The earlier reference CUGR result reported 4389808, 11588896, 75884859 and 2042424775, respectively. Total overflow fell by 51.4%, estimated vias by 14.4%, and wire length by 5.7%. Job 4825700 was submitted for the late variant with the same corrected settings, after successful completion of 4821623.
+
+2026-12-03T12:49:11+08:00
+Reference 4821623 completed in 04:31:13. It restored the original 280 DBU metal3 track pitch and saved a 7719308281-byte pin-access database. OpenROAD reported metal2 usage of 76.32% and overflow of 1943777, compared with 91.14% and 3614752 before. It reported metal3 usage of 82.48% and overflow of 2934324, compared with 124.29% and 6535321 before. Reference guide compaction 4825884 started on n0349. Reference detailed routing 4826014 was submitted after compaction, with 16 OpenROAD threads, track-assignment batches of two and detailed-routing batches of sixteen.
+
+2026-12-03T13:01:59+08:00
+Reference compaction 4825884 completed in 00:12:11. It combined 89983041 rectangles into 67241638 across 6817779 routed nets and saved a 7105290400-byte pin-access database. The compacted guides used by the previous reference detailed run contained 75425972 rectangles. Late compaction 4826088 waits for the late global reroute.
+
+The repository entry was checked in `check-metal3-reproduction.XFf3qs` with the same small Nangate45 pin-access database used for 4819409. It read one clock net, restored the 280 DBU metal3 tracks, combined 328 guide rectangles into 185 across 24 nets, changed track-assignment and detailed-routing batches to two and sixteen, and reached zero violations. Extraction wrote a 27067-byte SPEF. The estimated minimum clock period was 0.4167982 ns, matching 4819409. The timing summary included separate setup and hold worst slack and total negative slack.
+
+The small-design run `check-drt-restart.fPQzzG` wrote a 530653-byte layout after iteration zero, with 16 route violations. Loading that saved layout for a separate detailed routing process reduced the reported counts to 8, 8, 8 and zero, and extraction wrote a 24570-byte SPEF. The Tcl entry used by pending job 4826014 now saves completed iterations below `route-progress/<job-id>`. The small-design check at `check-queued-detail.p43BAR` used the same entry and batch settings, saved iteration zero, and then reached zero violations.
+
+2026-12-03T16:38:30+08:00
+Late global reroute 4825700 started on n0366. The requeued reference Dr. CU job 4821621 exited before running the router because its launcher interpreted the colon-separated jemalloc and stdbuf libraries as a single source path. The launcher now copies jemalloc to node-local storage and preserves stdbuf in the library list. Its startup check passed with the same invocation. Reference retry 4829586 was submitted, and the late route 4821622 and reference finish 4821636 were retargeted to it. The two finish jobs still lead to paired power job 4821651.
+
+The power Tcl entry now uses the detailed-routing database with the extracted SPEF, and releases each Tcl net command after exporting its name. On the small routed design in `check-routed-power-input.vLSFOr`, this entry and the earlier entry using the post-extraction database produced identical setup and hold reports, activity coverage and power reports.
+
+2026-12-03T20:20:33+08:00
+Late global reroute 4825700 reported 43544 clock nets and 29208399 units of metal3 capacity. The first, second and third global routing stages reported 2977677, 2342526 and 3343184 nets on overflowing edges. Total overflow was 5535424, down 51.5% from the previous late run's 11404151. The wire-length estimate was 1937095414 and the via estimate was 65032530. The process was preparing to write the new layout for guide compaction job 4826088.
+
+2026-12-03T21:05:22+08:00
+Late global reroute 4825700 completed in 04:17:39 and saved a 7725747281-byte pin-access database. Late compaction 4826088 completed in 00:10:47, combining 90067185 guide rectangles into 67308874 across 6825635 routed nets and writing a 7111272884-byte database. Late detailed job 4832116 was submitted with the same 16 threads and routing batch sizes as reference job 4826014. Both detailed jobs use the Tcl entry that saves completed iterations. The two final global routing reports and guide counts are under `metal3-global/`.
+
+The small-design check `check-extraction-split.CicYE2` compared the original final stage with separate `extract` and `timing` processes. The routed DEF, final ODB, area, setup, hold, clock estimate and parasitic annotation reports matched byte for byte. SPEF electrical data matched after ignoring the file timestamp. The next native final jobs use the two processes in sequence so that OpenSTA reads the SPEF after the extraction process has released its memory.
+
+2026-12-04T05:58:55+08:00
+Reference detailed job 4826014 started on n0370 at 05:56:40. It loaded the corrected compact guides, enabled saving complete routing iterations under `route-progress/4826014`, and reported track-assignment batches of two and detailed-routing batches of sixteen. Late detailed job 4832116 and the reference Dr. CU retry 4829586 wait for the account's CPU allocation.
+
+2026-12-04T07:05:31+08:00
+Reference 4826014 completed the first track-assignment pass, assigning 29216544 vertical and 40593208 horizontal wires in 29 regions per orientation. The output was written about 01:09 after job start. The comparable initial pass in 4766339 took about 02:09 from job start. Job 4826014 continued to track repair.
+
+2026-12-04T09:49:34+08:00
+Reference 4826014 completed track repair, reassigning 14307982 vertical and 11394949 horizontal wires. OpenROAD reported 03:45:04 elapsed for the full track-assignment stage, compared with 07:58:12 for job 4766339. The process entered detailed routing data preparation and has not yet written a completed detailed layout.
+
+2026-12-04T12:29:31+08:00
+Reference 4826014 remained in its first detailed routing iteration, with 23:30:31 of accumulated CPU time and 79946936 KiB peak resident memory. Late 4832116 and the Dr. CU reference retry 4829586 still awaited the account CPU allocation. The account is associated with hpxg, with 16 CPUs across jobs and a 24-hour limit per job. Other Wuhan partitions with longer limits rejected allocation requests for the existing account.
+
+An isolated check on compute node n0370 in step 4826014.5 used the same OpenROAD version, routing batch sizes, allocator and compact Nangate45 sample as the uninterrupted check. DMTCP 4.2.0 saved the running process in the first detailed iteration after its 10% report. The original process exited before producing a detailed database. The restored process completed routing, and its 531118-byte database, zero-violation report and sorted guide coverage matched the uninterrupted run. Extracted SPEF electrical entries also matched. A separate launcher for saving a new process state before the 24-hour limit and requeuing from that state is staged in `detailed-state-test/physical-metal3-resumable.sbatch`. Neither whole-core job has used it yet.
+
+The launcher check `detailed-state-test/allocation-check.Ij8Bml` sent the time-limit warning signal during first-iteration routing, waited for the coordinator to finish publishing the saved process state and started a separate launcher invocation from that state. The restored database matched the uninterrupted OpenROAD output and reported zero violations. The check used a manual new invocation in place of requeuing the active whole-core allocation. A second check, `detailed-state-test/rolling-check.HoGlYT`, saved and restored twice in distinct attempt directories and obtained the same final database.
+
+2026-12-04T17:11:53+08:00
+Reference 4826014 was still in its first detailed routing iteration, with 50:01:01 accumulated CPU time and 81047936 KiB peak resident memory. A six-second sample in step 4826014.10 collected 228 user CPU samples during detailed routing. The largest share, 44.74%, was in `FlexGridGraph::search`; related expansion and path-cost routines accounted for most other samples. No first-iteration layout had been written. Late 4832116 and Dr. CU reference retry 4829586 still awaited CPUs.
+
+2026-12-04T22:13:52+08:00
+Reference 4826014 reported 10% of the first detailed routing iteration and 2586065 violations at that point. OpenROAD reported 12:22:17 of iteration time and 79910.07 MB of memory. At the same first-iteration progress, older job 4766339 had reported 3510845 violations, 11:11:50 and 85433.21 MB. The new partial count was 26.34% lower, while the first tenth took 01:10:27 longer. The new job continued routing without an output database for a complete iteration.
+
+Late job 4832116 remained pending with requeue enabled and its prerequisites satisfied. Its existing report entry now dispatches only that job and detailed-routing phase to the resumable launcher. The OpenROAD and DMTCP executables and libraries are staged under a reproducible node-local path so that the next allocation can recreate exactly the paths recorded in the saved process. The small-design check `detailed-state-test/dispatch-check.AHysQm` used the native outer OpenROAD command and allocator, saved the child process on the time-limit signal, rebuilt the node-local runtime, restored the process and wrote the same zero-violation database. The pending late job kept the same Slurm ID, resource request and queue submission time.
+
+2026-12-05T01:41:18+08:00
+A direct 1 GiB write of random data to the process-state filesystem on n0370 completed in 6.05 seconds, including data generation and synchronization. This rate corresponds to about eight minutes for 80 GiB. The launcher starts saving state 30 minutes ahead of the job limit. The whole-core write time will be recorded from its first use.
+
+2026-12-05T04:01:44+08:00
+Reference resumable job 4868579 was submitted with 16 CPUs, 90000 MiB, and `afterany:4826014`. It waits for the existing reference job to end, checks for a complete zero-violation layout, and uses the newest complete iteration database if the previous job reached its time limit. Its first allocation uses the corrected compacted placement when no complete iteration is available. The original 4826014 was still active at submission. Late 4832116 and the reference Dr. CU retry 4829586 retain their existing allocations in the queue.
+
+2026-12-05T05:57:31+08:00
+Reference job 4826014 reached the Slurm time limit after 1 day and 5 seconds. It reached 20% of first-iteration detailed routing at 19:43:32 of iteration time and reported 4026373 violations at that point. Slurm recorded 86505032 KiB peak resident memory and termination by the time limit. The first iteration had no completed OpenDB output. Reference job 4868579 is now the native continuation, with the corrected compacted placement as its input. The Dr. CU reference retry 4829586 started on n0367 at 05:56:59. The two native jobs 4832116 and 4868579 await the account CPU allocation.
+
+2026-12-05T06:27:23+08:00
+Dr. CU 4829586 exported the 2.0 GiB placement DEF and 3.1 GiB route guide and started with the corrected node-local launcher. It read 7607756 nets and 25968656 pins, completed the pin-via work across all 16 threads and built the fixed-metal wire occupancy map in 567.692 seconds. It then began the via occupancy map, with six affected cut layers. Slurm sampled a peak of 69004220 KiB through this transition. The router reported a metal3 parallel-run-length spacing table with the original 140 DBU minimum, despite its warning about the absent separate scalar rule.
+
+2026-12-05T06:36:13+08:00
+Dr. CU 4829586 finished the via maps in 163.34 seconds. The router reported an increase of 10059 MB for the maps and then ran out of memory while building per-net route-guide r-trees. Slurm recorded one out-of-memory kill at 06:31:42 and a sampled peak of 89393840 KiB. No routed DEF was produced. Both Dr. CU variants now use `-dbUsePoorViaMapThres 200000000`, above the largest fixed-object count of 161980832 observed for this reference, so the router computes via legality from fixed geometry when a site is queried. The small DEF 5.6 exercise `dr-cu-via-check.BZAn8Z` reported the nine maps disabled and produced the same 50603-byte routed DEF as the earlier exercise. Reference retry 4869515 was submitted and the two affected dependencies now point to it. Late native job 4832116 started on n0367 at 06:31:59 and its resumable process began reading the compacted board.
+
+2026-12-05T07:39:54+08:00
+Late native job 4832116 completed the initial track-assignment pass inside its resumable process. It assigned 29269326 vertical and 40663185 horizontal wires in 29 regions per orientation, about 01:08 after job start. OpenROAD previously reported 00:03:50 for guide processing. Slurm had sampled 69066084 KiB peak memory. The next stage is track repair.
+
+2026-12-05T10:33:51+08:00
+Late 4832116 finished track repair, reassigning 14331043 vertical and 11395629 horizontal wires. Its full track-assignment stage took 03:49:54, compared with 03:45:04 for reference 4826014. Routing data preparation took 00:01:34, and the resumable OpenROAD process entered the first detailed iteration. Slurm had sampled 79662024 KiB peak resident memory. The reference native and Dr. CU retries remain queued for the same account CPU allocation.
+
+The live coordinator check at 10:44:08 reported one running OpenROAD process on n0367. Slurm reported an allocation end at 2026-12-06 06:32:00, and the task's timer was set to request the process save at about 06:02:00.

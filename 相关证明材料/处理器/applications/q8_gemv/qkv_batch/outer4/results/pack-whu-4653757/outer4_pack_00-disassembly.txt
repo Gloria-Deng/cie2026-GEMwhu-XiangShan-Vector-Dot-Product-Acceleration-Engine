@@ -1,0 +1,96 @@
+
+/tmp02/chensiyuan/gemwhu-outer4-07-20261127/pack-measured/pack-on-original/outer4_pack_00-view.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000080000046 <_start+0x46>:
+    80000046:	7179                	addi	sp,sp,-48
+    80000048:	f406                	sd	ra,40(sp)
+    8000004a:	f022                	sd	s0,32(sp)
+    8000004c:	0330000f          	fence	rw,rw
+    80000050:	c0002473          	rdcycle	s0
+    80000054:	0330000f          	fence	rw,rw
+    80000058:	00180597          	auipc	a1,0x180
+    8000005c:	fa858593          	addi	a1,a1,-88 # 80180000 <__global_pointer$+0xb9740>
+    80000060:	00044517          	auipc	a0,0x44
+    80000064:	7a050513          	addi	a0,a0,1952 # 80044800 <_start+0x44800>
+    80000068:	0f0000ef          	jal	80000158 <_start+0x158>
+    8000006c:	0330000f          	fence	rw,rw
+    80000070:	c0002573          	rdcycle	a0
+    80000074:	0330000f          	fence	rw,rw
+    80000078:	00180797          	auipc	a5,0x180
+    8000007c:	f8878793          	addi	a5,a5,-120 # 80180000 <__global_pointer$+0xb9740>
+    80000080:	00000717          	auipc	a4,0x0
+    80000084:	20170713          	addi	a4,a4,513 # 80000281 <_start+0x281>
+    80000088:	001c4597          	auipc	a1,0x1c4
+    8000008c:	4f858593          	addi	a1,a1,1272 # 801c4580 <__global_pointer$+0xfdcc0>
+    80000090:	03c00613          	li	a2,60
+    80000094:	a039                	j	800000a2 <_start+0xa2>
+    80000096:	0785                	addi	a5,a5,1
+    80000098:	00b78b63          	beq	a5,a1,800000ae <_start+0xae>
+    8000009c:	00074603          	lbu	a2,0(a4)
+    800000a0:	0705                	addi	a4,a4,1
+    800000a2:	0007c683          	lbu	a3,0(a5)
+    800000a6:	fec688e3          	beq	a3,a2,80000096 <_start+0x96>
+    800000aa:	f87ff0ef          	jal	80000030 <_start+0x30>
+
+/tmp02/chensiyuan/gemwhu-outer4-07-20261127/pack-measured/pack-on-original/outer4_pack_00-view.elf:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000080000158 <_start+0x158>:
+    80000158:	1141                	addi	sp,sp,-16
+    8000015a:	000413b7          	lui	t2,0x41
+    8000015e:	e422                	sd	s0,8(sp)
+    80000160:	51058f93          	addi	t6,a1,1296
+    80000164:	4c850413          	addi	s0,a0,1224
+    80000168:	8c038393          	addi	t2,t2,-1856 # 408c0 <_start-0x7ffbf740>
+    8000016c:	4281                	li	t0,0
+    8000016e:	00085517          	auipc	a0,0x85
+    80000172:	f5250513          	addi	a0,a0,-174 # 800850c0 <_start+0x850c0>
+    80000176:	af0f8613          	addi	a2,t6,-1296
+    8000017a:	005405b3          	add	a1,s0,t0
+    8000017e:	b3858793          	addi	a5,a1,-1224
+    80000182:	08060693          	addi	a3,a2,128
+    80000186:	0007d703          	lhu	a4,0(a5)
+    8000018a:	13278793          	addi	a5,a5,306
+    8000018e:	0691                	addi	a3,a3,4
+    80000190:	070a                	slli	a4,a4,0x2
+    80000192:	972a                	add	a4,a4,a0
+    80000194:	00072787          	flw	fa5,0(a4)
+    80000198:	fef6ae27          	fsw	fa5,-4(a3)
+    8000019c:	feb795e3          	bne	a5,a1,80000186 <_start+0x186>
+    800001a0:	b3a78713          	addi	a4,a5,-1222
+    800001a4:	c6c78693          	addi	a3,a5,-916
+    800001a8:	d9e78593          	addi	a1,a5,-610
+    800001ac:	ed078813          	addi	a6,a5,-304
+    800001b0:	b4a78893          	addi	a7,a5,-1206
+    800001b4:	c7c78313          	addi	t1,a5,-900
+    800001b8:	dae78e13          	addi	t3,a5,-594
+    800001bc:	ee078e93          	addi	t4,a5,-288
+    800001c0:	04060f13          	addi	t5,a2,64
+    800001c4:	cc087057          	vsetivli	zero,16,e8,m1,ta,ma
+    800001c8:	02070207          	vle8.v	v4,(a4)
+    800001cc:	02068287          	vle8.v	v5,(a3)
+    800001d0:	02058307          	vle8.v	v6,(a1)
+    800001d4:	02080387          	vle8.v	v7,(a6)
+    800001d8:	cd027057          	vsetivli	zero,4,e32,m1,ta,ma
+    800001dc:	62066227          	vsseg4e32.v	v4,(a2)
+    800001e0:	cc087057          	vsetivli	zero,16,e8,m1,ta,ma
+    800001e4:	02088207          	vle8.v	v4,(a7)
+    800001e8:	02030287          	vle8.v	v5,(t1)
+    800001ec:	020e0307          	vle8.v	v6,(t3)
+    800001f0:	020e8387          	vle8.v	v7,(t4)
+    800001f4:	cd027057          	vsetivli	zero,4,e32,m1,ta,ma
+    800001f8:	620f6227          	vsseg4e32.v	v4,(t5)
+    800001fc:	09060613          	addi	a2,a2,144
+    80000200:	02278593          	addi	a1,a5,34
+    80000204:	f7f61de3          	bne	a2,t6,8000017e <_start+0x17e>
+    80000208:	4c828293          	addi	t0,t0,1224
+    8000020c:	51060f93          	addi	t6,a2,1296
+    80000210:	f67293e3          	bne	t0,t2,80000176 <_start+0x176>
+    80000214:	6422                	ld	s0,8(sp)
+    80000216:	0141                	addi	sp,sp,16
+    80000218:	8082                	ret

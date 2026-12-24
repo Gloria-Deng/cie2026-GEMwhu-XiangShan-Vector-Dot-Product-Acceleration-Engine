@@ -1,0 +1,5 @@
+VDOT_ARITHMETIC_OK results=66674
+- /project/chensiyuan/vdot/gemwhu-issue-03-20261127/arithmetic_tb.sv:89: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 667ns; walltime 0.092 s; speed 7.293 us/s
+- Verilator: cpu 0.091 s on 1 threads; allocated 4 MB

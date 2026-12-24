@@ -1,0 +1,12 @@
+name,image,ok_pc,bad_pc,cache,method,context,batch,generate
+f32_rvv,f32_rvv.bin,0x800000d4,0x80000150,f32,rvv,64,16,0
+f32_dot,f32_dot.bin,0x800000cc,0x80000148,f32,dot,64,16,0
+f32_auto,f32_auto.bin,0x800000cc,0x80000148,f32,auto,64,16,0
+f32_outer,f32_outer.bin,0x800000cc,0x80000148,f32,outer,64,16,0
+f32_dot_vector,f32_dot_vector.bin,0x800000cc,0x800002c8,f32,dot,64,16,0
+k8_dot,k8_dot.bin,0x800000cc,0x80000148,k8,dot,64,16,0
+kv8_dot,kv8_dot.bin,0x800000cc,0x800001d0,kv8,dot,64,16,0
+kv8_dot_vector,kv8_dot_vector.bin,0x800000cc,0x80000340,kv8,dot,64,16,0
+f32_dot_vector_score,f32_dot_vector_score.bin,0x800000cc,0x800002c8,f32,dot,64,16,0
+f32_dot_vector_history,f32_dot_vector_history.bin,0x800000cc,0x800002c8,f32,dot,64,16,0
+f32_dot_paired,f32_dot_paired.bin,0x80000038,0x800001d4,f32,dot,64,16,0

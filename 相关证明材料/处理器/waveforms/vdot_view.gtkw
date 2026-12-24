@@ -1,0 +1,50 @@
+[*] GTKWave focused signals
+[dumpfile] "../results/vdot_full_core_20261102/vdot.fst"
+- clock
+TOP.SimTop.clock
+- cycle
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_ctrlBlock.rob.difftest_trap_cycleCnt[63:0]
+- in.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_in_valid
+- in.ready
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_in_ready
+- in.op
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_in_bits_ctrl_fuOpType[8:0]
+- in.src0
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_in_bits_data_src_0[127:0]
+- in.src1
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_in_bits_data_src_1[127:0]
+- out.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_out_valid
+- out.ready
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_out_ready
+- out.data
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock.exus.Vdot.io_out_bits_res_data[127:0]
+- wb.0.0.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart0.io_writePorts_0_wen
+- wb.0.0.addr
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart0.io_writePorts_0_addr[6:0]
+- wb.0.0.data
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart0.io_writePorts_0_data[31:0]
+- wb.1.0.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart1.io_writePorts_0_wen
+- wb.1.0.addr
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart1.io_writePorts_0_addr[6:0]
+- wb.1.0.data
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart1.io_writePorts_0_data[31:0]
+- wb.2.0.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart2.io_writePorts_0_wen
+- wb.2.0.addr
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart2.io_writePorts_0_addr[6:0]
+- wb.2.0.data
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart2.io_writePorts_0_data[31:0]
+- wb.3.0.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart3.io_writePorts_0_wen
+- wb.3.0.addr
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart3.io_writePorts_0_addr[6:0]
+- wb.3.0.data
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_dataPath.vfRegFilePart3.io_writePorts_0_data[31:0]
+- commit.0.valid
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_ctrlBlock.rob.io_commits_commitValid_0
+- commit.0.pc
+TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_ctrlBlock.rob.io_commits_info_0_debug_pc[49:0]

@@ -1,0 +1,29 @@
+Slurm job 4704318, OpenROAD 26Q2-1164-g08f67ee5ec, Nangate45
+Global search tile pitch source, metal3 Y DBU: 280 -> 840
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+Stage 1: Pattern routing.
+Nets with overflow: 4096259.
+Stage 2: Pattern routing with detours.
+Nets with overflow: 3926378.
+Stage 3: Maze routing on sparsified graph.
+Nets with overflow: 5094667.
+Total overflow:        24434926
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1        61576000             0            0.00%             0 /  0 /  0
+metal2        21277774             0            0.00%             0 /  0 /  0
+metal3         9737059       16384266          168.27%            69 /  0 / 8490187
+metal4        21128867       24794807          117.35%             0 / 46 / 7623892
+metal5        22473130       19023705           84.65%             8 /  0 / 778107
+metal6        22472883       25723819          114.47%             0 / 24 / 7309046
+metal7         6163650       2642754           42.88%             2 /  0 / 3535
+metal8         8080776       5559007           68.79%             0 /  4 / 229966
+metal9         4040388          2728            0.07%             0 /  0 /  0
+metal10        4040388        809452           20.03%             0 /  1 / 193
+---------------------------------------------------------------------------------------
+Total        180990915       94940538           52.46%            79 / 75 / 24434926
+
+[INFO GRT-0018] Total wirelength: 499430750 um
+[INFO GRT-0014] Routed nets: 6803092

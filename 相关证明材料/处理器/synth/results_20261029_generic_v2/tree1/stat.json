@@ -1,0 +1,55 @@
+{
+   "creator": "Yosys 0.33 (git sha1 2584903a060)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\VDotUnit": {
+         "num_wires":         4958,
+         "num_wire_bits":     6031,
+         "num_pub_wires":     48,
+         "num_pub_wire_bits": 1093,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         5204,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 44,
+            "$_AND_": 989,
+            "$_MUX_": 10,
+            "$_NAND_": 1965,
+            "$_NOR_": 14,
+            "$_NOT_": 11,
+            "$_ORNOT_": 71,
+            "$_OR_": 144,
+            "$_SDFFE_PP0P_": 128,
+            "$_SDFF_PP0_": 21,
+            "$_XNOR_": 246,
+            "$_XOR_": 1561
+         }
+      }
+   },
+      "design": {
+         "num_wires":         4958,
+         "num_wire_bits":     6031,
+         "num_pub_wires":     48,
+         "num_pub_wire_bits": 1093,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         5204,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 44,
+            "$_AND_": 989,
+            "$_MUX_": 10,
+            "$_NAND_": 1965,
+            "$_NOR_": 14,
+            "$_NOT_": 11,
+            "$_ORNOT_": 71,
+            "$_OR_": 144,
+            "$_SDFFE_PP0P_": 128,
+            "$_SDFF_PP0_": 21,
+            "$_XNOR_": 246,
+            "$_XOR_": 1561
+         }
+      }
+}
+
