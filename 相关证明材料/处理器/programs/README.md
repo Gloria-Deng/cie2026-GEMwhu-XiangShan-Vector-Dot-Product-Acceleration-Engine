@@ -1,6 +1,8 @@
-测试程序与镜像
+programs
 
-存放阶段二与阶段三运行的正数、负数、边界值、随机及性能对比程序和清单。
+赛题 2.3 和 3.x 的全部裸机汇编测试与性能基准（.S 源文件、.elf/.bin 镜像、.dis 反汇编）。
 
-主要文件
-alias_v0.S、alias_v0.bin、alias_v0.dis、alias_v0.elf、alias_v8.S、alias_v8.bin、alias_v8.dis、alias_v8.elf、alias_v9.S、alias_v9.bin、alias_v9.dis、alias_v9.elf、basic_bound.S、basic_bound.bin、basic_bound.dis、basic_bound.elf、basic_neg.S、basic_neg.bin、basic_neg.dis、basic_neg.elf 等共 161 个文件
+basic_pos / basic_neg / basic_bound　阶段二正数、负数、边界值基础功能测试。
+alias_v0 / alias_v8 / alias_v9　源/目的寄存器别名测试。
+bench_dependent_* / bench_independent_*　依赖链和独立点积的 vdot 与 RVV 基线吞吐测试（n16/n64/n256/n1024）。
+其余文件（如 scope_*、清单 json/csv）用于测试 vl 边界行为与程序索引。

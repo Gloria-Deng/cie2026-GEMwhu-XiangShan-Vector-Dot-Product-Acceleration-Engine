@@ -1,6 +1,7 @@
-生成电路与程序
+gen
 
-存放 Chisel 生成的 Verilog/SystemVerilog 电路及集群测试程序。
+Chisel 编译导出的 Verilog/SV 与生成程序。
 
-子目录
-chisel、cluster_programs、regenerated_20261029
+chisel　各参数组合的 VDotUnit_*.sv 以及 VDotAccUnit.sv / VDotAccEarly.sv / VDotAccCarrySave.sv 等共享累加模块。
+cluster_programs　集群用的 vadd_full_register 汇编及编译产物。
+regenerated_20261029　10 月 29 日重新生成的 t0/t1 电路与对比表 comparison.csv。

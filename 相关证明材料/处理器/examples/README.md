@@ -1,6 +1,7 @@
-示例程序
+examples
 
-存放最小 vdot.vv 调用示例汇编与配套文件。
+最小可运行的 vdot.vv 调用示例。
 
-主要文件
-minimal_vdot.S、minimal_vdot.bin、minimal_vdot.dis、minimal_vdot.elf
+minimal_vdot.S　汇编源文件。
+minimal_vdot.elf / minimal_vdot.bin　编译后的 ELF 和裸机镜像（仅本机）。
+minimal_vdot.dis　反汇编文本（仅本机）。

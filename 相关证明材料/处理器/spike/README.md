@@ -1,6 +1,6 @@
-Spike 支持
+spike
 
-存放 Spike 参考模拟器的相关补充文件。
+Spike 参考模拟器的 vdot.vv 扩展文件。
 
-主要文件
-emit_spike_patch.py、vdot_vv.h
+vdot_vv.h　vdot.vv 指令语义实现头文件。
+emit_spike_patch.py　生成 Spike 补丁的脚本。

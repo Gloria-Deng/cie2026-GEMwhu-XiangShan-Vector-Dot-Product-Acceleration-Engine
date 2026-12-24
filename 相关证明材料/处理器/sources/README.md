@@ -1,6 +1,6 @@
-上游源码
+sources
 
-存放香山昆明湖 V2 与 NEMU 的完整上游源码（含子模块），请勿随意改动。
+上游固定版本的完整源码基线。
 
-子目录
-NEMU、XiangShan
+XiangShan　香山昆明湖 V2（42f87803）及其子模块（ChiselAIA、ChiselIOPMP、coupledL2、difftest、fudian、rocket-chip 等）。
+NEMU　参考模拟器（3d9f9fb8）及其依赖。

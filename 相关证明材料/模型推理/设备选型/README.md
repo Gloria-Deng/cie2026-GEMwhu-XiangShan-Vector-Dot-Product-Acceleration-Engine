@@ -1,9 +1,7 @@
 设备选型
 
-存放不同硬件配置、指令集组合与内存预算下的程序选型工具 planner.py 及测量表。
+按指令集、内存上限和目标函数挑选最优推理实现。
 
-子目录
-对照实验
-
-主要文件
-article-options.csv、article-selection.csv、article_bench.py、article_reselect.py、article_text.py、candidates.csv、check_deploy.py、choose.py、clients-combined.csv、clients-dict17.csv、clients-ellipsoid.csv、clients-fused.csv、clients-joint.csv、clients-radius17.csv、clients-soft.csv、clients-tile.csv、clients.csv、clients.py、compare_signed.py、comparisons.csv 等共 255 个文件
+代码：planner.py（选型主程序）、choose.py、clients.py、compare_signed.py、dense_limit.py、article_bench.py / article_reselect.py / article_text.py、demo.py 等。
+数据：candidates.csv、comparisons.csv、clients-*.csv、deploy22-catalog.csv、deploy30-*.csv、article-options.csv / article-selection.csv 等。
+对照实验　归并过来的 Q8_0 相图与选路对照实验。

@@ -1,6 +1,10 @@
-集群构建与作业脚本
+cluster
 
-存放香山构建与测试相关的 Slurm 作业脚本与运行程序。
+在超算 Slurm 集群上编译香山、生成镜像并跑测试的作业脚本。
 
-主要文件
-build.sbatch、build_9a14b.sbatch、build_configuration.py、build_local.sh、build_manifest.py、build_slim.sbatch、build_vdotacc.sbatch、build_vdotq4.sbatch、landing_smoke.sbatch、measure_new.py、measure_new_16.sbatch、prepare_sources.py、regress_vdotacc.sbatch、resume_build.sbatch、run_soc.py、run_suite.py、synth_lowbit.sbatch、synth_vdotq4.sbatch、test.sbatch、test_9a14b.sbatch 等共 22 个文件
+build.sbatch / build_9a14b.sbatch / build_slim.sbatch / build_vdotacc.sbatch / build_vdotq4.sbatch / resume_build.sbatch　各版本香山的构建与续编脚本。
+build_local.sh / test_local.sh　本地或单节点构建与测试脚本。
+prepare_sources.py / build_configuration.py / build_manifest.py　源码准备、配置生成与构建清单脚本。
+run_soc.py / run_suite.py / measure_new.py　整核运行与批量测量入口。
+test.sbatch / test_9a14b.sbatch / landing_smoke.sbatch / measure_new_16.sbatch / regress_vdotacc.sbatch / verify_vdotacc_unit.sbatch　测试、回归和计时作业。
+synth_lowbit.sbatch / synth_vdotq4.sbatch　低比特与 Q4 综合评估作业。

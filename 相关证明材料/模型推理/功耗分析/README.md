@@ -1,9 +1,8 @@
 功耗分析
 
-存放局部时钟与门控功耗仿真数据、SAIF/SPEF 寄生与活动文件及分析脚本。保留 .gz/.xz 原格式供工具读取。
+局部时钟、门控与活动率功耗仿真脚本和报告。保留 .saif.gz、.spef.gz、.bin.gz、.bin.xz 原压缩格式供分析脚本读取。
 
-子目录
-control、对照实验
-
-主要文件
-MXFP4双位置能耗.md、activity-original.csv、activity-shared.csv、activity-value-tile.csv、activity.c、activity.sh、actual_activity.cpp、actual_build.sh、actual_energy.py、actual_power.py、attention-original.txt、attention-shared.txt、attention-value-tile.txt、attention-window.csv、bank-details.csv、bank-global.csv、bank_details.py、bank_global.sh、bank_route.sh、bank_route.tcl 等共 145 个文件
+脚本：actual_activity.cpp / actual_power.py / actual_energy.py / capture_ports.cpp / capture_operands.py / capture_model.py / bank_route.tcl / bank_synth.sh / clock.sh / build_counter.py 等。
+报告与表格：activity-*.csv、attention-*.txt、bank-details.csv、bank-global.csv、MXFP4双位置能耗.md 等。
+control　各测试用例的原始活动率与端口功耗数据。
+对照实验　归并过来的功耗对照脚本、测量结果、输入与波形（大体积输入/波形不上传 GitHub）。

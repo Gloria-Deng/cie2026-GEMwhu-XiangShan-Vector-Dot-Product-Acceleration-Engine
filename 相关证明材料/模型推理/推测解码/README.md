@@ -1,9 +1,7 @@
 推测解码
 
-存放基于双位置提议与试猜机制的指令/周期测量与对照实验数据。
+双位置提议、自投机试猜策略、KV 读取开销和整核周期统计。
 
-子目录
-measured15、对照实验
-
-主要文件
-adaptive.csv、adaptive.py、allocations.csv、balanced-documents.csv、balanced-resources.csv、balanced-summary.csv、batches.csv、batches.py、build_controls.sh、build_cost.sh、build_profiles.sh、check_kv.py、compare65.py、context-choices.csv、context-data.csv、context-docs.csv、context-summary.csv、context18.c、context18.sh、context_ids.py 等共 340 个文件
+代码：adaptive.py、batches.py、context18.c/.sh、context_policy.py、copy_cycles.py、copy_policy.py、build_controls.sh / build_cost.sh / build_profiles.sh 等。
+数据：245 个 CSV（adaptive.csv、balanced-*.csv、context-*.csv、copy-*.csv 等）。
+子目录：measured15（64 篇长续写逐篇测量结果）、对照实验。

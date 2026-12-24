@@ -1,9 +1,6 @@
-源码补充文件
+source_additions
 
-存放构建过程中向香山源码树自动补入的文件。
+构建香山整核时自动补入上游源码树的文件。
 
-子目录
-XiangShan
-
-主要文件
-components.csv
+components.csv　补入文件与来源组件对照表。
+XiangShan　对应香山目录结构的补入文件副本。

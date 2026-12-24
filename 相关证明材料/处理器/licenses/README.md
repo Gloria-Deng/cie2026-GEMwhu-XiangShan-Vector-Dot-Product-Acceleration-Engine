@@ -1,9 +1,3 @@
-许可证
+licenses
 
-存放工程引用的第三方组件许可证文件。
-
-子目录
-fst_reader
-
-主要文件
-ChiselAIA-LICENSE、ChiselIOPMP-LICENSE、DiffTest.LICENSE、NEMU-LICENSE、RocketChip-LICENSE.Berkeley、RocketChip.LICENSE.Berkeley、THIRD_PARTY_NOTICES.txt、XiangShan.LICENSE、XiangShan_Kunminghu_V2_-LICENSE、YunSuan.LICENSE、hardfloat-LICENSE、sky130-LICENSE.txt、zlib.LICENSE
+香山、NEMU、DiffTest、RocketChip、ChiselAIA、ChiselIOPMP、YunSuan、hardfloat、sky130、zlib 以及 fst_reader 的第三方开源许可证文本。THIRD_PARTY_NOTICES.txt 为汇总说明。

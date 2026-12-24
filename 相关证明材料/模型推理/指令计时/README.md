@@ -1,9 +1,7 @@
 指令计时
 
-存放固定八项点积及投影等不同实现版本的周期测量、时序报告与对照实验数据。
+固定八项点积、48 位解码及多版投影实现的周期与时序测量。
 
-子目录
-fixed8-december、fixed8-november、fixed8-rebuilt、fixed8-reviewed、timing、对照实验
-
-主要文件
-DotControl.sv、bridge48.sh、cache-events.csv、cache_events.py、carry-model.csv、carry_model.py、cell_route.sbatch、decoder48.cpp、decoder48.py、decoder48.sh、def.sh、def.tcl、direct-decoder-dot48-four-ops.csv、direct-decoder-dot48-four.csv、direct-decoder-dot48-tail64-ops.csv、direct-decoder-dot48-tail64.csv、direct-decoder-keys-direct32-ops.csv、direct-decoder-keys-direct32.csv、direct-decoder-keys-dot48-ops.csv、direct-decoder-keys-dot48.csv 等共 912 个文件
+代码：DotControl.sv、decoder48.cpp/.py/.sh、cache_events.py、carry_model.py、bridge48.sh、def.tcl 等。
+数据：403 个 CSV 与 275 个 TXT（direct-decoder-*.csv、direct-foldtable-*.csv、cache-events.csv、carry-model.csv 等）。
+子目录：fixed8-november / fixed8-december / fixed8-rebuilt / fixed8-reviewed（四个时间批次的固定八项对照）、timing（OpenSTA 时序报告）、对照实验。

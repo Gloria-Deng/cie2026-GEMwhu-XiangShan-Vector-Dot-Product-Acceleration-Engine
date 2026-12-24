@@ -1,9 +1,7 @@
-参考资料
+reference
 
-存放香山代码片段与指令参考资料。
+实现和译码阶段查阅的参考资料。
 
-子目录
-xs_snippets
-
-主要文件
-RocketInstructions.scala、VecDecoder.scala、rvv-inst-table.adoc、rvv-vector-op-base.csv
+VecDecoder.scala / RocketInstructions.scala　香山/Rocket 的向量译码与指令定义参考。
+rvv-inst-table.adoc / rvv-vector-op-base.csv　RVV 指令编码表。
+xs_snippets　摘出的香山关键代码片段。

@@ -1,9 +1,10 @@
-处理器辅助工具
+tools
 
-存放波形分析、补丁导出、集群程序生成与协同仿真辅助工具。
+工程辅助工具脚本。
 
-子目录
-fsttool
-
-主要文件
-analyze_vadd_fst.py、analyze_vadd_wave.py、analyze_vdot_fst.py、build_revised_docs.py、build_vdot_wave.py、compile_asm_probe.py、download_completed_performance.py、export_xiangshan_patch.py、gen_cluster_programs.py、map_vdot_wave.py、package_evidence.py、prepare_latency_sources.py、refresh_xiangshan_patch.py、run_instruction_cosim.py、run_nemu_success.py、runtime_common.py
+analyze_vadd_fst.py / analyze_vadd_wave.py / analyze_vdot_fst.py / build_vdot_wave.py / map_vdot_wave.py　解析和映射 FST 仿真波形。
+export_xiangshan_patch.py / refresh_xiangshan_patch.py　导出与刷新香山补丁。
+gen_cluster_programs.py / prepare_latency_sources.py / compile_asm_probe.py　生成集群程序、准备延迟源码与汇编探测。
+run_instruction_cosim.py / run_nemu_success.py　跑指令级协同仿真和 NEMU 基准。
+download_completed_performance.py / package_evidence.py / build_revised_docs.py / runtime_common.py　数据回收、打包、文档辅助与公共函数。
+fsttool　读取 FST 波形的源码和工具。

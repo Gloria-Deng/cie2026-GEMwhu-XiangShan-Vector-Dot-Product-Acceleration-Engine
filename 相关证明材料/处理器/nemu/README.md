@@ -1,9 +1,10 @@
-NEMU 指令扩展
+nemu
 
-存放为 NEMU 模拟器添加 vdot.vv 支持的补丁脚本及协同仿真胶水代码。
+为参考模拟器 NEMU 增加 vdot.vv 语义及协同仿真接口的代码。
 
-子目录
-cosim、emu_glue_shim
-
-主要文件
-apply_nemu_patch.py、apply_nemu_vx_patch.py、build_vx_arm.sh、msys_shim.hpp、patch_msys_build_mk.py、patch_msys_output_h.py
+apply_nemu_patch.py　向 NEMU 源码应用 vdot.vv 补丁的脚本。
+apply_nemu_vx_patch.py　应用 VX 扩展补丁的脚本。
+build_vx_arm.sh　ARM 环境编译脚本。
+msys_shim.hpp / patch_msys_build_mk.py / patch_msys_output_h.py　Windows MSYS2 下编译 NEMU 的适配补丁。
+cosim　NEMU 与香山协同仿真运行程序与构建脚本。
+emu_glue_shim　DiffTest 胶水层适配代码。
