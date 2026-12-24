@@ -1,0 +1,188 @@
+%Warning-PINMISSING: direct/routed.v:63067:9: Cell has missing pin: 'Z'
+63067 |  BUF_X4 clkload0 (.A(clknet_6_0__leaf_clock));
+      |         ^~~~~~~~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.020
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINMISSING: direct/routed.v:63068:9: Cell has missing pin: 'ZN'
+63068 |  INV_X1 clkload1 (.A(clknet_6_1__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63069:9: Cell has missing pin: 'Z'
+63069 |  BUF_X4 clkload10 (.A(clknet_6_13__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63070:9: Cell has missing pin: 'ZN'
+63070 |  INV_X1 clkload11 (.A(clknet_6_15__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63071:9: Cell has missing pin: 'ZN'
+63071 |  INV_X1 clkload12 (.A(clknet_6_16__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63072:9: Cell has missing pin: 'ZN'
+63072 |  INV_X2 clkload13 (.A(clknet_6_19__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63073:9: Cell has missing pin: 'ZN'
+63073 |  INV_X1 clkload14 (.A(clknet_6_20__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63074:9: Cell has missing pin: 'Z'
+63074 |  BUF_X4 clkload15 (.A(clknet_6_22__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63075:9: Cell has missing pin: 'ZN'
+63075 |  INV_X1 clkload16 (.A(clknet_6_23__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63076:9: Cell has missing pin: 'ZN'
+63076 |  INV_X1 clkload17 (.A(clknet_6_24__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63077:9: Cell has missing pin: 'ZN'
+63077 |  INV_X1 clkload18 (.A(clknet_6_26__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63078:9: Cell has missing pin: 'ZN'
+63078 |  INV_X1 clkload19 (.A(clknet_6_28__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63079:9: Cell has missing pin: 'ZN'
+63079 |  INV_X1 clkload2 (.A(clknet_6_2__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63080:9: Cell has missing pin: 'ZN'
+63080 |  INV_X1 clkload20 (.A(clknet_6_29__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63081:9: Cell has missing pin: 'ZN'
+63081 |  INV_X1 clkload21 (.A(clknet_6_30__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63082:9: Cell has missing pin: 'ZN'
+63082 |  INV_X2 clkload22 (.A(clknet_6_33__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63083:9: Cell has missing pin: 'ZN'
+63083 |  INV_X1 clkload23 (.A(clknet_6_35__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63084:9: Cell has missing pin: 'ZN'
+63084 |  INV_X1 clkload24 (.A(clknet_6_36__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63085:9: Cell has missing pin: 'ZN'
+63085 |  INV_X2 clkload25 (.A(clknet_6_38__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63086:9: Cell has missing pin: 'ZN'
+63086 |  INV_X1 clkload26 (.A(clknet_6_39__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63087:9: Cell has missing pin: 'ZN'
+63087 |  INV_X2 clkload27 (.A(clknet_6_40__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63088:9: Cell has missing pin: 'Z'
+63088 |  BUF_X4 clkload28 (.A(clknet_6_41__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63089:9: Cell has missing pin: 'ZN'
+63089 |  INV_X2 clkload29 (.A(clknet_6_42__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63090:9: Cell has missing pin: 'ZN'
+63090 |  INV_X2 clkload3 (.A(clknet_6_4__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63091:9: Cell has missing pin: 'ZN'
+63091 |  INV_X1 clkload30 (.A(clknet_6_44__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63092:9: Cell has missing pin: 'Z'
+63092 |  BUF_X4 clkload31 (.A(clknet_6_46__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63093:9: Cell has missing pin: 'ZN'
+63093 |  INV_X1 clkload32 (.A(clknet_6_47__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63094:9: Cell has missing pin: 'Z'
+63094 |  BUF_X4 clkload33 (.A(clknet_6_48__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63095:9: Cell has missing pin: 'ZN'
+63095 |  INV_X2 clkload34 (.A(clknet_6_49__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63096:9: Cell has missing pin: 'ZN'
+63096 |  INV_X1 clkload35 (.A(clknet_6_50__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63097:9: Cell has missing pin: 'ZN'
+63097 |  INV_X1 clkload36 (.A(clknet_6_52__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63098:9: Cell has missing pin: 'ZN'
+63098 |  INV_X2 clkload37 (.A(clknet_6_54__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63099:9: Cell has missing pin: 'ZN'
+63099 |  INV_X1 clkload38 (.A(clknet_6_55__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63100:9: Cell has missing pin: 'ZN'
+63100 |  INV_X1 clkload39 (.A(clknet_6_56__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63101:9: Cell has missing pin: 'ZN'
+63101 |  INV_X2 clkload4 (.A(clknet_6_6__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63102:9: Cell has missing pin: 'ZN'
+63102 |  INV_X1 clkload40 (.A(clknet_6_57__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63103:9: Cell has missing pin: 'ZN'
+63103 |  INV_X1 clkload41 (.A(clknet_6_59__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63104:9: Cell has missing pin: 'ZN'
+63104 |  INV_X1 clkload42 (.A(clknet_6_60__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63105:9: Cell has missing pin: 'ZN'
+63105 |  INV_X1 clkload43 (.A(clknet_6_61__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63106:9: Cell has missing pin: 'ZN'
+63106 |  INV_X1 clkload44 (.A(clknet_6_62__leaf_clock));
+      |         ^~~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63107:9: Cell has missing pin: 'ZN'
+63107 |  INV_X1 clkload5 (.A(clknet_6_7__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63108:9: Cell has missing pin: 'ZN'
+63108 |  INV_X1 clkload6 (.A(clknet_6_8__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63109:9: Cell has missing pin: 'ZN'
+63109 |  INV_X1 clkload7 (.A(clknet_6_9__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63110:9: Cell has missing pin: 'ZN'
+63110 |  INV_X1 clkload8 (.A(clknet_6_10__leaf_clock));
+      |         ^~~~~~~~
+%Warning-PINMISSING: direct/routed.v:63111:9: Cell has missing pin: 'ZN'
+63111 |  INV_X2 clkload9 (.A(clknet_6_12__leaf_clock));
+      |         ^~~~~~~~
+make: Entering directory '/mnt/e/codexproject/gemwhu-final24/direct-gate'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -Os -c -o gate.o ../gate.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -c -o verilated_vcd_c.o /usr/share/verilator/include/verilated_vcd_c.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -x c++-header VDotControl__pch.h -o VDotControl__pch.h.fast.gch
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -x c++-header VDotControl__pch.h -o VDotControl__pch.h.slow.gch
+echo "" > VDotControl__ALL.verilator_deplist.tmp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__Slow.o VDotControl___024root__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_he496131e__0__Slow.o VDotControl___024root__DepSet_he496131e__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__0__Slow.o VDotControl___024root__DepSet_h3825522e__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__1__Slow.o VDotControl___024root__DepSet_h3825522e__1__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__2__Slow.o VDotControl___024root__DepSet_h3825522e__2__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__3__Slow.o VDotControl___024root__DepSet_h3825522e__3__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__4__Slow.o VDotControl___024root__DepSet_h3825522e__4__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Syms.o VDotControl__Syms.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__0__Slow.o VDotControl__Trace__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__TraceDecls__0__Slow.o VDotControl__TraceDecls__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__1__Slow.o VDotControl__Trace__1__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__2__Slow.o VDotControl__Trace__2__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__3__Slow.o VDotControl__Trace__3__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__4__Slow.o VDotControl__Trace__4__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__5__Slow.o VDotControl__Trace__5__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__6__Slow.o VDotControl__Trace__6__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__7__Slow.o VDotControl__Trace__7__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__8__Slow.o VDotControl__Trace__8__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__9__Slow.o VDotControl__Trace__9__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__10__Slow.o VDotControl__Trace__10__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__11__Slow.o VDotControl__Trace__11__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__12__Slow.o VDotControl__Trace__12__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__13__Slow.o VDotControl__Trace__13__Slow.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl.o VDotControl.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_he496131e__0.o VDotControl___024root__DepSet_he496131e__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__0.o VDotControl___024root__DepSet_h3825522e__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__1.o VDotControl___024root__DepSet_h3825522e__1.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__2.o VDotControl___024root__DepSet_h3825522e__2.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__3.o VDotControl___024root__DepSet_h3825522e__3.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__4.o VDotControl___024root__DepSet_h3825522e__4.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__0.o VDotControl__Trace__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__1.o VDotControl__Trace__1.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__2.o VDotControl__Trace__2.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__3.o VDotControl__Trace__3.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__4.o VDotControl__Trace__4.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__5.o VDotControl__Trace__5.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__6.o VDotControl__Trace__6.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__7.o VDotControl__Trace__7.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__8.o VDotControl__Trace__8.cpp
+Archive ar -rcs VDotControl__ALL.a VDotControl.o VDotControl___024root__DepSet_he496131e__0.o VDotControl___024root__DepSet_h3825522e__0.o VDotControl___024root__DepSet_h3825522e__1.o VDotControl___024root__DepSet_h3825522e__2.o VDotControl___024root__DepSet_h3825522e__3.o VDotControl___024root__DepSet_h3825522e__4.o VDotControl__Trace__0.o VDotControl__Trace__1.o VDotControl__Trace__2.o VDotControl__Trace__3.o VDotControl__Trace__4.o VDotControl__Trace__5.o VDotControl__Trace__6.o VDotControl__Trace__7.o VDotControl__Trace__8.o VDotControl___024root__Slow.o VDotControl___024root__DepSet_he496131e__0__Slow.o VDotControl___024root__DepSet_h3825522e__0__Slow.o VDotControl___024root__DepSet_h3825522e__1__Slow.o VDotControl___024root__DepSet_h3825522e__2__Slow.o VDotControl___024root__DepSet_h3825522e__3__Slow.o VDotControl___024root__DepSet_h3825522e__4__Slow.o VDotControl__Syms.o VDotControl__Trace__0__Slow.o VDotControl__TraceDecls__0__Slow.o VDotControl__Trace__1__Slow.o VDotControl__Trace__2__Slow.o VDotControl__Trace__3__Slow.o VDotControl__Trace__4__Slow.o VDotControl__Trace__5__Slow.o VDotControl__Trace__6__Slow.o VDotControl__Trace__7__Slow.o VDotControl__Trace__8__Slow.o VDotControl__Trace__9__Slow.o VDotControl__Trace__10__Slow.o VDotControl__Trace__11__Slow.o VDotControl__Trace__12__Slow.o VDotControl__Trace__13__Slow.o
+g++     gate.o verilated.o verilated_vcd_c.o verilated_threads.o VDotControl__ALL.a    -pthread -lpthread -latomic   -o VDotControl
+rm VDotControl__ALL.verilator_deplist.tmp
+make: Leaving directory '/mnt/e/codexproject/gemwhu-final24/direct-gate'

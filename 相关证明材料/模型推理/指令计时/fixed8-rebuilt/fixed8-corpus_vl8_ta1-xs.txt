@@ -1,0 +1,5 @@
+Using simulated 128MB RAM
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000088
+Core-0 instrCnt = 170887, cycleCnt = 217800, IPC = 0.784605
+1078.17 151608

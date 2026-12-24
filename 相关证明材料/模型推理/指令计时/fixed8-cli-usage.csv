@@ -1,0 +1,12 @@
+task,seconds,peak_kib
+build,11.07,201824
+clang-stories,35.02,24644
+clang,7.25,125252
+first,0.63,17188
+gcc,12.95,201656
+kittens,1.22,19724
+pack,2.23,17496
+source,13.02,200456
+stories,34.11,25144
+unpack-clang,8.54,125052
+unpack-gcc,11.99,201236

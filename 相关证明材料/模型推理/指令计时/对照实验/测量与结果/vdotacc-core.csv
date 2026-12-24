@@ -1,0 +1,2 @@
+method,rows,columns,checked,nemu,first,repeat,instructions,cycles,pc,seconds,peak_kib,source
+vdotacc,864,288,1728,494291,136024,135813,494810,284453,0x80000214,1242.88,152300,vdotacc-xs.txt

@@ -1,0 +1,20 @@
+choice,command,ram,instructions,tokens,kv_bytes,seconds
+compact_story_rvvbias_opening,python3 -B fixed8_compact_model.py --case opening --kernel rvvbias,14427472,58699923,29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183,400896,42.669
+compact_story_portable_opening,python3 -B fixed8_compact_model.py --case opening --kernel portable,14427792,73204585,29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183,400896,41.722
+compact_story_rvv_opening,python3 -B fixed8_compact_model.py --case opening --kernel rvv,14427408,57344602,29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183,400896,38.946
+distinct_rvv,python3 -B fixed8_select.py --scan distinct rvv,11442704,5480276,9038,13824,4.072
+select2_vdot8,python3 -B fixed8_select.py --two-rows,13416528,4845753,9038,13824,4.626
+route224,python3 -B live224_core.py --model first --nemu-out first-nemu.csv,13627984,1355510,9038,13824,2.724
+compact_rvvbias_rvv,python3 -B fixed8_compact_model.py --kernel rvvbias,13332176,2118950,9038,13824,4.165
+compact_portable_rvv,python3 -B fixed8_compact_model.py --kernel portable,13332432,2644094,9038,13824,4.032
+distinct_vdot8,python3 -B fixed8_select.py --scan distinct vdot8,11443216,7786477,9038,13824,4.623
+compact_rvv,python3 -B fixed8_compact_model.py --kernel rvv,13332112,2072234,9038,13824,3.925
+once_group_rvv,python3 -B fixed8_tile.py --case once --kind group --isa rvv,14511184,6602059,2501,27648,5.179
+once_group_vdot8,python3 -B fixed8_tile.py --case once --kind group --isa vdot8,14511696,8703839,2501,27648,5.947
+once_compact_rvvbias,python3 -B fixed8_compact_model.py --case once --kernel rvvbias,14427472,3862754,2501,27648,5.964
+once_compact_rvv,python3 -B fixed8_compact_model.py --case once --kernel rvv,14427408,3769287,2501,27648,6.088
+once_compact_portable,python3 -B fixed8_compact_model.py --case once --kernel portable,14427792,4863078,2501,27648,5.914
+compact_story_portable_bos5,python3 -B fixed8_compact_model.py --case bos5 --kernel portable,14427792,13213507,9038 2501 263 931 29892,69120,11.633
+compact_story_rvvbias_bos5,python3 -B fixed8_compact_model.py --case bos5 --kernel rvvbias,14427472,10712717,9038 2501 263 931 29892,69120,11.625
+compact_story_rvv_bos5,python3 -B fixed8_compact_model.py --case bos5 --kernel rvv,14427408,10479022,9038 2501 263 931 29892,69120,11.648
+once_input_tile,python3 -B fixed8_proposal.py --compact --once tile,15145424,4614424,2501,27648,6.112

@@ -1,0 +1,12 @@
+SimTop.cpu.l_soc.core_with_l2.core.memBlock.inner.dcache.dcache.missQueue: miss_req_allocate,               228033
+SimTop.cpu.l_soc.core_with_l2.core.memBlock.inner.dcache.dcache.missQueue: miss_req_load_allocate,                29750
+SimTop.cpu.l_soc.core_with_l2.core.memBlock.inner.dcache.dcache.missQueue: miss_req_prefetch_allocate,               191445
+SimTop.cpu.l_soc.core_with_l2.core.memBlock.inner.lsq.loadQueue.loadQueueReplay: replay_dcache_miss,                67312
+SimTop.cpu.l_soc.core_with_l2.core.backend.inner.dataPath: VfUopAfterArb,              6283523
+SimTop.cpu.l_soc.core_with_l2.core.backend.inner.ctrlBlock.rename: stall_cycle_dispatch,              5396031
+SimTop.cpu.l_soc.core_with_l2.core.backend.inner.dataPath: mem_stall_anyload,               231442
+SimTop.cpu.l_soc.core_with_l2.core.backend.inner.dataPath: mem_stall_l1miss,               201191
+SimTop.cpu.l_soc.core_with_l2.core.backend.inner.dataPath: mem_stall_l2miss,                90715
+SimTop.cpu.l_soc.core_with_l2.core.backend.inner.dataPath: mem_stall_l3miss,                67454
+SimTop.cpu.l_soc.core_with_l2.core.memBlock.inner.vlSplit_0.splitPipeline: split_out,               515073
+SimTop.cpu.l_soc.core_with_l2.core.memBlock.inner.vlSplit_1.splitPipeline: split_out,               628999

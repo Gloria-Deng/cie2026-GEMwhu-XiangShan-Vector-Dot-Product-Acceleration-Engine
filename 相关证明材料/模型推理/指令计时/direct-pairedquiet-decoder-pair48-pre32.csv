@@ -1,0 +1,2 @@
+task,rv64,custom,checked_words,same_as_rs1,same_as_rs2,keys,positions,kv_floats,seconds,peak_kib
+pairedquiet-decoder-pair48-pre32,184900186,53700056,214800224,0,0,0,32,368640,305.14,215032

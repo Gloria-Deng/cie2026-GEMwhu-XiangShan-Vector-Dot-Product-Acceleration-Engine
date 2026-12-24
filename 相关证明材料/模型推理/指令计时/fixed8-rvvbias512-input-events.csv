@@ -1,0 +1,3 @@
+method,case,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+group-rvv,once,4022810,8860661,228033,29750,191445,67312,6283523,5396031,231442,201191,90715,67454,515073,628999,fixed8-rvvbias512-input-group-rvv-once-events.txt
+tile-rvv,once,3416983,7809117,124896,22889,97073,58529,6276456,4767340,164611,138070,67344,56747,300373,423838,fixed8-rvvbias512-input-tile-rvv-once-events.txt

@@ -1,0 +1,4 @@
+op,instructions,words,same_as_rs1,same_as_rs2
+0x110,3456,13824,0,0
+0x111,6912,27648,0,0
+0x112,3456,13824,0,0

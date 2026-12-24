@@ -1,0 +1,2 @@
+pc=0x80000020 custom=246587488 rd_w=0 rd_x=0
+warning: tohost and fromhost symbols not in ELF; can't communicate with target

@@ -1,0 +1,2 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+slide-scalar,32,64,22419,0x80000214,7504,5615,22858,22830,145.88,176468,slide-scalar-xs.txt

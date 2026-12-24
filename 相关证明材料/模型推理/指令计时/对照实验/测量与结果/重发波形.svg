@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780"><rect width="100%" height="100%" fill="#f6f8fc"/>
+<text x="42" y="55" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#142a46">Q4 累加重发时，哪一拍读错了旧目标？</text>
+<text x="43" y="95" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#142a46">昆明湖 V2     /     生产者 0x80000054     /     消费者 0x80000058     /     物理寄存器 57 → 58</text>
+<text x="44" y="143" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">核心周期</text>
+<text x="238" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4382</text>
+<path stroke="#dce3ed" d="M222 155v500"/>
+<text x="341" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4383</text>
+<path stroke="#dce3ed" d="M325 155v500"/>
+<text x="444" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4384</text>
+<path stroke="#dce3ed" d="M428 155v500"/>
+<text x="547" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4385</text>
+<path stroke="#dce3ed" d="M531 155v500"/>
+<text x="650" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4386</text>
+<path stroke="#dce3ed" d="M634 155v500"/>
+<text x="753" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4387</text>
+<path stroke="#dce3ed" d="M737 155v500"/>
+<text x="856" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4388</text>
+<path stroke="#dce3ed" d="M840 155v500"/>
+<text x="959" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4389</text>
+<path stroke="#dce3ed" d="M943 155v500"/>
+<text x="1062" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4390</text>
+<path stroke="#dce3ed" d="M1046 155v500"/>
+<text x="1165" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4391</text>
+<path stroke="#dce3ed" d="M1149 155v500"/>
+<text x="1268" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4392</text>
+<path stroke="#dce3ed" d="M1252 155v500"/>
+<text x="43" y="182" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#b63830">修正前</text>
+<text x="235" y="182" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#b63830">第 4382 拍    VFEX2 唤醒有效 = 0    向量写使能 = 1</text>
+<text x="44" y="233" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">生产者 · 低半块</text>
+<rect x="225" y="207" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="238" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="637" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="650" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="740" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="946" y="207" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="959" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1049" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1062" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1152" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="289" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">消费者 · 高半块</text>
+<rect x="328" y="263" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="341" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="740" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="843" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="856" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="1049" y="263" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="1062" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1152" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1255" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1268" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="345" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">消费者累加</text>
+<text x="236" y="345" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#b63830">bypass2      0x02020202  +  0x00000020  =  0x02020222</text>
+<text x="236" y="384" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">在 0x80000084 报告 v8 低字与 NEMU 不同。首次异常发生在这之前的唤醒阶段。</text>
+<text x="43" y="442" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#04776a">修正后</text>
+<text x="235" y="442" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#04776a">第 4382 拍    VFEX2 唤醒有效 = 0    向量写使能 = 0</text>
+<text x="44" y="493" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">生产者 · 低半块</text>
+<rect x="225" y="467" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="238" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="637" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="650" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="740" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="946" y="467" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="959" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1049" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1062" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1152" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="549" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">消费者 · 高半块</text>
+<rect x="328" y="523" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="341" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="740" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="843" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="856" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="946" y="523" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="959" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">接收旧值</text>
+<rect x="1049" y="523" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="1062" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1152" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1255" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1268" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="605" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">消费者累加</text>
+<text x="236" y="605" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#04776a">late_vdot      0x00000010  +  0x00000020  =  0x00000030</text>
+<text x="236" y="644" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">使能随有效位撤销。三次整核对照均在 0x800001d8 正常结束。</text>
+<text x="44" y="726" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#435b73">复现来源     4649459 / 4653439     ·     同一 64 条 Q4 依赖链     ·     图中选取前两条指令，空白格表示未标注事件</text>
+</svg>

@@ -1,0 +1,8 @@
+ID36 portable-rtl | offline | XS cycles are historical, not a new core run
+[RUN] input-lock
+[PASS] input-lock: 11 SHA-256
+[RUN] math
+[PASS] math: 3820 rows; -130048 .. 131072
+[RUN] rtl
+[PASS] rtl: 3 designs x 3820 rows, 128 bits; 293 bubbles, mutations 0/127 caught
+PASS [portable-rtl] exit=0; NEMU=not requested; regen=not requested

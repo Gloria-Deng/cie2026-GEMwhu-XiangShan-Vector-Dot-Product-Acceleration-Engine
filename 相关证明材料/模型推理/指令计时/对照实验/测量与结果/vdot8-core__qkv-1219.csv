@@ -1,0 +1,2 @@
+method,rows,columns,checked,nemu,first,repeat,instructions,cycles,pc,seconds,peak_kib,source
+vdot8,864,288,1728,727571,165952,152586,728090,331205,0x80000214,1982.94,152300,vdot8-xs.txt

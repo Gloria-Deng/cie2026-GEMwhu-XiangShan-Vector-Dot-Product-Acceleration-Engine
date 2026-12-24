@@ -1,0 +1,13 @@
+qemu-riscv64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+Copyright (c) 2003-2023 Fabrice Bellard and the QEMU Project developers
+Linux RV64GCV stories-rvv-linux 13576 B，模型输入 13306508 B
+custom 输出 29892 727 471 263 精算行数 416
+Once upon a time, there was a
+bos 输出 9038 2501 263 精算行数 24
+独立重算 96000 个分数，逐词核对最高分、词号及 41472 B 有效 KV
+john 输出 17623 332 681 精算行数 1484
+独立重算 96000 个分数，逐词核对最高分、词号及 82944 B 有效 KV
+opening 输出 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183 精算行数 3248
+独立重算 512000 个分数，逐词核对最高分、词号及 400896 B 有效 KV
+long 输出 4123 304 505 263 精算行数 1972
+独立重算 128000 个分数，逐词核对最高分、词号及 926208 B 有效 KV

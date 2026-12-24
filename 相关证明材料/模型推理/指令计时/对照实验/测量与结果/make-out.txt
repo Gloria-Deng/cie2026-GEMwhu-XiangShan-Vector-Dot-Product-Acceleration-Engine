@@ -1,0 +1,2 @@
+Makefile:40: You have set CONFIG_FLASH_IMG_PATH option, but the specified path '""' does not exist!
++ ccache g++ /mnt/e/codexproject/gemwhu-final24/direct-model/NEMU/build/riscv64-nemu-interpreter-so

@@ -1,0 +1,8 @@
+task,seconds,peak_kib
+vocab,21.79,201984
+distinct,16.99,201928
+select,18.39,201576
+core-vocab-rvv,59026.95,199368
+core-vocab-vdot8,48067.96,199792
+core-distinct-rvv,45744.32,176768
+core-distinct-vdot8,32130.83,184692

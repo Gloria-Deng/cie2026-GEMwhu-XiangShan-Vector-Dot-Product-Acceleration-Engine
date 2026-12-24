@@ -1,0 +1,2 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+slide-vector,32,64,20691,0x80000214,6692,5104,21130,21507,129.52,176468,slide-vector-xs.txt

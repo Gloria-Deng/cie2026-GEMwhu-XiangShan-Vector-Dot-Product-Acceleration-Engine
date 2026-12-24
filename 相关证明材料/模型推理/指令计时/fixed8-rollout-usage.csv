@@ -1,0 +1,13 @@
+stage,documents,positions,seconds,peak_kib
+separate,32,2025,11391.69,201652
+shared-8369-12101,2,105,724.24,202016
+shared-rest,30,1920,9995.43,201020
+all-scores,32,2025,8.19,34732
+head-first,21,1321,506.48,53108
+head-rest,11,704,242.24,46424
+head-max-rows,1,1,5.71,42724
+head-min-margin,1,1,5.22,42320
+compare-tail-first,2,105,987.23,201508
+compare-tail-rest,30,1920,14822.72,201488
+history-first,2,105,965.35,200908
+history-rest,30,1920,14604.57,67596

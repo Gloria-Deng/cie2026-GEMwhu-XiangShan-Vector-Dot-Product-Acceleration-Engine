@@ -1,0 +1,12 @@
+input 1 7803 2217 413 986 575
+output 29892 5457 322 10447 29892 892 8743 297
+rows 364 1932 168 1024 196 212 744 460
+Two little kittens, Jack and Jane, were playing in
+      1 exit
+     40 write
+解压后 GCC 与包内相同
+解压后 Clang 与原测相同
+input 1 2259 471 385
+output 17623 332 681
+rows 1136 148 200
+John was an adventurous

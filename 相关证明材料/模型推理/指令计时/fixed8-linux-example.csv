@@ -1,0 +1,7 @@
+vlen,mode,bytes,prompt,tokens,exact_rows,text,instructions,seconds
+128,single,13670752,1 9038 2501 263 931,29892 727 471 263,4 16 328 68,"Once upon a time, there was a",15573680,15.447
+128,pair,13673744,1 9038 2501 263 931,29892 727 471 263,4 16 328 68,"Once upon a time, there was a",14527342,14.4489
+256,single,13670752,1 9038 2501 263 931,29892 727 471 263,4 16 328 68,"Once upon a time, there was a",,0.5728
+256,pair,13673744,1 9038 2501 263 931,29892 727 471 263,4 16 328 68,"Once upon a time, there was a",,0.5504
+512,single,13670752,1 9038 2501 263 931,29892 727 471 263,4 16 328 68,"Once upon a time, there was a",,0.5713
+512,pair,13673744,1 9038 2501 263 931,29892 727 471 263,4 16 328 68,"Once upon a time, there was a",,0.6303

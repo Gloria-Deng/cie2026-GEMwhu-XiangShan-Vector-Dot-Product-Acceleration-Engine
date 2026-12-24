@@ -1,0 +1,10 @@
+故事 Once upon
+compact-rvv512-story-rvv  once  输出 2501，27,648 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 4，NEMU 3,955,911 条
+执行通过　once_compact_rvv512　词号 2501　NEMU 3,955,911 条　连续内存 14,427,472 B　有效 KV 27,648 B
+运行 once_compact_rvv512
+故事 Once upon
+compact-overlap512-story-vdot8  once  输出 2501，27,648 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 4，NEMU 5,426,019 条
+执行通过　once_compact_overlap512　词号 2501　NEMU 5,426,019 条　连续内存 14,427,984 B　有效 KV 27,648 B
+运行 once_compact_overlap512
+核对 29
+11.14 75340

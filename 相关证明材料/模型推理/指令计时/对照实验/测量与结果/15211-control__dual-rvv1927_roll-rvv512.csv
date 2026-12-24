@@ -1,0 +1,2 @@
+document,method,inputs,outputs,first,last,proposals,accepted,rejected,prefill,decode,instructions,kv_bytes,decisions,ram,stack,seconds
+15211,affine-vdot8,64,64,1938,7254,6,6,0,240840434,314937697,555778131,1755648,64,15229072,2048,77.114

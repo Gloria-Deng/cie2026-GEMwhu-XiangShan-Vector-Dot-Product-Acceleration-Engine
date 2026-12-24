@@ -1,0 +1,5 @@
+task,seconds,peak_kib
+eight-inputs,77.54,137736
+rebuild-long-rv,35.64,137704
+portable-close,3.25,41600
+portable-all,54.66,42304

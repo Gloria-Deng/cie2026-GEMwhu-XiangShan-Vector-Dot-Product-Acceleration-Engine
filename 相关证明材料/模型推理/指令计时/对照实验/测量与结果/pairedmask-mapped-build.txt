@@ -1,0 +1,306 @@
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16620:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN'
+16620 |   wire [8:0] \dot._GEN ;
+      |              ^~~~~~~~~
+                    ... For warning description see https://verilator.org/warn/UNOPTFLAT?v=5.020
+                    ... Use "/* verilator lint_off UNOPTFLAT */" and lint_on around source to disable this message.
+                    pairedmask/mapped.v:16620:14:      Example path: DotControl.dot._GEN
+                    pairedmask/mapped.v:107960:24:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16620:14:      Example path: DotControl.dot._GEN
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16621:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_0'
+16621 |   wire [8:0] \dot._GEN_0 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16621:14:      Example path: DotControl.dot._GEN_0
+                    pairedmask/mapped.v:107961:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16621:14:      Example path: DotControl.dot._GEN_0
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16622:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_1'
+16622 |   wire [8:0] \dot._GEN_1 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16622:14:      Example path: DotControl.dot._GEN_1
+                    pairedmask/mapped.v:107962:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16622:14:      Example path: DotControl.dot._GEN_1
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16623:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_10'
+16623 |   wire [8:0] \dot._GEN_10 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16623:14:      Example path: DotControl.dot._GEN_10
+                    pairedmask/mapped.v:107963:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16623:14:      Example path: DotControl.dot._GEN_10
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16624:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_11'
+16624 |   wire [8:0] \dot._GEN_11 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16624:14:      Example path: DotControl.dot._GEN_11
+                    pairedmask/mapped.v:107964:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16624:14:      Example path: DotControl.dot._GEN_11
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16625:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_12'
+16625 |   wire [8:0] \dot._GEN_12 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16625:14:      Example path: DotControl.dot._GEN_12
+                    pairedmask/mapped.v:107965:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16625:14:      Example path: DotControl.dot._GEN_12
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16626:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_13'
+16626 |   wire [8:0] \dot._GEN_13 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16626:14:      Example path: DotControl.dot._GEN_13
+                    pairedmask/mapped.v:107966:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16626:14:      Example path: DotControl.dot._GEN_13
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16627:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_14'
+16627 |   wire [8:0] \dot._GEN_14 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16627:14:      Example path: DotControl.dot._GEN_14
+                    pairedmask/mapped.v:107967:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16627:14:      Example path: DotControl.dot._GEN_14
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16628:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_15'
+16628 |   wire [8:0] \dot._GEN_15 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16628:14:      Example path: DotControl.dot._GEN_15
+                    pairedmask/mapped.v:107968:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16628:14:      Example path: DotControl.dot._GEN_15
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16629:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_16'
+16629 |   wire [8:0] \dot._GEN_16 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16629:14:      Example path: DotControl.dot._GEN_16
+                    pairedmask/mapped.v:107969:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16629:14:      Example path: DotControl.dot._GEN_16
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16630:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_17'
+16630 |   wire [8:0] \dot._GEN_17 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16630:14:      Example path: DotControl.dot._GEN_17
+                    pairedmask/mapped.v:107970:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16630:14:      Example path: DotControl.dot._GEN_17
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16631:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_18'
+16631 |   wire [8:0] \dot._GEN_18 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16631:14:      Example path: DotControl.dot._GEN_18
+                    pairedmask/mapped.v:107971:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16631:14:      Example path: DotControl.dot._GEN_18
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16632:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_19'
+16632 |   wire [8:0] \dot._GEN_19 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16632:14:      Example path: DotControl.dot._GEN_19
+                    pairedmask/mapped.v:107972:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16632:14:      Example path: DotControl.dot._GEN_19
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16633:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_2'
+16633 |   wire [8:0] \dot._GEN_2 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16633:14:      Example path: DotControl.dot._GEN_2
+                    pairedmask/mapped.v:107973:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16633:14:      Example path: DotControl.dot._GEN_2
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16634:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_20'
+16634 |   wire [8:0] \dot._GEN_20 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16634:14:      Example path: DotControl.dot._GEN_20
+                    pairedmask/mapped.v:107974:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16634:14:      Example path: DotControl.dot._GEN_20
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16635:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_21'
+16635 |   wire [8:0] \dot._GEN_21 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16635:14:      Example path: DotControl.dot._GEN_21
+                    pairedmask/mapped.v:107975:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16635:14:      Example path: DotControl.dot._GEN_21
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16636:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_22'
+16636 |   wire [8:0] \dot._GEN_22 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16636:14:      Example path: DotControl.dot._GEN_22
+                    pairedmask/mapped.v:107976:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16636:14:      Example path: DotControl.dot._GEN_22
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16637:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_23'
+16637 |   wire [8:0] \dot._GEN_23 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16637:14:      Example path: DotControl.dot._GEN_23
+                    pairedmask/mapped.v:107977:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16637:14:      Example path: DotControl.dot._GEN_23
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16638:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_24'
+16638 |   wire [8:0] \dot._GEN_24 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16638:14:      Example path: DotControl.dot._GEN_24
+                    pairedmask/mapped.v:107978:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16638:14:      Example path: DotControl.dot._GEN_24
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16639:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_25'
+16639 |   wire [8:0] \dot._GEN_25 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16639:14:      Example path: DotControl.dot._GEN_25
+                    pairedmask/mapped.v:107979:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16639:14:      Example path: DotControl.dot._GEN_25
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16640:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_26'
+16640 |   wire [8:0] \dot._GEN_26 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16640:14:      Example path: DotControl.dot._GEN_26
+                    pairedmask/mapped.v:107980:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16640:14:      Example path: DotControl.dot._GEN_26
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16641:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_27'
+16641 |   wire [8:0] \dot._GEN_27 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16641:14:      Example path: DotControl.dot._GEN_27
+                    pairedmask/mapped.v:107981:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16641:14:      Example path: DotControl.dot._GEN_27
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16642:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_28'
+16642 |   wire [8:0] \dot._GEN_28 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16642:14:      Example path: DotControl.dot._GEN_28
+                    pairedmask/mapped.v:107982:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16642:14:      Example path: DotControl.dot._GEN_28
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16643:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_29'
+16643 |   wire [8:0] \dot._GEN_29 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16643:14:      Example path: DotControl.dot._GEN_29
+                    pairedmask/mapped.v:107983:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16643:14:      Example path: DotControl.dot._GEN_29
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16644:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_3'
+16644 |   wire [8:0] \dot._GEN_3 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16644:14:      Example path: DotControl.dot._GEN_3
+                    pairedmask/mapped.v:107984:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16644:14:      Example path: DotControl.dot._GEN_3
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16645:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_30'
+16645 |   wire [8:0] \dot._GEN_30 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16645:14:      Example path: DotControl.dot._GEN_30
+                    pairedmask/mapped.v:107985:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16645:14:      Example path: DotControl.dot._GEN_30
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16646:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_31'
+16646 |   wire [8:0] \dot._GEN_31 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16646:14:      Example path: DotControl.dot._GEN_31
+                    pairedmask/mapped.v:107986:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16646:14:      Example path: DotControl.dot._GEN_31
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16647:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_32'
+16647 |   wire [8:0] \dot._GEN_32 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16647:14:      Example path: DotControl.dot._GEN_32
+                    pairedmask/mapped.v:107987:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16647:14:      Example path: DotControl.dot._GEN_32
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16648:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_33'
+16648 |   wire [8:0] \dot._GEN_33 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16648:14:      Example path: DotControl.dot._GEN_33
+                    pairedmask/mapped.v:107988:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16648:14:      Example path: DotControl.dot._GEN_33
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16649:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_34'
+16649 |   wire [8:0] \dot._GEN_34 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16649:14:      Example path: DotControl.dot._GEN_34
+                    pairedmask/mapped.v:107989:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16649:14:      Example path: DotControl.dot._GEN_34
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16650:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_35'
+16650 |   wire [8:0] \dot._GEN_35 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16650:14:      Example path: DotControl.dot._GEN_35
+                    pairedmask/mapped.v:107990:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16650:14:      Example path: DotControl.dot._GEN_35
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16651:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_36'
+16651 |   wire [8:0] \dot._GEN_36 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16651:14:      Example path: DotControl.dot._GEN_36
+                    pairedmask/mapped.v:107991:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16651:14:      Example path: DotControl.dot._GEN_36
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16652:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_37'
+16652 |   wire [8:0] \dot._GEN_37 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16652:14:      Example path: DotControl.dot._GEN_37
+                    pairedmask/mapped.v:107992:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16652:14:      Example path: DotControl.dot._GEN_37
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16653:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_38'
+16653 |   wire [8:0] \dot._GEN_38 ;
+      |              ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16653:14:      Example path: DotControl.dot._GEN_38
+                    pairedmask/mapped.v:107993:27:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16653:14:      Example path: DotControl.dot._GEN_38
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16654:15: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_39'
+16654 |   wire [19:0] \dot._GEN_39 ;
+      |               ^~~~~~~~~~~~
+                    pairedmask/mapped.v:16654:15:      Example path: DotControl.dot._GEN_39
+                    pairedmask/mapped.v:107994:67:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16654:15:      Example path: DotControl.dot._GEN_39
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16655:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_4'
+16655 |   wire [8:0] \dot._GEN_4 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16655:14:      Example path: DotControl.dot._GEN_4
+                    pairedmask/mapped.v:107995:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16655:14:      Example path: DotControl.dot._GEN_4
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16656:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_5'
+16656 |   wire [8:0] \dot._GEN_5 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16656:14:      Example path: DotControl.dot._GEN_5
+                    pairedmask/mapped.v:107996:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16656:14:      Example path: DotControl.dot._GEN_5
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16657:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_6'
+16657 |   wire [8:0] \dot._GEN_6 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16657:14:      Example path: DotControl.dot._GEN_6
+                    pairedmask/mapped.v:107997:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16657:14:      Example path: DotControl.dot._GEN_6
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16658:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_7'
+16658 |   wire [8:0] \dot._GEN_7 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16658:14:      Example path: DotControl.dot._GEN_7
+                    pairedmask/mapped.v:107998:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16658:14:      Example path: DotControl.dot._GEN_7
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16659:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_8'
+16659 |   wire [8:0] \dot._GEN_8 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16659:14:      Example path: DotControl.dot._GEN_8
+                    pairedmask/mapped.v:107999:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16659:14:      Example path: DotControl.dot._GEN_8
+%Warning-UNOPTFLAT: pairedmask/mapped.v:16660:14: Signal unoptimizable: Circular combinational logic: 'DotControl.dot._GEN_9'
+16660 |   wire [8:0] \dot._GEN_9 ;
+      |              ^~~~~~~~~~~
+                    pairedmask/mapped.v:16660:14:      Example path: DotControl.dot._GEN_9
+                    pairedmask/mapped.v:108000:26:      Example path: ASSIGNW
+                    pairedmask/mapped.v:16660:14:      Example path: DotControl.dot._GEN_9
+make: Entering directory '/mnt/e/codexproject/gemwhu-final24/pairedmask-mapped-build'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -Os -c -o pairedmask-mapped-drive.o ../pairedmask-mapped-drive.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -c -o verilated_vcd_c.o /usr/share/verilator/include/verilated_vcd_c.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -x c++-header VDotControl__pch.h -o VDotControl__pch.h.fast.gch
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl.o VDotControl.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_he496131e__0.o VDotControl___024root__DepSet_he496131e__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__0.o VDotControl___024root__DepSet_h3825522e__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__1.o VDotControl___024root__DepSet_h3825522e__1.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__2.o VDotControl___024root__DepSet_h3825522e__2.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__3.o VDotControl___024root__DepSet_h3825522e__3.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__4.o VDotControl___024root__DepSet_h3825522e__4.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl___024root__DepSet_h3825522e__5.o VDotControl___024root__DepSet_h3825522e__5.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__0.o VDotControl__Trace__0.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__1.o VDotControl__Trace__1.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__2.o VDotControl__Trace__2.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__3.o VDotControl__Trace__3.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__4.o VDotControl__Trace__4.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__5.o VDotControl__Trace__5.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__6.o VDotControl__Trace__6.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__7.o VDotControl__Trace__7.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__8.o VDotControl__Trace__8.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__9.o VDotControl__Trace__9.cpp
+g++ -Os  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.fast -c -o VDotControl__Trace__10.o VDotControl__Trace__10.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -x c++-header VDotControl__pch.h -o VDotControl__pch.h.slow.gch
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__Slow.o VDotControl___024root__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_he496131e__0__Slow.o VDotControl___024root__DepSet_he496131e__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__0__Slow.o VDotControl___024root__DepSet_h3825522e__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__1__Slow.o VDotControl___024root__DepSet_h3825522e__1__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__2__Slow.o VDotControl___024root__DepSet_h3825522e__2__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__3__Slow.o VDotControl___024root__DepSet_h3825522e__3__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__4__Slow.o VDotControl___024root__DepSet_h3825522e__4__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl___024root__DepSet_h3825522e__5__Slow.o VDotControl___024root__DepSet_h3825522e__5__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Syms.o VDotControl__Syms.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__0__Slow.o VDotControl__Trace__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__TraceDecls__0__Slow.o VDotControl__TraceDecls__0__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__1__Slow.o VDotControl__Trace__1__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__2__Slow.o VDotControl__Trace__2__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__3__Slow.o VDotControl__Trace__3__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__4__Slow.o VDotControl__Trace__4__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__5__Slow.o VDotControl__Trace__5__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__6__Slow.o VDotControl__Trace__6__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__7__Slow.o VDotControl__Trace__7__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__8__Slow.o VDotControl__Trace__8__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__9__Slow.o VDotControl__Trace__9__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__10__Slow.o VDotControl__Trace__10__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__11__Slow.o VDotControl__Trace__11__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__12__Slow.o VDotControl__Trace__12__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__13__Slow.o VDotControl__Trace__13__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__14__Slow.o VDotControl__Trace__14__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__15__Slow.o VDotControl__Trace__15__Slow.cpp
+g++   -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -include VDotControl__pch.h.slow -c -o VDotControl__Trace__16__Slow.o VDotControl__Trace__16__Slow.cpp
+echo "" > VDotControl__ALL.verilator_deplist.tmp
+Archive ar -rcs VDotControl__ALL.a VDotControl.o VDotControl___024root__DepSet_he496131e__0.o VDotControl___024root__DepSet_h3825522e__0.o VDotControl___024root__DepSet_h3825522e__1.o VDotControl___024root__DepSet_h3825522e__2.o VDotControl___024root__DepSet_h3825522e__3.o VDotControl___024root__DepSet_h3825522e__4.o VDotControl___024root__DepSet_h3825522e__5.o VDotControl__Trace__0.o VDotControl__Trace__1.o VDotControl__Trace__2.o VDotControl__Trace__3.o VDotControl__Trace__4.o VDotControl__Trace__5.o VDotControl__Trace__6.o VDotControl__Trace__7.o VDotControl__Trace__8.o VDotControl__Trace__9.o VDotControl__Trace__10.o VDotControl___024root__Slow.o VDotControl___024root__DepSet_he496131e__0__Slow.o VDotControl___024root__DepSet_h3825522e__0__Slow.o VDotControl___024root__DepSet_h3825522e__1__Slow.o VDotControl___024root__DepSet_h3825522e__2__Slow.o VDotControl___024root__DepSet_h3825522e__3__Slow.o VDotControl___024root__DepSet_h3825522e__4__Slow.o VDotControl___024root__DepSet_h3825522e__5__Slow.o VDotControl__Syms.o VDotControl__Trace__0__Slow.o VDotControl__TraceDecls__0__Slow.o VDotControl__Trace__1__Slow.o VDotControl__Trace__2__Slow.o VDotControl__Trace__3__Slow.o VDotControl__Trace__4__Slow.o VDotControl__Trace__5__Slow.o VDotControl__Trace__6__Slow.o VDotControl__Trace__7__Slow.o VDotControl__Trace__8__Slow.o VDotControl__Trace__9__Slow.o VDotControl__Trace__10__Slow.o VDotControl__Trace__11__Slow.o VDotControl__Trace__12__Slow.o VDotControl__Trace__13__Slow.o VDotControl__Trace__14__Slow.o VDotControl__Trace__15__Slow.o VDotControl__Trace__16__Slow.o
+g++     pairedmask-mapped-drive.o verilated.o verilated_vcd_c.o verilated_threads.o VDotControl__ALL.a    -pthread -lpthread -latomic   -o /mnt/e/codexproject/gemwhu-final25/pairedmask-mapped-actual-model
+rm VDotControl__ALL.verilator_deplist.tmp
+make: Leaving directory '/mnt/e/codexproject/gemwhu-final24/pairedmask-mapped-build'

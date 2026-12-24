@@ -1,0 +1,2 @@
+document,outputs,accepted,rejected,exact_rows,min_margin,min_step,group_prefill,tile_prefill,guess_prefill,tile_prefill_saved_pct,guess_prefill_saved_pct,group_decode,tile_decode,guess_decode,tile_decode_saved_pct,guess_decode_saved_pct,group_instructions,tile_instructions,guess_instructions,tile_instructions_saved_pct,guess_instructions_saved_pct
+8369,64,2,0,27260,0.0031251907348632812,1,264573140,240815028,240815028,8.97979,0.0,319891045,319891045,318414337,0.0,0.461628,584464185,560706073,559229365,4.064939,0.263366

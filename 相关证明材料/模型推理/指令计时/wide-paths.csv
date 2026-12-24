@@ -1,0 +1,5 @@
+variant,cells_area,wires_um,drc,reg_mhz,ports_mhz,internal,internal_path,entrance,entrance_path,exit,exit_path,hold,hold_path,route_seconds,route_kib,paths_seconds,paths_kib
+old,18460,199918,0,540.46,353.29,1.850287,pairs_1[1] -> result[31],2.830507,op[8] -> pairs_5[16],0.750502,io_vd_groupedS2 -> result[125],0.073762,previous[76] -> io_vd_oldS1_2[12],,,37.06,135204
+foldtable,17708,179270,0,501.75,387.92,1.993007,pairs_3[1] -> io_vd_low[31],2.577852,op[8] -> pairs_4[16],0.76923,io_vd_groupedS2 -> result[111],0.079348,previous[35] -> io_vd_high_prior[3],2536.84,1097576,30.22,131080
+direct,18884,227872,0,541.99,466.21,1.84504,pairs_1[1] -> result[31],2.144938,op[5] -> pairs_2[16],0.808975,io_vd_groupedS2 -> result[111],0.072829,previous[4] -> addendS1[4],,,60.98,138004
+widesplit,19998,231208,0,498.29,394.81,2.006848,pairs_2[1] -> io_vd_low[31],2.532869,op[6] -> pairs_5[16],0.778212,io_vd_groupedS2 -> result[125],0.076985,previous[92] -> io_vd_high_prior_1[28],2647.49,1151608,25.81,144996

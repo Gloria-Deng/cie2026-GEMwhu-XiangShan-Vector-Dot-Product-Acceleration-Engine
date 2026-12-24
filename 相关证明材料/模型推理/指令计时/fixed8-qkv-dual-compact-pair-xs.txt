@@ -1,0 +1,5 @@
+FIRST_CYCLES=177422
+REPEAT_CYCLES=145148
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x8000036c
+Core-0 instrCnt = 346,644, cycleCnt = 337,133, IPC = 1.028211

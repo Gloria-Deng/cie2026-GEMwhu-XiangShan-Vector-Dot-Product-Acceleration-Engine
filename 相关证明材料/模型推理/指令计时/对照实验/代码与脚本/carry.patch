@@ -1,0 +1,64 @@
+--- a/vdot/src/vdot/VDotAccUnit.scala
++++ b/vdot/src/vdot/VDotAccUnit.scala
+@@ -14,7 +14,7 @@
+                   isolateOperands: Boolean = false, groupedQ8: Boolean = false,
+                   groupedDot4a: Boolean = false,
+                   quietScalar: Boolean = false, quietTable: Boolean = false,
+-                  foldRows: Boolean = false, pairTree: Int = 0) extends Module {
++                  foldRows: Boolean = false, pairTree: Int = 0, carryMode: Int = 0) extends Module {
+   require(!(groupedQ8 || groupedDot4a) || ternary.isEmpty)
+   require(!(groupedQ8 && groupedDot4a))
+   require(!quietScalar || groupedQ8)
+@@ -155,13 +155,13 @@
+   private val result = RegEnable(compressed(0) + compressed(1), writeScalar)
+   private val scalarResult = Cat(0.U(96.W), result)
+   // The 32-bit contribution from row zero and its destination are shared.
+-  // Only rows 1..3 use biased unsigned encoding. Their total fits 20 bits.
++  // The original fold biases rows 1..3. Split-carry modes bias row zero as well.
+   private def foldFour(): UInt = {
+     val dots = Seq.tabulate(4)(i => pairs(2 * i) +& pairs(2 * i + 1))
+     val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
+     val base = if (pairTree == 1) {
+       Mux(grouped, old(0), addend) - (1 << 19).U
+-    } else if (pairTree == 2) {
++    } else if (pairTree == 2 || carryMode > 0) {
+       Mux(grouped, old(0) - (1 << 17).U, addend - (1 << 19).U)
+     } else Mux(grouped, old(0), addend - (3 << 17).U)
+     val baseS1 = RegEnable(base, io.fire)
+@@ -169,7 +169,9 @@
+       val side = dots.tail.map(dot =>
+         Mux(groupedS1, 0.U(20.W), (dot.asUInt ^ (1 << 17).U).pad(20)))
+       val extra = compress(side(0), side(1), side(2))
+-      compress(extra(0).pad(32), extra(1).pad(32), dots.head.pad(32).asUInt)
++      val head = if (carryMode == 0) dots.head.pad(32).asUInt
++                 else (dots.head.asUInt ^ (1 << 17).U).pad(32)
++      compress(extra(0).pad(32), extra(1).pad(32), head)
+     } else {
+       // Bias every 17-bit signed pair by 2^16. Eight terms fit in 20 bits.
+       val biased = pairs.toSeq.map(p => (p.asUInt ^ (1 << 16).U).pad(20))
+@@ -180,8 +182,23 @@
+       }
+       reduceCarries(biased.take(2) ++ tail).map(_.pad(32))
+     }
+-    val last = compress(first(0), first(1), baseS1)
+-    val low = RegEnable(last(0) + last(1), validS1)
++    val nextLow = if (carryMode < 2) {
++      val last = compress(first(0), first(1), baseS1)
++      last(0) + last(1)
++    } else {
++      // All signed contributions are biased. Their total fits in 20 unsigned bits.
++      // The low 20 bits of the base can contribute at most one carry to bit 20.
++      val side = compress(first(0)(19,0).pad(21), first(1)(19,0).pad(21), baseS1(19,0).pad(21))
++      val sum = if (carryMode == 2) side(0) + side(1) else {
++        val bottom = side(0)(9,0) +& side(1)(9,0)
++        val top0 = side(0)(20,10) + side(1)(20,10)
++        val top1 = side(0)(20,10) + side(1)(20,10) + 1.U
++        Cat(Mux(bottom(10), top1, top0), bottom(9,0))
++      }
++      val upper = baseS1(31,20)
++      Cat(Mux(sum(20), upper + 1.U, upper), sum(19,0))
++    }
++    val low = RegEnable(nextLow, validS1)
+     val high = Seq.tabulate(3) { i =>
+       val prior = RegEnable(old(i + 1), io.fire && grouped)
+       RegEnable(prior + dots(i + 1).pad(32).asUInt, validS1 && groupedS1)

@@ -1,0 +1,2 @@
+method,rows,columns,checked,nemu,first,repeat,instructions,cycles,pc,seconds,peak_kib,source
+rvv,864,288,1728,437267,270085,248809,437786,531559,0x80000214,2496.5,152300,rvv-xs.txt

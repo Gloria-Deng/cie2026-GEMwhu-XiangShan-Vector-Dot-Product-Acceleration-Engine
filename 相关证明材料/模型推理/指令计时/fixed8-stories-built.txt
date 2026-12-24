@@ -1,0 +1,16 @@
+故事 Once upon a
+stories-vdot8  bos  输出 9038 2501 263，41,472 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 16 4 4，NEMU 15,231,005 条
+故事 John was an adventurous
+stories-vdot8  john  输出 17623 332 681，82,944 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 1136 148 200，NEMU 29,662,999 条
+故事 Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she
+stories-vdot8  opening  输出 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183，400,896 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 8 16 32 552 684 536 52 16 916 184 68 24 8 60 8 84，NEMU 142,399,944 条
+故事 Once upon a time there was a boy named Tom. Tom wanted to be independent, but he didn't have a phone to help him. He asked his mom if he could have a phone so he could do the things he wanted to do. His mom smiled and said, "No Tom, you are too young to have a
+stories-vdot8  long  输出 4123 304 505 263，926,208 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 960 276 416 320，NEMU 305,146,939 条
+故事 Once upon a
+stories-rvv  bos  输出 9038 2501 263，41,472 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 16 4 4，NEMU 10,586,834 条
+故事 John was an adventurous
+stories-rvv  john  输出 17623 332 681，82,944 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 1136 148 200，NEMU 20,482,672 条
+故事 Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she
+stories-rvv  opening  输出 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183，400,896 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 8 16 32 552 684 536 52 16 916 184 68 24 8 60 8 84，NEMU 98,796,055 条
+故事 Once upon a time there was a boy named Tom. Tom wanted to be independent, but he didn't have a phone to help him. He asked his mom if he could have a phone so he could do the things he wanted to do. His mom smiled and said, "No Tom, you are too young to have a
+stories-rvv  long  输出 4123 304 505 263，926,208 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 960 276 416 320，NEMU 213,022,322 条

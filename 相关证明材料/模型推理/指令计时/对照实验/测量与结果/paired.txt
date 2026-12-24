@@ -1,0 +1,192 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+clk period_min = 2.15 fmax = 465.01
+clk period_min = 4.56 fmax = 219.13
+INTERNAL
+Startpoint: _51098_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _50834_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _51098_/CK (DFF_X1)
+   0.094092    0.094092 ^ _51098_/Q (DFF_X1)
+   0.052805    0.146897 ^ _30689_/ZN (XNOR2_X1)
+   0.032877    0.179774 v _30710_/ZN (OAI21_X1)
+   0.046340    0.226114 ^ _30733_/ZN (AOI21_X1)
+   0.032738    0.258853 v _30757_/ZN (OAI21_X1)
+   0.057210    0.316062 ^ _30779_/ZN (AOI21_X1)
+   0.036259    0.352321 v _30802_/ZN (OAI21_X1)
+   0.058208    0.410529 ^ _30824_/ZN (AOI21_X1)
+   0.036262    0.446791 v _30848_/ZN (OAI21_X1)
+   0.058209    0.505000 ^ _30872_/ZN (AOI21_X1)
+   0.036262    0.541262 v _30894_/ZN (OAI21_X1)
+   0.058209    0.599471 ^ _30918_/ZN (AOI21_X1)
+   0.036262    0.635733 v _30940_/ZN (OAI21_X1)
+   0.058209    0.693942 ^ _30965_/ZN (AOI21_X1)
+   0.036262    0.730204 v _30988_/ZN (OAI21_X1)
+   0.058209    0.788413 ^ _31008_/ZN (AOI21_X1)
+   0.030545    0.818959 v _31028_/ZN (OAI21_X1)
+   0.385913    1.204872 ^ _31040_/ZN (OAI21_X1)
+   0.006928    1.211800 v _32457_/ZN (NOR2_X1)
+   0.073785    1.285585 v _32459_/Z (XOR2_X1)
+   0.053056    1.338641 ^ _32460_/ZN (XNOR2_X1)
+   0.048819    1.387460 ^ _32463_/ZN (XNOR2_X1)
+   0.052458    1.439919 ^ _32464_/ZN (XNOR2_X1)
+   0.049673    1.489592 ^ _32467_/ZN (XNOR2_X1)
+   0.046794    1.536386 ^ _32468_/ZN (XNOR2_X1)
+   0.050737    1.587124 ^ _32472_/ZN (XNOR2_X1)
+   0.020868    1.607991 v _32484_/ZN (AOI21_X1)
+   0.049289    1.657280 ^ _32499_/ZN (NOR2_X1)
+   0.040393    1.697673 v _32539_/ZN (OAI211_X1)
+   0.068623    1.766296 ^ _32570_/ZN (AOI211_X1)
+   0.038118    1.804414 v _32599_/ZN (OAI211_X1)
+   0.070053    1.874467 ^ _32629_/ZN (AOI211_X1)
+   0.031807    1.906274 v _32656_/ZN (OAI211_X1)
+   0.050628    1.956902 ^ _32663_/ZN (AOI21_X1)
+   0.020666    1.977568 v _32681_/ZN (AOI22_X1)
+   0.029352    2.006920 ^ _32683_/ZN (XNOR2_X1)
+   0.014290    2.021210 v _32688_/ZN (OAI21_X1)
+   0.088132    2.109341 v _32689_/Z (MUX2_X1)
+   0.000000    2.109341 v _50834_/D (DFF_X1)
+               2.109341   data arrival time
+
+  10.000000   10.000000   clock clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+              10.000000 ^ _50834_/CK (DFF_X1)
+  -0.041141    9.958859   library setup time
+               9.958859   data required time
+-----------------------------------------------------------------
+               9.958859   data required time
+              -2.109341   data arrival time
+-----------------------------------------------------------------
+               7.849519   slack (MET)
+
+
+ENTRANCE
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _51112_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.200000    0.200000 ^ input external delay
+   0.000000    0.200000 ^ op[8] (in)
+   1.347757    1.547757 ^ _29950_/ZN (AND2_X1)
+   0.242530    1.790287 v _29959_/ZN (NAND4_X1)
+   0.121710    1.911996 ^ _29966_/ZN (AOI211_X1)
+   0.558486    2.470482 ^ _29974_/ZN (OR2_X1)
+   0.509492    2.979974 v _42062_/ZN (AOI21_X1)
+   0.175858    3.155832 ^ _47227_/ZN (NOR3_X1)
+   0.060472    3.216303 ^ _47228_/ZN (OR2_X1)
+   0.024201    3.240505 v _47451_/ZN (AOI22_X1)
+   0.116885    3.357389 v _47456_/ZN (OR4_X1)
+   0.040984    3.398373 v _47457_/ZN (AND3_X1)
+   0.045614    3.443987 v _47459_/ZN (OR2_X1)
+   0.043393    3.487380 v _47460_/ZN (XNOR2_X1)
+   0.092053    3.579433 ^ _47581_/ZN (OAI33_X1)
+   0.037835    3.617268 v _47609_/ZN (XNOR2_X1)
+   0.068469    3.685737 v _47611_/Z (XOR2_X1)
+   0.019537    3.705274 ^ _47613_/ZN (NAND2_X1)
+   0.020071    3.725345 v _47928_/ZN (OAI21_X1)
+   0.042980    3.768325 ^ _48012_/ZN (AOI21_X1)
+   0.025747    3.794071 v _48229_/ZN (OAI21_X1)
+   0.031312    3.825383 v _48255_/ZN (AND2_X1)
+   0.195280    4.020663 ^ _48345_/ZN (AOI211_X1)
+   0.061363    4.082026 ^ _48348_/ZN (XNOR2_X1)
+   0.039723    4.121750 ^ _48349_/ZN (OR2_X1)
+   0.014079    4.135829 v _48366_/ZN (AOI21_X1)
+   0.054155    4.189984 ^ _48381_/ZN (AOI21_X1)
+   0.009803    4.199787 v _48399_/ZN (NOR2_X1)
+   0.060413    4.260200 ^ _48400_/ZN (AOI21_X1)
+   0.057923    4.318123 ^ _48403_/ZN (XNOR2_X1)
+   0.046247    4.364369 ^ _48405_/ZN (XNOR2_X1)
+   0.037495    4.401865 ^ _48406_/ZN (OR2_X1)
+   0.015987    4.417852 v _48410_/ZN (NAND2_X1)
+   0.048097    4.465949 v _48420_/Z (XOR2_X1)
+   0.056759    4.522707 v _48421_/Z (MUX2_X1)
+   0.000000    4.522707 v _51112_/D (DFF_X1)
+               4.522707   data arrival time
+
+  10.000000   10.000000   clock clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+              10.000000 ^ _51112_/CK (DFF_X1)
+  -0.040748    9.959252   library setup time
+               9.959252   data required time
+-----------------------------------------------------------------
+               9.959252   data required time
+              -4.522707   data arrival time
+-----------------------------------------------------------------
+               5.436545   slack (MET)
+
+
+EXIT
+Startpoint: _50674_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ _50674_/CK (DFF_X1)
+   0.293288    0.293288 ^ _50674_/Q (DFF_X1)
+   0.065955    0.359243 ^ _29592_/ZN (AND2_X1)
+   0.000000    0.359243 ^ result[100] (out)
+               0.359243   data arrival time
+
+  10.000000   10.000000   clock clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+  -0.200000    9.800000   output external delay
+               9.800000   data required time
+-----------------------------------------------------------------
+               9.800000   data required time
+              -0.359243   data arrival time
+-----------------------------------------------------------------
+               9.440757   slack (MET)
+
+
+HOLD
+Startpoint: fire (input port clocked by clk)
+Endpoint: _51179_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ input external delay
+   0.000000    0.000000 ^ fire (in)
+   0.014169    0.014169 v _29509_/ZN (OAI22_X1)
+   0.000000    0.014169 v _51179_/D (DFF_X1)
+               0.014169   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000   clock reconvergence pessimism
+               0.000000 ^ _51179_/CK (DFF_X1)
+   0.001709    0.001709   library hold time
+               0.001709   data required time
+-----------------------------------------------------------------
+               0.001709   data required time
+              -0.014169   data arrival time
+-----------------------------------------------------------------
+               0.012460   slack (MET)
+
+

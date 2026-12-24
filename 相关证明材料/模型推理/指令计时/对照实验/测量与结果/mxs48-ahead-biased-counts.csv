@@ -1,0 +1,4 @@
+op,instructions,words,same_as_rs1,same_as_rs2,depends_old,continuous,configuration_errors
+0x130,1944,7776,0,0,0,1944,6
+0x131,3888,15552,0,0,3888,3888,6
+0x132,1944,7776,0,0,1944,1944,6

@@ -1,0 +1,3 @@
+method,case,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+tile-vdot8,bos,13948475,10172149,379494,357925,10926,783656,7029976,4017155,644944,623010,133285,70930,847391,849506,fixed8-block-proposal-tile-vdot8-bos-events.txt
+guess-vdot8,bos,13955190,9884801,274035,255815,9527,584745,7029733,3726494,530505,511701,140107,70273,847401,849420,fixed8-block-proposal-guess-vdot8-bos-events.txt

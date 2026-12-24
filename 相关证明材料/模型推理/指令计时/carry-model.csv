@@ -1,0 +1,5 @@
+mode,split,checked,carry,increment_wrap,max_first_bits,max_last_bits,seconds
+grouped,0,9216,4197,4197,21,20,0.401
+grouped,10,9216,4197,4197,21,20,0.401
+scalar replay,0,9216,4229,4229,21,20,0.401
+scalar replay,10,9216,4229,4229,21,20,0.401

@@ -1,0 +1,5 @@
+method,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+group-vdot8,8703845,6305982,234842,222529,5575,465396,4417730,2507475,397344,385304,95585,63652,524762,526088,fixed8-tile-group-vdot8-events.txt
+tile-vdot8,7964976,6680515,129343,120238,4259,273051,4230787,3227818,573025,563591,95537,77571,431407,432614,fixed8-tile-tile-vdot8-events.txt
+group-rvv,6602065,8728351,234977,223216,4990,461066,5513871,5292492,532748,503750,80404,51621,524829,526258,fixed8-tile-group-rvv-events.txt
+tile-rvv,6049448,8948711,129355,95650,28846,206498,5513270,5683138,497766,475659,182932,155506,431520,432764,fixed8-tile-tile-rvv-events.txt

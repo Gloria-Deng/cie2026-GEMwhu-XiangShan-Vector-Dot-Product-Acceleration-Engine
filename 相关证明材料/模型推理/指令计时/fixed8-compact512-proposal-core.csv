@@ -1,0 +1,5 @@
+method,case,tokens,kv_bytes,pc,accepted,rejected,nemu,instructions,cycles,core_seconds,peak_kib,source
+tile-vdot8,bos,9038 2501 263,41472,0x80000038,0,0,8835188,8835194,8198490,57732.19,180608,fixed8-compact512-proposal-tile-vdot8-bos-xs.txt
+guess-vdot8,bos,9038 2501 263,41472,0x80000038,1,0,8145450,8145456,7235949,50972.32,180736,fixed8-compact512-proposal-guess-vdot8-bos-xs.txt
+tile-vdot8,john,17623 332 681,82944,0x80000038,0,0,15583833,15583839,13834347,53663.58,195820,fixed8-compact512-proposal-tile-vdot8-john-xs.txt
+guess-vdot8,john,17623 332 681,82944,0x80000038,0,1,17366140,17366146,15159437,58739.25,195328,fixed8-compact512-proposal-guess-vdot8-john-xs.txt

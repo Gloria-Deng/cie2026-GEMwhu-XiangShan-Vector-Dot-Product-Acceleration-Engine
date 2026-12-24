@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,compact_result,keys,values,activation,decision24,upper24,prompt_tokens,live_request26,prefill24,select24,trial24
+compact512-shared-rvv,0,0x80000038,0x80001768,0x80e70ed0,0x801d1480,0x8000e868,0x800fad58,0x80024858,0x8000ea88,0x8000c760,0x8000cc68,0x80c47c40,0x80008f88,0x8000278c,0x80001ab4,0x80008f90

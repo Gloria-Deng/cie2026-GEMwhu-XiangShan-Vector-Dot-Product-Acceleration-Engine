@@ -1,0 +1,72 @@
+--- a/src/main/scala/xiangshan/backend/decode/Instructions.scala
++++ b/src/main/scala/xiangshan/backend/decode/Instructions.scala
+@@ -35,6 +35,14 @@
+   def VDOT4ACC2_VV = BitPat("b001010???????????010?????0001011")
+   def VDOT4ACC3_VV = BitPat("b001011???????????010?????0001011")
+   def VDOT4INIT_VV = BitPat("b001100???????????010?????0001011")
++  def VDOT4Q0_VV = BitPat("b010000???????????010?????0001011")
++  def VDOT4Q1_VV = BitPat("b010001???????????010?????0001011")
++  def VDOT4Q2_VV = BitPat("b010010???????????010?????0001011")
++  def VDOT4Q3_VV = BitPat("b010011???????????010?????0001011")
++  def VDOT4Q4_VV = BitPat("b010100???????????010?????0001011")
++  def VDOT4Q5_VV = BitPat("b010101???????????010?????0001011")
++  def VDOT4Q6_VV = BitPat("b010110???????????010?????0001011")
++  def VDOT4Q7_VV = BitPat("b010111???????????010?????0001011")
+   def VDOTQ4HI_VV = BitPat("b000001???????????010?????0001011")
+   def VDOTIQ4LO_VV = BitPat("b000010???????????010?????0001011")
+   def VDOTIQ4HI_VV = BitPat("b000011???????????010?????0001011")
+--- a/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
++++ b/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
+@@ -449,6 +449,14 @@
+     VDOT4ACC2_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc2_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4ACC3_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc3_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4INIT_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4init_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q0_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q0_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q1_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q1_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q2_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q2_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q3_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q3_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q4_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q4_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q5_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q5_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q6_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q6_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT4Q7_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q7_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOTQ4HI_VV  -> OPMVV(T, FuType.vdot, VdotType.vdotq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOTIQ4LO_VV -> OPMVV(T, FuType.vdot, VdotType.vdotiq4lo_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOTIQ4HI_VV -> OPMVV(T, FuType.vdot, VdotType.vdotiq4hi_vv, F, T, F, UopSplitType.VEC_VVV),
+--- a/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
++++ b/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
+@@ -39,13 +39,21 @@
+   def vdot4acc2_vv = "b100000010".U
+   def vdot4acc3_vv = "b100000011".U
+   def vdot4init_vv = "b100000100".U
++  def vdot4q0_vv = "b100001000".U
++  def vdot4q1_vv = "b100001001".U
++  def vdot4q2_vv = "b100001010".U
++  def vdot4q3_vv = "b100001011".U
++  def vdot4q4_vv = "b100001100".U
++  def vdot4q5_vv = "b100001101".U
++  def vdot4q6_vv = "b100001110".U
++  def vdot4q7_vv = "b100001111".U
+   def isGrouped(fuOpType: UInt): Bool = fuOpType(8)
+   def isVdot(fuOpType: UInt): Bool = fuOpType === vdot_vv
+   def isVdotAcc(fuOpType: UInt): Bool = fuOpType === vdotacc_vv
+   def isQ4(fuOpType: UInt): Bool = fuOpType === vdotq4lo_vv || fuOpType === vdotq4hi_vv
+   def isIQ4(fuOpType: UInt): Bool = fuOpType === vdotiq4lo_vv || fuOpType === vdotiq4hi_vv
+   def isPacked(fuOpType: UInt): Bool = isQ4(fuOpType) || isIQ4(fuOpType)
+-  def accumulates(fuOpType: UInt): Bool = isVdotAcc(fuOpType) || isPacked(fuOpType) || (isGrouped(fuOpType) && !fuOpType(2))
++  def accumulates(fuOpType: UInt): Bool = isVdotAcc(fuOpType) || isPacked(fuOpType) || (isGrouped(fuOpType) && Mux(fuOpType(3), fuOpType(2, 0).orR, !fuOpType(2)))
+ }
+ 
+ class VDotU(cfg: FuConfig)(implicit p: Parameters) extends VecPipedFuncUnit(cfg) {
+@@ -65,9 +73,10 @@
+   dot.io.groupIndex.get := fuOpType(1, 0)
+   dot.io.groupOldVd.get := oldVd
+   dot.io.useUpper := isGrouped || (isAcc && vl === 16.U)
+-  dot.io.q4.get := VdotType.isQ4(fuOpType)
++  private val direct = isGrouped && fuOpType(3)
++  dot.io.q4.get := VdotType.isQ4(fuOpType) || direct
+   dot.io.iq4.get := VdotType.isIQ4(fuOpType)
+-  dot.io.highNibble.get := fuOpType === VdotType.vdotq4hi_vv || fuOpType === VdotType.vdotiq4hi_vv
++  dot.io.highNibble.get := (direct && fuOpType(2)) || fuOpType === VdotType.vdotq4hi_vv || fuOpType === VdotType.vdotiq4hi_vv
+   io.out.bits.res.data := dot.io.vd
+ 
+   private val sewIllegal = outVecCtrl.vsew =/= VSew.e8

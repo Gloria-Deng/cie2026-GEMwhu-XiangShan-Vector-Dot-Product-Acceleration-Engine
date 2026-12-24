@@ -1,0 +1,3 @@
+method,case,tokens,kv_bytes,pc,accepted,rejected,nemu,instructions,cycles,core_seconds,peak_kib,source
+group-vdot8,once,2501,27648,0x80000038,0,0,8700135,8700141,6314032,56081.79,185216,fixed8-original-input-group-vdot8-once-xs.txt
+tile-vdot8,once,2501,27648,0x80000038,0,0,7957694,7957700,6715585,58336.16,185088,fixed8-original-input-tile-vdot8-once-xs.txt

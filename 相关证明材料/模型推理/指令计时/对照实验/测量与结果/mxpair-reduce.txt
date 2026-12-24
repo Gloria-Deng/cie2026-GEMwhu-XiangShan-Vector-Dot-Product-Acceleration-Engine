@@ -1,0 +1,587 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv -D EIGHT_COLUMNS -D PACKED_OUTER -D DUAL_POS mxpair-reduce.sv; prep -flatten -top Check; opt_clean -purge; sat -verify -seq 4 -prove-skip 2 -prove ok 1' --
+
+1. Executing Verilog-2005 frontend: mxpair-reduce.sv
+Parsing SystemVerilog input from `mxpair-reduce.sv' to AST representation.
+Generating RTLIL representation for module `\CompareUnit'.
+Generating RTLIL representation for module `\CompareDot'.
+Generating RTLIL representation for module `\Check'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \Check
+Used module:     \CompareDot
+Used module:         \CompareUnit
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \Check
+Used module:     \CompareDot
+Used module:         \CompareUnit
+Removed 0 unused modules.
+Mapping positional arguments of cell Check.dut (CompareDot).
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:3365$1835 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$51 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$48 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$45 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$42 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$39 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$36 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$33 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$30 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$27 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$24 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$21 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$18 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$15 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$12 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$9 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$7 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$6 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$5 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$4 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$mxpair-reduce.sv:0$2 in module CompareUnit.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 23 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 16 switches.
+<suppressed ~11 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\Check.$proc$mxpair-reduce.sv:3540$1930'.
+     1/1: $0\last[127:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+     1/28: $0\validS1[0:0]
+     2/28: $0\io_vd_groupedS2[0:0]
+     3/28: $0\io_vd_high_2[31:0]
+     4/28: $0\io_vd_high_1[31:0]
+     5/28: $0\io_vd_high_0[31:0]
+     6/28: $0\io_vd_low[31:0]
+     7/28: $0\io_vd_write_dualS1[0:0]
+     8/28: $0\io_vd_write_more_7[17:0]
+     9/28: $0\io_vd_write_more_6[17:0]
+    10/28: $0\io_vd_write_more_5[17:0]
+    11/28: $0\io_vd_write_more_4[17:0]
+    12/28: $0\io_vd_write_more_3[17:0]
+    13/28: $0\io_vd_write_more_2[17:0]
+    14/28: $0\io_vd_write_more_1[17:0]
+    15/28: $0\io_vd_write_more_0[17:0]
+    16/28: $0\io_vd_sidePrior_2[31:0]
+    17/28: $0\io_vd_sidePrior_1[31:0]
+    18/28: $0\io_vd_sidePrior_0[31:0]
+    19/28: $0\io_vd_baseS1[31:0]
+    20/28: $0\groupedS1[0:0]
+    21/28: $0\pairs_7[16:0]
+    22/28: $0\pairs_6[16:0]
+    23/28: $0\pairs_5[16:0]
+    24/28: $0\pairs_4[16:0]
+    25/28: $0\pairs_3[16:0]
+    26/28: $0\pairs_2[16:0]
+    27/28: $0\pairs_1[16:0]
+    28/28: $0\pairs_0[16:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$51'.
+     1/1: $1\casez_tmp_18[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$48'.
+     1/1: $1\casez_tmp_17[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$45'.
+     1/1: $1\casez_tmp_16[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$42'.
+     1/1: $1\casez_tmp_15[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$39'.
+     1/1: $1\casez_tmp_14[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$36'.
+     1/1: $1\casez_tmp_13[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$33'.
+     1/1: $1\casez_tmp_12[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$30'.
+     1/1: $1\casez_tmp_11[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$27'.
+     1/1: $1\casez_tmp_10[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$24'.
+     1/1: $1\casez_tmp_9[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$21'.
+     1/1: $1\casez_tmp_8[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$18'.
+     1/1: $1\casez_tmp_7[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$15'.
+     1/1: $1\casez_tmp_6[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$12'.
+     1/1: $1\casez_tmp_5[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$9'.
+     1/1: $1\casez_tmp_4[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$7'.
+     1/1: $1\casez_tmp_3[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$6'.
+     1/1: $1\casez_tmp_2[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$5'.
+     1/1: $1\casez_tmp_1[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$4'.
+     1/1: $1\casez_tmp_0[7:0]
+Creating decoders for process `\CompareUnit.$proc$mxpair-reduce.sv:0$2'.
+     1/1: $1\casez_tmp[7:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\CompareUnit.\casez_tmp_18' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$51'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_17' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$48'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_16' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$45'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_15' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$42'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_14' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$39'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_13' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$36'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_12' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$33'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_11' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$30'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_10' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$27'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_9' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$24'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_8' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$21'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_7' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$18'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_6' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$15'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_5' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$12'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_4' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$9'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_3' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$7'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_2' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$6'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_1' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$5'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_0' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$4'.
+No latch inferred for signal `\CompareUnit.\casez_tmp' from process `\CompareUnit.$proc$mxpair-reduce.sv:0$2'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\Check.\ready' using process `\Check.$proc$mxpair-reduce.sv:3540$1930'.
+  created $dff cell `$procdff$2131' with positive edge clock.
+Creating register for signal `\Check.\valid' using process `\Check.$proc$mxpair-reduce.sv:3540$1930'.
+  created $dff cell `$procdff$2132' with positive edge clock.
+Creating register for signal `\Check.\current' using process `\Check.$proc$mxpair-reduce.sv:3540$1930'.
+  created $dff cell `$procdff$2133' with positive edge clock.
+Creating register for signal `\Check.\last' using process `\Check.$proc$mxpair-reduce.sv:3540$1930'.
+  created $dff cell `$procdff$2134' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_0' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2135' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2136' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_2' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2137' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_3' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2138' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_4' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2139' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_5' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2140' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_6' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2141' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_7' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2142' with positive edge clock.
+Creating register for signal `\CompareUnit.\groupedS1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2143' with positive edge clock.
+Creating register for signal `\CompareUnit.\validS1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2144' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_baseS1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2145' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_sidePrior_0' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2146' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_sidePrior_1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2147' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_sidePrior_2' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2148' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_0' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2149' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2150' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_2' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2151' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_3' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2152' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_4' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2153' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_5' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2154' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_6' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2155' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_more_7' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2156' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_write_dualS1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2157' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_low' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2158' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_0' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2159' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_1' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2160' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_2' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2161' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_groupedS2' using process `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+  created $dff cell `$procdff$2162' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\Check.$proc$mxpair-reduce.sv:3540$1930'.
+Removing empty process `Check.$proc$mxpair-reduce.sv:3540$1930'.
+Found and cleaned up 6 empty switches in `\CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:3365$1835'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$51'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$51'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$48'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$48'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$45'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$45'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$42'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$42'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$39'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$39'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$36'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$36'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$33'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$33'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$30'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$30'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$27'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$27'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$24'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$24'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$21'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$21'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$18'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$18'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$15'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$15'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$12'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$12'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$9'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$9'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$7'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$7'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$6'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$6'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$5'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$5'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$4'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$4'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$mxpair-reduce.sv:0$2'.
+Removing empty process `CompareUnit.$proc$mxpair-reduce.sv:0$2'.
+Cleaned up 27 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Check.
+<suppressed ~1 debug messages>
+Optimizing module CompareDot.
+<suppressed ~2 debug messages>
+Optimizing module CompareUnit.
+<suppressed ~55 debug messages>
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module CompareDot.
+Deleting now unused module CompareUnit.
+<suppressed ~2 debug messages>
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Check.
+<suppressed ~265 debug messages>
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Check..
+Removed 1523 unused cells and 2509 unused wires.
+<suppressed ~2047 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module Check...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Check.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Check'.
+<suppressed ~39 debug messages>
+Removed a total of 13 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Check..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Check.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Check'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Check..
+Removed 0 unused cells and 12 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Check.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Check..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~42 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Check.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Check'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Check..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Check.
+
+2.7.14. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 3 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1895 ($eq).
+Removed top 2 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1896 ($eq).
+Removed top 2 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1897 ($eq).
+Removed top 1 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1898 ($eq).
+Removed top 1 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1899 ($eq).
+Removed top 1 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1900 ($eq).
+Removed top 1 bits (of 4) from port B of cell Check.$eq$mxpair-reduce.sv:3518$1901 ($eq).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1904 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1905 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1906 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1907 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1908 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1909 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1910 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1911 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1912 ($mux).
+Removed top 3 bits (of 9) from mux cell Check.$ternary$mxpair-reduce.sv:3518$1913 ($mux).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3527$1936 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3527$1936 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3528$1937 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3528$1937 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3530$1939 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3530$1939 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3531$1940 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3531$1940 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3527$1945 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3527$1945 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3528$1946 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3528$1946 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3530$1948 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3530$1948 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3531$1949 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3531$1949 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3527$1954 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3527$1954 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3528$1955 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3528$1955 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3530$1957 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3530$1957 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3531$1958 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3531$1958 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3527$1963 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3527$1963 ($add).
+Removed top 1 bits (of 17) from port A of cell Check.$add$mxpair-reduce.sv:3528$1964 ($add).
+Removed top 1 bits (of 17) from port B of cell Check.$add$mxpair-reduce.sv:3528$1964 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3530$1966 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3530$1966 ($add).
+Removed top 1 bits (of 15) from port A of cell Check.$add$mxpair-reduce.sv:3531$1967 ($add).
+Removed top 1 bits (of 15) from port B of cell Check.$add$mxpair-reduce.sv:3531$1967 ($add).
+Removed top 2 bits (of 20) from mux cell Check.$flatten\dut.\dot.$ternary$mxpair-reduce.sv:3321$1795 ($mux).
+Removed top 2 bits (of 20) from mux cell Check.$flatten\dut.\dot.$ternary$mxpair-reduce.sv:3322$1797 ($mux).
+Removed top 2 bits (of 20) from mux cell Check.$flatten\dut.\dot.$ternary$mxpair-reduce.sv:3323$1799 ($mux).
+Removed top 2 bits (of 20) from port A of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3325$1800 ($xor).
+Removed top 2 bits (of 20) from port B of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3325$1800 ($xor).
+Removed top 2 bits (of 20) from port Y of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3325$1800 ($xor).
+Removed top 2 bits (of 20) from port A of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3325$1801 ($xor).
+Removed top 2 bits (of 20) from port B of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3325$1801 ($xor).
+Removed top 2 bits (of 20) from port Y of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3325$1801 ($xor).
+Removed top 1 bits (of 19) from port A of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1802 ($and).
+Removed top 1 bits (of 19) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1802 ($and).
+Removed top 1 bits (of 19) from port Y of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1802 ($and).
+Removed top 1 bits (of 19) from port A of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1803 ($and).
+Removed top 1 bits (of 19) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1803 ($and).
+Removed top 1 bits (of 19) from port Y of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1803 ($and).
+Removed top 1 bits (of 19) from port A of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1804 ($or).
+Removed top 1 bits (of 19) from port B of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1804 ($or).
+Removed top 1 bits (of 19) from port Y of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1804 ($or).
+Removed top 1 bits (of 19) from port A of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3328$1805 ($and).
+Removed top 1 bits (of 19) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3328$1805 ($and).
+Removed top 1 bits (of 19) from port Y of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3328$1805 ($and).
+Removed top 1 bits (of 19) from port A of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1806 ($or).
+Removed top 1 bits (of 19) from port B of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1806 ($or).
+Removed top 1 bits (of 19) from port Y of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1806 ($or).
+Removed top 2 bits (of 20) from port A of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3331$1807 ($and).
+Removed top 1 bits (of 20) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3331$1807 ($and).
+Removed top 1 bits (of 20) from port Y of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3331$1807 ($and).
+Removed top 2 bits (of 20) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3331$1808 ($and).
+Removed top 1 bits (of 20) from port A of cell Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3331$1809 ($or).
+Removed top 1 bits (of 20) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3331$1810 ($and).
+Removed top 2 bits (of 20) from port A of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3334$1812 ($xor).
+Removed top 1 bits (of 20) from port B of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3334$1812 ($xor).
+Removed top 1 bits (of 20) from port Y of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3334$1812 ($xor).
+Removed top 13 bits (of 32) from port A of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3334$1813 ($xor).
+Removed top 11 bits (of 32) from port B of cell Check.$flatten\dut.\dot.$xor$mxpair-reduce.sv:3338$1814 ($xor).
+Removed top 10 bits (of 31) from port B of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3339$1816 ($and).
+Removed top 10 bits (of 31) from port A of cell Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3339$1819 ($and).
+Removed top 13 bits (of 32) from port B of cell Check.$flatten\dut.\dot.$sub$mxpair-reduce.sv:3377$1845 ($sub).
+Removed top 2 bits (of 9) from port B of cell Check.$flatten\dut.$eq$mxpair-reduce.sv:3480$1862 ($eq).
+Removed top 2 bits (of 9) from port B of cell Check.$flatten\dut.$eq$mxpair-reduce.sv:3478$1857 ($eq).
+Removed top 2 bits (of 9) from port B of cell Check.$flatten\dut.$eq$mxpair-reduce.sv:3478$1856 ($eq).
+Removed top 2 bits (of 9) from port B of cell Check.$flatten\dut.$eq$mxpair-reduce.sv:3477$1854 ($eq).
+Removed top 2 bits (of 9) from port B of cell Check.$flatten\dut.$eq$mxpair-reduce.sv:3477$1853 ($eq).
+Removed top 1 bits (of 19) from wire Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1802_Y.
+Removed top 1 bits (of 19) from wire Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3327$1803_Y.
+Removed top 1 bits (of 19) from wire Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3328$1805_Y.
+Removed top 1 bits (of 20) from wire Check.$flatten\dut.\dot.$and$mxpair-reduce.sv:3331$1807_Y.
+Removed top 1 bits (of 19) from wire Check.$flatten\dut.\dot.$or$mxpair-reduce.sv:3327$1804_Y.
+Removed top 3 bits (of 9) from wire Check.$ternary$mxpair-reduce.sv:3518$1904_Y.
+Removed top 3 bits (of 9) from wire Check.$ternary$mxpair-reduce.sv:3518$1905_Y.
+Removed top 3 bits (of 9) from wire Check.$ternary$mxpair-reduce.sv:3518$1906_Y.
+Removed top 3 bits (of 9) from wire Check.$ternary$mxpair-reduce.sv:3518$1910_Y.
+Removed top 3 bits (of 9) from wire Check.op.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Check..
+Removed 0 unused cells and 10 unused wires.
+<suppressed ~1 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Check.
+<suppressed ~17 debug messages>
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Check'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Check..
+Removed 3 unused cells and 14 unused wires.
+<suppressed ~6 debug messages>
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Printing statistics.
+
+=== Check ===
+
+   Number of wires:                467
+   Number of wire bits:           8551
+   Number of public wires:         363
+   Number of public wire bits:    7120
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                207
+     $add                           65
+     $and                           11
+     $dff                           32
+     $eq                            16
+     $logic_and                      1
+     $logic_not                      5
+     $logic_or                       8
+     $mux                           53
+     $not                            4
+     $or                             6
+     $xor                            6
+
+2.13. Executing CHECK pass (checking for obvious problems).
+Checking module Check...
+Found and reported 0 problems.
+
+3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Check..
+Removed 0 unused cells and 264 unused wires.
+<suppressed ~264 debug messages>
+
+4. Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up time step 1:
+Final constraint equation: { } = { }
+Imported 207 cells to SAT database.
+No constraints for initial state found.
+
+
+Setting up time step 2:
+Final constraint equation: { } = { }
+Imported 207 cells to SAT database.
+
+Setting up time step 3:
+Final constraint equation: { } = { }
+Imported 207 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+
+Setting up time step 4:
+Final constraint equation: { } = { }
+Imported 207 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+
+Solving problem with 112805 variables and 299790 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: c8db9d6874, CPU: user 4.20s system 0.06s, MEM: 108.84 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 84% 1x sat (3 sec), 3% 6x opt_clean (0 sec), ...

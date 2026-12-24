@@ -1,0 +1,12 @@
+unit,part,op,products,patterns,cycles,seconds,yosys_seconds,yosys_kib,python_kib
+mxpacked,product,130,32,131072,0,2.8178,2.67,64236,29352
+mxpacked,product,113,64,262144,0,4.5737,4.35,111264,43276
+mxpacked,product,110,32,131072,0,2.5129,2.36,62484,27972
+mxpacked,product,111,32,131072,0,2.4811,2.34,62936,32800
+mxpacked,product,112,32,131072,0,2.4105,2.27,62172,34884
+mxpacked,product,114,64,262144,0,4.1211,3.94,110952,46128
+mxpacked,product,131,32,131072,0,3.2712,3.07,63924,48452
+mxpacked,product,132,32,131072,0,3.0658,2.92,63696,48452
+mxpacked,join,all,0,0,0,2.4394,2.02,38440,13844
+mxpacked,reduce,all,0,0,4,6.0033,5.96,108676,13856
+mxpacked,compatibility,all,0,0,3,3.7973,3.76,62380,14368

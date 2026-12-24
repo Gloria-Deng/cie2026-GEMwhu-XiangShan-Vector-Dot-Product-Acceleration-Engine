@@ -1,0 +1,6 @@
+program,instructions,rows,initial,accumulate,signed_overflow,seconds,peak_kib
+pairedquiet-decoder-keys-pair48x2-ports.bin,6912,55296,1728,5184,0,0.496799,1904
+pairedquiet-decoder-keys-pair48x4-ports.bin,6912,55296,1728,5184,0,0.503452,1904
+pairedquiet-decoder-keys-dot48x2-ports.bin,13824,55296,3456,10368,0,0.512347,1904
+pairedquiet-decoder-keys-tile32-ports.bin,27648,110592,3456,24192,0,0.833702,1904
+pairedquiet-decoder-keys-direct32-ports.bin,27648,110592,3456,24192,0,0.837256,1904

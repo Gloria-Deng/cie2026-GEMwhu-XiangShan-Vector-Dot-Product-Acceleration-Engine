@@ -1,0 +1,8 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+original,32,64,27027,0x80000214,6996,5812,27466,22530,142.19,176152,fixed8-qkv32-original-xs.txt
+slide-vector,32,64,20691,0x80000214,6692,5104,21130,21507,129.52,176468,fixed8-qkv32-slide-vector-xs.txt
+slide-scalar,32,64,22419,0x80000214,7504,5615,22858,22830,145.88,176468,fixed8-qkv32-slide-scalar-xs.txt
+segment-vector,32,64,18387,0x80000214,182304,171177,18906,363714,2136.17,176468,fixed8-qkv32-segment-vector-xs.txt
+segment-scalar,32,64,20115,0x80000214,182698,171734,20634,364664,1710.71,176628,fixed8-qkv32-segment-scalar-xs.txt
+reuse4-rvv,32,64,9771,0x8000030c,8082,6316,10210,24107,102.33,177004,fixed8-qkv32-reuse4-rvv-xs.txt
+reuse4-vdot8,32,64,13949,0x8000037c,5976,4570,14388,20274,94.03,177004,fixed8-qkv32-reuse4-vdot8-xs.txt

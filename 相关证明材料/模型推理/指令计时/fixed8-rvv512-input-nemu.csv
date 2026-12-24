@@ -1,0 +1,3 @@
+document,method,inputs,outputs,first,last,proposals,accepted,rejected,prefill,decode,instructions,kv_bytes,decisions,ram,stack,seconds,tokens,pc
+once,group-rvv,2,1,2501,2501,0,0,0,3929356,40,3929396,27648,1,15144464,2080,1.063,2501,0x80000038
+once,tile-rvv,2,1,2501,2501,0,0,0,3370821,40,3370861,27648,1,15144464,2080,0.922,2501,0x80000038

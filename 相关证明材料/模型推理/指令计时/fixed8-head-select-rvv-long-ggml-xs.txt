@@ -1,0 +1,3 @@
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: HIT GOOD TRAP at pc = 0x80000ee8
+Core-0 instrCnt = 681,169, cycleCnt = 1,128,966, IPC = 0.603357

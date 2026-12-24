@@ -1,0 +1,2 @@
+task,rv64,custom,checked_words,same_as_rs1,same_as_rs2,keys,positions,kv_floats,seconds,peak_kib
+direct32,401572320,246587488,986349952,0,0,0,32,368640,784.39,235848

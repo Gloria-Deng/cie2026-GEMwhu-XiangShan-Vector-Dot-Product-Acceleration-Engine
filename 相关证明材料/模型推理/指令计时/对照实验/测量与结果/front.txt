@@ -1,0 +1,521 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv -D EIGHT_COLUMNS -D PACKED_OUTER front.sv; prep -flatten -top Symbolic; opt_clean -purge; sat -verify  -prove ok 1' --
+
+1. Executing Verilog-2005 frontend: front.sv
+Parsing SystemVerilog input from `front.sv' to AST representation.
+Generating RTLIL representation for module `\CompareUnit'.
+Generating RTLIL representation for module `\CompareDot'.
+Generating RTLIL representation for module `\Symbolic'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \Symbolic
+Used module:     \CompareDot
+Used module:         \CompareUnit
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \Symbolic
+Used module:     \CompareDot
+Used module:         \CompareUnit
+Removed 0 unused modules.
+Mapping positional arguments of cell Symbolic.dut (CompareDot).
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$front.sv:1175$310 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$51 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$48 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$45 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$42 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$39 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$36 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$33 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$30 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$27 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$24 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$21 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$18 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$15 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$12 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$9 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$7 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$6 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$5 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$4 in module CompareUnit.
+Marked 1 switch rules as full_case in process $proc$front.sv:0$2 in module CompareUnit.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 20 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 16 switches.
+<suppressed ~9 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\CompareUnit.$proc$front.sv:1175$310'.
+     1/19: $0\validS1[0:0]
+     2/19: $0\io_vd_groupedS2[0:0]
+     3/19: $0\io_vd_high_2[31:0]
+     4/19: $0\io_vd_high_prior_2[31:0]
+     5/19: $0\io_vd_high_1[31:0]
+     6/19: $0\io_vd_high_prior_1[31:0]
+     7/19: $0\io_vd_high_0[31:0]
+     8/19: $0\io_vd_high_prior[31:0]
+     9/19: $0\io_vd_low[31:0]
+    10/19: $0\io_vd_baseS1[31:0]
+    11/19: $0\groupedS1[0:0]
+    12/19: $0\pairs_7[16:0]
+    13/19: $0\pairs_6[16:0]
+    14/19: $0\pairs_5[16:0]
+    15/19: $0\pairs_4[16:0]
+    16/19: $0\pairs_3[16:0]
+    17/19: $0\pairs_2[16:0]
+    18/19: $0\pairs_1[16:0]
+    19/19: $0\pairs_0[16:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$51'.
+     1/1: $1\casez_tmp_18[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$48'.
+     1/1: $1\casez_tmp_17[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$45'.
+     1/1: $1\casez_tmp_16[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$42'.
+     1/1: $1\casez_tmp_15[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$39'.
+     1/1: $1\casez_tmp_14[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$36'.
+     1/1: $1\casez_tmp_13[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$33'.
+     1/1: $1\casez_tmp_12[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$30'.
+     1/1: $1\casez_tmp_11[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$27'.
+     1/1: $1\casez_tmp_10[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$24'.
+     1/1: $1\casez_tmp_9[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$21'.
+     1/1: $1\casez_tmp_8[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$18'.
+     1/1: $1\casez_tmp_7[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$15'.
+     1/1: $1\casez_tmp_6[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$12'.
+     1/1: $1\casez_tmp_5[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$9'.
+     1/1: $1\casez_tmp_4[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$7'.
+     1/1: $1\casez_tmp_3[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$6'.
+     1/1: $1\casez_tmp_2[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$5'.
+     1/1: $1\casez_tmp_1[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$4'.
+     1/1: $1\casez_tmp_0[7:0]
+Creating decoders for process `\CompareUnit.$proc$front.sv:0$2'.
+     1/1: $1\casez_tmp[7:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\CompareUnit.\casez_tmp_18' from process `\CompareUnit.$proc$front.sv:0$51'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_17' from process `\CompareUnit.$proc$front.sv:0$48'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_16' from process `\CompareUnit.$proc$front.sv:0$45'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_15' from process `\CompareUnit.$proc$front.sv:0$42'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_14' from process `\CompareUnit.$proc$front.sv:0$39'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_13' from process `\CompareUnit.$proc$front.sv:0$36'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_12' from process `\CompareUnit.$proc$front.sv:0$33'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_11' from process `\CompareUnit.$proc$front.sv:0$30'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_10' from process `\CompareUnit.$proc$front.sv:0$27'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_9' from process `\CompareUnit.$proc$front.sv:0$24'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_8' from process `\CompareUnit.$proc$front.sv:0$21'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_7' from process `\CompareUnit.$proc$front.sv:0$18'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_6' from process `\CompareUnit.$proc$front.sv:0$15'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_5' from process `\CompareUnit.$proc$front.sv:0$12'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_4' from process `\CompareUnit.$proc$front.sv:0$9'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_3' from process `\CompareUnit.$proc$front.sv:0$7'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_2' from process `\CompareUnit.$proc$front.sv:0$6'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_1' from process `\CompareUnit.$proc$front.sv:0$5'.
+No latch inferred for signal `\CompareUnit.\casez_tmp_0' from process `\CompareUnit.$proc$front.sv:0$4'.
+No latch inferred for signal `\CompareUnit.\casez_tmp' from process `\CompareUnit.$proc$front.sv:0$2'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\CompareUnit.\pairs_0' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$651' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_1' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$652' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_2' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$653' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_3' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$654' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_4' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$655' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_5' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$656' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_6' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$657' with positive edge clock.
+Creating register for signal `\CompareUnit.\pairs_7' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$658' with positive edge clock.
+Creating register for signal `\CompareUnit.\groupedS1' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$659' with positive edge clock.
+Creating register for signal `\CompareUnit.\validS1' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$660' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_baseS1' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$661' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_low' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$662' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_prior' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$663' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_0' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$664' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_prior_1' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$665' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_1' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$666' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_prior_2' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$667' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_high_2' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$668' with positive edge clock.
+Creating register for signal `\CompareUnit.\io_vd_groupedS2' using process `\CompareUnit.$proc$front.sv:1175$310'.
+  created $dff cell `$procdff$669' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `\CompareUnit.$proc$front.sv:1175$310'.
+Removing empty process `CompareUnit.$proc$front.sv:1175$310'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$51'.
+Removing empty process `CompareUnit.$proc$front.sv:0$51'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$48'.
+Removing empty process `CompareUnit.$proc$front.sv:0$48'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$45'.
+Removing empty process `CompareUnit.$proc$front.sv:0$45'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$42'.
+Removing empty process `CompareUnit.$proc$front.sv:0$42'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$39'.
+Removing empty process `CompareUnit.$proc$front.sv:0$39'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$36'.
+Removing empty process `CompareUnit.$proc$front.sv:0$36'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$33'.
+Removing empty process `CompareUnit.$proc$front.sv:0$33'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$30'.
+Removing empty process `CompareUnit.$proc$front.sv:0$30'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$27'.
+Removing empty process `CompareUnit.$proc$front.sv:0$27'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$24'.
+Removing empty process `CompareUnit.$proc$front.sv:0$24'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$21'.
+Removing empty process `CompareUnit.$proc$front.sv:0$21'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$18'.
+Removing empty process `CompareUnit.$proc$front.sv:0$18'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$15'.
+Removing empty process `CompareUnit.$proc$front.sv:0$15'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$12'.
+Removing empty process `CompareUnit.$proc$front.sv:0$12'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$9'.
+Removing empty process `CompareUnit.$proc$front.sv:0$9'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$7'.
+Removing empty process `CompareUnit.$proc$front.sv:0$7'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$6'.
+Removing empty process `CompareUnit.$proc$front.sv:0$6'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$5'.
+Removing empty process `CompareUnit.$proc$front.sv:0$5'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$4'.
+Removing empty process `CompareUnit.$proc$front.sv:0$4'.
+Found and cleaned up 1 empty switch in `\CompareUnit.$proc$front.sv:0$2'.
+Removing empty process `CompareUnit.$proc$front.sv:0$2'.
+Cleaned up 25 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Symbolic.
+<suppressed ~17 debug messages>
+Optimizing module CompareDot.
+<suppressed ~2 debug messages>
+Optimizing module CompareUnit.
+<suppressed ~23 debug messages>
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module CompareDot.
+Deleting now unused module CompareUnit.
+<suppressed ~2 debug messages>
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Symbolic.
+<suppressed ~1 debug messages>
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Symbolic..
+Removed 88 unused cells and 484 unused wires.
+<suppressed ~116 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module Symbolic...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Symbolic.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Symbolic'.
+<suppressed ~129 debug messages>
+Removed a total of 43 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Symbolic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~135 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Symbolic.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Symbolic'.
+<suppressed ~108 debug messages>
+Removed a total of 36 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Symbolic..
+Removed 0 unused cells and 60 unused wires.
+<suppressed ~6 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Symbolic.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Symbolic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~115 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Symbolic.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Symbolic'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Symbolic..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Symbolic.
+
+2.7.14. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$515 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$513).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$519 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$517).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$523 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$521).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$527 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$525).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$531 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$529).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$535 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$533).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$539 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$537).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$543 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$541).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$547 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$545).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$551 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$549).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$555 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$553).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$559 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$557).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$563 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$561).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$567 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$565).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$571 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$569).
+Removed top 28 address bits (of 32) from memory init port Symbolic.$flatten\dut.\dot.$auto$mem.cc:319:emit$575 ($flatten\dut.\dot.$auto$proc_rom.cc:150:do_switch$573).
+Removed top 1 bits (of 2) from port B of cell Symbolic.$eq$front.sv:1296$364 ($eq).
+Removed top 7 bits (of 9) from mux cell Symbolic.$ternary$front.sv:1296$365 ($mux).
+Removed top 7 bits (of 9) from mux cell Symbolic.$ternary$front.sv:1296$366 ($mux).
+Converting cell Symbolic.$sub$front.sv:1303$368 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$368 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$368 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$376 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$377 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$377 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$377 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$385 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$386 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$386 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$386 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$394 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$395 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$395 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$395 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$403 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$404 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$404 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$404 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$412 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$413 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$413 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$413 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$421 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$422 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$422 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$422 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$430 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$431 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$431 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$431 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$439 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$440 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$440 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$440 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$448 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$449 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$449 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$449 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$457 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$458 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$458 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$458 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$466 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$467 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$467 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$467 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$475 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$476 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$476 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$476 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$484 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$485 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$485 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$485 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$493 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$494 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$494 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$494 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$502 ($add).
+Converting cell Symbolic.$sub$front.sv:1303$503 ($sub) from signed to unsigned.
+Removed top 1 bits (of 5) from port A of cell Symbolic.$sub$front.sv:1303$503 ($sub).
+Removed top 1 bits (of 5) from port B of cell Symbolic.$sub$front.sv:1303$503 ($sub).
+Removed top 2 bits (of 16) from port Y of cell Symbolic.$add$front.sv:1309$511 ($add).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:776$65 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:798$79 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:822$93 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:846$107 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:870$121 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:894$135 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:918$149 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:942$163 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:968$178 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:994$193 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:1020$208 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:1046$223 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:1072$238 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:1098$253 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:1124$268 ($mux).
+Removed top 1 bits (of 16) from mux cell Symbolic.$flatten\dut.\dot.$ternary$front.sv:1150$283 ($mux).
+Removed top 1 bits (of 2) from port B of cell Symbolic.$flatten\dut.\dot.$procmux$633_CMP0 ($eq).
+Removed top 2 bits (of 9) from port B of cell Symbolic.$flatten\dut.$eq$front.sv:1267$345 ($eq).
+Removed top 2 bits (of 9) from port B of cell Symbolic.$flatten\dut.$eq$front.sv:1265$340 ($eq).
+Removed top 2 bits (of 9) from port B of cell Symbolic.$flatten\dut.$eq$front.sv:1265$339 ($eq).
+Removed top 2 bits (of 9) from port B of cell Symbolic.$flatten\dut.$eq$front.sv:1264$337 ($eq).
+Removed top 2 bits (of 9) from port B of cell Symbolic.$flatten\dut.$eq$front.sv:1264$336 ($eq).
+Removed top 7 bits (of 9) from wire Symbolic.$ternary$front.sv:1296$365_Y.
+Removed top 7 bits (of 9) from wire Symbolic.op.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Symbolic..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Symbolic.
+<suppressed ~189 debug messages>
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Symbolic'.
+<suppressed ~144 debug messages>
+Removed a total of 48 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Symbolic..
+Removed 19 unused cells and 186 unused wires.
+<suppressed ~38 debug messages>
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Printing statistics.
+
+=== Symbolic ===
+
+   Number of wires:                282
+   Number of wire bits:           4353
+   Number of public wires:         276
+   Number of public wire bits:    4339
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                168
+     $add                           32
+     $eq                             4
+     $logic_not                      2
+     $mul                           64
+     $mux                           14
+     $not                           32
+     $pmux                           4
+     $sub                           16
+
+2.13. Executing CHECK pass (checking for obvious problems).
+Checking module Symbolic...
+Found and reported 0 problems.
+
+3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Symbolic..
+Removed 0 unused cells and 122 unused wires.
+<suppressed ~122 debug messages>
+
+4. Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 168 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+
+Solving problem with 107331 variables and 318411 clauses..

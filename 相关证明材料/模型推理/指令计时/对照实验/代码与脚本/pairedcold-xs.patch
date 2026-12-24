@@ -1,0 +1,286 @@
+--- a/src/main/scala/vdot/VDotAccUnit.scala
++++ b/src/main/scala/vdot/VDotAccUnit.scala
+@@ -12,9 +12,13 @@
+                   packedQ4: Boolean = false, packedIQ4: Boolean = false,
+                   ternary: Option[TernaryProduct.Value] = None,
+                   isolateOperands: Boolean = false, groupedQ8: Boolean = false,
+-                  groupedDot4a: Boolean = false) extends Module {
++                  groupedDot4a: Boolean = false,
++                  quietScalar: Boolean = false, quietTable: Boolean = false,
++                  foldRows: Boolean = false, pairTree: Int = 0, carryMode: Int = 0, eightMode: Int = 0, twoPositions: Int = 0) extends Module {
+   require(!(groupedQ8 || groupedDot4a) || ternary.isEmpty)
+   require(!(groupedQ8 && groupedDot4a))
++  require(!quietScalar || groupedQ8)
++  require(!foldRows || (groupedQ8 && earlyPairSum && carrySaveReduction))
+ 
+   val io = IO(new Bundle {
+     val fire = Input(Bool())
+@@ -28,6 +32,8 @@
+     val highNibble = if (packedQ4 || packedIQ4) Some(Input(Bool())) else None
+     val pairIndex = if (ternary.nonEmpty) Some(Input(UInt(2.W))) else None
+     val grouped = if (groupedQ8) Some(Input(Bool())) else None
++    val dual = if (twoPositions != 0) Some(Input(Bool())) else None
++    val eight = if (eightMode != 0) Some(Input(Bool())) else None
+     val groupIndex = if (groupedQ8) Some(Input(UInt(2.W))) else None
+     val groupOldVd = if (groupedQ8 || groupedDot4a) Some(Input(UInt(128.W))) else None
+     val dot4a = if (groupedDot4a) Some(Input(Bool())) else None
+@@ -46,6 +52,31 @@
+   private val iq4Values = if (packedIQ4) Some(VecInit(
+     Seq(-127, -104, -83, -65, -49, -35, -22, -10, 1, 13, 25, 38, 53, 69, 89, 113).map(_.S(8.W))
+   )) else None
++  // Radix-4 digits select 0, +/-x or +/-2x. Carry from the low nibble is
++  // required only for an unsplit byte. Both positions have identical digits.
++  private def digit(w: UInt, prev: Bool, x: SInt): (SInt,Bool) = {
++    val once = w(0) ^ prev
++    val twice = !once && (w(1) ^ w(0))
++    val neg = w(1)
++    if (twoPositions >= 5) {
++      val mag = Mux(once, x.pad(9), Mux(twice, x << 1, 0.S(9.W)))
++      ((mag.asUInt ^ Fill(9,neg)).asSInt,neg)
++    } else {
++      val direct = x.pad(9)
++      val selected = Mux(neg, -direct, direct)
++      (Mux(once, selected.pad(10), Mux(twice, selected << 1, 0.S(10.W))),false.B)
++    }
++  }
++  private def radix4(w: UInt, x: SInt, prev: Bool): SInt = {
++    val (bottom,n0) = digit(w(1,0),prev,x)
++    val (top,n1) = digit(w(3,2),w(1),x)
++    if (twoPositions >= 5) {
++      val add = Cat(top.asUInt, false.B, n0).asSInt
++      bottom.pad(12) + add.pad(12) + Cat(0.U(9.W), n1, 0.U(2.W)).asSInt
++    } else {
++      bottom.pad(12) + (top << 2)
++    }
++  }
+   private def integerProduct(index: Int): SInt = {
+     val weight = if (packedQ4 || packedIQ4) {
+       val raw = a(index).asUInt
+@@ -54,12 +85,35 @@
+         // Q4_0 stores n + 8. Flip bit 3 and sign-extend to recover n.
+         Mux(io.q4.get, (nibble ^ 8.U(4.W)).asSInt.pad(8), a(index))
+       } else a(index)
+-      if (packedIQ4) Mux(io.iq4.get, iq4Values.get(nibble), linear) else linear
++      if (packedIQ4) {
++        val address = if (quietTable) Mux(io.iq4.get, nibble, 0.U(4.W)) else nibble
++        Mux(io.iq4.get, iq4Values.get(address), linear)
++      } else linear
+     } else a(index)
+     val enabledA = if (index < 8) weight else Mux(io.useUpper, weight, 0.S(8.W))
+     if (groupedQ8) {
+       val activation = Mux(io.grouped.get, groupActivation.get(index % 4), b(index))
+-      enabledA * activation
++      if (eightMode == 0) enabledA * activation
++      else {
++        val wide = io.eight.get
++        val other = Mux(io.groupIndex.get(1), b(12 + index % 4), b(4 + index % 4))
++        val raw = enabledA.asUInt
++        // In ordinary byte mode the high nibble is signed and the low nibble unsigned.
++        // In eight-column mode both nibbles use the Q4_0 bias.
++        val low = Cat(wide && !raw(3), raw(3) ^ wide, raw(2, 0)).asSInt
++        val high = Cat(raw(7) ^ wide, raw(6, 4)).asSInt
++        if (eightMode == 1) {
++          val full = Mux(wide, low.pad(8), enabledA) * activation
++          val extra = high * Mux(wide, other, 0.S(8.W))
++          full + extra.pad(16)
++        } else {
++          val rhs = Mux(wide, other, activation)
++          val first = if (twoPositions < 4 || twoPositions == 8) low * activation else radix4(low.asUInt, activation, false.B)
++          val second = if (twoPositions < 4 || twoPositions == 8) high * rhs else radix4(high.asUInt, rhs, !wide && raw(3))
++          val shifted = Mux(wide, second.pad(16), second << 4)
++          first.pad(16) + shifted
++        }
++      }
+     } else if (groupedDot4a) {
+       val lhs = Cat(enabledA(7) && !io.unsignedVs1.get, enabledA.asUInt).asSInt
+       val rhs = Cat(b(index)(7) && !io.unsignedVs2.get, b(index).asUInt).asSInt
+@@ -106,10 +160,15 @@
+   // Flipping eight 17-bit sign bits adds 8 * 2^16 to the unsigned reduction.
+   // Apply the opposite constant to the old destination before the pipeline register.
+   private val initialAddend = if (carrySaveReduction) addend - (1 << 19).U else addend
+-  private val addendS1 = RegEnable(initialAddend, io.fire)
++  private val scalarFire = if (quietScalar) io.fire && !io.grouped.get else io.fire
++  private val addendS1 = RegEnable(initialAddend, scalarFire)
++  private val grouped = if (groupedQ8) io.grouped.get else if (groupedDot4a) io.dot4a.get else false.B
++  private val groupedS1 = if (groupedQ8 || groupedDot4a) RegEnable(grouped, io.fire) else false.B
+   private val validS1 = RegNext(io.fire, false.B)
+   // The legacy signed products fit the existing 17-bit pair reduction.
+-  private val scalarPairs = if (groupedDot4a) pairs.toSeq.map(_(16, 0).asSInt) else pairs.toSeq
++  private val scalarPairs = if (groupedDot4a) pairs.toSeq.map(_(16, 0).asSInt)
++    else if (quietScalar) pairs.toSeq.map(pair => Mux(groupedS1, 0.S(17.W), pair))
++    else pairs.toSeq
+ 
+   // Each eight-lane bank sums exactly in 19 signed bits.
+   private def reduceBank(bank: Seq[SInt]): UInt = {
+@@ -139,11 +198,93 @@
+ 
+   // Discard the carry out to implement the 32-bit wrapping accumulator.
+   private val compressed = compress(sums(0), sums(1), addendS1)
+-  private val result = RegEnable(compressed(0) + compressed(1), validS1)
++  private val writeScalar = if (quietScalar) validS1 && !groupedS1 else validS1
++  private val result = RegEnable(compressed(0) + compressed(1), writeScalar)
+   private val scalarResult = Cat(0.U(96.W), result)
+-  io.vd := (if (groupedQ8 || groupedDot4a) {
+-    val grouped = if (groupedQ8) io.grouped.get else io.dot4a.get
+-    val groupedS1 = RegEnable(grouped, io.fire)
++  // The 32-bit contribution from row zero and its destination are shared.
++  // The original fold biases rows 1..3. Split-carry modes bias row zero as well.
++  // All terms at the second position share the raw Q4_0 codes with position zero.
++  // The first pair of nibbles and the next pair combine before the S1 register.
++  private def secondPosition(): Vec[SInt] = {
++    val high = Seq.tabulate(8) { i =>
++      if (twoPositions == 1) b(i + 8) else Mux(io.dual.get, b(i + 8), 0.S(8.W))
++    }
++    val lanes = Seq.tabulate(16) { i =>
++      val bits = a(i).asUInt
++      // Zero x alone leaves one's-complement digits switching. Clamp only
++      // the two sign controls per nibble, or every input for comparison.
++      val byte = if (twoPositions == 6) Mux(io.dual.get,bits,"h88".U(8.W))
++                 else if (twoPositions >= 7) Mux(io.dual.get,bits,(bits & "h55".U(8.W)) | "h88".U(8.W))
++                 else bits
++      val lo = (byte(3, 0) ^ 8.U(4.W)).asSInt
++      val hi = (byte(7, 4) ^ 8.U(4.W)).asSInt
++      if (twoPositions <= 2) (lo * high(i % 4)) +& (hi * high(4 + i % 4))
++      else radix4(lo.asUInt, high(i % 4),false.B) +& radix4(hi.asUInt, high(4 + i % 4),false.B)
++    }
++    RegEnable(sumPairs(lanes), io.fire && io.dual.get)
++  }
++
++  private def foldFour(): UInt = {
++    val dots = Seq.tabulate(4)(i => pairs(2 * i) +& pairs(2 * i + 1))
++    val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
++    val base = if (pairTree == 1) {
++      Mux(grouped, old(0), addend) - (1 << 19).U
++    } else if (pairTree == 2 || carryMode > 0) {
++      Mux(grouped, old(0) - (1 << 17).U, addend - (1 << 19).U)
++    } else Mux(grouped, old(0), addend - (3 << 17).U)
++    val baseS1 = RegEnable(base, io.fire)
++    val first = if (pairTree == 0) {
++      val side = dots.tail.map(dot =>
++        Mux(groupedS1, 0.U(20.W), (dot.asUInt ^ (1 << 17).U).pad(20)))
++      val extra = compress(side(0), side(1), side(2))
++      val head = if (carryMode == 0) dots.head.pad(32).asUInt
++                 else (dots.head.asUInt ^ (1 << 17).U).pad(32)
++      compress(extra(0).pad(32), extra(1).pad(32), head)
++    } else {
++      // Bias every 17-bit signed pair by 2^16. Eight terms fit in 20 bits.
++      val biased = pairs.toSeq.map(p => (p.asUInt ^ (1 << 16).U).pad(20))
++      val tail = if (pairTree == 1) {
++        biased.drop(2).map(v => Mux(groupedS1, (1 << 16).U(20.W), v))
++      } else {
++        reduceCarries(biased.drop(2)).map(v => Mux(groupedS1, 0.U(20.W), v))
++      }
++      reduceCarries(biased.take(2) ++ tail).map(_.pad(32))
++    }
++    val nextLow = if (carryMode < 2) {
++      val last = compress(first(0), first(1), baseS1)
++      last(0) + last(1)
++    } else {
++      // All signed contributions are biased. Their total fits in 20 unsigned bits.
++      // The low 20 bits of the base can contribute at most one carry to bit 20.
++      val side = compress(first(0)(19,0).pad(21), first(1)(19,0).pad(21), baseS1(19,0).pad(21))
++      val sum = if (carryMode == 2) side(0) + side(1) else {
++        val bottom = side(0)(9,0) +& side(1)(9,0)
++        val top0 = side(0)(20,10) + side(1)(20,10)
++        val top1 = side(0)(20,10) + side(1)(20,10) + 1.U
++        Cat(Mux(bottom(10), top1, top0), bottom(9,0))
++      }
++      val upper = baseS1(31,20)
++      Cat(Mux(sum(20), upper + 1.U, upper), sum(19,0))
++    }
++    val sidePrior = Seq.tabulate(3)(i => RegEnable(old(i + 1), io.fire && grouped))
++    val next = nextLow +: sidePrior.zip(dots.tail).map { case (prev,v) => prev + v.pad(32).asUInt }
++    val write = if (twoPositions == 0) next else {
++      val more = secondPosition()
++      val other = Seq.tabulate(4)(i => more(2*i) +& more(2*i+1))
++      val prior = Cat(sidePrior.reverse :+ baseS1).asTypeOf(Vec(8,UInt(16.W)))
++      val result = (dots ++ other).zipWithIndex.map { case (v,i) =>
++        prior(i) + v.pad(16).asUInt(15,0)
++      }
++      val packed = Cat(result.reverse).asTypeOf(Vec(4,UInt(32.W)))
++      val dualS1 = RegEnable(io.dual.get, io.fire)
++      next.zipWithIndex.map { case (word,i) => Mux(dualS1, packed(i), word) }
++    }
++    val low = RegEnable(write.head, validS1)
++    val high = write.tail.map(v => RegEnable(v, validS1 && groupedS1))
++    val groupedS2 = RegEnable(groupedS1, validS1)
++    Cat(Mux(groupedS2, Cat(high.reverse), 0.U(96.W)), low)
++  }
++  io.vd := (if (foldRows) foldFour() else if (groupedQ8 || groupedDot4a) {
+     val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
+     val oldS1 = RegEnable(old, io.fire && grouped)
+     val groupedResult = RegEnable(VecInit(Seq.tabulate(4) { row =>
+--- a/src/main/scala/xiangshan/backend/decode/Instructions.scala
++++ b/src/main/scala/xiangshan/backend/decode/Instructions.scala
+@@ -35,6 +35,11 @@
+   def VDOT4ACC2_VV = BitPat("b001010???????????010?????0001011")
+   def VDOT4ACC3_VV = BitPat("b001011???????????010?????0001011")
+   def VDOT4INIT_VV = BitPat("b001100???????????010?????0001011")
++  def VDOT48PAIRINIT_VV = BitPat("b011011???????????010?????0001011")
++  def VDOT48PAIRACC_VV = BitPat("b011100???????????010?????0001011")
++  def VDOT48INIT_VV = BitPat("b011000???????????010?????0001011")
++  def VDOT48HI_VV = BitPat("b011001???????????010?????0001011")
++  def VDOT48LO_VV = BitPat("b011010???????????010?????0001011")
+   def VDOT4Q0_VV = BitPat("b010000???????????010?????0001011")
+   def VDOT4Q1_VV = BitPat("b010001???????????010?????0001011")
+   def VDOT4Q2_VV = BitPat("b010010???????????010?????0001011")
+--- a/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
++++ b/src/main/scala/xiangshan/backend/decode/VecDecoder.scala
+@@ -449,6 +449,11 @@
+     VDOT4ACC2_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc2_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4ACC3_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc3_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4INIT_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4init_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT48PAIRINIT_VV -> OPMVV(T, FuType.vdot, VdotType.vdot48pairinit_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT48PAIRACC_VV -> OPMVV(T, FuType.vdot, VdotType.vdot48pairacc_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT48INIT_VV -> OPMVV(T, FuType.vdot, VdotType.vdot48init_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT48HI_VV -> OPMVV(T, FuType.vdot, VdotType.vdot48hi_vv, F, T, F, UopSplitType.VEC_VVV),
++    VDOT48LO_VV -> OPMVV(T, FuType.vdot, VdotType.vdot48lo_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4Q0_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q0_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4Q1_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q1_vv, F, T, F, UopSplitType.VEC_VVV),
+     VDOT4Q2_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4q2_vv, F, T, F, UopSplitType.VEC_VVV),
+--- a/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
++++ b/src/main/scala/xiangshan/backend/fu/wrapper/VDotU.scala
+@@ -47,13 +47,19 @@
+   def vdot4q5_vv = "b100001101".U
+   def vdot4q6_vv = "b100001110".U
+   def vdot4q7_vv = "b100001111".U
++  def vdot48pairinit_vv = "b100010011".U
++  def vdot48pairacc_vv = "b100010100".U
++  def isDual(op: UInt): Bool = op === vdot48pairinit_vv || op === vdot48pairacc_vv
++  def vdot48init_vv = "b100010000".U
++  def vdot48hi_vv = "b100010001".U
++  def vdot48lo_vv = "b100010010".U
+   def isGrouped(fuOpType: UInt): Bool = fuOpType(8)
+   def isVdot(fuOpType: UInt): Bool = fuOpType === vdot_vv
+   def isVdotAcc(fuOpType: UInt): Bool = fuOpType === vdotacc_vv
+   def isQ4(fuOpType: UInt): Bool = fuOpType === vdotq4lo_vv || fuOpType === vdotq4hi_vv
+   def isIQ4(fuOpType: UInt): Bool = fuOpType === vdotiq4lo_vv || fuOpType === vdotiq4hi_vv
+   def isPacked(fuOpType: UInt): Bool = isQ4(fuOpType) || isIQ4(fuOpType)
+-  def accumulates(fuOpType: UInt): Bool = isVdotAcc(fuOpType) || isPacked(fuOpType) || (isGrouped(fuOpType) && Mux(fuOpType(3), fuOpType(2, 0).orR, !fuOpType(2)))
++  def accumulates(fuOpType: UInt): Bool = isVdotAcc(fuOpType) || isPacked(fuOpType) || (isGrouped(fuOpType) && Mux(fuOpType(4), Mux(isDual(fuOpType), fuOpType === vdot48pairacc_vv, fuOpType(1, 0).orR), Mux(fuOpType(3), fuOpType(2, 0).orR, !fuOpType(2))))
+ }
+ 
+ class VDotU(cfg: FuConfig)(implicit p: Parameters) extends VecPipedFuncUnit(cfg) {
+@@ -62,7 +68,8 @@
+     "VDotU OpType not supported")
+ 
+   private val dot = Module(new VDotAccUnit(
+-    earlyPairSum = true, carrySaveReduction = true, packedQ4 = true, packedIQ4 = true, groupedQ8 = true))
++    earlyPairSum = true, carrySaveReduction = true, packedQ4 = true, packedIQ4 = true, groupedQ8 = true,
++    quietTable = true, foldRows = true, eightMode = 2, twoPositions = 6))
+   private val isAcc = VdotType.accumulates(fuOpType)
+   dot.io.fire := io.in.valid
+   dot.io.vs1 := vs1
+@@ -70,7 +77,11 @@
+   dot.io.oldVd := oldVd(31, 0)
+   dot.io.accumulate := isAcc
+   dot.io.grouped.get := isGrouped
+-  dot.io.groupIndex.get := fuOpType(1, 0)
++  private val eight = isGrouped && fuOpType(4)
++  private val dual = VdotType.isDual(fuOpType)
++  dot.io.dual.get := dual
++  dot.io.eight.get := eight
++  dot.io.groupIndex.get := Mux(eight, chisel3.util.Cat(fuOpType(0) && !dual, 0.U(1.W)), fuOpType(1, 0))
+   dot.io.groupOldVd.get := oldVd
+   dot.io.useUpper := isGrouped || (isAcc && vl === 16.U)
+   private val direct = isGrouped && fuOpType(3)

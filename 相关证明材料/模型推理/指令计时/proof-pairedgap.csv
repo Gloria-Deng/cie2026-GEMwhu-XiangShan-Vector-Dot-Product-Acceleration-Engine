@@ -1,0 +1,8 @@
+unit,part,op,products,patterns,cycles,seconds,yosys_seconds,yosys_kib,python_kib
+pairedgap,product,110,32,131072,0,2.7547,2.60,62924,27732
+pairedgap,product,111,32,131072,0,2.4448,2.31,62732,33012
+pairedgap,product,112,32,131072,0,2.7857,2.65,63244,35380
+pairedgap,product,113,64,262144,0,3.9912,3.83,112136,45944
+pairedgap,product,114,64,262144,0,5.8745,5.59,113012,56216
+pairedgap,join,all,0,0,0,1.9654,1.66,35752,13600
+pairedgap,reduce,all,0,0,4,5.3028,5.26,107804,13856

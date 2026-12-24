@@ -1,0 +1,17 @@
+name,kind,cases,bytes,assembled_equal,pc,difftest,instructions,cycles,seconds,peak_kib,source
+illegal_mask,illegal,1,96,,0x8000005c,1,25907,30200,240.52,151400,fixed8-illegal_mask-xs.txt
+corpus_vl8_ta1,functional,939,1093680,,0x80000088,1,170887,217800,1873.37,151400,fixed8-corpus_vl8_ta1-xs.txt
+scope_vl0_ta0,functional,171,1056816,,0x80000088,1,51834,64200,686.99,151400,fixed8-scope_vl0_ta0-xs.txt
+scope_vl1_ta1,functional,171,1056816,,0x80000088,1,51834,64200,500.90,151400,fixed8-scope_vl1_ta1-xs.txt
+scope_vl4_ta0,functional,171,1056816,,0x80000088,1,51834,64200,451.96,151400,fixed8-scope_vl4_ta0-xs.txt
+scope_vl8_ta0,functional,171,1056816,,0x80000088,1,51834,64200,382.94,151400,fixed8-scope_vl8_ta0-xs.txt
+scope_vl16_ta1,functional,171,1056816,,0x80000088,1,51834,64200,320.01,151400,fixed8-scope_vl16_ta1-xs.txt
+alias_v0,functional,171,1056816,,0x80000088,1,51902,64200,394.19,151400,fixed8-alias_v0-xs.txt
+alias_v8,functional,171,1056816,,0x80000088,1,51834,64200,398.36,151400,fixed8-alias_v8-xs.txt
+alias_v9,functional,171,1056816,,0x80000088,1,51834,64200,340.86,151400,fixed8-alias_v9-xs.txt
+vadd_full_register,vadd,11,1049136,,0x80000088,1,27304,32200,155.97,151400,fixed8-vadd_full_register-xs.txt
+illegal_sew,illegal,1,96,,0x8000005c,1,25907,30200,158.38,151428,fixed8-illegal_sew-xs.txt
+illegal_lmul,illegal,1,96,,0x8000005c,1,25907,30200,150.22,151428,fixed8-illegal_lmul-xs.txt
+illegal_fractional_lmul,illegal,1,96,,0x8000005c,1,25907,30200,160.18,151428,fixed8-illegal_fractional_lmul-xs.txt
+illegal_restart,illegal,1,104,,0x80000064,1,25877,30200,149.17,151428,fixed8-illegal_restart-xs.txt
+illegal_vill,illegal,1,96,,0x8000005c,1,25907,30200,162.25,151428,fixed8-illegal_vill-xs.txt

@@ -1,0 +1,2 @@
+task,rv64,custom,checked_words,same_as_rs1,same_as_rs2,keys,positions,kv_floats,seconds,peak_kib
+pairedgap-decoder-dot48-tail64,282139727,127134832,508539328,0,0,0,32,368640,729.721,214792

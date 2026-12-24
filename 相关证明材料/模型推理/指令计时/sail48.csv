@@ -1,0 +1,6 @@
+program,instructions,rows,initial,accumulate,signed_overflow,seconds,peak_kib
+widesplit-keys-dot48-ports.bin,13824,55296,3456,10368,0,0.563841,1864
+widesplit-keys-dot48x2-ports.bin,13824,55296,3456,10368,0,0.565170,1864
+widesplit-keys-dot48x4-ports.bin,13824,55296,3456,10368,0,0.573733,1864
+widesplit-keys-tile32-ports.bin,27648,110592,3456,24192,0,0.915247,1864
+widesplit-keys-direct32-ports.bin,27648,110592,3456,24192,0,0.933651,1864

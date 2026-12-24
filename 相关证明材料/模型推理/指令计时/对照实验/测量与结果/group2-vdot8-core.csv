@@ -1,0 +1,2 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+group2-vdot8,32,64,13229,0x80000368,6423,3929,13668,20075,252.08,152500,group2-vdot8-xs.txt

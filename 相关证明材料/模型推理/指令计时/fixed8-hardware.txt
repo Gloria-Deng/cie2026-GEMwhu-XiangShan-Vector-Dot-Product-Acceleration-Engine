@@ -1,0 +1,15 @@
+        ExeUnitParams("VFEX0", Seq(VfmaCfg, VialuCfg, VimacCfg, VppuCfg, VdotCfg), Seq(VfWB(port = 0, 0), V0WB(port = 0, 0)), Seq(Seq(VfRD(0, 0)), Seq(VfRD(1, 0)), Seq(VfRD(2, 0)), Seq(V0RD(0, 0)), Seq(VlRD(0, 0)))),
+        ExeUnitParams("VFEX2", Seq(VfmaCfg, VialuCfg, VdotCfg), Seq(VfWB(port = 1, 0), V0WB(port = 1, 0)), Seq(Seq(VfRD(3, 0)), Seq(VfRD(4, 0)), Seq(VfRD(5, 0)), Seq(V0RD(1, 0)), Seq(VlRD(1, 0)))),
+        Seq("VFEX0", "VFEX2") ->
+        Seq("VFEX0", "VFEX1", "VFEX2", "VFEX3", "VFEX4")
+  val singleVdot = decodedInst.fuType === FuType.vdot.U &&
+    (VdotType.isVdot(vdotOp) || VdotType.isVdotAcc(vdotOp) || VdotType.isPacked(vdotOp)) &&
+    !io.enq.vtype.illegal && io.enq.vtype.vsew === 0.U && io.enq.vtype.vlmul === 0.U &&
+    inst.VM === 1.U && io.enq.vstart === 0.U
+  io.deq.isComplex := uopInfoGen.io.out.isComplex && !singleVdot
+    VDOT4ACC0_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc0_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOT4ACC1_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc1_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOT4ACC2_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc2_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOT4ACC3_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4acc3_vv, F, T, F, UopSplitType.VEC_VVV),
+    VDOT4INIT_VV -> OPMVV(T, FuType.vdot, VdotType.vdot4init_vv, F, T, F, UopSplitType.VEC_VVV),
+    earlyPairSum = true, carrySaveReduction = true, packedQ4 = true, packedIQ4 = true, groupedQ8 = true))

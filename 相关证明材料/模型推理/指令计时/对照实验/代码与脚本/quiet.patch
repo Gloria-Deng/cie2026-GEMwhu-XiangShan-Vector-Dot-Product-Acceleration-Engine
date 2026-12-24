@@ -1,0 +1,59 @@
+--- a/vdot/src/vdot/VDotAccUnit.scala
++++ b/vdot/src/vdot/VDotAccUnit.scala
+@@ -12,9 +12,11 @@
+                   packedQ4: Boolean = false, packedIQ4: Boolean = false,
+                   ternary: Option[TernaryProduct.Value] = None,
+                   isolateOperands: Boolean = false, groupedQ8: Boolean = false,
+-                  groupedDot4a: Boolean = false) extends Module {
++                  groupedDot4a: Boolean = false,
++                  quietScalar: Boolean = false, quietTable: Boolean = false) extends Module {
+   require(!(groupedQ8 || groupedDot4a) || ternary.isEmpty)
+   require(!(groupedQ8 && groupedDot4a))
++  require(!quietScalar || groupedQ8)
+ 
+   val io = IO(new Bundle {
+     val fire = Input(Bool())
+@@ -54,7 +56,10 @@
+         // Q4_0 stores n + 8. Flip bit 3 and sign-extend to recover n.
+         Mux(io.q4.get, (nibble ^ 8.U(4.W)).asSInt.pad(8), a(index))
+       } else a(index)
+-      if (packedIQ4) Mux(io.iq4.get, iq4Values.get(nibble), linear) else linear
++      if (packedIQ4) {
++        val address = if (quietTable) Mux(io.iq4.get, nibble, 0.U(4.W)) else nibble
++        Mux(io.iq4.get, iq4Values.get(address), linear)
++      } else linear
+     } else a(index)
+     val enabledA = if (index < 8) weight else Mux(io.useUpper, weight, 0.S(8.W))
+     if (groupedQ8) {
+@@ -106,10 +111,15 @@
+   // Flipping eight 17-bit sign bits adds 8 * 2^16 to the unsigned reduction.
+   // Apply the opposite constant to the old destination before the pipeline register.
+   private val initialAddend = if (carrySaveReduction) addend - (1 << 19).U else addend
+-  private val addendS1 = RegEnable(initialAddend, io.fire)
++  private val scalarFire = if (quietScalar) io.fire && !io.grouped.get else io.fire
++  private val addendS1 = RegEnable(initialAddend, scalarFire)
++  private val grouped = if (groupedQ8) io.grouped.get else if (groupedDot4a) io.dot4a.get else false.B
++  private val groupedS1 = if (groupedQ8 || groupedDot4a) RegEnable(grouped, io.fire) else false.B
+   private val validS1 = RegNext(io.fire, false.B)
+   // The legacy signed products fit the existing 17-bit pair reduction.
+-  private val scalarPairs = if (groupedDot4a) pairs.toSeq.map(_(16, 0).asSInt) else pairs.toSeq
++  private val scalarPairs = if (groupedDot4a) pairs.toSeq.map(_(16, 0).asSInt)
++    else if (quietScalar) pairs.toSeq.map(pair => Mux(groupedS1, 0.S(17.W), pair))
++    else pairs.toSeq
+ 
+   // Each eight-lane bank sums exactly in 19 signed bits.
+   private def reduceBank(bank: Seq[SInt]): UInt = {
+@@ -139,11 +149,10 @@
+ 
+   // Discard the carry out to implement the 32-bit wrapping accumulator.
+   private val compressed = compress(sums(0), sums(1), addendS1)
+-  private val result = RegEnable(compressed(0) + compressed(1), validS1)
++  private val writeScalar = if (quietScalar) validS1 && !groupedS1 else validS1
++  private val result = RegEnable(compressed(0) + compressed(1), writeScalar)
+   private val scalarResult = Cat(0.U(96.W), result)
+   io.vd := (if (groupedQ8 || groupedDot4a) {
+-    val grouped = if (groupedQ8) io.grouped.get else io.dot4a.get
+-    val groupedS1 = RegEnable(grouped, io.fire)
+     val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
+     val oldS1 = RegEnable(old, io.fire && grouped)
+     val groupedResult = RegEnable(VecInit(Seq.tabulate(4) { row =>

@@ -1,0 +1,3 @@
+method,case,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+block32-vdot8,once,8710788,5996749,130404,121337,4177,265336,4419737,2185237,256425,247747,72612,61287,524824,526104,fixed8-block-block32-vdot8-events.txt
+block32-rvv,once,6599230,8737000,130495,120947,4615,265053,5514459,5301054,320761,300030,66478,54020,524959,526171,fixed8-block-block32-rvv-events.txt

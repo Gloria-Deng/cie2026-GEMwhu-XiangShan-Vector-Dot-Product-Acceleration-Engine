@@ -1,0 +1,11 @@
+26Q2-1164-g08f67ee5ec 
+3.1.0
+[INFO DRT-0267] cpu time = 00:03:06, elapsed time = 00:01:36, memory = 1335.44 (MB), peak = 1383.27 (MB)
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:10, elapsed time = 00:00:06, memory = 1335.44 (MB), peak = 1474.06 (MB)
+[INFO DRT-0267] cpu time = 00:21:30, elapsed time = 00:10:59, memory = 1335.56 (MB), peak = 1474.06 (MB)
+Design area 22341 um^2 26% utilization.
+worst slack max 7.54
+worst slack min 0.08
+tns max 0.00
+tns min 0.00

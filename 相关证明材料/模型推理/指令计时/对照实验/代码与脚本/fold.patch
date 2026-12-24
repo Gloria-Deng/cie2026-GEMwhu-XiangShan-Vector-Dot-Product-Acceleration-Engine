@@ -1,0 +1,45 @@
+--- a/vdot/src/vdot/VDotAccUnit.scala
++++ b/vdot/src/vdot/VDotAccUnit.scala
+@@ -13,10 +13,12 @@
+                   ternary: Option[TernaryProduct.Value] = None,
+                   isolateOperands: Boolean = false, groupedQ8: Boolean = false,
+                   groupedDot4a: Boolean = false,
+-                  quietScalar: Boolean = false, quietTable: Boolean = false) extends Module {
++                  quietScalar: Boolean = false, quietTable: Boolean = false,
++                  foldRows: Boolean = false) extends Module {
+   require(!(groupedQ8 || groupedDot4a) || ternary.isEmpty)
+   require(!(groupedQ8 && groupedDot4a))
+   require(!quietScalar || groupedQ8)
++  require(!foldRows || (groupedQ8 && earlyPairSum && carrySaveReduction))
+ 
+   val io = IO(new Bundle {
+     val fire = Input(Bool())
+@@ -152,7 +154,27 @@
+   private val writeScalar = if (quietScalar) validS1 && !groupedS1 else validS1
+   private val result = RegEnable(compressed(0) + compressed(1), writeScalar)
+   private val scalarResult = Cat(0.U(96.W), result)
+-  io.vd := (if (groupedQ8 || groupedDot4a) {
++  // The 32-bit contribution from row zero and its destination are shared.
++  // Only rows 1..3 use biased unsigned encoding. Their total fits 20 bits.
++  private def foldFour(): UInt = {
++    val dots = Seq.tabulate(4)(i => pairs(2 * i) +& pairs(2 * i + 1))
++    val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
++    val base = Mux(grouped, old(0), addend - (3 << 17).U)
++    val baseS1 = RegEnable(base, io.fire)
++    val side = dots.tail.map(dot =>
++      Mux(groupedS1, 0.U(20.W), (dot.asUInt ^ (1 << 17).U).pad(20)))
++    val extra = compress(side(0), side(1), side(2))
++    val first = compress(extra(0).pad(32), extra(1).pad(32), dots.head.pad(32).asUInt)
++    val last = compress(first(0), first(1), baseS1)
++    val low = RegEnable(last(0) + last(1), validS1)
++    val high = Seq.tabulate(3) { i =>
++      val prior = RegEnable(old(i + 1), io.fire && grouped)
++      RegEnable(prior + dots(i + 1).pad(32).asUInt, validS1 && groupedS1)
++    }
++    val groupedS2 = RegEnable(groupedS1, validS1)
++    Cat(Mux(groupedS2, Cat(high.reverse), 0.U(96.W)), low)
++  }
++  io.vd := (if (foldRows) foldFour() else if (groupedQ8 || groupedDot4a) {
+     val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
+     val oldS1 = RegEnable(old, io.fire && grouped)
+     val groupedResult = RegEnable(VecInit(Seq.tabulate(4) { row =>

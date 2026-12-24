@@ -1,0 +1,3 @@
+method,case,prompt,generated,tokens,kv_bytes,last_score,last_bits,min_slack,exact_rows,shifts,vdot_sites,ram,nemu,pc,seconds,proposals,accepted,batches
+tile-vdot8,john,4,1,17623,55296,9.589735984802246,1092185999,4.49970555305481,1136,0,256,14528208,15760721,0x80000038,6.995,0,0,0
+affine-vdot8,john,4,1,17623,55296,9.589735984802246,1092185999,4.49970555305481,560,0,260,14530064,15642986,0x80000038,6.796,0,0,0

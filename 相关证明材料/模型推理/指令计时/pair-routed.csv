@@ -1,0 +1,5 @@
+variant,cells_area,wires_um,drc,reg_mhz,ports_mhz,internal,internal_path,entrance,entrance_path,exit,exit_path,hold,hold_path,route_seconds,route_kib,paths_seconds,paths_kib,not_extracted,disconnected_qn,unused_clock_load,partial
+old,18460,199918,0,540.46,353.29,1.850287,pairs_1[1] -> result[31],2.830507,op[8] -> pairs_5[16],0.750502,io_vd_groupedS2 -> result[125],0.073762,previous[76] -> io_vd_oldS1_2[12],,,37.06,135204,504,451,53,0
+widesplit,19998,231208,0,498.29,394.81,2.006848,pairs_2[1] -> io_vd_low[31],2.532869,op[6] -> pairs_5[16],0.778212,io_vd_groupedS2 -> result[125],0.076985,previous[92] -> io_vd_high_prior_1[28],2647.49,1151608,25.81,144996,411,395,16,0
+pairedones,22341,297053,0,467.02,405.84,2.141245,pairs_5[0] -> io_vd_low[31],2.464033,op[8] -> pairs_7[16],0.655907,io_vd_groupedS2 -> result[127],0.076006,fire -> pairs_3[14],776.98,1509440,5.66,161640,568,508,60,0
+pairedgap,21574,294252,0,453.27,391.97,2.206177,pairs_2[1] -> io_vd_low[30],2.551227,op[8] -> pairs_5[15],0.695853,io_vd_groupedS2 -> result[108],0.073084,weight[48] -> io_vd_write_more_3[2],445.86,1474716,5.00,157056,562,507,55,0

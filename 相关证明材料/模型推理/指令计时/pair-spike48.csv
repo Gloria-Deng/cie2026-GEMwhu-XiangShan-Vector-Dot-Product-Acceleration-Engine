@@ -1,0 +1,5 @@
+program,pc,custom,alias_w,alias_x,compared_ints,checked_positions,outputs,activations,cache_floats,seconds,peak_kib
+keys-pair48x2,0x80000020,6912,0,0,27648,4,768,0,0,0.09,7340
+keys-pair48x4,0x80000020,6912,0,0,27648,4,768,0,0,0.08,7180
+pair48-pre32,0x80000020,53700056,0,0,0,32,1,19584,368640,53.19,216812
+dot48-pre32,0x80000020,106784216,0,0,0,32,1,19584,368640,54.76,217032

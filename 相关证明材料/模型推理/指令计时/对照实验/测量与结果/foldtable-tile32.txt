@@ -1,0 +1,3 @@
+IMAGE STACK top=0x87cc4f40 low=0x87cc4d30 bytes=528
+IMAGE PASS pc=0x80000020 instructions=454656480
+RTL foldtable

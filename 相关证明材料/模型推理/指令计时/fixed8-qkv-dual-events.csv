@@ -1,0 +1,8 @@
+method,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+compact-single,396358,401282,17196,16705,273,49249,319680,88047,29144,27799,11357,10377,70067,77677,fixed8-qkv-dual-compact-single-events.txt
+compact-pair,346644,337133,8915,8438,260,27084,315792,84663,26337,25515,21894,21149,38045,43603,fixed8-qkv-dual-compact-pair-events.txt
+compact-move,369972,355163,8918,8435,266,31403,346896,128301,55024,51193,27435,23875,20300,30244,fixed8-qkv-dual-compact-move-events.txt
+compact-single512,411910,368743,17352,1157,15977,2066,319680,99289,4240,2707,1357,1226,70432,77312,fixed8-qkv-dual-compact-single512-events.txt
+compact-pair512,354420,290525,9019,671,8130,1312,315792,70664,4944,4096,2897,2875,37648,44000,fixed8-qkv-dual-compact-pair512-events.txt
+compact-rvv-single512,296134,656347,17338,1199,15921,2168,468288,402150,11961,8135,4143,2652,42695,42841,fixed8-qkv-dual-compact-rvv-single512-events.txt
+compact-rvv-pair512,249444,575312,9024,684,8122,1470,471312,355549,10531,5761,3848,3487,20300,30244,fixed8-qkv-dual-compact-rvv-pair512-events.txt

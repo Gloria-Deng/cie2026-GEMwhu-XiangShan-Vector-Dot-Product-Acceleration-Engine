@@ -1,0 +1,2 @@
+method,token,kv_bytes,checked,vdot_sites,ram,nemu,pc,seconds,cycles,instructions,core_seconds,peak_kib
+vdot8,9038,13824,32000,4,16654800,22232862,0x80000108,2.98,9803389,22232868,50109.17,199880

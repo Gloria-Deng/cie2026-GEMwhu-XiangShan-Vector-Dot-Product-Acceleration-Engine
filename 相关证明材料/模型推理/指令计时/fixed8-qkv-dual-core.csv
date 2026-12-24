@@ -1,0 +1,8 @@
+method,rows,checked,nemu,pc,positions,first,repeat,instructions,cycles,seconds,peak_kib,source
+compact-single,864,3456,395839,0x800002ec,2,204191,182491,396358,401282,2645.69,143744,fixed8-qkv-dual-compact-single-xs.txt
+compact-pair,864,3456,346125,0x8000036c,2,177422,145148,346644,337133,2271.23,143488,fixed8-qkv-dual-compact-pair-xs.txt
+compact-move,864,3456,369453,0x80000384,2,184203,156387,369972,355163,2443.02,143488,fixed8-qkv-dual-compact-move-xs.txt
+compact-single512,864,3456,411391,0x800002f4,2,180923,173151,411910,368743,2709.67,149120,fixed8-qkv-dual-compact-single512-xs.txt
+compact-pair512,864,3456,353901,0x80000374,2,141958,133907,354420,290525,2180.20,148864,fixed8-qkv-dual-compact-pair512-xs.txt
+compact-rvv-single512,864,3456,295615,0x800002bc,2,322177,319466,296134,656347,4728.62,143360,fixed8-qkv-dual-compact-rvv-single512-xs.txt
+compact-rvv-pair512,864,3456,248925,0x80000308,2,282099,278540,249444,575312,4142.76,143360,fixed8-qkv-dual-compact-rvv-pair512-xs.txt

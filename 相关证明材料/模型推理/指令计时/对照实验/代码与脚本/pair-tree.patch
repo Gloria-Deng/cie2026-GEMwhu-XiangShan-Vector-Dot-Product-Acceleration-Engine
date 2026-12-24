@@ -1,0 +1,44 @@
+--- a/vdot/src/vdot/VDotAccUnit.scala
++++ b/vdot/src/vdot/VDotAccUnit.scala
+@@ -14,7 +14,7 @@
+                   isolateOperands: Boolean = false, groupedQ8: Boolean = false,
+                   groupedDot4a: Boolean = false,
+                   quietScalar: Boolean = false, quietTable: Boolean = false,
+-                  foldRows: Boolean = false) extends Module {
++                  foldRows: Boolean = false, pairTree: Int = 0) extends Module {
+   require(!(groupedQ8 || groupedDot4a) || ternary.isEmpty)
+   require(!(groupedQ8 && groupedDot4a))
+   require(!quietScalar || groupedQ8)
+@@ -159,12 +159,27 @@
+   private def foldFour(): UInt = {
+     val dots = Seq.tabulate(4)(i => pairs(2 * i) +& pairs(2 * i + 1))
+     val old = Mux(io.accumulate, io.groupOldVd.get, 0.U).asTypeOf(Vec(4, UInt(32.W)))
+-    val base = Mux(grouped, old(0), addend - (3 << 17).U)
++    val base = if (pairTree == 1) {
++      Mux(grouped, old(0), addend) - (1 << 19).U
++    } else if (pairTree == 2) {
++      Mux(grouped, old(0) - (1 << 17).U, addend - (1 << 19).U)
++    } else Mux(grouped, old(0), addend - (3 << 17).U)
+     val baseS1 = RegEnable(base, io.fire)
+-    val side = dots.tail.map(dot =>
+-      Mux(groupedS1, 0.U(20.W), (dot.asUInt ^ (1 << 17).U).pad(20)))
+-    val extra = compress(side(0), side(1), side(2))
+-    val first = compress(extra(0).pad(32), extra(1).pad(32), dots.head.pad(32).asUInt)
++    val first = if (pairTree == 0) {
++      val side = dots.tail.map(dot =>
++        Mux(groupedS1, 0.U(20.W), (dot.asUInt ^ (1 << 17).U).pad(20)))
++      val extra = compress(side(0), side(1), side(2))
++      compress(extra(0).pad(32), extra(1).pad(32), dots.head.pad(32).asUInt)
++    } else {
++      // Bias every 17-bit signed pair by 2^16. Eight terms fit in 20 bits.
++      val biased = pairs.toSeq.map(p => (p.asUInt ^ (1 << 16).U).pad(20))
++      val tail = if (pairTree == 1) {
++        biased.drop(2).map(v => Mux(groupedS1, (1 << 16).U(20.W), v))
++      } else {
++        reduceCarries(biased.drop(2)).map(v => Mux(groupedS1, 0.U(20.W), v))
++      }
++      reduceCarries(biased.take(2) ++ tail).map(_.pad(32))
++    }
+     val last = compress(first(0), first(1), baseS1)
+     val low = RegEnable(last(0) + last(1), validS1)
+     val high = Seq.tabulate(3) { i =>

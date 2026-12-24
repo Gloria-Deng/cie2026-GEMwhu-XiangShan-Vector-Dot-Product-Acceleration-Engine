@@ -1,0 +1,2 @@
+task,rv64,custom,checked_words,same_as_rs1,same_as_rs2,keys,positions,kv_floats,seconds,peak_kib
+widesplit-dot48,295546080,140419168,561676672,0,0,0,32,368640,747.908,235504

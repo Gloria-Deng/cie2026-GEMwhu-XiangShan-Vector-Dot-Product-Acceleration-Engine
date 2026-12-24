@@ -1,0 +1,5 @@
+part,options,result,seconds,peak_kib
+back,-seq 4 -prove-skip 2,SAT proof finished - no model found: SUCCESS!,23.56,78148
+operands,,SAT proof finished - no model found: SUCCESS!,3.75,20748
+arithmetic,,SAT proof finished - no model found: SUCCESS!,3.42,15220
+byte,,SAT proof finished - no model found: SUCCESS!,123.52,20628

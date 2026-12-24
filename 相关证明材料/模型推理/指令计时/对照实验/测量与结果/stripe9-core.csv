@@ -1,0 +1,2 @@
+method,rows,columns,checked,nemu,first,repeat,instructions,cycles,pc,seconds,peak_kib,source
+stripe9,864,288,1728,102329,48453,42445,102808,103303,0x8000023c,657.41,152176,stripe9-xs.txt

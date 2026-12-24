@@ -1,0 +1,3 @@
+document,method,inputs,outputs,first,last,proposals,accepted,rejected,prefill,decode,instructions,kv_bytes,decisions,ram,stack,seconds,tokens,pc
+once,group-vdot8,2,1,2501,2501,0,0,0,5210647,40,5210687,27648,1,15145424,2032,1.683,2501,0x80000038
+once,tile-vdot8,2,1,2501,2501,0,0,0,4614384,40,4614424,27648,1,15145424,2032,1.294,2501,0x80000038

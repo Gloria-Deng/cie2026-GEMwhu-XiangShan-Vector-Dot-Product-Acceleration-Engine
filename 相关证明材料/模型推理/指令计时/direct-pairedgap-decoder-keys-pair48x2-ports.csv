@@ -1,0 +1,2 @@
+task,rv64,custom,checked_words,same_as_rs1,same_as_rs2,keys,positions,kv_floats,seconds,peak_kib
+pairedgap-decoder-keys-pair48x2-ports,23229,6912,27648,0,0,768,4,0,1.444,58528

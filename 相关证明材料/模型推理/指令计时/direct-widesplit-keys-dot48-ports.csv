@@ -1,0 +1,2 @@
+task,rv64,custom,checked_words,same_as_rs1,same_as_rs2,keys,positions,kv_floats,seconds,peak_kib
+widesplit-keys-dot48-ports,30912,13824,55296,0,0,768,4,0,3.984,58624

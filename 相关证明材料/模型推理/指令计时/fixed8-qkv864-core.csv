@@ -1,0 +1,4 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+slide-vector,864,1728,556499,0x80000214,160274,142335,557018,315329,817.1,176392,fixed8-qkv864-slide-vector-xs.txt
+reuse4-rvv,864,1728,261435,0x8000030c,181371,162628,261954,356640,1416.85,177416,fixed8-qkv864-reuse4-rvv-xs.txt
+reuse4-vdot8,864,1728,374181,0x80000374,134620,113766,374700,261077,1051.58,176716,fixed8-qkv864-reuse4-vdot8-xs.txt

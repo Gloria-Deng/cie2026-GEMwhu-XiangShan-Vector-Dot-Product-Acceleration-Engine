@@ -1,0 +1,2 @@
+method,token,kv_bytes,checked,vdot_sites,ram,nemu,pc,seconds,cycles,instructions,core_seconds,peak_kib
+reuse4-vdot8,9038,13824,32000,96,16656848,11422603,0x80000038,2.21,7437658,11422609,38046.94,200016

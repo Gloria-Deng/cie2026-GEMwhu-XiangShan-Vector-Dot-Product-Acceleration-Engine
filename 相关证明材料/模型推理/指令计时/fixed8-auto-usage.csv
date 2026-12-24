@@ -1,0 +1,14 @@
+step,seconds,peak_kib
+affine,10.68,200912
+c-old,12.86,201228
+clang-affine,9.50,124600
+clang,7.97,125192
+counts,44.74,16944
+create,20.24,202068
+default,14.07,201160
+gemwhu-clang-affine-check,35.34,24832
+gemwhu-clang-check,37.13,25120
+gemwhu-gcc-affine-check,39.39,24728
+gemwhu-rvv-check,36.38,24652
+matched,49.00,16848
+prior,12.02,200512

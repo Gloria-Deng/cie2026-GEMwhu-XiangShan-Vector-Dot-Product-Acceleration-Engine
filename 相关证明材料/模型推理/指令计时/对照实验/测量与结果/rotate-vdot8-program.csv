@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,query24,expected24,decision24,upper24
+rotate-vdot8,84,0x80001140,0x80001100,0x8067c840,0x80003380,0x8067b700,0x8067b834,0x80001738,0x80001750

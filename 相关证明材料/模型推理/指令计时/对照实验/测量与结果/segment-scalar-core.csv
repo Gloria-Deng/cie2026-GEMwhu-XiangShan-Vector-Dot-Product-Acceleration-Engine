@@ -1,0 +1,2 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+segment-scalar,32,64,20115,0x80000214,182698,171734,20634,364664,1710.71,176628,segment-scalar-xs.txt

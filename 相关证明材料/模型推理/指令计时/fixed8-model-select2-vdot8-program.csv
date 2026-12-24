@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,compact_result,keys,values,activation,decision24,upper24
+select2-vdot8,176,0x80000038,0x80000234,0x80ccb850,0x8001d900,0x800044c8,0x8001bbc8,0x8001a0c8,0x800044f0,0x800028b0,0x800028c8

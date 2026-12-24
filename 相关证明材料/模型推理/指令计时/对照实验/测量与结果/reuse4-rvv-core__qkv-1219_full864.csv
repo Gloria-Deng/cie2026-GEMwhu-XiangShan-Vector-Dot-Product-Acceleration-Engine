@@ -1,0 +1,2 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+reuse4-rvv,864,1728,261435,0x8000030c,181371,162628,261954,356640,1416.85,177416,reuse4-rvv-xs.txt

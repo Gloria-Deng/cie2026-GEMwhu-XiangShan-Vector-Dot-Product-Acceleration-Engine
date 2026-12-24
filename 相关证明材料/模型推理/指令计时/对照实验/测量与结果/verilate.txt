@@ -1,0 +1,4 @@
+make: Entering directory '/mnt/e/codexproject/gemwhu-final24/obj_dir'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=1 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=1 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-overloaded-virtual -Wno-shadow -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable       -Os -c -o four.o ../four.cpp
+g++     four.o verilated.o verilated_vcd_c.o verilated_threads.o VVDotAccUnit__ALL.a    -pthread -lpthread -latomic   -o VVDotAccUnit
+make: Leaving directory '/mnt/e/codexproject/gemwhu-final24/obj_dir'

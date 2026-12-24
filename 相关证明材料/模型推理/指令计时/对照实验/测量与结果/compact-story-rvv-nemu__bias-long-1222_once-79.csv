@@ -1,0 +1,2 @@
+method,case,prompt,generated,tokens,kv_bytes,last_score,last_bits,min_slack,exact_rows,shifts,vdot_sites,ram,nemu,pc,seconds
+compact-story-rvv,once,2,1,2501,27648,25.30536460876465,1103786339,1.0016889572143555,4,-64,0,14427408,3769287,0x80000038,2.97

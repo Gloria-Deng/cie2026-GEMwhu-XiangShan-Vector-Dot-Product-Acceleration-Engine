@@ -1,0 +1,2 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+reuse4-vdot8,864,1728,374181,0x80000374,134620,113766,374700,261077,1051.58,176716,reuse4-vdot8-xs.txt

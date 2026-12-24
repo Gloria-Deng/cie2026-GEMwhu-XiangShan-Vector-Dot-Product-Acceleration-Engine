@@ -1,0 +1,3 @@
+IMAGE STACK top=0x870c2490 low=0x870c2280 bytes=528
+IMAGE PASS pc=0x80000020 instructions=285701442
+RTL decoder

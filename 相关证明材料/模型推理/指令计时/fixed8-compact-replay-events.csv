@@ -1,0 +1,2 @@
+method,case,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+compact-overlap512-vdot8,bos,2940914,2770920,120956,23122,95911,63115,2282166,803598,68078,50799,25931,23154,492601,546337,fixed8-compact-replay-overlap512-events.txt

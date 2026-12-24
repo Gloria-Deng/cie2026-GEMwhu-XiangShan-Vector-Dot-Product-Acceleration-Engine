@@ -1,0 +1,11 @@
+variant,area_um2,registers,reg_mhz,ports_mhz,internal,internal_path,entrance,entrance_path,exit,exit_path,hold,hold_path,seconds,peak_kib
+old,17213.392,459,595.50,208.82,1.679261,pairs_1[2] -> result[31],4.788738,op[0] -> pairs_5[15],0.780044,io_vd_groupedS2 -> result[104],0.012462,fire -> pairs_4[6],9.46,82316
+foldtable,16235.842,395,490.67,204.67,2.038023,pairs_4[1] -> io_vd_low[31],4.885849,op[0] -> pairs_3[15],0.570899,io_vd_groupedS2 -> result[111],0.012495,fire -> io_vd_baseS1[18],10.30,79832
+foldflat,16563.82,395,501.89,186.92,1.992483,groupedS1 -> io_vd_low[31],5.349987,op[0] -> pairs_6[15],0.6038,io_vd_groupedS2 -> result[105],0.01246,fire -> pairs_3[9],6.36,80916
+foldside,16358.734,395,571.24,187.81,1.750572,pairs_3[2] -> io_vd_low[30],5.324646,op[0] -> pairs_4[16],0.603368,io_vd_groupedS2 -> result[100],0.012495,fire -> pairs_5[11],7.90,79632
+foldbias,16274.944,395,469.11,197.78,2.131711,pairs_4[1] -> io_vd_low[31],5.056026,op[0] -> pairs_6[15],0.603368,io_vd_groupedS2 -> result[105],0.012495,fire -> io_vd_baseS1[20],23.32,81908
+foldcarry,16410.604,395,505.18,181.03,1.979511,pairs_4[1] -> io_vd_low[31],5.523813,op[0] -> pairs_7[15],0.584058,io_vd_groupedS2 -> result[112],0.012495,fire -> io_vd_baseS1[20],9.93,82904
+foldsplit,16438.534,395,485.13,188.69,2.061291,pairs_4[2] -> io_vd_low[29],5.299601,op[0] -> pairs_5[15],0.584058,io_vd_groupedS2 -> result[111],0.012495,fire -> io_vd_baseS1[20],6.59,82204
+foldbranch,16419.116,395,581.84,184.57,1.71869,pairs_3[2] -> io_vd_low[31],5.41788,op[0] -> pairs_5[16],0.6038,io_vd_groupedS2 -> result[102],0.012462,fire -> pairs_5[13],13.69,82420
+widesplit,18612.02,395,491.91,197.65,2.032887,pairs_4[2] -> io_vd_low[31],5.059436,op[4] -> pairs_7[15],0.577592,io_vd_groupedS2 -> result[101],0.01246,fire -> pairs_7[14],19.26,85916
+wideplus,23643.676,395,455.79,180.33,2.19401,pairs_4[2] -> io_vd_low[30],5.545328,op[8] -> pairs_7[15],0.580853,io_vd_groupedS2 -> result[101],0.012495,fire -> io_vd_baseS1[18],12.14,98328

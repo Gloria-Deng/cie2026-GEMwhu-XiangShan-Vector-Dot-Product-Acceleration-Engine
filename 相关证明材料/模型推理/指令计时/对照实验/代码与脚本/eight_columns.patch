@@ -1,0 +1,47 @@
+--- a/vdot/src/vdot/VDotAccUnit.scala
++++ b/vdot/src/vdot/VDotAccUnit.scala
+@@ -14,7 +14,7 @@
+                   isolateOperands: Boolean = false, groupedQ8: Boolean = false,
+                   groupedDot4a: Boolean = false,
+                   quietScalar: Boolean = false, quietTable: Boolean = false,
+-                  foldRows: Boolean = false, pairTree: Int = 0, carryMode: Int = 0) extends Module {
++                  foldRows: Boolean = false, pairTree: Int = 0, carryMode: Int = 0, eightMode: Int = 0) extends Module {
+   require(!(groupedQ8 || groupedDot4a) || ternary.isEmpty)
+   require(!(groupedQ8 && groupedDot4a))
+   require(!quietScalar || groupedQ8)
+@@ -32,6 +32,7 @@
+     val highNibble = if (packedQ4 || packedIQ4) Some(Input(Bool())) else None
+     val pairIndex = if (ternary.nonEmpty) Some(Input(UInt(2.W))) else None
+     val grouped = if (groupedQ8) Some(Input(Bool())) else None
++    val eight = if (eightMode != 0) Some(Input(Bool())) else None
+     val groupIndex = if (groupedQ8) Some(Input(UInt(2.W))) else None
+     val groupOldVd = if (groupedQ8 || groupedDot4a) Some(Input(UInt(128.W))) else None
+     val dot4a = if (groupedDot4a) Some(Input(Bool())) else None
+@@ -66,7 +67,26 @@
+     val enabledA = if (index < 8) weight else Mux(io.useUpper, weight, 0.S(8.W))
+     if (groupedQ8) {
+       val activation = Mux(io.grouped.get, groupActivation.get(index % 4), b(index))
+-      enabledA * activation
++      if (eightMode == 0) enabledA * activation
++      else {
++        val wide = io.eight.get
++        val other = Mux(io.groupIndex.get(1), b(12 + index % 4), b(4 + index % 4))
++        val raw = enabledA.asUInt
++        // In ordinary byte mode the high nibble is signed and the low nibble unsigned.
++        // In eight-column mode both nibbles use the Q4_0 bias.
++        val low = Cat(wide && !raw(3), raw(3) ^ wide, raw(2, 0)).asSInt
++        val high = Cat(raw(7) ^ wide, raw(6, 4)).asSInt
++        if (eightMode == 1) {
++          val full = Mux(wide, low.pad(8), enabledA) * activation
++          val extra = high * Mux(wide, other, 0.S(8.W))
++          full + extra.pad(16)
++        } else {
++          val first = low * activation
++          val second = high * Mux(wide, other, activation)
++          val shifted = Mux(wide, second.pad(16), second << 4)
++          first.pad(16) + shifted
++        }
++      }
+     } else if (groupedDot4a) {
+       val lhs = Cat(enabledA(7) && !io.unsignedVs1.get, enabledA.asUInt).asSInt
+       val rhs = Cat(b(index)(7) && !io.unsignedVs2.get, b(index).asUInt).asSInt

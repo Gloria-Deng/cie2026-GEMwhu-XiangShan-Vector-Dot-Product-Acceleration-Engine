@@ -1,0 +1,3 @@
+method,rows,checked,nemu,pc,first,repeat,instructions,cycles,seconds,peak_kib,source
+group2-vdot8,864,1728,354741,0x80000360,134198,112758,355260,259600,2603.44,152144,fixed8-qkv864-group2-vdot8-xs.txt
+group4-vdot8,864,1728,343077,0x80000354,136968,114510,343596,264193,2563.59,151784,fixed8-qkv864-group4-vdot8-xs.txt

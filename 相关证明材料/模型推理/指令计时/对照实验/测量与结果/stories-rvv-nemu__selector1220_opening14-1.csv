@@ -1,0 +1,2 @@
+method,case,prompt,generated,tokens,kv_bytes,last_score,last_bits,min_slack,exact_rows,shifts,vdot_sites,ram,nemu,pc,seconds
+stories-rvv,custom,14,1,29889,193536,22.1296329498291,1102121341,3.8032679557800293,8,-64,0,14511120,43745792,0x80000038,12.2

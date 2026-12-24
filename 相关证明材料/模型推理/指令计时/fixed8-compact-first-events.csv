@@ -1,0 +1,10 @@
+method,case,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+compact-overlap-vdot8,bos,2847602,2874403,119778,115909,1959,307530,2281893,728139,174235,158894,37342,34051,491630,546606,fixed8-compact-first-compact-overlap-vdot8-events.txt
+compact-rvv,bos,2072240,4993340,118133,113963,2245,344713,3268238,3198323,686843,621861,78508,62484,313547,299267,fixed8-compact-first-compact-rvv-events.txt
+compact-portable-rvv,bos,2644100,5306402,121886,117717,2204,387938,3271528,3105089,666075,615244,91670,65659,282929,376428,fixed8-compact-first-compact-portable-rvv-events.txt
+compact-overlap512-vdot8,bos,2940914,2770920,120956,23122,95911,63115,2282166,803598,68078,50799,25931,23154,492601,546337,fixed8-compact-first-compact-overlap512-vdot8-events.txt
+compact-rvv512-rvv,bos,2165552,4737209,120059,21448,96678,55955,3270914,2906069,175221,144278,63364,45861,306920,305913,fixed8-compact-first-compact-rvv512-rvv-events.txt
+compact-bias-vdot8,bos,2894318,2897172,119763,115857,1978,303586,2331640,717448,186392,173808,50027,46375,485990,554235,fixed8-compact-first-compact-bias-vdot8-events.txt
+compact-rvvbias-rvv,bos,2118956,5055280,118107,113966,2255,375406,3313412,3204100,679990,652279,82900,66106,281782,331308,fixed8-compact-first-compact-rvvbias-rvv-events.txt
+compact-bias512-vdot8,bos,2987630,2784853,121015,23219,95874,66530,2329716,792755,64359,49193,26391,23550,493370,546324,fixed8-compact-first-compact-bias512-vdot8-events.txt
+compact-rvvbias512-rvv,bos,2212268,4776727,119746,21334,96474,54497,3313567,2899144,165224,148824,68041,51889,277574,335449,fixed8-compact-first-compact-rvvbias512-rvv-events.txt

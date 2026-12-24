@@ -1,0 +1,3 @@
+method,case,tokens,kv_bytes,pc,accepted,rejected,nemu,instructions,cycles,core_seconds,peak_kib,source
+group-rvv,once,2501,27648,0x80000038,0,0,4022804,4022810,8860661,81137.31,183552,fixed8-rvvbias512-input-group-rvv-once-xs.txt
+tile-rvv,once,2501,27648,0x80000038,0,0,3416977,3416983,7809117,53164.21,184576,fixed8-rvvbias512-input-tile-rvv-once-xs.txt

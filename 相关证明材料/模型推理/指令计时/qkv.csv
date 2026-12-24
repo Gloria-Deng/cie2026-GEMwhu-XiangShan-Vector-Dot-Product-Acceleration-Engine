@@ -1,0 +1,10 @@
+config,cycles,matched,misses,frequency_ratio_to_simple
+default-original,63499,864,1522,1.1717628
+default-wakeup,62997,864,1499,1.1624993
+dual,63458,864,1523,1.1710063
+late-replay-fixed,53858,864,1359,0.9938551
+late_wakeup_dual_simple_decode,53858,864,1359,0.9938551
+original,63503,864,1535,1.1718367
+wakeup,63035,864,1472,1.1632005
+wakeup_dual,62832,864,1557,1.1594545
+wakeup_dual_simple_decode,54191,864,1308,1.0

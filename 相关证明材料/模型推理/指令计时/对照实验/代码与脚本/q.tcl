@@ -1,0 +1,4 @@
+help report_activity_annotation
+help read_vcd
+help report_parasitic_annotation
+exit

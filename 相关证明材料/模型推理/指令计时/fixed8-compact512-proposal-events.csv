@@ -1,0 +1,5 @@
+method,case,instructions,cycles,miss_req_allocate,miss_req_load_allocate,miss_req_prefetch_allocate,replay_dcache_miss,VfUopAfterArb,stall_cycle_dispatch,mem_stall_anyload,mem_stall_l1miss,mem_stall_l2miss,mem_stall_l3miss,vlSplit_0,vlSplit_1,source
+tile-vdot8,bos,8835194,8198490,371057,70309,290062,186489,6846940,2408571,166192,119992,55657,30971,1476811,1636721,fixed8-compact512-proposal-tile-vdot8-bos-events.txt
+guess-vdot8,bos,8145456,7235949,267211,62953,195602,179041,6799392,2053735,138375,109041,55390,29913,1084829,1234859,fixed8-compact512-proposal-guess-vdot8-bos-events.txt
+tile-vdot8,john,15583839,13834347,516588,114850,384932,273172,13457387,3941212,249733,193758,72213,52025,2118386,2408395,fixed8-compact512-proposal-tile-vdot8-john-events.txt
+guess-vdot8,john,17366146,15159437,519973,116402,385359,278226,15447253,4257147,249192,198615,77207,52331,2158910,2481850,fixed8-compact512-proposal-guess-vdot8-john-events.txt

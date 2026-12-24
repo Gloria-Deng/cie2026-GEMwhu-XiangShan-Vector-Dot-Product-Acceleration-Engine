@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,compact_result,keys,values,activation,decision24,upper24,prompt_tokens,live_request26,prefill24,select24
+pairs-vdot8,260,0x80000038,0x80001d04,0x80e86080,0x801cc380,0x80009748,0x800f5c38,0x8001f738,0x80009968,0x80007640,0x80007b48,0x80c42b40,0x80003e70,0x80002f20,0x8000209a

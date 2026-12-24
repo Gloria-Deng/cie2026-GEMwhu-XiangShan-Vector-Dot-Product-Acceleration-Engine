@@ -1,0 +1,6 @@
+task,seconds,peak_kib
+build,42.71,201308
+core-rvv,74034.50,199284
+core-vdot8,51986.30,199880
+core-reuse4-rvv,53307.48,199516
+core-reuse4-vdot8,39842.27,200016

@@ -1,0 +1,5 @@
+reference,method,stage,documents,saved_pct,median_pct,omit_min_pct,omit_max_pct,resamples,p025,p975
+guess,affine,prefill,32,0.019508,0.016366,0.018184,0.020137,20000,0.013142,0.026174
+guess,affine,decode,32,0.863692,0.87554,0.853835,0.873445,20000,0.818315,0.907215
+guess,affine,instructions,32,0.497374,0.501938,0.491605,0.503317,20000,0.470288,0.523325
+group,affine,instructions,32,5.17406,5.245807,5.143701,5.221929,20000,4.989851,5.345757

@@ -1,0 +1,18 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           8.79186206e-04 2.36881926e-04 3.63857253e-05 1.15245383e-03   4.1%
+Combinational        1.33229652e-02 1.30294850e-02 3.80660553e-04 2.67331116e-02  94.7%
+Clock                1.80398478e-04 1.55819653e-04 9.31549039e-06 3.45533626e-04   1.2%
+Macro                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                1.43825598e-02 1.34221762e-02 4.26364451e-04 2.82311011e-02 100.0%
+                              50.9%          47.5%           1.5%

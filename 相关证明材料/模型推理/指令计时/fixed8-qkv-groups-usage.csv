@@ -1,0 +1,6 @@
+task,seconds,peak_kib
+qkv32,30.94,176752
+sim,415.92,152500
+qkv864,29.00,176852
+group2-vdot8,2603.44,152144
+group4-vdot8,2563.59,151784

@@ -1,0 +1,1 @@
+#define FIXED8_NORMAL 0

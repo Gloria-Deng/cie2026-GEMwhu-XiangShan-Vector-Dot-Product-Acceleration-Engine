@@ -1,0 +1,16 @@
+task,seconds,peak_kib
+source,2.96,126180
+build,28.49,176928
+prebuilt,1.04,37672
+core,6459.10,152300
+sched32-nemu,45.31,177020
+sched32-core,4360.02,176628
+reuse32-nemu,20.00,176584
+reuse32-core,327.13,177032
+full864-nemu,42.52,176876
+full864-shared-core,2166.12,177416
+full864-slide-core,853.82,176392
+stride32-nemu,8.83,176788
+stride32-core,218.38,177004
+stride864-nemu,10.46,176448
+stride864-core,1114.11,176716
