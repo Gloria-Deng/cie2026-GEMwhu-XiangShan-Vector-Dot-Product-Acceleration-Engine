@@ -1,0 +1,2 @@
+[{'sample': 'balanced-sample', 'positions': 224, 'full_rows': 1686944, 'seed': 159, 'prefix': 247076, 'tail': 89440, 'rows': 337412, 'mean': np.float64(1506.304), 'p95': 4821, 'maximum': 13168, 'margin': 0.00854781}, {'sample': 'balanced-held', 'positions': 5120, 'full_rows': 37770752, 'seed': 3963, 'prefix': 2705264, 'tail': 1303168, 'rows': 4028912, 'mean': np.float64(786.897), 'p95': 2948, 'maximum': 8064, 'margin': 0.58326077}]
+seconds 8.407 peak KiB 116160

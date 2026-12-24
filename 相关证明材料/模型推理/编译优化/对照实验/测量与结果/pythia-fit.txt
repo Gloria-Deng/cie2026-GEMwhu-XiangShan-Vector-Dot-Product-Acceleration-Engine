@@ -1,0 +1,37 @@
+rss_kib=112820
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/pythia.gguf.plans/pythia-mean.gguf.dual 21406844
+projection_ms=249.567
+rss_kib=136200
+{'arch': 'pythia-mean', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21809260, 'limit': -1.0, 'target': 'read', 'pct': 45.94243}
+{'arch': 'pythia-mean', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21809260, 'limit': -1.0, 'target': 'read', 'pct': 55.64428}
+{'arch': 'pythia-mean', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21809260, 'limit': -1.0, 'target': 'read', 'pct': 64.60966}
+{'arch': 'pythia-mean', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21809260, 'limit': -1.0, 'target': 'cpu', 'pct': 55.54141}
+{'arch': 'pythia-mean', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 0, 'extra_bytes': 21658348, 'limit': -1.0, 'target': 'cpu', 'pct': 66.18775}
+{'arch': 'pythia-mean', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21809260, 'limit': -1.0, 'target': 'cpu', 'pct': 84.29405}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/pythia.gguf.plans/pythia-wide-mean.gguf.dual 24626300
+projection_ms=275.183
+rss_kib=139316
+{'arch': 'pythia-wide-mean', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25028716, 'limit': -1.0, 'target': 'read', 'pct': 53.88852}
+{'arch': 'pythia-wide-mean', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25028716, 'limit': -1.0, 'target': 'read', 'pct': 58.10129}
+{'arch': 'pythia-wide-mean', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25028716, 'limit': -1.0, 'target': 'read', 'pct': 63.306}
+{'arch': 'pythia-wide-mean', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25028716, 'limit': -1.0, 'target': 'cpu', 'pct': 54.39905}
+{'arch': 'pythia-wide-mean', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25028716, 'limit': -1.0, 'target': 'cpu', 'pct': 62.00913}
+{'arch': 'pythia-wide-mean', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25028716, 'limit': -1.0, 'target': 'cpu', 'pct': 74.71306}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/pythia.gguf.plans/pythia-u6.gguf.dual 15370364
+projection_ms=727.970
+rss_kib=127132
+{'arch': 'pythia-u6', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15772780, 'limit': -1.0, 'target': 'read', 'pct': 38.4519}
+{'arch': 'pythia-u6', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15772780, 'limit': -1.0, 'target': 'read', 'pct': 49.99913}
+{'arch': 'pythia-u6', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15772780, 'limit': -1.0, 'target': 'read', 'pct': 62.32288}
+{'arch': 'pythia-u6', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15772780, 'limit': -1.0, 'target': 'cpu', 'pct': 60.72891}
+{'arch': 'pythia-u6', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15772780, 'limit': -1.0, 'target': 'cpu', 'pct': 70.62854}
+{'arch': 'pythia-u6', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15772780, 'limit': -1.0, 'target': 'cpu', 'pct': 91.4016}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/pythia.gguf.plans/pythia-u8.gguf.dual 20199548
+projection_ms=386.259
+rss_kib=133812
+{'arch': 'pythia-u8', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20601964, 'limit': -1.0, 'target': 'read', 'pct': 42.81997}
+{'arch': 'pythia-u8', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20601964, 'limit': -1.0, 'target': 'read', 'pct': 52.02521}
+{'arch': 'pythia-u8', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20601964, 'limit': -1.0, 'target': 'read', 'pct': 60.71959}
+{'arch': 'pythia-u8', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20601964, 'limit': -1.0, 'target': 'cpu', 'pct': 54.22565}
+{'arch': 'pythia-u8', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20601964, 'limit': -1.0, 'target': 'cpu', 'pct': 72.10731}
+{'arch': 'pythia-u8', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20601964, 'limit': -1.0, 'target': 'cpu', 'pct': 79.10362}

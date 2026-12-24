@@ -1,0 +1,4 @@
+arch,split,level,depth,k,positions,read_pct,more_than_full,fourth,exact,median_us,full_us,order_us,seconds,peak_kib,min_slack
+pythia-axis-tail-u4,test,3,4,1,3916,32.27347,0,2896.055,188.545,4830.286,8442.787,170.071,124.148,133196,2.00390625
+pythia-axis-tail-u4,test,3,4,5,3916,38.75319,0,7336.766,709.732,5636.941,8442.787,174.747,124.148,133196,2.00390625
+pythia-axis-tail-u4,test,3,4,20,3916,45.05396,0,12862.84,1860.572,6454.463,8442.787,181.316,124.148,133196,2.00390625

@@ -1,0 +1,3 @@
+name,unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive
+reuse,0,522266,75529,25936,25936,207488,9142,505552,2512
+reuse,1,522266,90064,36272,36272,290176,9138,505548,11069

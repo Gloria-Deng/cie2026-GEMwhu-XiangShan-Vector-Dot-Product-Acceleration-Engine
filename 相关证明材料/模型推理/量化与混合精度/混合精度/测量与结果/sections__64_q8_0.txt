@@ -1,0 +1,12 @@
+/mnt/e/cie-mixed-14/long-decode/images/64/q8_0/inference.elf  :
+section                 size         addr
+.text                   3894   2147483648
+.rodata                 1496   2147487544
+.data                    352   2147489040
+.bss                 1102624   2147489392
+.weights            27103616   2148592064
+.riscv.attributes        192            0
+.comment                  51            0
+Total               28212225
+
+

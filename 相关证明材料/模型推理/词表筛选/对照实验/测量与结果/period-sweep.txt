@@ -1,0 +1,79 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+PERIOD 10.0
+worst slack max 7.695480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+clk period_min = 1.94 fmax = 516.40
+clk period_min = 2.30 fmax = 433.93
+PERIOD 8.0
+worst slack max 5.695480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 7.70
+worst slack max 5.395480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 7.69
+worst slack max 5.385480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 7.68
+worst slack max 5.375480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 7.50
+worst slack max 5.195480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 6.00
+worst slack max 3.695479
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 4.00
+worst slack max 1.695480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 3.00
+worst slack max 0.695479
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.40
+worst slack max 0.095480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.31
+worst slack max 0.005480
+worst slack min 0.075612
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.30
+worst slack max -0.004520
+worst slack min 0.075612
+tns max -0.007445
+tns min 0.000000
+PERIOD 2.29
+worst slack max -0.014520
+worst slack min 0.075612
+tns max -0.027445
+tns min 0.000000
+PERIOD 2.20
+worst slack max -0.104520
+worst slack min 0.075612
+tns max -0.275536
+tns min 0.000000

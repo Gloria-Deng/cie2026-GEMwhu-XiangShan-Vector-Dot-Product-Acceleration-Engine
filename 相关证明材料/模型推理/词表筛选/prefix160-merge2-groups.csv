@@ -1,0 +1,4 @@
+kind,old,new,positions,before,after,saved_pct,less,more,same,worst_extra,worst_case,worst_input,old_instructions,new_instructions,instruction_pct
+text,route,merge2,128,58856,59936,-1.83499,0,62,66,116,10995,57,26298901,25904414,1.50001
+generate,route,merge2,89,32928,33344,-1.26336,0,42,47,36,story65,107,17205851,16914031,1.69605
+embedding,route,merge2,7,64872,65184,-0.48095,0,5,2,64,input_row,2,4543905,4535546,0.18396

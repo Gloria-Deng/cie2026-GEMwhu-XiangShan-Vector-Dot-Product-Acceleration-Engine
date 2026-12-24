@@ -1,0 +1,2 @@
+name,pc,token,instructions,cycles,phases,initial_cycles,bytes,operations,issued,extra,valid,inactive,checked,seconds,peak_kib,verify_seconds,source
+once-group-vdot8,0x80000038,2501,5397317,5033619,10067350,56,1610776000,1592416,1595351,2935,1594625,726,12757000,37059.99,183680,24.468,fixed8-once-group-vdot8-xs.txt

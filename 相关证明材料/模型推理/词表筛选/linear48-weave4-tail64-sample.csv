@@ -1,0 +1,2 @@
+program,count,instructions,old,data,old_data,faster,seconds,peak_kib
+linear48-weave4-tail64-sample,48,73757068,101701807,523456416,841706336,48,45.064,55544

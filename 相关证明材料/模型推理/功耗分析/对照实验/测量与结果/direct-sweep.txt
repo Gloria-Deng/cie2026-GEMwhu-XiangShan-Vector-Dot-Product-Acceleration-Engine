@@ -1,0 +1,194 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+PERIOD 10.0
+worst slack max 7.855062
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+clk period_min = 1.85 fmax = 541.99
+clk period_min = 2.14 fmax = 466.21
+PERIOD 3.20
+worst slack max 1.055063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 3.10
+worst slack max 0.955063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 3.00
+worst slack max 0.855062
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.95
+worst slack max 0.805063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.90
+worst slack max 0.755063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.86
+worst slack max 0.715063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.85
+worst slack max 0.705063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.84
+worst slack max 0.695063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.83
+worst slack max 0.685063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.82
+worst slack max 0.675063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.81
+worst slack max 0.665063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.80
+worst slack max 0.655063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.79
+worst slack max 0.645063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.78
+worst slack max 0.635063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.77
+worst slack max 0.625063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.76
+worst slack max 0.615063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.75
+worst slack max 0.605063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.70
+worst slack max 0.555063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.65
+worst slack max 0.505063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.60
+worst slack max 0.455063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.55
+worst slack max 0.405063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.50
+worst slack max 0.355063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.45
+worst slack max 0.305063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.40
+worst slack max 0.255063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.35
+worst slack max 0.205063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.30
+worst slack max 0.155063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.20
+worst slack max 0.055063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.16
+worst slack max 0.015063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.15
+worst slack max 0.005063
+worst slack min 0.072829
+tns max 0.000000
+tns min 0.000000
+PERIOD 2.14
+worst slack max -0.004937
+worst slack min 0.072829
+tns max -0.005276
+tns min 0.000000
+PERIOD 2.13
+worst slack max -0.014937
+worst slack min 0.072829
+tns max -0.025276
+tns min 0.000000
+PERIOD 2.10
+worst slack max -0.044937
+worst slack min 0.072829
+tns max -0.174393
+tns min 0.000000
+PERIOD 2.00
+worst slack max -0.144937
+worst slack min 0.072829
+tns max -1.788439
+tns min 0.000000
+PERIOD 1.90
+worst slack max -0.244937
+worst slack min 0.072829
+tns max -4.891923
+tns min 0.000000
+PERIOD 1.85
+worst slack max -0.294937
+worst slack min 0.072829
+tns max -6.947723
+tns min 0.000000
+PERIOD 1.80
+worst slack max -0.344937
+worst slack min 0.072829
+tns max -9.566664
+tns min 0.000000

@@ -1,0 +1,2 @@
+name,example,positions,first,instructions,prior,data,old_data,exact,old_exact,faster,bytes,ok_pc,seconds,peak_kib
+late-weave4-last-peak,late-weave4-last-peak,1,766,3363142,3572744,28450896,29767552,2284,4820,1,62268872,0x0000000080000020,6.217,69060

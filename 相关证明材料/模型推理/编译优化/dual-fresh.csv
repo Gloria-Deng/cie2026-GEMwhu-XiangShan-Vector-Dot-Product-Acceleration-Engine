@@ -1,0 +1,49 @@
+name,category,text
+story12200,story,"Once upon a time, there was a young boy. His name was Max and he had a beautiful"
+story12201,story,Once upon a time there was a boy and a girl who met in the park. They were
+story12202,story,"Once upon a time, there was a brave hero. He had a job that was to protect the"
+story12203,story,Jacky was a lazy little rabbit. He liked to stay in bed and nap all day long. He
+story12204,story,Once upon a time there was a pink bird. It could say lots of things. One day the
+story12205,story,"Once upon a time, Alfie and Molly were siblings. Molly had a computer at home, and every day"
+story12206,story,"Once upon a time, there was a small boy named Tom. Tom was 3 years old, full of"
+story12207,story,"Once upon a time, there was an owl who lived in the forest. He was a very restless"
+story12208,story,"Once upon a time, there was a poor girl named Jane. She wanted to make a dress, but"
+story12209,story,Once upon a time there was a little girl called Anna. She was three years old and liked
+story12210,story,"Once upon a time, there was a small girl called Daisy who lived in a big town. Daisy"
+story12211,story,Once upon a time there was a girl named Jenny. She was very eager to go outside and
+story12212,story,Once upon a time there was an open field in the countryside. In the middle of the field
+story12213,story,"Once upon a time, there was a little girl named Daisy. Daisy was three years old, and she"
+story12214,story,"Once upon a time, there were two friends. Jimmy and his best friend Tim. Jimmy and Tim were"
+story12215,story,There were two friends named Bob and Sarah. They both were playing in the park. Sarah had an
+facts100,facts,Photosynthesis is the process by which plants
+facts101,facts,The largest ocean in the world is
+facts102,facts,The first person to walk on the Moon was
+facts103,facts,The two main ingredients used to make glass are
+facts104,facts,A triangle with three equal sides is called
+facts105,facts,The printing press made it easier to
+facts106,facts,"When a river reaches the sea, it often forms"
+facts107,facts,The scientific name for the domestic cat is
+code100,code,function sum(values) { return values.reduce(
+code101,code,class Counter: def __init__(self):
+code102,code,"fn main() { let numbers = vec![1, 2, 3];"
+code103,code,for (size_t i = 0; i < count; ++i) {
+code104,code,"SELECT department, AVG(salary) AS average_salary FROM employees"
+code105,code,def transpose(matrix): return
+code106,code,public static boolean isEven(int n) {
+code107,code,import numpy as np; values = np.arange(10); print(
+chinese100,chinese,夏天的傍晚，海边吹来了一阵凉风，
+chinese101,chinese,小河两岸的桃花开了，村子里的孩子们
+chinese102,chinese,读完这本关于太空的书以后，我最想知道的是
+chinese103,chinese,清晨的菜市场里，摊主们正在
+chinese104,chinese,一辆蓝色的公共汽车慢慢驶过大桥，
+chinese105,chinese,中国古代有许多描写月亮的诗句，例如
+chinese106,chinese,我想学会做番茄炒蛋，需要准备的食材有
+chinese107,chinese,春季运动会上，初一三班的同学们
+math100,math,A bag of 12 apples is divided equally among three children. Each child gets
+math101,math,What is the square root of 144? The answer is
+math102,math,The number of diagonals in a regular hexagon is
+math103,math,The decimal expansion of 1 divided by 3 begins with
+math104,math,Suppose a rectangular garden has length 8 m and width 5 m. Its area is
+math105,math,"In the sequence 3, 6, 12, 24, the next term is"
+math106,math,"For a real number x, the inequality x squared is always"
+math107,math,A bicycle travels 15 kilometers in 45 minutes. Its average speed in kilometers per hour is

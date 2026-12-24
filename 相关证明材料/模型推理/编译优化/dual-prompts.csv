@@ -1,0 +1,33 @@
+name,category,text
+story11000,story,"Anna and Ben love to watch fireworks. They like the big, bright colors and"
+story11001,story,Tom and Lily were having lunch with their mom. They liked to eat pasta
+story11002,story,Lily and Ben were best friends. They liked to play together at the park.
+story11003,story,"Sara and Ben were twins who liked to play with their toys. One day,"
+story11004,story,"Lily liked ice cream very much. She liked to eat it on hot days,"
+story11005,story,Lily and Ben were happy to see their new house. They had many boxes
+story11006,story,Tom and Sam are friends. They like to play with cars and blocks. One
+story11007,story,Lily and Ben were playing with their toys in the living room. Lily had
+story11008,story,Lila and Tom were best friends. They liked to play in the park and
+story11009,story,"Sara and Tom are friends. They like to play in the park. One day,"
+story11010,story,"Lily and her daddy were playing in the park. They liked to swing, slide"
+story11011,story,Lila and Ben are twins. They like to play outside in the garden. One
+story11012,story,"Anna and Ben are playing in their room. They have many toys, but they"
+story11013,story,Lily and Ben were playing in the park. They saw a big cage with
+story11014,story,"Tim and Lily were twins who liked to explore new places. One day, they"
+story11015,story,Sara was a daughter who liked to laugh. She laughed when she played with
+facts0,facts,The orbit of the Earth around the Sun takes approximately
+facts1,facts,"In a computer, a cache is a small amount of memory that"
+facts2,facts,The difference between a lake and a river is that
+facts3,facts,"In 1800, the population of the world was"
+code0,code,def fibonacci(n):
+code1,code,# Return the largest element of a non-empty list. def maximum(xs):
+code2,code,"int main(int argc, char **argv) {"
+code3,code,"SELECT name, count(*) FROM events WHERE"
+chinese0,chinese,在古代，农民通常会在春天
+chinese1,chinese,如果你准备第一次去北京旅行，
+chinese2,chinese,早上七点，小明背起书包
+chinese3,chinese,请介绍一下计算机的工作原理。
+math0,math,"If a train travels at 60 miles per hour for two hours, the total distance is"
+math1,math,"The first eight prime numbers are 2, 3, 5,"
+math2,math,Let A be a square matrix. The determinant of A is
+math3,math,One half plus one quarter equals

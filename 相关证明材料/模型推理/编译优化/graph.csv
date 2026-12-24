@@ -1,0 +1,13 @@
+version,vlen,rows,cols,inputs,matching
+rv-original,128,67,288,3,201
+rv-original,128,32000,288,3,96000
+rv-original,256,67,288,3,201
+rv-original,256,32000,288,3,96000
+rv-original,512,67,288,3,201
+rv-original,512,32000,288,3,96000
+rv-shared,128,67,288,3,201
+rv-shared,128,32000,288,3,96000
+rv-shared,256,67,288,3,201
+rv-shared,256,32000,288,3,96000
+rv-shared,512,67,288,3,201
+rv-shared,512,32000,288,3,96000

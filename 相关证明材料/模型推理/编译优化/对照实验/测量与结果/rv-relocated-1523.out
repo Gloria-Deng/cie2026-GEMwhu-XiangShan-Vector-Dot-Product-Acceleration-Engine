@@ -1,0 +1,30 @@
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN/build/bin]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN/build/bin]
+relocated-128 0-openelm-center4 73.97 s 0 Building a centered four-bit index
+Matched 8 ranked tokens and FP32 scores. Rescored 6524 of 256000 rows.
+Matched 8 output tokens
+
+x86 text False ids False Once upon a time, I was a little girl. I
+exact 6524 all 256000 top 8 usage 73.96 341904
+relocated-128 1-qwen-center4 262.06 s 0 Building a centered four-bit index
+Matched 3 ranked tokens and FP32 scores. Rescored 75 of 455808 rows.
+Matched 3 output tokens
+
+x86 text True ids True 42
+exact 75 all 455808 top 3 usage 262.04 812684
+relocated-128 2-openelm-rotate4 141.43 s 0 Matched 80 ranked tokens and FP32 scores. Rescored 5702 of 512000 rows.
+Matched 16 output tokens
+
+x86 text True ids True A small boat drifted toward the shore. The first person to see it was the young 
+exact 5702 all 512000 top 80 usage 141.38 347872
+relocated-128 3-qwen-rotate4 379.21 s 0 Matched 160 ranked tokens and FP32 scores. Rescored 75142 of 4861952 rows.
+Matched 32 output tokens
+
+x86 text False ids False 向量点积是一种特殊的线性运算,其结果是一个标量,其值等于两个向量的点积的绝对值乘以它们的
+exact 75142 all 4861952 top 160 usage 379.18 814516
+total relocated-128 856.76
+四个请求的逐次排名、分数、精算行数、抽样词号和完整文本均与原 RV64 构建一致

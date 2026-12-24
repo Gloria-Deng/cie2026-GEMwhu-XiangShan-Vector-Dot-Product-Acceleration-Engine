@@ -1,0 +1,6 @@
+mode,comparisons,decode_ms,index_ms,projection_ms,faster,median_saving_pct,faster_with_index,with_index_pct
+stock,30,124.89485,0.0,0.0,0,0.0,0,0.0
+plain,30,134.06625,0.0001,0.0,11,-5.6633,11,-5.6633
+unique,30,120.1043,9.5274,60.42715,19,7.8601,15,1.1398
+bounded,30,103.7789,31.35735,46.11795,25,20.6719,12,-3.7149
+packed,30,68.1833,33.505,18.1502,30,43.9637,26,17.5814

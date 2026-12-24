@@ -1,0 +1,13 @@
+model,k,target,cap,arch,method,level,extra,prompt,selected,match,seconds,peak_kib,build_s,build_peak,fit_s,fit_peak,all_indices
+pythia,1,read,0,pythia-u5,plain,0,0,A child planted a seed in a small pot. The next morning,13 253 8357 369 23846 275,1,3.94,105680,209.71,299356,447.02,127716,28527400
+pythia,1,read,14000000,pythia-u5,dual,3,13458820,A child planted a seed in a small pot. The next morning,13 253 8357 369 23846 275,1,3.55,117684,209.71,299356,447.02,127716,28527400
+pythia,1,read,36000000,pythia-u5,dual,3,13458820,A child planted a seed in a small pot. The next morning,13 253 8357 369 23846 275,1,3.81,118508,209.71,299356,447.02,127716,28527400
+pythia,1,cpu,36000000,pythia-u5,dual,0,13307908,A child planted a seed in a small pot. The next morning,13 253 8357 369 23846 275,1,3.15,119528,209.71,299356,447.02,127716,28527400
+pythia,5,read,0,pythia-u5,plain,0,0,Water boils at,253 990 273 247 2129 275,1,3.81,106328,209.71,299356,447.02,127716,28527400
+pythia,5,read,14000000,pythia-u5,dual,3,13458820,Water boils at,253 990 273 247 2129 275,1,2.75,118556,209.71,299356,447.02,127716,28527400
+pythia,5,read,36000000,pythia-u5,dual,3,13458820,Water boils at,253 990 273 247 2129 275,1,2.75,118316,209.71,299356,447.02,127716,28527400
+pythia,5,cpu,36000000,pythia-axis-u6,dual,3,15873412,Water boils at,253 990 273 247 2129 275,1,4.29,120124,209.71,299356,447.02,127716,28527400
+pythia,20,read,0,pythia-u5,plain,0,0,The simplest way to sort a list is to,3686 352 275 634 1211 187,1,3.96,106108,209.71,299356,447.02,127716,28527400
+pythia,20,read,14000000,pythia-u5,dual,3,13458820,The simplest way to sort a list is to,3686 352 275 634 1211 187,1,4.01,118160,209.71,299356,447.02,127716,28527400
+pythia,20,read,36000000,pythia-u5,dual,3,13458820,The simplest way to sort a list is to,3686 352 275 634 1211 187,1,2.79,118680,209.71,299356,447.02,127716,28527400
+pythia,20,cpu,36000000,pythia-axis-u6,dual,3,15873412,The simplest way to sort a list is to,3686 352 275 634 1211 187,1,3.28,120112,209.71,299356,447.02,127716,28527400

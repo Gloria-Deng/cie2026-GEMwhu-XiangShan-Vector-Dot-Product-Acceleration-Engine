@@ -1,0 +1,2 @@
+case,mode,execution,prompt,generated,prefill,batch,ram,image,stack,instructions,kv_bytes,tokens,scores,seconds,before,original_seconds,same_original_cache,first_changed_by_mxfp4
+long,attn-original,nemu,64,8,16,4,18574224,18570116,672,205598912,981504,4123 7826 3512 304 278 3787 322 18093,4142b9ec 41856d44 413ab441 4153f3fa 414dc361 4111db6f 41650fe8 4144cbb4,39.217,205687624,43.418,1,3

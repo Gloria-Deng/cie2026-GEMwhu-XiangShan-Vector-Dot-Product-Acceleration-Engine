@@ -1,0 +1,9 @@
+layout,against,metric,texts,fewer,saved,low,high,resamples
+four4,eight,instructions,48,48,18.82482,16.93757,20.70972,5000
+four4,eight,data,48,48,34.51205,33.28312,35.69188,5000
+four4,four1,instructions,48,48,11.66469,11.02599,12.31343,5000
+four4,four1,data,48,0,0.0,0.0,0.0,5000
+four4last,four4,instructions,48,48,6.0234,4.60649,7.73656,5000
+four4last,four4,data,48,48,5.56382,4.24882,7.16363,5000
+four4last,eight,instructions,48,48,23.71432,22.74548,24.78184,5000
+four4last,eight,data,48,48,38.15568,37.51376,38.85882,5000

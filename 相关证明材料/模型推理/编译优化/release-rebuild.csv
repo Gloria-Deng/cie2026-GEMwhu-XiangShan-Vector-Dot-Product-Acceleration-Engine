@@ -1,0 +1,3 @@
+model,rows,calibration,index_bytes,allowance,export_seconds,export_peak_kib,features_match,index_match,prompt_tokens,plain_outputs,all_hidden_outputs,selected_outputs
+openelm,32000,1024,24910192,0.0007202132635296328,118.919,244308,1,1,22,1,22,1
+qwen,151936,1024,78037464,0.0003155164078087073,191.613,275476,1,1,24,1,24,1

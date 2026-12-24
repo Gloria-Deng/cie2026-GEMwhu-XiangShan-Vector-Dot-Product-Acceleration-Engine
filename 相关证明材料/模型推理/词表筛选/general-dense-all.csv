@@ -1,0 +1,2 @@
+name,layout,example,position,count,extended,rows,weight_bytes,hint,instructions,stack,ram,ok_pc,bad_pc,seconds
+bal-dense-general-all,dense,general-all,all,1536,0,75497472,48922361856,768,7304934931,176,32858496,0x0000000080000020,0x0000000080000024,4778.051

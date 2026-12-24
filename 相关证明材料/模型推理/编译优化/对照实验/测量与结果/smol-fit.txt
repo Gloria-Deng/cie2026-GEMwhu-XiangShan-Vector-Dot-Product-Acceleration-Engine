@@ -1,0 +1,28 @@
+rss_kib=191852
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/smol.gguf.plans/smol.gguf.dual 27287888
+projection_ms=770.818
+rss_kib=218320
+{'arch': 'smol', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 27681088, 'limit': -1.0, 'target': 'read', 'pct': 69.46197}
+{'arch': 'smol', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 27681088, 'limit': -1.0, 'target': 'read', 'pct': 78.22012}
+{'arch': 'smol', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 27681088, 'limit': -1.0, 'target': 'read', 'pct': 87.57116}
+{'arch': 'smol', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 27681088, 'limit': -1.0, 'target': 'cpu', 'pct': 65.68368}
+{'arch': 'smol', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 27681088, 'limit': -1.0, 'target': 'cpu', 'pct': 75.74248}
+{'arch': 'smol', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 27681088, 'limit': -1.0, 'target': 'cpu', 'pct': 83.57594}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/smol.gguf.plans/smol-u6.gguf.dual 15098816
+projection_ms=422.386
+rss_kib=207008
+{'arch': 'smol-u6', 'k': 1, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'switch', 'level': 3, 'extra_bytes': 15492016, 'limit': 0.6370103478101501, 'pct': 80.47704}
+{'arch': 'smol-u6', 'k': 5, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u6', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u6', 'k': 1, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u6', 'k': 5, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u6', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/smol.gguf.plans/smol-u8.gguf.dual 19817408
+projection_ms=234.789
+rss_kib=211460
+{'arch': 'smol-u8', 'k': 1, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'switch', 'level': 3, 'extra_bytes': 20210608, 'limit': 0.6336650715587999, 'pct': 79.79835}
+{'arch': 'smol-u8', 'k': 5, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u8', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u8', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 20210608, 'limit': -1.0, 'target': 'cpu', 'pct': 99.70159}
+{'arch': 'smol-u8', 'k': 5, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'smol-u8', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}

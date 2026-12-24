@@ -1,0 +1,5 @@
+    const bool single_hidden = cparams.llama_hidden_only && cparams.n_outputs_max == 1 &&
+[113/115] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o
+[114/115] Linking CXX shared library bin/libllama.so.1.0.0
+[115/115] Creating library symlink bin/libllama.so.1 bin/libllama.so
+758.40 531828

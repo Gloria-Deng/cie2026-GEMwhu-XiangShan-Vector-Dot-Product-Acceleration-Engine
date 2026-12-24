@@ -1,0 +1,3 @@
+name,unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive
+compact-overlap-vdot8,0,5748918,989349,402948,402682,3221456,21446,5747660,156401
+compact-overlap-vdot8,1,5748918,1072807,446189,445787,3566296,21444,5747656,173686

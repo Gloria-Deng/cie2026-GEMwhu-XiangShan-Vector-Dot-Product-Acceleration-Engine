@@ -1,0 +1,6 @@
+small old 0 virtual 48909 引脚，203295 ns，12940 ns 高电平，5176 次翻转，0.658482 mW，133.866052 nJ
+small old 1 virtual 48909 引脚，203295 ns，15360 ns 高电平，6144 次翻转，0.664917 mW，135.174201 nJ
+old 合计 269.040254 nJ
+small foldtable 0 virtual 46988 引脚，203295 ns，12940 ns 高电平，5176 次翻转，0.619473 mW，125.935807 nJ
+small foldtable 1 virtual 46988 引脚，203295 ns，15360 ns 高电平，6144 次翻转，0.622082 mW，126.466151 nJ
+foldtable 合计 252.401958 nJ

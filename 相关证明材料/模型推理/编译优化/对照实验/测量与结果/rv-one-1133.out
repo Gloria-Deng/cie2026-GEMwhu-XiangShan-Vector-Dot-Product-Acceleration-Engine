@@ -1,0 +1,17 @@
+/mnt/e/codexproject/gemwhu-final23/rv-selected-1222/rv-128/openelm-top: ELF 64-bit LSB pie executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-riscv64-lp64d.so.1, for GNU/Linux 4.15.0, BuildID[xxHash]=67b68ded43afcbfa, not stripped
+0.79 60348
+/mnt/e/codexproject/gemwhu-final23/rv-selected-1222/rv-128/qwen-top: ELF 64-bit LSB pie executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-riscv64-lp64d.so.1, for GNU/Linux 4.15.0, BuildID[xxHash]=ae8881823c12e9be, not stripped
+0.61 60404
+Once upon a time there
+727 
+TOP 32000 32000 29892:40ba83b4 727:40800b8a 306:406212c6 297:405c912a 263:40186123
+input=5 outputs=1 first_us=10162522.840 decode_us=57.818 logits=1
+rss_kib=319824
+11.69 319824
+Once upon a time there
+727 
+TOP 32000 749 29892:40ba83b4 727:40800b8a 306:406212c6 297:405c912a 263:40186123
+input=5 outputs=1 first_us=9952703.001 decode_us=65.305 logits=0
+rss_kib=341952
+13.66 341952
+RISC-V 完整前五名、分数与输出一致

@@ -1,0 +1,5 @@
+bal-dense-worst
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 4,755,858, cycleCnt = 4,835,825, IPC = 0.983464
+resource 33232.54 235392

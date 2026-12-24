@@ -1,0 +1,9 @@
+[6/8] Creating library symlink bin/libggml.so.1 bin/libggml.so
+[7/8] Linking CXX shared library bin/libllama.so.1.0.0
+[8/8] Creating library symlink bin/libllama.so.1 bin/libllama.so
+38.44 162828
+/mnt/e/codexproject/gemwhu-final23/rv-selected-1222/independent/openelm-top: ELF 64-bit LSB pie executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-riscv64-lp64d.so.1, for GNU/Linux 4.15.0, BuildID[xxHash]=30452d0437609229, not stripped
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN/build/bin]
+/mnt/e/codexproject/gemwhu-final23/rv-selected-1222/independent/qwen-top: ELF 64-bit LSB pie executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-riscv64-lp64d.so.1, for GNU/Linux 4.15.0, BuildID[xxHash]=c68167181a74cec5, not stripped
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN/build/bin]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]

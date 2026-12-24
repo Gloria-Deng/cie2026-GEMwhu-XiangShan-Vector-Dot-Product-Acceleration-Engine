@@ -1,0 +1,28 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+worst slack max 2.999227
+Annotated 57048 pin activities.
+saif        57048
+unannotated     0
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           2.50873272e-04 8.77565253e-06 3.98627672e-05 2.99511681e-04  27.8%
+Combinational        1.87203463e-04 1.51345244e-04 4.37483919e-04 7.76032626e-04  72.2%
+Clock                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Macro                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                4.38078248e-04 1.60120660e-04 4.77348251e-04 1.07554719e-03 100.0%
+                              40.7%          14.9%          44.4%
+sta 2.07 97664
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773
+sim 10.16 30640
+duration 338505
+elapsed 12.454

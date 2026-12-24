@@ -1,0 +1,2 @@
+arch,requests,steps,tokens_checked,raw_checked,changes,incomplete,seconds,peak_kib
+gpt2-u5,6,24,208,1206168,4,12,94.278,258596

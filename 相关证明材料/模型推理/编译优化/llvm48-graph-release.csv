@@ -1,0 +1,2 @@
+matrix,mode,fp32,weights,instructions,done,seconds,peak_kib
+full-release/example,choose48,38,1200,1374,0x0000000080000020,0.166,349748

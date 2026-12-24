@@ -1,0 +1,19 @@
+rss_kib=237520
+/mnt/e/codexproject/gemwhu-final23/package-evaluation-five/gpt2.gguf.plans/gpt2-u5.gguf.dual 21333068
+projection_ms=268.422
+rss_kib=258512
+{'arch': 'gpt2-u5', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21735100, 'limit': -1.0, 'target': 'read', 'pct': 64.75227}
+{'arch': 'gpt2-u5', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21735100, 'limit': -1.0, 'target': 'read', 'pct': 80.66668}
+{'arch': 'gpt2-u5', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'switch', 'level': 3, 'extra_bytes': 21735100, 'limit': 0.36878269121100005, 'pct': 92.16073}
+{'arch': 'gpt2-u5', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 21735100, 'limit': -1.0, 'target': 'cpu', 'pct': 72.96393}
+{'arch': 'gpt2-u5', 'k': 5, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+{'arch': 'gpt2-u5', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation-five/gpt2.gguf.plans/gpt2-axis-u5.gguf.dual 21735140
+projection_ms=275.914
+rss_kib=258708
+{'arch': 'gpt2-axis-u5', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 22137172, 'limit': -1.0, 'target': 'read', 'pct': 52.81937}
+{'arch': 'gpt2-axis-u5', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 22137172, 'limit': -1.0, 'target': 'read', 'pct': 63.94281}
+{'arch': 'gpt2-axis-u5', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 22137172, 'limit': -1.0, 'target': 'read', 'pct': 74.27599}
+{'arch': 'gpt2-axis-u5', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 0, 'extra_bytes': 21986404, 'limit': -1.0, 'target': 'cpu', 'pct': 76.34628}
+{'arch': 'gpt2-axis-u5', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 22137172, 'limit': -1.0, 'target': 'cpu', 'pct': 88.13085}
+{'arch': 'gpt2-axis-u5', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 22137172, 'limit': -1.0, 'target': 'cpu', 'pct': 95.46376}

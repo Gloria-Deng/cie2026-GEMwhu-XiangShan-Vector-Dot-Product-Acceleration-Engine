@@ -1,0 +1,5 @@
+late-rotate-typical
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 2,075,279, cycleCnt = 3,727,944, IPC = 0.556682
+resource 26688.29 315264

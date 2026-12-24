@@ -1,0 +1,5 @@
+emu compiled at Nov 27 2026, 17:02:30
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x8000001c
+Core-0 instrCnt = 31702, cycleCnt = 59921, IPC = 0.529063
+Seed=0 Guest cycle spent: 59927 (this will be different from cycleCnt if emu loads a snapshot)

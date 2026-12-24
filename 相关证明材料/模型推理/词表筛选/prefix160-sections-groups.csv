@@ -1,0 +1,7 @@
+kind,old,new,positions,before,after,saved_pct,less,more,same,worst_extra,worst_case,worst_input,old_instructions,new_instructions,instruction_pct
+text,spectral,sections,128,160232,133536,16.66084,110,16,2,1060,10995,62,30937111,29373219,5.05507
+text,original,sections,128,223172,133536,40.16454,122,5,1,520,10995,62,34225383,29373219,14.17709
+generate,spectral,sections,89,77944,58776,24.59201,74,6,9,568,story65,80,19772945,18653395,5.66203
+generate,original,sections,89,117996,58776,50.18814,86,0,3,0,bos16,2,21865288,18653395,14.68946
+embedding,spectral,sections,7,67952,70928,-4.37956,1,5,1,600,input_row,320,4680699,4827095,-3.12765
+embedding,original,sections,7,43888,70928,-61.61137,0,5,2,5420,input_row,320,3423294,4827095,-41.00732

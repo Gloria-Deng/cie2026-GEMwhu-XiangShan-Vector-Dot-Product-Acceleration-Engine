@@ -1,0 +1,12 @@
+/tmp02/chensiyuan/gemwhu-mixed-09-20261127/ctrl-q8_0/inference.elf  :
+section                 size         addr
+.text                   3554   2147483648
+.rodata                 1488   2147487208
+.data                    352   2147488696
+.bss                  231464   2147489048
+.weights            26206592   2147720512
+.riscv.attributes        192            0
+.comment                  51            0
+Total               26443693
+
+

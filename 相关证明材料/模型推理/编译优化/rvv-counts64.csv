@@ -1,0 +1,6 @@
+name,cycles,instructions,vset,other_vector,vector_load,vector_store,prefetch
+four_hint,22228,10226,1744,3344,864,16,300
+four_rows,25106,9893,1744,3344,864,16,0
+group,15188,9970,448,3344,864,16,300
+noslp,14272,10674,448,1744,720,0,300
+single_row,25781,15064,1792,1792,1152,0,0

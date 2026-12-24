@@ -1,0 +1,21 @@
+model,set,label,prompt
+openelm,short,story,"On a rainy afternoon, Maya opened a box that had been locked for years. Inside she found"
+openelm,short,dialogue,"The guide pointed to a trail along the river. ""Where does it lead?"" I asked. ""It leads to"
+openelm,short,science,"A glass of cold water is placed in the sun. As the water absorbs sunlight, its temperature"
+openelm,short,nature,"Every spring the birds return to the same island, where they build their nests and"
+openelm,short,history,"The first railway between the two cities opened in 1842. By the end of the century,"
+openelm,short,math,"A train travels 60 miles in one hour at a constant speed. In two hours, it travels"
+openelm,short,technical,"A computer uses a cache to store recently accessed data. When a program requests the same data again,"
+openelm,short,instructions,"To make a simple paper airplane, first fold a sheet of paper in half lengthwise. Next,"
+qwen,short,q1,把“先读完这段文字，再回答问题”翻译成英文。
+qwen,short,q2,用一句话说明向量点积是什么。
+qwen,short,q3,23 加 19 等于多少？只写结果。
+qwen,short,q4,小猫在窗台上发现一张藏宝图，接着写两句话。
+qwen,short,q5,把 7、3、9、2 从小到大排序，只输出数字。
+qwen,short,q6,语言模型的 KV 缓存有什么用？用一句话回答。
+openelm,long,train,"The railway station stands a short walk from the river. In the early morning, travelers line up to buy their tickets and leave their bags on wooden benches. A clerk in a blue uniform opens the window at seven, checks the departure times, and puts a small handwritten sign on the counter. The first train is due in ten minutes. When it reaches the platform,"
+openelm,long,bridge,"At the end of a narrow country road there was an old bridge over a stream. The bridge had been built by the families who lived on either side of the valley. Each spring, before the rains, they would meet at the stream to see which pieces of wood needed to be replaced. On this particular morning Alice and her brother arrived first. They put their tools down on the grass and took a careful look at the structure. The water was higher than they had expected. A fallen tree had caught in the rocks and changed the course of the stream. Under the far end of the bridge, behind a loose board, they noticed something bright. Alice leaned forward and"
+openelm,long,library,"When the library moved to a new building, the staff had to decide how to arrange thousands of books so readers could find them again. Most shelves could hold several hundred volumes. Only the small shelves next to the entrance could be seen as soon as a visitor walked in. The staff collected a list of the books that had been borrowed in the previous year. They also wrote down which books were often requested together. A guide to birds was frequently borrowed with a map of the coast, while a collection of poems was often taken home with a biography of the poet. One librarian suggested keeping the most popular titles close to the desk. A second librarian pointed out that this would make it harder to browse an entire subject. They decided to try both ideas for a month and measure how long readers spent looking for books. To make the comparison useful, they kept the hours of operation and the number of people at the desk the same. At the end of the first week,"
+qwen,long,recipe,学校食堂原计划为四十人准备午饭，每人一份米饭和一份青菜。上午有五人请假，又临时来了八名访客，所有用餐者都需要各自的一份饭菜。请计算最后需要准备多少份米饭，只写数字。
+qwen,long,notes,请阅读会议安排并回答问题。周二上午九点到十点是项目进度汇报，在二楼小会议室举行。十点半开始安排参观实验室，预计持续四十分钟。下午两点到三点在一楼报告厅举行技术讲座。由于报告厅临时检修，下午的讲座改到三楼会议室，开始时间推迟半小时，持续时间不变。请用一句话说明技术讲座调整后的地点和起止时间。
+qwen,long,museum,阅读下面的介绍，给第一次来参观的游客写一段简短的建议。博物馆由三个展馆组成。东馆展出当地出土的陶器和石器，二楼设有一间供孩子体验手工制作的教室。西馆收集了近一百年间的老照片和交通票据，入口旁的服务台可以借用语音导览设备。北馆主要介绍河流与城市发展的关系，馆内每天下午三点有一次讲解。各展馆之间有连廊相通，雨天也可以通行。周一闭馆，其余时间上午九点开门，下午五点闭馆，四点半停止入场。每逢周末，东馆的手工教室需要预约。游客计划周日下午两点带一位喜欢做手工的小朋友到达，希望参加北馆讲解并在闭馆前离开。请按时间顺序说明参观安排，并提醒需要提前办理的事项。

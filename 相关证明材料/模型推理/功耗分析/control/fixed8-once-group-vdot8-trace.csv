@@ -1,0 +1,3 @@
+name,unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive
+once-group-vdot8,0,10067350,1677914,769487,769192,6153536,33674,10065908,377727
+once-group-vdot8,1,10067350,1762233,825864,825433,6603464,33676,10065902,441473

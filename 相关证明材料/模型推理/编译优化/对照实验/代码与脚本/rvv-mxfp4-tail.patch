@@ -1,0 +1,28 @@
+--- a/ggml/src/ggml-cpu/arch/riscv/quants.c
++++ b/ggml/src/ggml-cpu/arch/riscv/quants.c
+@@ -6519,6 +6519,12 @@
+         sumf += ((GGML_E8M0_TO_FP32_HALF(x[ib + 1].e) * GGML_CPU_FP16_TO_FP32(y[ib + 1].d) * acc2));
+     }
+ 
++    if (ib < nb) {
++        float tail;
++        ggml_vec_dot_mxfp4_q8_0_generic(QK_MXFP4, &tail, 0, x + ib, 0, y + ib, 0, 1);
++        sumf += tail;
++    }
++
+     *s = sumf;
+ }
+ 
+@@ -6576,6 +6582,12 @@
+         sumf += ((GGML_E8M0_TO_FP32_HALF(x[ib + 1].e) * GGML_CPU_FP16_TO_FP32(y[ib + 1].d) * acc2));
+     }
+ 
++    if (ib < nb) {
++        float tail;
++        ggml_vec_dot_mxfp4_q8_0_generic(QK_MXFP4, &tail, 0, x + ib, 0, y + ib, 0, 1);
++        sumf += tail;
++    }
++
+     *s = sumf;
+ }
+ #endif

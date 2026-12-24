@@ -1,0 +1,11 @@
+patching file /mnt/e/codexproject/gemwhu-final23/rv-hint/ggml-cpu.c
+20 hint encodings
+128 21140 matched
+256 21140 matched
+512 21140 matched
+{'version': 'rv-hint', 'vlen': 128, 'rows': 67, 'cols': 288, 'inputs': 3, 'matching': 201}
+{'version': 'rv-hint', 'vlen': 128, 'rows': 32000, 'cols': 288, 'inputs': 3, 'matching': 96000}
+{'version': 'rv-hint', 'vlen': 256, 'rows': 67, 'cols': 288, 'inputs': 3, 'matching': 201}
+{'version': 'rv-hint', 'vlen': 256, 'rows': 32000, 'cols': 288, 'inputs': 3, 'matching': 96000}
+{'version': 'rv-hint', 'vlen': 512, 'rows': 67, 'cols': 288, 'inputs': 3, 'matching': 201}
+{'version': 'rv-hint', 'vlen': 512, 'rows': 32000, 'cols': 288, 'inputs': 3, 'matching': 96000}

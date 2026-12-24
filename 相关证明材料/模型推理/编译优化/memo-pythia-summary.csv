@@ -1,0 +1,5 @@
+arch,task,option,requests,positions,ranked,mask,valid_min,valid_max,valid_mean,checked,missed,mean_exact,read_pct,more,cpu_ms,ref_ms
+pythia-u5,answer,auto,6,18,46,18,1,5,3.33,151104,17,3.33,0.0066,0,1.7223,59.0115
+pythia-u5,number,auto,6,81,702,81,835,1203,1175.74,100736,81,1175.74,2.3373,0,1.7906,40.482
+pythia-u5,line,auto,6,130,1234,2,1,50013,49243.54,58997,86,3303.07,38.6528,0,14.0975,72.5714
+pythia-u5,record,auto,6,123,820,50,1,50013,29723.39,708844,100,2551.65,27.1244,1,13.037,73.9026

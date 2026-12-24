@@ -1,0 +1,102 @@
+.text
+.global four22
+four22:
+li a6,108
+1:
+vsetivli zero,4,e32,m1,ta,ma
+vmv.v.i v16,0
+vmv.v.i v17,0
+vmv.v.i v18,0
+vmv.v.i v19,0
+li a7,9
+mv t0,a2
+mv t1,a3
+2:
+vl2re8.v v4,(t0)
+addi t2,t0,288
+vl2re8.v v6,(t2)
+addi t0,t0,32
+flw ft0,0(t1)
+flw ft1,36(t1)
+addi t1,t1,4
+ori zero,a0,769
+vl4re8.v v0,(a0)
+vsetivli zero,16,e8,m1,ta,ma
+.insn r 0x0b,2,65,x8,x0,x4
+.insn r 0x0b,2,65,x9,x0,x6
+.insn r 0x0b,2,67,x8,x1,x4
+.insn r 0x0b,2,67,x9,x1,x6
+.insn r 0x0b,2,69,x8,x2,x5
+.insn r 0x0b,2,69,x9,x2,x7
+.insn r 0x0b,2,67,x8,x3,x5
+.insn r 0x0b,2,67,x9,x3,x7
+addi a0,a0,64
+vsetivli zero,4,e32,m1,ta,ma
+vle8.v v10,(a1)
+addi a1,a1,4
+vzext.vf4 v11,v10
+vadd.vi v11,v11,-1
+vsll.vi v11,v11,23
+vfmul.vf v14,v11,ft0
+vfcvt.f.x.v v15,v8
+vfmul.vv v15,v15,v14
+vfadd.vv v16,v16,v15
+vfmul.vf v14,v11,ft1
+vfcvt.f.x.v v15,v9
+vfmul.vv v15,v15,v14
+vfadd.vv v17,v17,v15
+ori zero,a0,769
+vl4re8.v v0,(a0)
+vsetivli zero,16,e8,m1,ta,ma
+.insn r 0x0b,2,65,x8,x0,x4
+.insn r 0x0b,2,65,x9,x0,x6
+.insn r 0x0b,2,67,x8,x1,x4
+.insn r 0x0b,2,67,x9,x1,x6
+.insn r 0x0b,2,69,x8,x2,x5
+.insn r 0x0b,2,69,x9,x2,x7
+.insn r 0x0b,2,67,x8,x3,x5
+.insn r 0x0b,2,67,x9,x3,x7
+addi a0,a0,64
+vsetivli zero,4,e32,m1,ta,ma
+vle8.v v10,(a1)
+addi a1,a1,4
+vzext.vf4 v11,v10
+vadd.vi v11,v11,-1
+vsll.vi v11,v11,23
+vfmul.vf v14,v11,ft0
+vfcvt.f.x.v v15,v8
+vfmul.vv v15,v15,v14
+vfadd.vv v18,v18,v15
+vfmul.vf v14,v11,ft1
+vfcvt.f.x.v v15,v9
+vfmul.vv v15,v15,v14
+vfadd.vv v19,v19,v15
+addi a7,a7,-1
+bnez a7,2b
+vse32.v v16,(a4)
+addi a4,a4,16
+vse32.v v17,(a5)
+addi a5,a5,16
+vse32.v v18,(a4)
+addi a4,a4,16
+vse32.v v19,(a5)
+addi a5,a5,16
+addi a6,a6,-1
+bnez a6,1b
+ret
+.section .weights,"a",@progbits
+.global weights
+.balign 64
+weights: .incbin "/mnt/e/codexproject/gemwhu-final22/pair22/2-packed.bin"
+.global powers
+.balign 64
+powers: .incbin "/mnt/e/codexproject/gemwhu-final22/pair22/2-exp.bin"
+.global activation
+.balign 64
+activation: .incbin "/mnt/e/codexproject/gemwhu-final22/mx48/batch21000/inputs.bin"
+.global dx
+.balign 64
+dx: .incbin "/mnt/e/codexproject/gemwhu-final22/mx48/batch21000/scales.bin"
+.global expected
+.balign 64
+expected: .incbin "/mnt/e/codexproject/gemwhu-final22/mx48/batch21000/ref.bin"

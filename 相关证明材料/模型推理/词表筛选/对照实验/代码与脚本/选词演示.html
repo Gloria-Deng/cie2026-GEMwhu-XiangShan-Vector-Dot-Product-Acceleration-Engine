@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高四位先读，低四位按需补读 · GEMwhu</title>
+<style>
+:root{--ink:#112f42;--navy:#0d3045;--sea:#066867;--mint:#91efd0;--rust:#b13e1c;--coral:#ffad91;--soft:#eef5f7;--muted:#506977;--line:#cfdee4;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.6 "Microsoft YaHei",DengXian,sans-serif;background:#edf4f6}main,header,footer{max-width:1220px;width:94%;margin:auto}
+header,footer,.row,.flank,.tabs,.seek,.progress,.title,.legend{display:flex;align-items:center}header,footer,.row,.flank,.title{justify-content:space-between;gap:12px}
+header{padding:18px 0 15px;color:var(--sea);font-size:14px}header b{font:700 19px var(--mono);letter-spacing:.8px;display:flex;gap:10px;align-items:center}.brand{height:21px;display:grid;grid-template-columns:repeat(8,4px);gap:2px;align-items:center}.brand i{background:var(--sea);height:100%;border-radius:1px}.brand i:nth-child(n+5){background:#7cacb4;height:55%}.brand i:last-child{background:var(--rust);height:100%}
+main{box-shadow:0 10px 40px #203f4e0e;border-radius:16px;overflow:hidden;background:white}
+.hero{background:var(--navy);color:white;padding:24px 36px 22px}.title{border-bottom:1px solid #ffffff31;padding-bottom:18px}.title p{color:#bad3de;font:15px var(--mono);margin:0}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,2.2vw,33px);letter-spacing:.02em;line-height:1.35}h2{font-size:20px;line-height:1.5}
+.story{display:grid;grid-template-columns:1.18fr 1fr;align-items:center;gap:36px;min-height:228px;padding:18px 0}
+.kicker{color:#accbd6;font-size:13px;letter-spacing:.07em}.sentence{font:normal clamp(26px,3.1vw,44px)/1.15 Georgia,serif;margin:10px 0 17px;text-wrap:pretty}
+.sentence del{color:var(--coral);text-decoration-thickness:2px}.sentence strong{color:var(--mint);font-weight:normal;border-bottom:2px solid var(--mint);padding-bottom:2px}
+#note{font-size:14px;color:#d6e7ed}.score{color:#ecf7f9}table{width:100%;border-collapse:collapse;font:16px var(--mono);font-variant-numeric:tabular-nums}th,td{text-align:right;padding:10px 8px;border-bottom:1px solid #ffffff20}th{font:normal 13px "Microsoft YaHei",sans-serif;color:#b9d3dc}th:first-child,td:first-child{text-align:left}td:first-child{font-weight:bold}.hit{color:var(--mint);font-weight:bold}.miss{color:var(--coral);font-weight:bold}.score small{display:block;color:#afcdd9;font-size:12px;margin:9px 8px 0}
+button{border:none;font:inherit;cursor:pointer;border-radius:7px;background:transparent;color:inherit;white-space:nowrap}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ec945d;outline-offset:4px}button:disabled{opacity:.35;cursor:default}
+.progress{gap:14px;flex-wrap:wrap}.seek{gap:10px;flex:1;min-width:270px}.seek button{width:33px;height:32px;font:22px var(--mono);background:#ffffff17}.seek button:not(:disabled):hover,.shortcuts button:hover{background:#ffffff27}input[type=range]{flex:1;margin:0;min-width:100px;accent-color:var(--mint);cursor:pointer;height:24px}
+#length{font:16px var(--mono);width:86px}.shortcuts{display:flex;gap:5px;align-items:center;color:#e4eff5;font-size:13px}.shortcuts button{color:var(--coral);font:15px var(--mono);padding:5px 9px}.shortcuts button[aria-pressed=true]{background:var(--coral);color:var(--navy);font-weight:bold}
+.content{padding:25px 36px 24px}.tabs{gap:3px;background:var(--soft);padding:4px;border-radius:9px;font-size:14px}.tabs button{padding:6px 14px}.tabs button[aria-pressed=true]{background:var(--sea);color:white}.tabs button:not([aria-pressed=true]):hover{background:#dbe9ed}
+.detail{display:grid;grid-template-columns:1.18fr 1fr;gap:36px;align-items:start;margin-top:18px}.flank{font-size:14px}.flank b{font-size:16px;color:var(--sea)}
+.legend{font-size:12px;gap:12px;color:var(--muted)}.legend span::before{content:"";display:inline-block;background:var(--sea);width:10px;height:10px;margin-right:5px;border-radius:2px}.legend span:last-child::before{background:#e0edf0}
+canvas{display:block;width:100%;margin:10px auto;border-radius:4px;background:#e0edf0;image-rendering:pixelated}#bound,.fine,.caption,details p{font-size:13px;color:var(--muted)}#bound{min-height:3em}
+.reads{border-left:1px solid var(--line);padding-left:30px}.reads .flank strong{font:700 17px var(--mono);color:var(--ink)}.meter{height:13px;background:#edf4f6;border-radius:4px;display:flex;overflow:hidden;margin:6px 0 15px}.meter i{height:100%;display:block;background:#87a1b0}.meter .scan{background:var(--sea)}.meter .extra{background:#d66c42}
+.math{padding-top:8px;border-top:1px solid var(--line);margin-top:10px}.big{color:var(--sea);font:700 29px var(--mono)}.formula{font-size:13px;margin:4px 0;line-height:1.6;color:var(--muted)}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:13px;font-size:14px}summary{cursor:pointer;color:var(--sea);font-weight:600}details p{max-width:940px;margin:10px 0 2px;line-height:1.85}footer{font-size:12px;color:var(--muted);padding:15px 0 24px;flex-wrap:wrap}a{color:var(--sea);text-underline-offset:3px}
+@media(max-width:940px){.hero,.content{padding:22px 24px}.story,.detail{gap:22px;grid-template-columns:1fr 1fr}.reads{padding-left:20px}.title p{font-size:13px}.shortcuts button{padding:5px}.legend{gap:6px}th,td{padding:10px 4px}}
+@media(max-width:760px){header{padding:12px 0;font-size:12px}header b{font-size:15px}.brand{grid-template-columns:repeat(8,2px);height:17px}main{border-radius:11px}.title,.row{align-items:flex-start;flex-direction:column}.title{padding-bottom:12px;gap:6px}.story,.detail{display:block}.hero,.content{padding:20px}.score{margin-top:15px}.sentence{font-size:29px}.reads{border:none;border-top:1px solid var(--line);padding:18px 0 0;margin-top:15px}.shortcuts{justify-content:space-between;width:100%}.seek{min-width:100%}.progress{gap:10px}.tabs{width:100%}.tabs button{flex:1;padding:5px}h2{font-size:18px}.legend{gap:9px}.flank{font-size:13px;flex-wrap:wrap;gap:7px}td{font-size:14px}th{font-size:12px}.title p{font-size:12px}.fine,#bound{font-size:12px}.content{padding-bottom:18px}}
+.sentence del:not(:empty){margin-inline-start:.24em}
+.sentence del:not(:empty)+strong{margin-inline-start:.24em}
+.legend span:nth-child(2)::before{background:transparent;border:2px solid #b13e1c;border-radius:50%;width:7px;height:7px}
+canvas{image-rendering:auto}
+@media(max-width:760px){.title h1{font-size:clamp(17px,5.4vw,23px)}.row h2{font-size:17px}.legend{gap:6px}.legend span::before{margin-right:3px}.flank b{font-size:14px}}
+@media(min-width:960px) and (max-height:800px){header{padding:10px 0}.hero{padding:16px 32px}.title{padding-bottom:12px}.story{min-height:185px;padding:12px 0}th,td{padding:7px}.content{padding:16px 32px}.detail{margin-top:11px}details{margin-top:9px;padding-top:8px}.meter{margin-bottom:10px}#bound{min-height:auto}}
+</style>
+<header><b><span class="brand" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>GEMwhu</b><span>香山向量点积加速引擎　·　研究演示</span></header>
+<main>
+<section class="hero">
+<div class="title"><h1>先读高四位，按需补算低四位</h1><p>Stories15M　 /　 Q8_0　 /　 32,000 词元</p></div>
+<div class="story">
+<div aria-live="polite">
+<div class="kicker" id="kicker"></div>
+<div class="sentence" lang="en"><span id="context"></span><del id="guess"></del><strong id="truth"></strong></div>
+<p id="note"></p>
+</div>
+<section class="score"><table><thead><tr><th>候选片段</th><th>近似分</th><th>分数上界</th><th>完整分</th></tr></thead><tbody id="scores"></tbody></table>
+<small>只列三个候选。近似分把低四位取为中值，· 表示前导空格，↵ 表示换行。</small></section>
+</div>
+<div class="progress">
+<div class="seek"><button id="prev" aria-label="上一个位置">‹</button><input id="step" type="range" min="64" max="128" step="1" value="124" aria-label="上下文词元数"><button id="next" aria-label="下一个位置">›</button><output id="length" for="step"></output></div>
+<div class="shortcuts" id="jumps">高四位猜错的位置</div>
+</div>
+</section>
+<section class="content">
+<div class="row"><h2>32,000 行里，哪些需要补读？</h2>
+<div class="tabs" role="group" aria-label="保存上界的方式"><button data-s="0">逐行</button><button data-s="1">每 4 行</button><button data-s="2">每 32 行</button></div></div>
+<div class="detail">
+<section>
+<div class="flank"><b id="kept"></b><div class="legend"><span>补读低位</span><span>最终选中</span><span>只读高位</span></div></div>
+<canvas id="map" width="992" height="332" role="img" aria-label="低四位读取位置，按词元编号从左到右逐行排列"></canvas>
+<p id="bound"></p>
+</section>
+<section class="reads">
+<div class="flank"><span>完整 Q8 词表</span><strong>9,792,000 B</strong></div>
+<div class="meter"><i style="width:100%"></i></div>
+<div class="flank"><span>分开存放高、低四位</span><strong id="total"></strong></div>
+<div class="meter"><i class="scan" style="width:52.94117647%"></i><i id="extra" class="extra"></i></div>
+<div class="flank math"><span>预计少读的词表权重</span><span class="big" id="saved"></span></div>
+<p class="formula" id="cost"></p>
+<p class="fine">按补算时重读整行估算。只计权重和缩放值，未计上界表读写、缓存和指令开销。</p>
+</section>
+</div>
+<details><summary>为什么能保留正确答案，如何判断是否真的提速？</summary>
+<p>每行取 9 个块，每块 32 项。先用四位点积求出分数上界，精算上界最高的一组。其他组只有在上界严格低于已有最高分时才跳过。同分时保留词元编号更小的结果。所有位置都在 32,000 个词元中自由选词。</p>
+<p>本页重放本机计算的 65 次连续生成，其中 4 次仅用近似分会选错，补算后 65 次都与完整 Q8 贪心输出相同。加上另两段生成和 8 篇真实文本，217 个位置选词一致。每组保存一个 4 字节上界。每组越大，表越小，补算的行通常越多。</p>
+<p>已有香山整核计时中，另一个 14 词元故事的词表投影占 3,153,626 / 5,491,391 周期。本页的分组方法尚待整核计时。比较时应计入筛选、补读、选词和输入嵌入还原。</p>
+</details>
+</section>
+</main>
+<footer><span>本机数值重放　·　story65　·　高四位与低四位合起来仍是原来的 Q8 权重</span><span><a href="README.md">研究说明</a>　<a href="逐位置结果.csv">逐位置数据</a></span></footer>
+<script>
+const data = [
+[64,"…to help the bird. They went to the house and told her","·mom","·mom",[[16823,"·mom",15.1238,19.8832,15.5161],[3942,"·family",10.9914,16.5106,11.618],[11825,"·parents",11.6022,16.9635,11.1656]],[[15.5161,[270,3942,11825,16823,29889,29915]],[15.5161,[67,985,2956,4205,7472,7478]],[15.5161,[8,123,369,525,934]]]],
+[65,"…help the bird. They went to the house and told her mom","·about","·about",[[1048,"·about",16.4166,22.2071,16.6198],[29889,".",15.8535,23.6831,16.0285],[322,"·and",13.8009,20.517,13.9332]],[[16.0285,[278,304,322,393,599,825,920,1048,1357,29889,29892]],[16.0285,[69,76,80,98,149,206,230,262,339,7472,7473]],[16.0285,[8,9,10,12,18,25,28,32,42,934]]]],
+[66,"…the bird. They went to the house and told her mom about","·the","·the",[[278,"·the",21.2636,28.43,21.6673],[372,"·it",17.3038,22.5324,17.0931],[825,"·what",13.5582,19.6617,13.8269]],[[21.6673,[278,372]],[21.6673,[69,93]],[21.6673,[8,11]]]],
+[67,"…bird. They went to the house and told her mom about the","·bird","·bird",[[11199,"·bird",15.015,19.8691,14.9902],[14610,"·sad",10.6269,15.564,11.2469],[1108,"·problem",8.8356,14.5172,9.0396]],[[14.9902,[11199,14610]],[14.9902,[2799,3652]],[14.9902,[349,456]]]],
+[68,"…They went to the house and told her mom about the bird",".",".",[[29889,".",17.176,25.5779,18.3817],[29915,"'",12.4168,18.2524,12.4695],[297,"·in",11.863,17.263,11.755]],[[18.3817,[29889]],[18.3817,[7472]],[18.3817,[934]]]],
+[69,"…They went to the house and told her mom about the bird.","↵","↵",[[13,"↵",18.2452,23.2775,18.556],[2439,"·Her",15.1684,20.2529,14.8496],[29871,"·",13.7014,18.5074,14.0666]],[[18.556,[13,2439]],[18.556,[3,609]],[18.556,[0,76]]]],
+[70,"…They went to the house and told her mom about the bird.","M","M",[[29924,"M",18.2767,23.9695,18.2319],[18650,"Her",15.3243,21.3619,15.8472],[29908,"\"",15.1551,20.9016,15.0519]],[[18.2319,[1576,10401,18650,21599,29903,29908,29911,29924,29950]],[18.2319,[394,2600,4662,5399,7475,7477,7481,7487]],[18.2319,[49,325,582,674,934,935]]]],
+[71,"M","ary","om",[[653,"ary",14.8126,21.3594,15.1663],[290,"om",14.5907,20.556,15.5771],[3304,"ama",12.3089,17.8325,12.2612]],[[15.1663,[290,381,398,423,653,1073,1228,3304,6182,11251,11770,18368,29879]],[15.1663,[72,95,99,105,163,268,307,826,1545,2812,2942,4592,7469]],[15.1663,[9,11,12,13,20,33,38,103,193,351,367,574,933]]]],
+[72,"Mom","·said","·said",[[1497,"·said",16.1532,21.032,16.0517],[750,"·had",12.7363,17.3899,12.359],[322,"·and",11.8516,18.4358,12.1905]],[[16.0517,[322,471,750,1497,2000,2714,2996,5148,5429,6363,29616]],[16.0517,[80,117,187,374,500,678,749,1287,1357,1590,7404]],[16.0517,[10,14,23,46,62,84,93,160,169,198,925]]]],
+[73,"Mom said",",",",",[[29892,",",17.8087,24.3094,18.7037],[896,"·they",15.0795,20.2866,15.5067],[1183,"·she",12.9556,19.0441,13.111]],[[18.7037,[896,1183,29892]],[18.7037,[224,295,7473]],[18.7037,[28,36,934]]]],
+[74,"Mom said,","·\"","·\"",[[376,"·\"",21.4473,27.7136,21.0651],[1346,"·“",13.2305,19.6795,13.3174],[525,"·'",9.6135,15.4072,9.9603]],[[21.0651,[376]],[21.0651,[94]],[21.0651,[11]]]],
+[75,"Mom said, \"","We","Let",[[4806,"We",19.0864,24.0882,19.1846],[12024,"Let",18.6181,23.9013,19.4484],[29924,"M",17.6688,22.8973,17.3678]],[[19.1846,[1576,3112,3492,3629,4013,4806,5618,6132,7058,8241,9048,10310,10401,11008,12024,15716,18420,20434,22762,29902,29909,29911,29924,29956]],[19.1846,[394,778,873,907,1003,1201,1404,1533,1764,2060,2262,2577,2600,2752,3006,3929,4605,5108,5690,7475,7477,7481,7489]],[19.1846,[49,97,109,113,125,150,175,191,220,257,282,322,325,344,375,491,575,638,711,934,935,936]]]],
+[76,"Mom said, \"Let","'","'",[[29915,"'",19.1627,25.2104,19.0571],[592,"·me",13.041,19.1757,13.0098],[502,"·us",11.057,17.9047,11.107]],[[19.0571,[592,29915]],[19.0571,[148,7478]],[19.0571,[18,934]]]],
+[77,"Mom said, \"Let'","s","s",[[29879,"s",26.0716,33.3195,26.3333],[29873,"t",13.4589,20.1107,13.2495],[276,"re",11.2749,18.6355,11.6402]],[[26.3333,[29879]],[26.3333,[7469]],[26.3333,[933]]]],
+[78,"Mom said, \"Let's","·make","·make",[[1207,"·make",10.5479,15.3783,10.9489],[748,"·go",9.373,13.6749,9.8742],[12475,"·pray",9.4826,14.2825,9.7922]],[[10.9489,[289,367,437,443,505,528,599,664,671,679,731,748,788,1018,1074,1106,1207,1235,1243,1246,1284,1348,1371,1653,1722,1797,1809,1925,2048,2125,2189,2244,2329,2367,2407,2436,2437,2507,2894,3013,3160,3638,3787,3814,3867,4078,4368,4380,4480,4505,4870,5004,5110,5191,5193,5353,5445,5700,5839,5941,6505,6507,6860,6963,7845,7984,8343,10200,10524,10641,10894,11157,11421,11621,11705,12020,12166,12244,12475,12853,13731,13958,14944,15649,17749,19012,19417,22134,26032,26429]],[10.9489,[72,91,109,110,126,132,149,166,167,169,182,187,197,254,268,276,301,308,310,311,321,337,342,413,430,449,452,481,512,531,547,561,582,591,601,609,626,723,753,790,909,946,953,966,1019,1092,1095,1120,1126,1217,1251,1277,1297,1298,1338,1361,1425,1459,1485,1626,1715,1740,1961,1996,2085,2550,2631,2660,2723,2789,2855,2905,2926,3005,3041,3061,3118,3213,3432,3489,3736,3912,4437,4753,4854,5533,6508,6607]],[10.9489,[9,11,13,15,16,18,20,21,22,23,24,31,33,34,37,38,40,42,51,53,56,60,64,66,68,70,72,73,75,76,78,90,94,98,113,118,119,120,127,136,140,152,156,159,162,167,170,178,182,185,203,214,217,245,249,260,318,328,332,340,348,356,363,365,375,380,382,389,401,429,436,467,489,554,594,606,691,813,825]]]],
+[79,"Mom said, \"Let's make","·a","·a",[[263,"·a",14.7093,20.8378,15.3545],[278,"·the",12.2162,19.2611,12.9576],[777,"·some",10.8276,16.4137,11.2562]],[[15.3545,[263,278,372,385,777,1554,11199]],[15.3545,[65,69,93,96,194,388,2799]],[15.3545,[8,11,12,24,48,349]]]],
+[80,"Mom said, \"Let's make a","·bird","·bird",[[11199,"·bird",8.0697,12.9113,8.1873],[3814,"·plan",7.1296,12.2968,7.0179],[17763,"·nest",6.5627,11.4302,6.8659]],[[8.1873,[260,270,274,282,285,304,343,413,528,628,716,805,907,1051,1153,1238,1246,1302,1591,1804,1856,2009,2090,2217,2224,2319,2643,3104,3287,3474,3564,3699,3719,3814,3974,4266,4307,4443,4497,4802,4823,4863,4922,4964,5036,5051,5101,5376,5650,5881,6143,6398,6592,7575,7623,7787,9109,9560,11199,11640,11774,11979,11982,12580,14294,16671,16717,17763,18002,19231,19797,21612,21684,22526,24779,25554,25713,26505,26576]],[8.1873,[65,67,68,70,71,76,85,103,132,157,179,201,226,262,288,309,311,325,397,451,464,502,522,554,556,579,660,776,821,868,891,924,929,953,993,1066,1076,1110,1124,1200,1205,1215,1230,1241,1259,1262,1275,1344,1412,1470,1535,1599,1648,1893,1905,1946,2277,2390,2799,2910,2943,2994,2995,3145,3573,4167,4179,4440,4500,4807,4949,5403,5421,5631,6194,6388,6428,6626,6644]],[8.1873,[8,9,10,12,16,19,22,25,28,32,36,38,40,49,56,58,62,65,69,72,82,97,102,108,111,115,116,119,124,133,134,138,140,150,151,153,155,157,159,168,176,183,191,199,206,236,238,243,284,298,349,363,367,374,393,446,520,522,555,562,600,618,675,677,703,774,798,803,828,830]]]],
+[81,"Mom said, \"Let's make a bird","house","house",[[8697,"house",12.304,18.7736,12.3897],[29883,"c",11.4858,18.8292,11.1253],[3699,"·house",10.0278,14.9791,10.0401]],[[11.1253,[270,274,292,304,347,363,393,411,482,491,714,1238,3271,3699,3942,4038,4823,5036,5716,6047,6263,6592,7623,8697,10083,17763,21612,26776,29883,29889,29899,29915]],[11.1253,[67,68,73,76,86,90,98,102,120,122,178,309,817,924,985,1009,1205,1259,1429,1511,1565,1648,1905,2174,2520,4440,5403,6694,7470,7472,7474,7478]],[11.1253,[8,9,10,11,12,15,22,38,102,115,123,126,150,157,178,188,195,206,238,271,315,555,675,836,933,934]]]],
+[82,"Mom said, \"Let's make a birdhouse","·for","·for",[[363,"·for",17.2489,22.813,17.6236],[304,"·to",13.933,20.0335,13.6812],[411,"·with",13.3723,18.6317,13.241]],[[17.6236,[297,304,322,363,411,714,1213,1244,3850,4208,29889]],[17.6236,[74,76,80,90,102,178,303,311,962,1052,7472]],[17.6236,[9,10,11,12,22,37,38,120,131,934]]]],
+[83,"Mom said, \"Let's make a birdhouse for","·the","·the",[[278,"·the",18.5126,25.4755,19.45],[366,"·you",14.0631,19.7317,14.2377],[372,"·it",13.4699,18.695,13.3645]],[[19.45,[278,366]],[19.45,[69,91]],[19.45,[8,11]]]],
+[84,"Mom said, \"Let's make a birdhouse for the","·bird","·bird",[[11199,"·bird",15.2557,19.745,15.1014],[17952,"·birds",8.4968,12.8175,8.4066],[5447,"·tree",7.6289,12.4068,8.0576]],[[15.1014,[11199]],[15.1014,[2799]],[15.1014,[349]]]],
+[85,"Mom said, \"Let's make a birdhouse for the bird",".\"",".\"",[[1213,".\"",15.1855,21.3355,15.5283],[304,"·to",14.3564,20.4497,14.5694],[3850,"!\"",13.9434,19.265,13.9891]],[[13.6702,[297,304,322,347,373,393,411,472,491,515,577,714,773,1213,1244,1492,1699,2012,2086,2446,2768,2978,3850,4208,5377,6454,8697,9826,15243,20278,29883,29889,29892,29915,29991]],[13.6702,[74,76,80,86,93,98,102,118,122,128,144,178,193,303,311,373,424,503,521,611,692,744,962,1052,1344,1613,2174,2456,3810,5069,7470,7472,7473,7478,7497]],[13.6702,[9,10,11,12,14,15,16,18,22,24,37,38,46,53,62,65,76,86,93,120,131,168,201,271,307,476,633,933,934,937]]]],
+[86,"Mom said, \"Let's make a birdhouse for the bird.\"","·They","·They",[[2688,"·They",14.9195,19.4355,14.9821],[6182,"·Mary",14.757,18.5892,14.6459],[1105,"·So",14.1517,19.5865,14.0633]],[[14.0633,[13,341,450,1105,1205,2180,2296,2688,6182,7569]],[14.0633,[3,85,112,276,301,545,574,672,1545,1892]],[14.0633,[0,10,14,34,37,68,71,84,193,236]]]],
+[87,"Mom said, \"Let's make a birdhouse for the bird.\" They","·found","·found",[[1476,"·found",15.6698,20.8817,15.8741],[2355,"·got",15.0212,19.5977,14.9378],[3796,"·worked",14.7197,20.5077,14.6789]],[[15.8741,[599,892,1304,1476,1754,1925,2355,3512,3614,3796,4240,4687,5148,5700,15010,18093,18691,22229]],[15.8741,[149,223,326,369,438,481,588,878,903,949,1060,1171,1287,1425,3752,4523,4672,5557]],[15.8741,[18,27,40,46,54,60,73,109,112,118,132,146,160,178,469,565,584,694]]]],
+[88,"…said, \"Let's make a birdhouse for the bird.\" They found","·some","·some",[[777,"·some",15.3305,21.0865,15.6975],[263,"·a",14.4985,20.883,14.5649],[8112,"·wood",12.1678,16.9012,12.2262]],[[15.6975,[263,278,380,777,5650,8112]],[15.6975,[65,69,95,194,1412,2028]],[15.6975,[8,11,24,176,253]]]],
+[89,"…\"Let's make a birdhouse for the bird.\" They found some","·st","·st",[[380,"·st",12.0352,17.4861,12.2217],[8112,"·wood",11.8542,16.4472,12.1777],[4964,"·soft",10.2143,15.059,10.3315]],[[12.2217,[260,270,302,343,380,409,528,696,1347,1855,2030,2217,2319,2712,3252,3719,4802,4964,5650,5881,7087,7575,7933,8112,8492,9687,11308,13950,16273,17279,17455,18423]],[12.2217,[65,67,75,85,95,102,132,174,336,463,507,554,579,678,813,929,1200,1241,1412,1470,1771,1893,1983,2028,2123,2421,2827,3487,4068,4319,4363,4605]],[12.2217,[8,9,10,11,12,16,21,42,57,63,69,72,84,101,116,150,155,176,183,221,236,247,253,265,302,353,435,508,539,545,575]]]],
+[90,"…make a birdhouse for the bird.\" They found some st","icks","icks",[[7358,"icks",20.7783,27.1155,20.3152],[1610,"raw",12.8949,18.8587,13.0621],[2335,"itch",12.1785,18.4855,12.3169]],[[20.3152,[7358]],[20.3152,[1839]],[20.3152,[229]]]],
+[91,"…make a birdhouse for the bird.\" They found some sticks","·and","·and",[[322,"·and",20.6587,27.6748,20.5183],[29892,",",17.3971,23.9971,17.4819],[304,"·to",14.9921,21.271,14.2912]],[[20.5183,[304,322,29892]],[20.5183,[76,80,7473]],[20.5183,[9,10,934]]]],
+[92,"…a birdhouse for the bird.\" They found some sticks and","·leaves","·leaves",[[11308,"·leaves",11.8619,17.4617,12.1887],[1754,"·made",10.9045,16.3656,11.2764],[1925,"·put",9.3985,14.5786,9.5207]],[[12.1887,[263,302,380,409,777,1304,1347,1754,1925,4240,4687,4846,5650,6031,8112,10675,11308,14202,16273,17455,21351,23139,25702]],[12.1887,[65,75,95,102,194,326,336,438,481,1060,1171,1211,1412,1507,2028,2668,2827,3550,4068,4363,5337,5784,6425]],[12.1887,[8,9,11,12,24,40,42,54,60,132,146,151,176,188,253,333,353,443,508,545,667,723,803]]]],
+[93,"…for the bird.\" They found some sticks and leaves",".",".",[[29889,".",17.4845,25.8122,17.749],[322,"·and",16.5543,23.4024,16.6412],[304,"·to",16.5192,22.7322,16.2555]],[[17.749,[297,304,322,363,5377,29889,29892]],[17.749,[74,76,80,90,1344,7472,7473]],[17.749,[9,10,11,168,934]]]],
+[94,"…for the bird.\" They found some sticks and leaves.","·They","·They",[[2688,"·They",16.6346,21.1817,16.8066],[6182,"·Mary",14.6453,18.5326,14.4039],[341,"·M",13.5023,17.6934,13.4883]],[[16.8066,[341,1105,2688,6182]],[16.8066,[85,276,672,1545]],[16.8066,[10,34,84,193]]]],
+[95,"…for the bird.\" They found some sticks and leaves. They","·put","·put",[[1925,"·put",13.5936,18.4979,13.7833],[1754,"·made",13.25,18.3931,13.6852],[3796,"·worked",13.5473,19.4323,13.5119]],[[13.5119,[270,599,884,892,1304,1476,1754,1898,1925,3512,3614,3796,4240,4687,4846,5700,7984,8024,8611,9213,10423,10664,16112,18691,18757,21021,21351,23139]],[13.5119,[67,149,221,223,326,369,438,474,481,878,903,949,1060,1171,1211,1425,1996,2006,2152,2303,2605,2666,4028,4672,4689,5255,5337,5784]],[13.5119,[8,18,27,40,46,54,59,60,109,112,118,132,146,151,178,249,250,269,287,325,333,503,584,586,656,667,723]]]],
+[96,"…the bird.\" They found some sticks and leaves. They put","·them","·them",[[963,"·them",15.9252,21.3538,15.8886],[278,"·the",15.1462,22.2187,15.4716],[372,"·it",11.5476,16.8331,12.078]],[[15.4716,[263,278,372,701,777,963]],[15.4716,[65,69,93,175,194,240]],[15.4716,[8,11,21,24,30]]]],
+[97,"…bird.\" They found some sticks and leaves. They put them","·in","·in",[[297,"·in",16.8206,22.659,17.0095],[4208,"·together",16.714,22.8816,16.7981],[373,"·on",16.2796,22.2893,16.2494]],[[16.7981,[297,304,322,373,491,599,701,964,975,1090,1623,2446,2768,2820,2978,4208,5377]],[16.7981,[74,76,80,93,122,149,175,241,243,272,405,611,692,705,744,1052,1344]],[16.7981,[9,10,11,15,18,21,30,34,50,76,86,88,93,131,168]]]],
+[98,"…They found some sticks and leaves. They put them in","·the","·the",[[278,"·the",15.835,22.9893,15.8229],[263,"·a",14.7763,21.0263,14.6632],[4565,"·front",10.2956,16.462,10.1091]],[[15.8229,[263,278,4565]],[15.8229,[65,69,1141]],[15.8229,[8,142]]]],
+[99,"…They found some sticks and leaves. They put them in the","·bird","·bird",[[11199,"·bird",13.992,18.9076,14.0452],[5447,"·tree",10.9917,16.1779,11.1945],[3699,"·house",10.0858,14.8541,9.9736]],[[14.0452,[3699,5447,5962,11199]],[14.0452,[924,1361,1490,2799]],[14.0452,[115,170,186,349]]]],
+[100,"…found some sticks and leaves. They put them in the bird","house","house",[[8697,"house",15.5245,22.1184,15.671],[29915,"'",14.8185,20.7767,14.8658],[3699,"·house",12.4724,17.4987,12.2937]],[[15.671,[3699,8697,29883,29889,29915]],[15.671,[924,2174,7470,7472,7478]],[15.671,[115,271,933,934]]]],
+[101,"…some sticks and leaves. They put them in the birdhouse",".",".",[[29889,".",15.9775,23.7717,16.428],[322,"·and",13.8558,20.5147,14.1713],[304,"·to",12.5859,18.5048,12.7373]],[[16.428,[304,322,363,411,29889]],[16.428,[76,80,90,102,7472]],[16.428,[9,10,11,12,934]]]],
+[102,"…some sticks and leaves. They put them in the birdhouse.","·The","·The",[[450,"·The",15.0655,20.207,15.0389],[6182,"·Mary",14.1095,17.8459,13.9897],[2688,"·They",12.8433,17.2975,13.0866]],[[15.0389,[341,376,450,739,1105,1205,1932,1987,2567,2688,2860,6182,7569]],[15.0389,[85,94,112,184,276,301,483,496,641,672,715,1545,1892]],[15.0389,[10,11,14,23,34,37,60,62,80,84,89,193,236]]]],
+[103,"…sticks and leaves. They put them in the birdhouse. The","·bird","·bird",[[11199,"·bird",14.0299,18.792,14.1507],[2446,"·next",10.1869,15.753,10.1482],[380,"·st",9.244,14.2172,9.2841]],[[14.1507,[380,2446,11199]],[14.1507,[95,611,2799]],[14.1507,[11,76,349]]]],
+[104,"…and leaves. They put them in the birdhouse. The bird","·was","·was",[[471,"·was",16.7005,22.5355,16.8023],[4446,"·saw",12.1627,17.0937,12.1721],[5148,"·looked",12.1205,17.3017,12.0913]],[[16.8023,[471,1033,1497,3290,3897,4446,4687,5148,10600,23289,29915]],[16.8023,[117,258,374,822,974,1111,1171,1287,2650,5822,7478]],[16.8023,[14,32,46,102,121,138,146,160,331,727,934]]]],
+[105,"…leaves. They put them in the birdhouse. The bird was","·happy","·happy",[[9796,"·happy",15.0216,19.9917,15.0913],[1407,"·very",13.0976,17.7001,13.3805],[451,"·not",11.4233,16.9701,11.6362]],[[15.0913,[451,577,1286,1407,9796,28656]],[15.0913,[112,144,321,351,2449,7164]],[15.0913,[14,18,40,43,306,895]]]],
+[106,"…They put them in the birdhouse. The bird was happy","·and","·and",[[322,"·and",17.2669,23.9582,17.3126],[29889,".",15.5501,23.3077,16.0778],[1363,"·because",15.7769,20.682,15.7694]],[[17.3126,[297,304,322,411,1286,1363,1449,29889,29892]],[17.3126,[74,76,80,102,321,340,362,7472,7473]],[17.3126,[9,10,12,40,42,45,934]]]],
+[107,"…They put them in the birdhouse. The bird was happy and","·said","·said",[[1497,"·said",11.6688,16.6875,11.7389],[4687,"·started",11.6397,17.1628,11.6144],[1033,"·could",10.6681,16.1657,11.0358]],[[11.6144,[263,278,372,451,521,577,896,967,1033,1235,1258,1286,1302,1497,1754,1898,2000,2175,2996,3290,3512,3796,3889,3897,4240,4687,4689,5131,5148,5318,6452,6496,7091,8709,9109,9115,12844,13625,14294,20654,25993,27661]],[11.6144,[65,69,93,112,130,144,224,241,258,308,314,321,325,374,438,474,500,543,749,822,878,949,972,974,1060,1171,1172,1282,1287,1329,1613,1624,1772,2177,2277,2278,3211,3406,3573,5163,6498,6915]],[11.6144,[8,11,14,16,18,28,30,32,38,39,40,46,54,59,62,67,93,102,109,118,121,132,146,160,166,201,203,221,272,284,401,425,446,645,812,864]]]],
+[108,"…put them in the birdhouse. The bird was happy and said",",",",",[[29892,",",19.0617,25.4826,19.3849],[6452,"·thank",15.0658,21.0173,14.6444],[376,"·\"",14.6985,21.0174,14.5764]],[[19.3849,[376,6452,29892]],[19.3849,[94,1613,7473]],[19.3849,[11,201,934]]]],
+[109,"…put them in the birdhouse. The bird was happy and said,","·\"","·\"",[[376,"·\"",22.8938,29.0577,22.6159],[1346,"·“",11.4373,17.793,11.6522],[525,"·'",9.8922,15.581,10.4572]],[[22.6159,[376]],[22.6159,[94]],[22.6159,[11]]]],
+[110,"…them in the birdhouse. The bird was happy and said, \"","Thank","Thank",[[25271,"Thank",20.8309,26.5016,21.2105],[10454,"Now",17.0879,23.2427,17.332],[4013,"This",17.236,23.0131,16.7241]],[[21.2105,[386,4013,10454,25271,29902]],[21.2105,[96,1003,2613,6317,7475]],[21.2105,[12,125,326,789,934]]]],
+[111,"…in the birdhouse. The bird was happy and said, \"Thank","·you","·you",[[366,"·you",24.0792,30.1137,24.4283],[887,"·You",13.2009,18.7276,13.1927],[596,"·your",10.3658,16.2197,10.5201]],[[24.4283,[366]],[24.4283,[91]],[24.4283,[11]]]],
+[112,"…the birdhouse. The bird was happy and said, \"Thank you",",",",",[[29892,",",15.2376,21.687,15.0435],[363,"·for",12.9054,18.4289,13.2002],[3850,"!\"",12.7606,18.1046,13.1635]],[[15.0435,[363,1213,3850,29889,29892,29991]],[15.0435,[90,303,962,7472,7473,7497]],[15.0435,[11,37,120,934,937]]]],
+[113,"…the birdhouse. The bird was happy and said, \"Thank you,","·Mary","·Mary",[[6182,"·Mary",10.9575,14.8028,11.0068],[341,"·M",10.091,14.2678,10.3193],[7875,"·friends",8.2028,13.7102,8.5917]],[[11.0068,[286,306,341,366,413,541,590,1286,2217,3113,3942,3974,4344,6182,6452,7875,14332,16823]],[11.0068,[71,76,85,91,103,135,147,321,554,778,985,993,1086,1545,1613,1968,3583,4205]],[11.0068,[8,9,10,11,12,16,18,40,69,97,123,124,135,193,201,246,447,525]]]],
+[114,"…The bird was happy and said, \"Thank you, Mary","·and","·and",[[322,"·and",20.5375,27.3958,21.286],[3850,"!\"",14.6579,19.9411,15.0511],[29889,".",14.044,22.0389,14.8944]],[[21.286,[322,29889]],[21.286,[80,7472]],[21.286,[10,934]]]],
+[115,"…The bird was happy and said, \"Thank you, Mary and","·mom","·M",[[16823,"·mom",11.3049,16.162,11.3604],[341,"·M",11.1807,15.4934,11.681],[11203,"·dog",9.7403,14.9264,9.7044]],[[11.3604,[270,341,360,590,902,1706,5918,6452,7875,11203,16823,18776]],[11.3604,[67,85,90,147,225,426,1479,1613,1968,2800,4205,4694]],[11.3604,[8,10,11,18,28,53,184,201,246,350,525,586]]]],
+[116,"…The bird was happy and said, \"Thank you, Mary and M","om","om",[[290,"om",22.1961,28.2143,22.9764],[3304,"ama",13.3907,18.9468,13.8364],[29879,"s",12.9165,19.9514,13.0796]],[[22.9764,[290]],[22.9764,[72]],[22.9764,[9]]]],
+[117,"…The bird was happy and said, \"Thank you, Mary and Mom","!\"","!\"",[[3850,"!\"",16.5952,21.7974,17.1795],[1213,".\"",15.2796,21.2486,15.7317],[29889,".",14.2534,22.1321,14.7042]],[[14.7042,[322,1213,1357,1642,1699,3850,9213,29889,29892,29908,29915,29991]],[14.7042,[80,303,339,410,424,962,2303,7472,7473,7477,7478,7497]],[14.7042,[10,37,42,51,53,120,287,934,937]]]],
+[118,"…The bird was happy and said, \"Thank you, Mary and Mom!\"","↵","↵",[[13,"↵",15.5924,20.3843,15.9486],[6182,"·Mary",14.6806,18.3848,14.5943],[2688,"·They",13.4732,17.9433,13.6962]],[[15.9486,[13,450,1205,1987,2567,2688,6182]],[15.9486,[3,112,301,496,641,672,1545]],[15.9486,[0,14,37,62,80,84,193]]]],
+[119,"…The bird was happy and said, \"Thank you, Mary and Mom!\"","The","The",[[1576,"The",18.0162,23.9594,18.0226],[29924,"M",17.3846,22.7624,17.274],[6246,"But",16.8815,22.7584,16.8285]],[[18.0226,[797,1576,2887,2951,4178,4591,6246,6716,7058,8809,9190,10401,10454,11760,13555,14084,15597,21599,25991,26526,29903,29909,29911,29924,29931]],[18.0226,[199,394,721,737,1044,1147,1561,1679,1764,2202,2297,2600,2613,2940,3388,3521,3899,5399,6497,6631,7475,7477,7481,7482]],[18.0226,[24,49,90,92,130,143,195,209,220,275,287,325,326,367,423,440,487,674,812,828,934,935]]]],
+[120,"The","·next","·next",[[2446,"·next",14.3889,19.7879,14.3018],[11199,"·bird",12.6516,17.239,12.6726],[14731,"·moral",9.5609,14.249,9.4795]],[[14.3018,[2446,11199]],[14.3018,[611,2799]],[14.3018,[76,349]]]],
+[121,"The next","·day","·day",[[2462,"·day",19.8575,25.1637,19.9473],[7250,"·morning",16.088,21.7463,15.9702],[4723,"·week",12.9961,18.5291,12.9815]],[[19.9473,[2462,7250]],[19.9473,[615,1812]],[19.9473,[76,226]]]],
+[122,"The next day",",",",",[[29892,",",20.1843,26.5477,20.3922],[472,"·at",11.9307,17.5224,12.0474],[471,"·was",11.1898,16.9825,11.3826]],[[20.3922,[29892]],[20.3922,[7473]],[20.3922,[934]]]],
+[123,"The next day,","·Mary","·Mary",[[6182,"·Mary",15.0793,18.9078,15.0347],[278,"·the",14.3824,21.4731,14.7031],[372,"·it",12.3028,17.5083,12.6024]],[[14.7031,[263,278,341,372,727,746,896,1554,6182]],[14.7031,[65,69,85,93,181,186,224,388,1545]],[14.7031,[8,10,11,22,23,28,48,193]]]],
+[124,"The next day, Mary","·saw","·and",[[4446,"·saw",16.9788,21.9034,16.5609],[322,"·and",16.8846,23.4362,17.4877],[3512,"·went",15.6812,20.0754,15.8408]],[[17.4877,[281,322,471,750,1476,3512,4446,5131,29892,29915]],[17.4877,[70,80,117,187,369,878,1111,1282,7473,7478]],[17.4877,[8,10,14,23,46,109,138,160,934]]]],
+[125,"The next day, Mary and","·her","·her",[[902,"·her",19.5114,24.9597,19.761],[278,"·the",13.9376,21.0823,14.0995],[341,"·M",13.673,17.9249,13.8085]],[[19.761,[278,902]],[19.761,[69,225]],[19.761,[8,28]]]],
+[126,"The next day, Mary and her","·dog","·dog",[[11203,"·dog",15.3556,20.1973,15.3081],[16823,"·mom",14.04,18.6078,13.9907],[3942,"·family",9.8042,15.1551,10.3315]],[[15.3081,[270,11203,16823]],[15.3081,[67,2800,4205]],[15.3081,[8,350,525]]]],
+[127,"The next day, Mary and her dog","·went","·went",[[3512,"·went",16.1374,20.513,16.3172],[4446,"·saw",15.5948,20.5672,15.1918],[1476,"·found",15.2651,20.3547,15.1288]],[[15.1918,[281,750,892,1476,1539,1898,1925,2355,2996,3512,3614,4446,5131,5148,5318,6091,6296,6496,9213,20552]],[15.1918,[70,187,223,369,384,474,481,588,749,878,903,1111,1282,1287,1329,1522,1574,1624,2303,5138]],[15.1918,[8,23,27,46,48,59,60,73,93,109,112,138,160,166,190,196,203,287,642]]]],
+[128,"The next day, Mary and her dog went","·to","·to",[[304,"·to",19.2501,25.2297,19.2907],[5377,"·outside",18.2527,24.048,18.1876],[1250,"·back",18.067,24.3712,18.1482]],[[19.2907,[304,363,714,1250,5377]],[19.2907,[76,90,178,312,1344]],[19.2907,[9,11,22,39,168]]]]
+];
+const el = id => document.getElementById(id);
+const fmt = n => n.toLocaleString('en-US');
+const word = t => t.replace(/^·/,'');
+let mode=1;
+const step=el('step');
+function go(n){
+  step.value=n;
+  show();
+}
+function show(){
+  const [pos,context,approx,actual,ranks,stats]=data[Number(step.value)-64];
+  const [threshold,ids]=stats[mode];
+  const width=[1,4,32][mode], kept=width*ids.length, bytes=5184000+306*kept;
+  const changed=actual!==approx;
+  el('kicker').textContent='上下文 '+pos+' 个词元　 /　 连续生成第 '+(pos-63)+' 步';
+  el('length').textContent=pos+' / 128';
+  el('context').textContent=context;
+  el('guess').textContent=changed?word(approx):'';
+  el('truth').textContent=(!changed&&actual.startsWith('·')?' ':'')+word(actual);
+  el('note').textContent=changed?'只看近似分会选 '+word(approx)+'。补算后选 '+word(actual)+'，与完整 Q8 一致。':'这一步近似分就选对了。补算确认没有其他词元得分更高。';
+  el('prev').disabled=pos===64;
+  el('next').disabled=pos===128;
+  document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.n)===pos));
+  document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.s)===mode));
+  const list=el('scores'); list.replaceChildren();
+  for(const [,piece,mid,upper,full] of ranks){
+    const tr=list.insertRow();
+    for(const t of [piece,mid.toFixed(3),upper.toFixed(3),full.toFixed(3)])tr.insertCell().textContent=t;
+    if(piece===actual){tr.cells[0].className='hit';tr.cells[3].className='hit';}
+    if(piece===approx)tr.cells[1].className=changed?'miss':'hit';
+  }
+  el('kept').textContent='补读 '+fmt(kept)+' 行低四位';
+  el('total').textContent=fmt(bytes)+' B';
+  el('extra').style.width=100*306*kept/9792000+'%';
+  el('saved').textContent=(100*(1-bytes/9792000)).toFixed(2)+'%';
+  el('cost').textContent='高位和缩放值 5,184,000 B，补算 '+fmt(kept)+' 行 × 306 B。';
+  el('bound').textContent='先算上界最高的'+(width===1?'一行':'一组')+'，得到 '+threshold.toFixed(3)+' 分。保留上界达到该分数的 '+fmt(ids.length)+(width===1?' 行':' 组')+'。上界表占 '+fmt(128000/width)+' B。';
+  const canvas=el('map'), ctx=canvas.getContext('2d');
+  ctx.setTransform(1,0,0,1,16,16);
+  ctx.clearRect(-16,-16,992,332);
+  ctx.fillStyle='#f7fafb';
+  for(let x=0;x<960;x+=96)ctx.fillRect(x,0,2,300);
+  for(let y=0;y<300;y+=30)ctx.fillRect(0,y,960,2);
+  ctx.fillStyle='#066867';
+  for(const i of ids){
+    const row=i*width;
+    ctx.fillRect((row%320)*3,Math.floor(row/320)*3,width*3,3);
+  }
+  const win=ranks.find(r=>r[1]===actual)[0];
+  const x=(win%320)*3+1.5,y=Math.floor(win/320)*3+1.5;
+  ctx.strokeStyle='#b13e1c';ctx.lineWidth=3;
+  ctx.beginPath();ctx.arc(x,y,10,0,Math.PI*2);ctx.stroke();
+  canvas.setAttribute('aria-label','按编号排列的 32000 行中，补算 '+kept+' 行。选中编号 '+win+'。');
+}
+for(const [pos,,a,b] of data){
+  if(a===b)continue;
+  const jump=document.createElement('button');
+  jump.dataset.n=pos;jump.textContent=pos;
+  jump.onclick=()=>go(pos);
+  el('jumps').append(jump);
+}
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{mode=Number(b.dataset.s);show()});
+el('prev').onclick=()=>go(Number(step.value)-1);
+el('next').onclick=()=>go(Number(step.value)+1);
+step.oninput=show;
+show();
+</script>
+</html>

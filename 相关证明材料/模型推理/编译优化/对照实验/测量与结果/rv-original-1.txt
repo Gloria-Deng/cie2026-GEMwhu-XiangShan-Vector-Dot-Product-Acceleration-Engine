@@ -1,0 +1,531 @@
+3306 brk(NULL) = 0x000055555555b000
+3306 faccessat(AT_FDCWD,"/etc/ld.so.preload",R_OK,AT_EACCESS|AT_SYMLINK_NOFOLLOW|0x55559838) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"rv-original/bin/libllama.so.1",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"rv-shared/bin/libllama.so.1",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9ed0,832) = 832
+3306 mmap(NULL,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaab2d3000
+3306 fstat(3,0x00002aaaab2a9d50) = 0
+3306 getcwd(0x2aaaab2d34d0,128) = 35
+3306 mmap(NULL,4000840,PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaab2d5000
+3306 mmap(0x00002aaaab46b000,2228224,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x195000) = 0x00002aaaab46b000
+3306 mmap(0x00002aaaab68b000,73728,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x3b4000) = 0x00002aaaab68b000
+3306 mmap(0x00002aaaab69d000,32768,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x3c5000) = 0x00002aaaab69d000
+3306 mmap(0x00002aaaab6a5000,3144,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x00002aaaab6a5000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libggml.so.1",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9eb0,832) = 832
+3306 fstat(3,0x00002aaaab2a9d30) = 0
+3306 getcwd(0x2aaaab2d3a40,128) = 35
+3306 mmap(NULL,42344,PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaab6a6000
+3306 mmap(0x00002aaaab6aa000,20480,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x3000) = 0x00002aaaab6aa000
+3306 mmap(0x00002aaaab6af000,4096,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x7000) = 0x00002aaaab6af000
+3306 mmap(0x00002aaaab6b0000,4096,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x7000) = 0x00002aaaab6b0000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libggml-cpu.so.1",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9e90,832) = 832
+3306 fstat(3,0x00002aaaab2a9d10) = 0
+3306 getcwd(0x2aaaab2d3fd0,128) = 35
+3306 mmap(NULL,1409320,PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaab6b1000
+3306 mmap(0x00002aaaab6e2000,651264,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x30000) = 0x00002aaaab6e2000
+3306 mmap(0x00002aaaab781000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0xce000) = 0x00002aaaab781000
+3306 mmap(0x00002aaaab783000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0xcf000) = 0x00002aaaab783000
+3306 mmap(0x00002aaaab785000,540968,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x00002aaaab785000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libggml-base.so.1",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9e70,832) = 832
+3306 fstat(3,0x00002aaaab2a9cf0) = 0
+3306 getcwd(0x2aaaab2d4570,128) = 35
+3306 mmap(NULL,720936,PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaab80a000
+3306 mmap(0x00002aaaab83f000,487424,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x34000) = 0x00002aaaab83f000
+3306 mmap(0x00002aaaab8b6000,12288,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0xaa000) = 0x00002aaaab8b6000
+3306 mmap(0x00002aaaab8b9000,4096,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0xac000) = 0x00002aaaab8b9000
+3306 mmap(0x00002aaaab8ba000,40,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x00002aaaab8ba000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libstdc++.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"rv-shared/bin/libstdc++.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"/etc/ld.so.cache",O_RDONLY|O_CLOEXEC) = 3
+3306 fstat(3,0x00002aaaab2a9cd0) = 0
+3306 mmap(NULL,38664,PROT_READ,MAP_PRIVATE,3,0) = 0x00002aaaab8bb000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"/lib/riscv64-linux-gnu/libstdc++.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 newfstatat(AT_FDCWD,"/lib/riscv64-linux-gnu/",0x00002aaaab2a9cd0,0) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"/usr/lib/riscv64-linux-gnu/libstdc++.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 newfstatat(AT_FDCWD,"/usr/lib/riscv64-linux-gnu/",0x00002aaaab2a9cd0,0) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"/lib/libstdc++.so.6",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9e50,832) = 832
+3306 fstat(3,0x00002aaaab2a9cd0) = 0
+3306 mmap(NULL,3251296,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaab8c5000
+3306 mmap(0x00002aaaabbc4000,98304,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x2ff000) = 0x00002aaaabbc4000
+3306 mmap(0x00002aaaabbdc000,11360,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x00002aaaabbdc000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libm.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"rv-shared/bin/libm.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"/lib/libm.so.6",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9e30,832) = 832
+3306 fstat(3,0x00002aaaab2a9cb0) = 0
+3306 mmap(NULL,512016,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaabbdf000
+3306 mmap(0x00002aaaabc5b000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x7c000) = 0x00002aaaabc5b000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libgcc_s.so.1",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"rv-shared/bin/libgcc_s.so.1",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"/lib/libgcc_s.so.1",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9e10,832) = 832
+3306 fstat(3,0x00002aaaab2a9c90) = 0
+3306 mmap(NULL,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaabc5d000
+3306 mmap(NULL,119728,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaabc5f000
+3306 mmap(0x00002aaaabc7b000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x1b000) = 0x00002aaaabc7b000
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"rv-original/bin/libc.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"rv-shared/bin/libc.so.6",O_RDONLY|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+3306 openat(AT_FDCWD,"/lib/libc.so.6",O_RDONLY|O_CLOEXEC) = 3
+3306 read(3,0xab2a9df0,832) = 832
+3306 fstat(3,0x00002aaaab2a9c70) = 0
+3306 mmap(NULL,1568176,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x00002aaaabc7d000
+3306 mmap(0x00002aaaabdeb000,20480,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x16e000) = 0x00002aaaabdeb000
+3306 mmap(0x00002aaaabdf0000,48560,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x00002aaaabdf0000
+3306 close(3) = 0
+3306 mmap(NULL,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaabdfc000
+3306 set_tid_address(0x2aaaabdfc750) = 3306
+3306 set_robust_list(0x2aaaabdfc760,24) = -1 errno=38 (Function not implemented)
+3306 mprotect(0x00002aaaabdeb000,12288,PROT_READ) = 0
+3306 mprotect(0x00002aaaabc7b000,4096,PROT_READ) = 0
+3306 mprotect(0x00002aaaabc5b000,4096,PROT_READ) = 0
+3306 mmap(NULL,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaabdfe000
+3306 mprotect(0x00002aaaabbc4000,81920,PROT_READ) = 0
+3306 mprotect(0x00002aaaab8b6000,12288,PROT_READ) = 0
+3306 mprotect(0x00002aaaab781000,8192,PROT_READ) = 0
+3306 mprotect(0x00002aaaab6af000,4096,PROT_READ) = 0
+3306 mprotect(0x00002aaaab68b000,73728,PROT_READ) = 0
+3306 mprotect(0x0000555555559000,4096,PROT_READ) = 0
+3306 mprotect(0x00002aaaab2ce000,8192,PROT_READ) = 0
+3306 prlimit64(0,RLIMIT_STACK,NULL,0x00002aaaab2aa978) = 0 ({rlim_cur=8388608,rlim_max=-1})
+3306 munmap(0x00002aaaab8bb000,38664) = 0
+3306 futex(0x00002aaaabbdc4d8,FUTEX_PRIVATE_FLAG|FUTEX_WAKE,2147483647,NULL,0x00002aaaabded018,-1411461096) = 0
+3306 getrandom(0x2aaaabdf45b8,8,1) = 8
+3306 brk(NULL) = 0x000055555555b000
+3306 brk(0x000055555557c000) = 0x000055555557c000
+3306 brk(0x000055555559d000) = 0x000055555559d000
+3306 brk(0x00005555555be000) = 0x00005555555be000
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1661,tv_nsec = 533962269})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa568) = 0 ({tv_sec = 1661,tv_nsec = 546209432})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa568) = 0 ({tv_sec = 1661,tv_nsec = 581984240})
+3306 openat(AT_FDCWD,"/proc/cpuinfo",O_RDONLY) = 3
+3306 fstat(3,0x00002aaaab2aa018) = 0
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 2380
+3306 read(3,0x555ac8e0,4096) = 0
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"../gemwhu-final22/stories15M-q8_0.gguf",O_RDONLY) = 3
+3306 lseek(3,0,SEEK_CUR) = 0
+3306 lseek(3,0,SEEK_CUR) = 0
+3306 fstat(3,0x00002aaaab2a9c38) = 0
+3306 fstat(3,0x00002aaaab2a9d38) = 0
+3306 lseek(3,16875520,SEEK_SET) = 16875520
+3306 read(3,0x555ac8e0,3744) = 3744
+3306 lseek(3,0,SEEK_SET) = 0
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 mmap(NULL,1028096,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaabe00000
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 mmap(NULL,1028096,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaabefb000
+3306 munmap(0x00002aaaabe00000,1028096) = 0
+3306 brk(0x00005555555f3000) = 0x00005555555f3000
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 brk(0x0000555555631000) = 0x0000555555631000
+3306 read(3,0x555ac8e0,4096) = 4096
+3306 close(3) = 0
+3306 openat(AT_FDCWD,"../gemwhu-final22/stories15M-q8_0.gguf",O_RDONLY) = 3
+3306 fstat(3,0x00002aaaab2a9bd8) = 0
+3306 fstat(3,0x00002aaaab2a9cd8) = 0
+3306 lseek(3,16875520,SEEK_SET) = 16875520
+3306 read(3,0x555ac8e0,3744) = 3744
+3306 lseek(3,0,SEEK_SET) = 0
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa218) = 0 ({tv_sec = 1662,tv_nsec = 474464550})
+3306 mmap(NULL,1282048,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaabff6000
+3306 brk(0x0000555555672000) = 0x0000555555672000
+3306 brk(0x0000555555693000) = 0x0000555555693000
+3306 brk(0x00005555556b4000) = 0x00005555556b4000
+3306 brk(0x00005555556d5000) = 0x00005555556d5000
+3306 brk(0x00005555556f6000) = 0x00005555556f6000
+3306 brk(0x0000555555717000) = 0x0000555555717000
+3306 brk(0x0000555555738000) = 0x0000555555738000
+3306 brk(0x0000555555759000) = 0x0000555555759000
+3306 brk(0x000055555577a000) = 0x000055555577a000
+3306 brk(0x000055555579b000) = 0x000055555579b000
+3306 brk(0x00005555557bc000) = 0x00005555557bc000
+3306 brk(0x00005555557dd000) = 0x00005555557dd000
+3306 brk(0x00005555557fe000) = 0x00005555557fe000
+3306 brk(0x000055555581f000) = 0x000055555581f000
+3306 brk(0x0000555555840000) = 0x0000555555840000
+3306 brk(0x0000555555861000) = 0x0000555555861000
+3306 brk(0x000055555595d000) = 0x000055555595d000
+3306 fadvise64(3,0,0,2,-7917328144917331968,-72539000) = 0
+3306 mmap(NULL,16879264,PROT_READ,MAP_SHARED|MAP_POPULATE,3,0) = 0x00002aaaac12f000
+3306 madvise(0x00002aaaac12f000,16879264,MADV_WILLNEED) = 0
+3306 sysinfo(0x2aaaab2a9f28) = 0
+3306 munmap(0x00002aaaac12f000,724992) = 0
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa228) = 0 ({tv_sec = 1663,tv_nsec = 13519085})
+3306 munmap(0x00002aaaabefb000,1028096) = 0
+3306 close(3) = 0
+3306 brk(0x00005555559d3000) = 0x00005555559d3000
+3306 brk(0x0000555555a39000) = 0x0000555555a39000
+3306 brk(0x0000555555a9f000) = 0x0000555555a9f000
+3306 mmap(NULL,1773568,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaad148000
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa238) = 0 ({tv_sec = 1663,tv_nsec = 82009925})
+3306 brk(0x0000555555adc000) = 0x0000555555adc000
+3306 brk(0x0000555555b19000) = 0x0000555555b19000
+3306 brk(0x0000555555b56000) = 0x0000555555b56000
+3306 brk(0x0000555555b93000) = 0x0000555555b93000
+3306 mmap(NULL,20688896,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaad2f9000
+3306 sysinfo(0x2aaaab2aa068) = 0
+3306 brk(0x0000555555bbf000) = 0x0000555555bbf000
+3306 mmap(NULL,34385920,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x00002aaaae6b4000
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa238) = 0 ({tv_sec = 1663,tv_nsec = 165291317})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1663,tv_nsec = 177529630})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1663,tv_nsec = 189113717})
+3306 brk(0x0000555555be3000) = 0x0000555555be3000
+3306 brk(0x0000555555c0a000) = 0x0000555555c0a000
+3306 fstat(1,0x00002aaaab2aa538) = 0
+3306 openat(AT_FDCWD,"scores.bin",O_WRONLY|O_CREAT|O_TRUNC,0666) = 3
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1663,tv_nsec = 957092549})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa688) = 0 ({tv_sec = 1664,tv_nsec = 136675607})
+3306 fstat(3,0x00002aaaab2aa538) = 0
+3306 write(3,0x555d2500,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 153057211})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 160778394})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1664,tv_nsec = 168038561})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 358501102})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 365718774})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1664,tv_nsec = 372208276})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 569677701})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 577152073})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1664,tv_nsec = 584356430})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 780408743})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 787032846})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1664,tv_nsec = 793882786})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 973957210})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1664,tv_nsec = 980923248})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1664,tv_nsec = 987680808})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 187966330})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 194258085})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1665,tv_nsec = 203158592})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 382403359})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 388973986})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1665,tv_nsec = 396392538})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 601483689})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 608542980})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1665,tv_nsec = 615485902})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 808570007})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1665,tv_nsec = 815304305})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1665,tv_nsec = 822115016})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 46426196})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 53221846})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1666,tv_nsec = 60041794})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 250335137})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 257236956})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1666,tv_nsec = 264311274})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 447531535})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 452908742})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1666,tv_nsec = 458413119})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 663363623})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 670691294})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1666,tv_nsec = 677473983})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 875605898})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1666,tv_nsec = 882888737})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1666,tv_nsec = 889892486})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 98768557})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 105963960})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1667,tv_nsec = 112635962})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 296876299})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 303289518})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1667,tv_nsec = 310142390})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 509363769})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 514966820})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1667,tv_nsec = 521064515})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 732401926})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 738830266})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1667,tv_nsec = 744739260})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 961790163})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1667,tv_nsec = 967228323})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1667,tv_nsec = 972959827})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 176306324})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 183259979})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1668,tv_nsec = 189078033})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 375065184})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 380845706})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1668,tv_nsec = 386892523})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 583743561})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 590117789})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1668,tv_nsec = 596479049})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 798700590})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1668,tv_nsec = 805147573})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1668,tv_nsec = 813519304})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 10343042})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 16915544})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1669,tv_nsec = 23495641})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 222197714})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 229237234})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1669,tv_nsec = 236589617})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 465367003})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 472539804})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1669,tv_nsec = 479110613})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 678076880})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 684998967})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1669,tv_nsec = 693616788})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 904284358})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1669,tv_nsec = 911307647})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1669,tv_nsec = 918368517})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3500,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 122452250})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 129007114})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1670,tv_nsec = 135763603})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d3100,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 336115155})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 343208202})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1670,tv_nsec = 349607408})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2d00,122880) = 122880
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 542932861})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 549439826})
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa0c8) = 0 ({tv_sec = 1670,tv_nsec = 556359018})
+3306 write(3,0x556051d0,4096) = 4096
+3306 write(3,0x555d2900,126976) = 126976
+3306 clock_gettime(CLOCK_MONOTONIC,0x00002aaaab2aa6a8) = 0 ({tv_sec = 1670,tv_nsec = 741331795})
+3306 close(3) = 0
+3306 getrusage(0,46912504506104,93824992260336,93824992260168,22906492292,93802086771556) = 0
+3306 munmap(0x00002aaaae6b4000,34385920) = 0
+3306 munmap(0x00002aaaad2f9000,20688896) = 0
+3306 munmap(0x00002aaaad148000,1773568) = 0
+3306 munmap(0x00002aaaac1e0000,16154272) = 0
+3306 munmap(0x00002aaaabff6000,1282048) = 0
+3306 write(1,0x556041c0,1316) = 1316
+3306 exit_group(0)

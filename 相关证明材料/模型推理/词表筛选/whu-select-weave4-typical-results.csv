@@ -1,0 +1,2 @@
+job,name,state,start,end,elapsed_s,allocation_h,verified,instructions,cycles,peak_kib
+5110986_0,late-weave4-typical,COMPLETED,2026-12-14T02:44:47,2026-12-14T08:24:00,20353,5.65361,1,1958549,2911648,315520

@@ -1,0 +1,21 @@
+calibration 9189 {'seconds': 0.219, 'peak_kib': 176892}
+broad fitted {'seconds': 14.89, 'peak_kib': 452920}
+0 {'seconds': 16.047, 'peak_kib': 452920}
+128 {'seconds': 24.5, 'peak_kib': 452920}
+{'layout': 'broad', 'category': 'all', 'count': 256, 'read_pct': 59.9377, 'over': 0, 'max_pct': 89.314, 'estimated': 2311384, 'est_over': 0, 'avg_exact': 288.297, 'max_exact': 3332, 'tail': 0.2627, 'host_changes': 0, 'seconds': 31.781, 'peak_kib': 452920}
+reg01 fitted {'seconds': 46.265, 'peak_kib': 463332}
+0 {'seconds': 47.359, 'peak_kib': 463332}
+128 {'seconds': 55.594, 'peak_kib': 463332}
+{'layout': 'reg01', 'category': 'all', 'count': 256, 'read_pct': 59.8932, 'over': 0, 'max_pct': 89.043, 'estimated': 2309670, 'est_over': 0, 'avg_exact': 292.703, 'max_exact': 3328, 'tail': 0.25062, 'host_changes': 0, 'seconds': 63.047, 'peak_kib': 463332}
+reg05 fitted {'seconds': 78.406, 'peak_kib': 463332}
+0 {'seconds': 79.531, 'peak_kib': 463332}
+128 {'seconds': 87.937, 'peak_kib': 463332}
+{'layout': 'reg05', 'category': 'all', 'count': 256, 'read_pct': 60.3246, 'over': 0, 'max_pct': 87.696, 'estimated': 2327206, 'est_over': 0, 'avg_exact': 320.547, 'max_exact': 3172, 'tail': 0.23414, 'host_changes': 0, 'seconds': 95.515, 'peak_kib': 463332}
+reg20 fitted {'seconds': 110.875, 'peak_kib': 463332}
+0 {'seconds': 111.89, 'peak_kib': 463332}
+128 {'seconds': 120.5, 'peak_kib': 463332}
+{'layout': 'reg20', 'category': 'all', 'count': 256, 'read_pct': 62.2308, 'over': 0, 'max_pct': 89.942, 'estimated': 2403926, 'est_over': 0, 'avg_exact': 384.297, 'max_exact': 4272, 'tail': 0.22351, 'host_changes': 0, 'seconds': 127.687, 'peak_kib': 463332}
+isotropic fitted {'seconds': 142.765, 'peak_kib': 463332}
+0 {'seconds': 143.89, 'peak_kib': 463332}
+128 {'seconds': 152.031, 'peak_kib': 463332}
+{'layout': 'isotropic', 'category': 'all', 'count': 256, 'read_pct': 65.4658, 'over': 0, 'max_pct': 94.131, 'estimated': 2534009, 'est_over': 0, 'avg_exact': 483.312, 'max_exact': 5488, 'tail': 0.20894, 'host_changes': 0, 'seconds': 159.297, 'peak_kib': 463332}

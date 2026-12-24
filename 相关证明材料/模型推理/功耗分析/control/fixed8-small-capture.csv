@@ -1,0 +1,2 @@
+name,rows,pc,instructions,cycles,first,repeat,phases,initial_cycles,bytes,operations,seconds,peak_kib,source
+small,32,0x8000037c,14388,20274,5976,4570,40660,56,6505600,2304,172.45,151300,fixed8-small-xs.txt

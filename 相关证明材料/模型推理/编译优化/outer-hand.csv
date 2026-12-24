@@ -1,0 +1,4 @@
+mode,case,position,scores,static_dots,stack_accesses,vset,stack_bytes,instructions,seconds,peak_kib
+hand,bos16,1,32000,72,11,19,304,1336108,3.669,78180
+hand,story65,110,32000,72,11,19,304,1336108,4.856,78180
+hand,story65,124,32000,72,11,19,304,1336108,6.563,78180

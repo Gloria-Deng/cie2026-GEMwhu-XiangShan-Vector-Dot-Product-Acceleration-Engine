@@ -1,0 +1,3 @@
+variant,standard_cells,standard_area_um2,macros,macro_area_um2,die_width_um,die_height_um,cell_area_mm2
+wakeup_dual_simple_decode,6939490,15306214.2940,237,1619317.2940,6020.0000,6020.0000,16.925531588
+late_wakeup_dual_simple_decode,6946729,15327556.0060,237,1619317.2940,6020.0000,6020.0000,16.9468733

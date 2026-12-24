@@ -1,0 +1,17 @@
+[INFO DRT-0199]   Number of violations = 4997.
+Total wire length = 296165 um.
+[INFO DRT-0199]   Number of violations = 1685.
+Total wire length = 294543 um.
+[INFO DRT-0199]   Number of violations = 1492.
+Total wire length = 294360 um.
+[INFO DRT-0199]   Number of violations = 72.
+Total wire length = 294250 um.
+[INFO DRT-0199]   Number of violations = 0.
+Total wire length = 294252 um.
+Total wire length = 294252 um.
+[INFO RCX-0442] 23% of 115631 wires extracted
+[INFO RCX-0442] 47% of 115631 wires extracted
+[INFO RCX-0442] 72% of 115631 wires extracted
+[INFO RCX-0442] 100% of 115631 wires extracted
+[INFO RCX-0443] 18404 nets finished
+Design area 21574 um^2 26% utilization.

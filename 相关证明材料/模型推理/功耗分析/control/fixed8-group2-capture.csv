@@ -1,0 +1,2 @@
+name,rows,pc,instructions,cycles,first,repeat,phases,initial_cycles,bytes,operations,seconds,peak_kib,source
+group2,864,0x80000360,355260,259600,134198,112758,519312,56,83089920,62208,2603.44,152144,fixed8-group2-xs.txt

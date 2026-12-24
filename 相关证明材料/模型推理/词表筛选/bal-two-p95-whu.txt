@@ -1,0 +1,5 @@
+bal-two-p95
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 2,999,373, cycleCnt = 5,083,949, IPC = 0.589969
+resource 34895.74 295296

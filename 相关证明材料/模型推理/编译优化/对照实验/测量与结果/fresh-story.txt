@@ -1,0 +1,73 @@
+projection_ms=646.003
+rss_kib=222028
+story12200 32 ('2715', '0x1.6ee9c8p+3')
+story12201 32 ('1062', '0x1.87cba8p+3')
+story12202 32 ('701', '0x1.16e7d8p+3')
+story12203 32 ('436', '0x1.c41be2p+4')
+projection_ms=600.051
+rss_kib=220684
+story12204 32 ('11986', '0x1.c119d4p+3')
+story12205 32 ('1041', '0x1.8df62p+3')
+story12206 32 ('7093', '0x1.573884p+4')
+story12207 32 ('23142', '0x1.bca7ap+3')
+projection_ms=317.320
+rss_kib=222020
+story12208 32 ('1041', '0x1.1721d8p+4')
+story12209 32 ('288', '0x1.f9f76cp+3')
+story12210 32 ('5732', '0x1.9f4de8p+4')
+story12211 32 ('1238', '0x1.9e678ap+4')
+projection_ms=415.432
+rss_kib=221360
+story12212 32 ('436', '0x1.2db0dp+4')
+story12213 32 ('4161', '0x1.95d51p+4')
+story12214 32 ('1062', '0x1.20bf92p+4')
+story12215 32 ('2359', '0x1.1f777ep+4')
+projection_ms=364.659
+rss_kib=221252
+facts100 32 ('7728', '0x1.d05088p+4')
+facts101 32 ('260', '0x1.6102aep+4')
+facts102 32 ('27639', '0x1.d97926p+2')
+facts103 32 ('25461', '0x1.30df1ep+4')
+projection_ms=363.789
+rss_kib=221932
+facts104 32 ('253', '0x1.0a13fep+4')
+facts105 32 ('2824', '0x1.cac594p+4')
+facts106 32 ('253', '0x1.8f2d8p+4')
+facts107 32 ('23311', '0x1.80548ep+3')
+projection_ms=488.613
+rss_kib=221760
+code100 32 ('6607', '0x1.cb60fep+4')
+code101 32 ('448', '0x1.af9a92p+4')
+code102 32 ('1303', '0x1.5d0beep+4')
+code103 32 ('448', '0x1.ce023cp+4')
+projection_ms=317.634
+rss_kib=221928
+code104 32 ('43', '0x1.8e4cfcp+4')
+code105 32 ('6736', '0x1.44e236p+4')
+code106 32 ('448', '0x1.a2abep+4')
+code107 32 ('6347', '0x1.0789ecp+5')
+projection_ms=344.572
+rss_kib=221936
+chinese100 32 ('178', '0x1.02649ap+5')
+chinese101 32 ('180', '0x1.eb8dp+4')
+chinese102 32 ('12831', '0x1.98c2a8p+4')
+chinese103 32 ('177', '0x1.ff0c34p+4')
+projection_ms=398.391
+rss_kib=221480
+chinese104 32 ('178', '0x1.ef7bc4p+4')
+chinese105 32 ('24713', '0x1.579b0ep+4')
+chinese106 32 ('176', '0x1.020c4p+5')
+chinese107 32 ('12831', '0x1.f42098p+4')
+projection_ms=353.678
+rss_kib=221084
+math100 32 ('216', '0x1.8d7e9p+4')
+math101 32 ('216', '0x1.836994p+4')
+math102 32 ('216', '0x1.5b675cp+4')
+math103 32 ('216', '0x1.5fd42p+4')
+projection_ms=358.042
+rss_kib=220932
+math104 32 ('216', '0x1.3d8888p+4')
+math105 32 ('216', '0x1.781accp+4')
+math106 32 ('1181', '0x1.74823p+4')
+math107 32 ('216', '0x1.827778p+4')
+{'category': 'all', 'prompts': 48, 'tokens': 1536, 'matched_scores': 75497472, 'paired_winners': 1536, 'approx_miss': 858, 'second': 36997.945, 'third': 25205.404, 'exact': 2589.727, 'worst': 48032, 'weight_pct': 79.1816, 'over': 186, 'min_slack': 1.65663636, 'seconds': 633.875, 'peak_kib': 222028}

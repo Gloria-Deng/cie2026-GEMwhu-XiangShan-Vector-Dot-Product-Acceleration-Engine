@@ -1,0 +1,3 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: timed256/four_hint.elf has a LOAD segment with RWX permissions
+0000000080000020 T done23
+0000000080000202 T ggml_vec_dot_q8_0_q8_0_4rows

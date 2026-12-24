@@ -1,0 +1,3 @@
+tag,unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out,pins,ns,internal_mw,switch_mw,leak_mw,energy_nj,sta_s,sta_kib,sim_s,sim_kib,file
+ahead6,0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773,55303,338505,0.43252419,0.155926333,0.460718293,355.14889,1.86,96224,11.34,29960,pairedsep-mapped-active-ahead6-0.txt
+ahead6,1,67702,15189,4610,4610,36880,8854,67324,730,385253,323292,351792,257969,55303,338505,0.436239818,0.159744159,0.461014133,357.799145,1.84,95656,10.83,29752,pairedsep-mapped-active-ahead6-1.txt

@@ -1,0 +1,4 @@
+mode,case,position,scores,static_dots,stack_accesses,vset,stack_bytes,instructions,seconds,peak_kib
+input,bos16,1,32000,0,0,44,688,22632059,22.669,29452
+input,story65,110,32000,0,0,44,688,22632059,23.881,29452
+input,story65,124,32000,0,0,44,688,22632059,59.279,29452

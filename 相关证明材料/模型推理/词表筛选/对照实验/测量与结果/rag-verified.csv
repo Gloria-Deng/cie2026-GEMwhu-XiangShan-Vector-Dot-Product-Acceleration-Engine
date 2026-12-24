@@ -1,0 +1,2 @@
+query,context,top_card,second_card,top_score,second_score,candidate_tokens,next_id,next_text,ram_bytes,nemu_instructions
+read a book by the pond,7,classroom,pond,6400,3200,91,9427,fish,17135168,4903044

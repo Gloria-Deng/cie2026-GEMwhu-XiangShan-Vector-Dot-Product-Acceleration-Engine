@@ -1,0 +1,2 @@
+name,pc,token,instructions,cycles,phases,initial_cycles,bytes,operations,issued,extra,valid,inactive,checked,seconds,peak_kib,verify_seconds,source
+vocab-vdot8,0x80000038,9038,11406629,7437032,14874176,56,2379868160,1898496,1898498,2,1898496,2,15187968,48907.11,192000,34.25,fixed8-vocab-vdot8-xs.txt

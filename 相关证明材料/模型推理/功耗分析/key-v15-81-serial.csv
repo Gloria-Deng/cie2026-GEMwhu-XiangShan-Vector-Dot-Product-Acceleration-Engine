@@ -1,0 +1,2 @@
+name,doc,prompt,output,rv64,first,custom,k_ops,serial,pair,accepted,kv,seconds,peak_kib
+v15-81-serial,81,16,24,293441181,90199210,116624448,107136,23,0,0,1797120,159.371,117708

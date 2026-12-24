@@ -1,0 +1,3 @@
+mode,verified,success_pc,instructions,seconds,peak_kib
+rvv,16,0x0000000080000020,15353,0.126,28920
+reuse,16,0x0000000080000020,990,0.083,28920

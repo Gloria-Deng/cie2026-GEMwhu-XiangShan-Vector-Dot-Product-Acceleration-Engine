@@ -1,0 +1,10 @@
+kind,old,new,positions,before,after,saved_pct,less,more,same,worst_extra,worst_case,worst_input,old_instructions,new_instructions,instruction_pct
+text,original,balanced,128,223172,181332,18.74787,125,1,2,232,13743,55,34225383,32038724,6.389
+text,balanced,spectral,128,181332,160232,11.63611,110,16,2,120,2748,53,32038724,30937111,3.43838
+text,original,spectral,128,223172,160232,28.20246,126,1,1,104,2748,53,34225383,30937111,9.6077
+generate,original,balanced,89,117996,90260,23.50588,83,0,6,0,bos16,2,21865288,20415761,6.62935
+generate,balanced,spectral,89,90260,77944,13.64503,71,11,7,80,story65,93,20415761,19772945,3.14863
+generate,original,spectral,89,117996,77944,33.94352,86,0,3,0,bos16,2,21865288,19772945,9.56925
+embedding,original,balanced,7,43888,65820,-49.97266,0,5,2,4396,input_row,320,3423294,4569266,-33.47571
+embedding,balanced,spectral,7,65820,67952,-3.23914,0,6,1,432,input_row,27499,4569266,4680699,-2.43875
+embedding,original,spectral,7,43888,67952,-54.83048,0,6,1,4820,input_row,320,3423294,4680699,-36.73085

@@ -1,0 +1,5 @@
+stage,values,same,max_abs,bytes
+custom_vs_row,768,768,0,3072
+custom_vs_native,768,206,2.86102295e-06,3072
+rope_vs_row,768,768,0,3072
+rope_vs_native,768,197,2.86102295e-06,3072

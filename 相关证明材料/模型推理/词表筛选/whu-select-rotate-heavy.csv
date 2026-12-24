@@ -1,0 +1,2 @@
+index,name,bytes,instructions,ok_pc
+0,late-rotate-worst,58924800,3643601,0x0000000080000020

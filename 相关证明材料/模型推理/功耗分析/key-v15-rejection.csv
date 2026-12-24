@@ -1,0 +1,5 @@
+circuit,section,inputs,evaluated,kept,energy_nj,per_kept_nj
+pairedgap,accepted,2,16,16,1733.295782,108.330986
+pairedgap,rejected,2,4,2,433.266538,216.633269
+pairedones,accepted,2,16,16,1829.672086,114.354505
+pairedones,rejected,2,4,2,457.426467,228.713234

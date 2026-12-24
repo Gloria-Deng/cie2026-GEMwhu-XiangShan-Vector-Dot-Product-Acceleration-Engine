@@ -1,0 +1,12 @@
+node,feature,threshold,shift
+root,p128,0.32625818252563477,
+rootL,p64,0.2365027368068695,
+rootLL,r224,0.23566710948944092,
+rootLLL,,,-32
+rootLLR,,,0
+rootLR,,,-32
+rootR,p96,0.3891434371471405,
+rootRL,p64,0.3040071427822113,
+rootRLL,,,-32
+rootRLR,,,-64
+rootRR,,,-64

@@ -1,0 +1,5 @@
+The first instruction of core 0 has commited. Difftest enabled.
+I17=0000ae67
+Core 0: [32mHIT GOOD TRAP at pc = 0x80000020
+[0m[35mCore-0 instrCnt = 16639, cycleCnt = 57241, IPC = 0.290683
+359.44 150496

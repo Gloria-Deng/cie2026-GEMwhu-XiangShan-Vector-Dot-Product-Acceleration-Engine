@@ -1,0 +1,5 @@
+dict17-110
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 701,060, cycleCnt = 795,814, IPC = 0.880934
+resource 5549.07 156928

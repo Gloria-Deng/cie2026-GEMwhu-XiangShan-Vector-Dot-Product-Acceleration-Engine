@@ -1,0 +1,2 @@
+method,case,prompt,generated,tokens,kv_bytes,last_score,last_bits,min_slack,exact_rows,shifts,vdot_sites,ram,nemu,pc,seconds
+vocab-rvv,bos,1,1,9038,13824,12.251822471618652,1094977399,,32000,0,0,16528464,8029726,0x80000038,4.48

@@ -1,0 +1,1223 @@
+
+-- Running command `
+        read_verilog input.v
+        synth -top VDotU -flatten -noabc
+        read_liberty -lib /mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib
+        dfflibmap -liberty /mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib
+        abc -liberty /mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib -D 10000
+        hilomap -singleton -hicell LOGIC1_X1 Z -locell LOGIC0_X1 Z
+        clean
+        check -assert
+        stat -liberty /mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib
+        write_verilog -noattr -noexpr mapped.v
+    ' --
+
+1. Executing Verilog-2005 frontend: input.v
+Parsing Verilog input from `input.v' to AST representation.
+Generating RTLIL representation for module `\VDotAccUnit'.
+Generating RTLIL representation for module `\VDotU'.
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \VDotU
+Used module:     \VDotAccUnit
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \VDotU
+Used module:     \VDotAccUnit
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$input.v:293$480 in module VDotU.
+Marked 1 switch rules as full_case in process $proc$input.v:218$366 in module VDotAccUnit.
+Marked 3 switch rules as full_case in process $proc$input.v:188$289 in module VDotAccUnit.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 86 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset in `\VDotU.$proc$input.v:293$480'.
+Found async reset \reset in `\VDotAccUnit.$proc$input.v:218$366'.
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~4 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\VDotU.$proc$input.v:293$480'.
+     1/2: $0\validVecThisFu_2[0:0]
+     2/2: $0\validVecThisFu_1[0:0]
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$463'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$458'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$453'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$448'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$443'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$438'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$433'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$428'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$423'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$418'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$413'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$408'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$403'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$398'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$393'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$388'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$383'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$378'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$373'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:0$368'.
+Creating decoders for process `\VDotAccUnit.$proc$input.v:218$366'.
+     1/1: $0\validS1[0:0]
+Creating decoders for process `\VDotAccUnit.$proc$input.v:188$289'.
+     1/46: $1\sv2v_cast_32$func$input.v:215$33.$result[31:0]$360
+     2/46: $1\sv2v_cast_32$func$input.v:215$33.inp[31:0]$361
+     3/46: $1\sv2v_cast_32$func$input.v:214$32.$result[31:0]$358
+     4/46: $1\sv2v_cast_32$func$input.v:214$32.inp[31:0]$359
+     5/46: $1\sv2v_cast_32$func$input.v:213$31.$result[31:0]$356
+     6/46: $1\sv2v_cast_32$func$input.v:213$31.inp[31:0]$357
+     7/46: $1\sv2v_cast_32$func$input.v:212$30.$result[31:0]$354
+     8/46: $1\sv2v_cast_32$func$input.v:212$30.inp[31:0]$355
+     9/46: $1\sv2v_cast_32$func$input.v:202$29.$result[31:0]$342
+    10/46: $1\sv2v_cast_32$func$input.v:202$29.inp[31:0]$343
+    11/46: $1\sv2v_cast_17$func$input.v:197$28.$result[16:0]$330
+    12/46: $1\sv2v_cast_17$func$input.v:197$28.inp[16:0]$331
+    13/46: $1\sv2v_cast_17$func$input.v:196$27.$result[16:0]$328
+    14/46: $1\sv2v_cast_17$func$input.v:196$27.inp[16:0]$329
+    15/46: $1\sv2v_cast_17$func$input.v:195$26.$result[16:0]$326
+    16/46: $1\sv2v_cast_17$func$input.v:195$26.inp[16:0]$327
+    17/46: $1\sv2v_cast_17$func$input.v:194$25.$result[16:0]$324
+    18/46: $1\sv2v_cast_17$func$input.v:194$25.inp[16:0]$325
+    19/46: $1\sv2v_cast_17$func$input.v:193$24.$result[16:0]$322
+    20/46: $1\sv2v_cast_17$func$input.v:193$24.inp[16:0]$323
+    21/46: $1\sv2v_cast_17$func$input.v:192$23.$result[16:0]$320
+    22/46: $1\sv2v_cast_17$func$input.v:192$23.inp[16:0]$321
+    23/46: $1\sv2v_cast_17$func$input.v:191$22.$result[16:0]$318
+    24/46: $1\sv2v_cast_17$func$input.v:191$22.inp[16:0]$319
+    25/46: $1\sv2v_cast_17$func$input.v:190$21.$result[16:0]$316
+    26/46: $1\sv2v_cast_17$func$input.v:190$21.inp[16:0]$317
+    27/46: $0\io_vd_groupedS2[0:0]
+    28/46: $0\io_vd_groupedResult_3[31:0]
+    29/46: $0\io_vd_groupedResult_2[31:0]
+    30/46: $0\io_vd_groupedResult_1[31:0]
+    31/46: $0\io_vd_groupedResult_0[31:0]
+    32/46: $0\io_vd_oldS1_3[31:0]
+    33/46: $0\io_vd_oldS1_2[31:0]
+    34/46: $0\io_vd_oldS1_1[31:0]
+    35/46: $0\io_vd_oldS1_0[31:0]
+    36/46: $0\io_vd_groupedS1[0:0]
+    37/46: $0\result[31:0]
+    38/46: $0\addendS1[31:0]
+    39/46: $0\pairs_7[16:0]
+    40/46: $0\pairs_6[16:0]
+    41/46: $0\pairs_5[16:0]
+    42/46: $0\pairs_4[16:0]
+    43/46: $0\pairs_3[16:0]
+    44/46: $0\pairs_2[16:0]
+    45/46: $0\pairs_1[16:0]
+    46/46: $0\pairs_0[16:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:179$20.$result' from process `\VDotAccUnit.$proc$input.v:0$463'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:179$53.$result' from process `\VDotAccUnit.$proc$input.v:0$463'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:179$53.inp' from process `\VDotAccUnit.$proc$input.v:0$463'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:178$19.$result' from process `\VDotAccUnit.$proc$input.v:0$458'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:178$52.$result' from process `\VDotAccUnit.$proc$input.v:0$458'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:178$52.inp' from process `\VDotAccUnit.$proc$input.v:0$458'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:177$18.$result' from process `\VDotAccUnit.$proc$input.v:0$453'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:177$51.$result' from process `\VDotAccUnit.$proc$input.v:0$453'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:177$51.inp' from process `\VDotAccUnit.$proc$input.v:0$453'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:176$17.$result' from process `\VDotAccUnit.$proc$input.v:0$448'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:176$50.$result' from process `\VDotAccUnit.$proc$input.v:0$448'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_18$func$input.v:176$50.inp' from process `\VDotAccUnit.$proc$input.v:0$448'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:142$16.$result' from process `\VDotAccUnit.$proc$input.v:0$443'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:142$49.$result' from process `\VDotAccUnit.$proc$input.v:0$443'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:142$49.inp' from process `\VDotAccUnit.$proc$input.v:0$443'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:137$15.$result' from process `\VDotAccUnit.$proc$input.v:0$438'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:137$48.$result' from process `\VDotAccUnit.$proc$input.v:0$438'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:137$48.inp' from process `\VDotAccUnit.$proc$input.v:0$438'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:132$14.$result' from process `\VDotAccUnit.$proc$input.v:0$433'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:132$47.$result' from process `\VDotAccUnit.$proc$input.v:0$433'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:132$47.inp' from process `\VDotAccUnit.$proc$input.v:0$433'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:127$13.$result' from process `\VDotAccUnit.$proc$input.v:0$428'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:127$46.$result' from process `\VDotAccUnit.$proc$input.v:0$428'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:127$46.inp' from process `\VDotAccUnit.$proc$input.v:0$428'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:122$12.$result' from process `\VDotAccUnit.$proc$input.v:0$423'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:122$45.$result' from process `\VDotAccUnit.$proc$input.v:0$423'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:122$45.inp' from process `\VDotAccUnit.$proc$input.v:0$423'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:117$11.$result' from process `\VDotAccUnit.$proc$input.v:0$418'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:117$44.$result' from process `\VDotAccUnit.$proc$input.v:0$418'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:117$44.inp' from process `\VDotAccUnit.$proc$input.v:0$418'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:112$10.$result' from process `\VDotAccUnit.$proc$input.v:0$413'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:112$43.$result' from process `\VDotAccUnit.$proc$input.v:0$413'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:112$43.inp' from process `\VDotAccUnit.$proc$input.v:0$413'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:107$9.$result' from process `\VDotAccUnit.$proc$input.v:0$408'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:107$42.$result' from process `\VDotAccUnit.$proc$input.v:0$408'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:107$42.inp' from process `\VDotAccUnit.$proc$input.v:0$408'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:102$8.$result' from process `\VDotAccUnit.$proc$input.v:0$403'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:102$41.$result' from process `\VDotAccUnit.$proc$input.v:0$403'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:102$41.inp' from process `\VDotAccUnit.$proc$input.v:0$403'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:97$7.$result' from process `\VDotAccUnit.$proc$input.v:0$398'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:97$40.$result' from process `\VDotAccUnit.$proc$input.v:0$398'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:97$40.inp' from process `\VDotAccUnit.$proc$input.v:0$398'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:92$6.$result' from process `\VDotAccUnit.$proc$input.v:0$393'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:92$39.$result' from process `\VDotAccUnit.$proc$input.v:0$393'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:92$39.inp' from process `\VDotAccUnit.$proc$input.v:0$393'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:87$5.$result' from process `\VDotAccUnit.$proc$input.v:0$388'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:87$38.$result' from process `\VDotAccUnit.$proc$input.v:0$388'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:87$38.inp' from process `\VDotAccUnit.$proc$input.v:0$388'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:82$4.$result' from process `\VDotAccUnit.$proc$input.v:0$383'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:82$37.$result' from process `\VDotAccUnit.$proc$input.v:0$383'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:82$37.inp' from process `\VDotAccUnit.$proc$input.v:0$383'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:77$3.$result' from process `\VDotAccUnit.$proc$input.v:0$378'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:77$36.$result' from process `\VDotAccUnit.$proc$input.v:0$378'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:77$36.inp' from process `\VDotAccUnit.$proc$input.v:0$378'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:72$2.$result' from process `\VDotAccUnit.$proc$input.v:0$373'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:72$35.$result' from process `\VDotAccUnit.$proc$input.v:0$373'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:72$35.inp' from process `\VDotAccUnit.$proc$input.v:0$373'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:67$1.$result' from process `\VDotAccUnit.$proc$input.v:0$368'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:67$34.$result' from process `\VDotAccUnit.$proc$input.v:0$368'.
+No latch inferred for signal `\VDotAccUnit.\sv2v_cast_16$func$input.v:67$34.inp' from process `\VDotAccUnit.$proc$input.v:0$368'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\VDotU.\validVecThisFu_1' using process `\VDotU.$proc$input.v:293$480'.
+  created $adff cell `$procdff$645' with positive edge clock and positive level reset.
+Creating register for signal `\VDotU.\validVecThisFu_2' using process `\VDotU.$proc$input.v:293$480'.
+  created $adff cell `$procdff$646' with positive edge clock and positive level reset.
+Creating register for signal `\VDotAccUnit.\validS1' using process `\VDotAccUnit.$proc$input.v:218$366'.
+  created $adff cell `$procdff$647' with positive edge clock and positive level reset.
+Creating register for signal `\VDotAccUnit.\pairs_0' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$648' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_1' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$649' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_2' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$650' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_3' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$651' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_4' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$652' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_5' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$653' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_6' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$654' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\pairs_7' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$655' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\addendS1' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$656' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$657' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_groupedS1' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$658' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_oldS1_0' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$659' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_oldS1_1' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$660' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_oldS1_2' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$661' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_oldS1_3' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$662' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_groupedResult_0' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$663' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_groupedResult_1' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$664' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_groupedResult_2' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$665' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_groupedResult_3' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$666' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\io_vd_groupedS2' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$667' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:190$21.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$668' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:190$21.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$669' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:191$22.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$670' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:191$22.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$671' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:192$23.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$672' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:192$23.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$673' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:193$24.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$674' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:193$24.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$675' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:194$25.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$676' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:194$25.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$677' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:195$26.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$678' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:195$26.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$679' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:196$27.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$680' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:196$27.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$681' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:197$28.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$682' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_17$func$input.v:197$28.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$683' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:202$29.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$684' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:202$29.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$685' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:212$30.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$686' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:212$30.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$687' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:213$31.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$688' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:213$31.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$689' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:214$32.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$690' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:214$32.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$691' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:215$33.$result' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$692' with positive edge clock.
+Creating register for signal `\VDotAccUnit.\sv2v_cast_32$func$input.v:215$33.inp' using process `\VDotAccUnit.$proc$input.v:188$289'.
+  created $dff cell `$procdff$693' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `VDotU.$proc$input.v:293$480'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$463'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$458'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$453'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$448'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$443'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$438'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$433'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$428'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$423'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$418'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$413'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$408'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$403'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$398'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$393'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$388'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$383'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$378'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$373'.
+Removing empty process `VDotAccUnit.$proc$input.v:0$368'.
+Removing empty process `VDotAccUnit.$proc$input.v:218$366'.
+Found and cleaned up 4 empty switches in `\VDotAccUnit.$proc$input.v:188$289'.
+Removing empty process `VDotAccUnit.$proc$input.v:188$289'.
+Cleaned up 4 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+Optimizing module VDotAccUnit.
+<suppressed ~24 debug messages>
+
+2.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module VDotAccUnit.
+<suppressed ~1 debug messages>
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+<suppressed ~96 debug messages>
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+Removed 52 unused cells and 479 unused wires.
+<suppressed ~98 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module VDotU...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+<suppressed ~39 debug messages>
+Removed a total of 13 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+Removed 0 unused cells and 12 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+2.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.7.16. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing FSM pass (extract and optimize FSM).
+
+2.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.9. Executing OPT pass (performing simple optimizations).
+
+2.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\dot.$procdff$667 ($dff) from module VDotU (D = \dot.io_vd_groupedS1, Q = \dot.io_vd_groupedS2).
+Adding EN signal on $flatten\dot.$procdff$666 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:215$365_Y, Q = \dot.io_vd_groupedResult_3).
+Adding EN signal on $flatten\dot.$procdff$665 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:214$364_Y, Q = \dot.io_vd_groupedResult_2).
+Adding EN signal on $flatten\dot.$procdff$664 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:213$363_Y, Q = \dot.io_vd_groupedResult_1).
+Adding EN signal on $flatten\dot.$procdff$663 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:212$362_Y, Q = \dot.io_vd_groupedResult_0).
+Adding EN signal on $flatten\dot.$procdff$662 ($dff) from module VDotU (D = \dot._io_vd_old_T [127:96], Q = \dot.io_vd_oldS1_3).
+Adding SRST signal on $auto$ff.cc:266:slice$747 ($dffe) from module VDotU (D = \io_in_bits_data_src_2 [127:96], Q = \dot.io_vd_oldS1_3, rval = 0).
+Adding EN signal on $flatten\dot.$procdff$661 ($dff) from module VDotU (D = \dot._io_vd_old_T [95:64], Q = \dot.io_vd_oldS1_2).
+Adding SRST signal on $auto$ff.cc:266:slice$749 ($dffe) from module VDotU (D = \io_in_bits_data_src_2 [95:64], Q = \dot.io_vd_oldS1_2, rval = 0).
+Adding EN signal on $flatten\dot.$procdff$660 ($dff) from module VDotU (D = \dot._io_vd_old_T [63:32], Q = \dot.io_vd_oldS1_1).
+Adding SRST signal on $auto$ff.cc:266:slice$751 ($dffe) from module VDotU (D = \io_in_bits_data_src_2 [63:32], Q = \dot.io_vd_oldS1_1, rval = 0).
+Adding EN signal on $flatten\dot.$procdff$659 ($dff) from module VDotU (D = \dot._io_vd_old_T [31:0], Q = \dot.io_vd_oldS1_0).
+Adding SRST signal on $auto$ff.cc:266:slice$753 ($dffe) from module VDotU (D = \io_in_bits_data_src_2 [31:0], Q = \dot.io_vd_oldS1_0, rval = 0).
+Adding EN signal on $flatten\dot.$procdff$658 ($dff) from module VDotU (D = \io_in_bits_ctrl_fuOpType [8], Q = \dot.io_vd_groupedS1).
+Adding EN signal on $flatten\dot.$procdff$657 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:202$351_Y, Q = \dot.result).
+Adding EN signal on $flatten\dot.$procdff$656 ($dff) from module VDotU (D = $flatten\dot.$sub$input.v:198$341_Y, Q = \dot.addendS1).
+Adding EN signal on $flatten\dot.$procdff$655 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:197$339_Y, Q = \dot.pairs_7).
+Adding EN signal on $flatten\dot.$procdff$654 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:196$338_Y, Q = \dot.pairs_6).
+Adding EN signal on $flatten\dot.$procdff$653 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:195$337_Y, Q = \dot.pairs_5).
+Adding EN signal on $flatten\dot.$procdff$652 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:194$336_Y, Q = \dot.pairs_4).
+Adding EN signal on $flatten\dot.$procdff$651 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:193$335_Y, Q = \dot.pairs_3).
+Adding EN signal on $flatten\dot.$procdff$650 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:192$334_Y, Q = \dot.pairs_2).
+Adding EN signal on $flatten\dot.$procdff$649 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:191$333_Y, Q = \dot.pairs_1).
+Adding EN signal on $flatten\dot.$procdff$648 ($dff) from module VDotU (D = $flatten\dot.$add$input.v:190$332_Y, Q = \dot.pairs_0).
+
+2.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+Removed 21 unused cells and 21 unused wires.
+<suppressed ~23 debug messages>
+
+2.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~50 debug messages>
+
+2.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.9.16. Finished OPT passes. (There is nothing left to do.)
+
+2.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:287$468 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:288$469 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:289$470 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:290$471 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:291$472 ($eq).
+Removed top 3 bits (of 8) from port B of cell VDotU.$eq$input.v:310$481 ($eq).
+Removed top 3 bits (of 8) from port B of cell VDotU.$ne$input.v:325$496 ($ne).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:325$497 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:325$499 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:325$501 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:325$503 ($eq).
+Removed top 2 bits (of 9) from port B of cell VDotU.$eq$input.v:325$505 ($eq).
+Removed top 4 bits (of 8) from port B of cell VDotU.$ne$input.v:325$506 ($ne).
+Removed top 11 bits (of 32) from port B of cell VDotU.$flatten\dot.$add$input.v:202$351 ($add).
+Removed top 12 bits (of 32) from port A of cell VDotU.$flatten\dot.$xor$input.v:202$345 ($xor).
+Removed top 12 bits (of 32) from port B of cell VDotU.$flatten\dot.$sub$input.v:198$341 ($sub).
+Removed top 1 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:170$286 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:170$284 ($and).
+Removed top 2 bits (of 20) from port B of cell VDotU.$flatten\dot.$xor$input.v:169$282 ($xor).
+Removed top 2 bits (of 20) from port B of cell VDotU.$flatten\dot.$xor$input.v:166$280 ($xor).
+Removed top 1 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:165$277 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:165$275 ($and).
+Removed top 3 bits (of 20) from port B of cell VDotU.$flatten\dot.$xor$input.v:159$266 ($xor).
+Removed top 3 bits (of 20) from port A of cell VDotU.$flatten\dot.$xor$input.v:159$265 ($xor).
+Removed top 2 bits (of 20) from port B of cell VDotU.$flatten\dot.$xor$input.v:159$265 ($xor).
+Removed top 2 bits (of 20) from port Y of cell VDotU.$flatten\dot.$xor$input.v:159$265 ($xor).
+Removed top 1 bits (of 19) from port A of cell VDotU.$flatten\dot.$and$input.v:158$263 ($and).
+Removed top 2 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:158$263 ($and).
+Removed top 1 bits (of 19) from port Y of cell VDotU.$flatten\dot.$and$input.v:158$263 ($and).
+Removed top 2 bits (of 19) from port A of cell VDotU.$flatten\dot.$and$input.v:158$261 ($and).
+Removed top 2 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:158$261 ($and).
+Removed top 2 bits (of 19) from port Y of cell VDotU.$flatten\dot.$and$input.v:158$261 ($and).
+Removed top 2 bits (of 19) from port A of cell VDotU.$flatten\dot.$and$input.v:158$260 ($and).
+Removed top 1 bits (of 19) from port B of cell VDotU.$flatten\dot.$and$input.v:158$260 ($and).
+Removed top 1 bits (of 19) from port Y of cell VDotU.$flatten\dot.$and$input.v:158$260 ($and).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$230 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$218 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$206 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$194 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$182 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$170 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$158 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$146 ($shiftx).
+Removed top 26 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$140 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$135 ($shiftx).
+Removed top 26 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$129 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$124 ($shiftx).
+Removed top 26 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$118 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$113 ($shiftx).
+Removed top 26 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$107 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$102 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$91 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$80 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$69 ($shiftx).
+Removed top 24 bits (of 32) from port B of cell VDotU.$flatten\dot.$shiftx$input.v:0$58 ($shiftx).
+Removed top 1 bits (of 19) from wire VDotU.$flatten\dot.$and$input.v:158$260_Y.
+Removed top 4 bits (of 19) from wire VDotU.$flatten\dot.$and$input.v:158$261_Y.
+Removed top 1 bits (of 19) from wire VDotU.$flatten\dot.$and$input.v:158$263_Y.
+Removed top 7 bits (of 19) from wire VDotU.$flatten\dot.$or$input.v:158$262_Y.
+Removed top 6 bits (of 20) from wire VDotU.$flatten\dot.$xor$input.v:159$265_Y.
+
+2.11. Executing PEEPOPT pass (run peephole optimizers).
+
+2.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+2.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module VDotU:
+  creating $macc model for $flatten\dot.$add$input.v:176$452 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:177$457 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:178$462 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:179$467 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:190$332 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:191$333 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:192$334 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:193$335 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:194$336 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:195$337 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:196$338 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:197$339 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:202$351 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:212$362 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:213$363 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:214$364 ($add).
+  creating $macc model for $flatten\dot.$add$input.v:215$365 ($add).
+  creating $macc model for $flatten\dot.$mul$input.v:102$407 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:107$412 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:112$417 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:117$422 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:122$427 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:127$432 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:132$437 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:137$442 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:142$447 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:67$372 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:72$377 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:77$382 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:82$387 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:87$392 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:92$397 ($mul).
+  creating $macc model for $flatten\dot.$mul$input.v:97$402 ($mul).
+  creating $macc model for $flatten\dot.$sub$input.v:198$341 ($sub).
+  creating $alu model for $macc $flatten\dot.$sub$input.v:198$341.
+  creating $alu model for $macc $flatten\dot.$add$input.v:215$365.
+  creating $alu model for $macc $flatten\dot.$add$input.v:214$364.
+  creating $alu model for $macc $flatten\dot.$add$input.v:213$363.
+  creating $alu model for $macc $flatten\dot.$add$input.v:212$362.
+  creating $alu model for $macc $flatten\dot.$add$input.v:202$351.
+  creating $alu model for $macc $flatten\dot.$add$input.v:197$339.
+  creating $alu model for $macc $flatten\dot.$add$input.v:196$338.
+  creating $alu model for $macc $flatten\dot.$add$input.v:195$337.
+  creating $alu model for $macc $flatten\dot.$add$input.v:194$336.
+  creating $alu model for $macc $flatten\dot.$add$input.v:193$335.
+  creating $alu model for $macc $flatten\dot.$add$input.v:192$334.
+  creating $alu model for $macc $flatten\dot.$add$input.v:191$333.
+  creating $alu model for $macc $flatten\dot.$add$input.v:190$332.
+  creating $alu model for $macc $flatten\dot.$add$input.v:179$467.
+  creating $alu model for $macc $flatten\dot.$add$input.v:178$462.
+  creating $alu model for $macc $flatten\dot.$add$input.v:177$457.
+  creating $alu model for $macc $flatten\dot.$add$input.v:176$452.
+  creating $macc cell for $flatten\dot.$mul$input.v:107$412: $auto$alumacc.cc:365:replace_macc$771
+  creating $macc cell for $flatten\dot.$mul$input.v:112$417: $auto$alumacc.cc:365:replace_macc$772
+  creating $macc cell for $flatten\dot.$mul$input.v:117$422: $auto$alumacc.cc:365:replace_macc$773
+  creating $macc cell for $flatten\dot.$mul$input.v:122$427: $auto$alumacc.cc:365:replace_macc$774
+  creating $macc cell for $flatten\dot.$mul$input.v:127$432: $auto$alumacc.cc:365:replace_macc$775
+  creating $macc cell for $flatten\dot.$mul$input.v:132$437: $auto$alumacc.cc:365:replace_macc$776
+  creating $macc cell for $flatten\dot.$mul$input.v:137$442: $auto$alumacc.cc:365:replace_macc$777
+  creating $macc cell for $flatten\dot.$mul$input.v:142$447: $auto$alumacc.cc:365:replace_macc$778
+  creating $macc cell for $flatten\dot.$mul$input.v:67$372: $auto$alumacc.cc:365:replace_macc$779
+  creating $macc cell for $flatten\dot.$mul$input.v:72$377: $auto$alumacc.cc:365:replace_macc$780
+  creating $macc cell for $flatten\dot.$mul$input.v:77$382: $auto$alumacc.cc:365:replace_macc$781
+  creating $macc cell for $flatten\dot.$mul$input.v:82$387: $auto$alumacc.cc:365:replace_macc$782
+  creating $macc cell for $flatten\dot.$mul$input.v:87$392: $auto$alumacc.cc:365:replace_macc$783
+  creating $macc cell for $flatten\dot.$mul$input.v:92$397: $auto$alumacc.cc:365:replace_macc$784
+  creating $macc cell for $flatten\dot.$mul$input.v:97$402: $auto$alumacc.cc:365:replace_macc$785
+  creating $macc cell for $flatten\dot.$mul$input.v:102$407: $auto$alumacc.cc:365:replace_macc$786
+  creating $alu cell for $flatten\dot.$add$input.v:176$452: $auto$alumacc.cc:485:replace_alu$787
+  creating $alu cell for $flatten\dot.$add$input.v:177$457: $auto$alumacc.cc:485:replace_alu$790
+  creating $alu cell for $flatten\dot.$add$input.v:178$462: $auto$alumacc.cc:485:replace_alu$793
+  creating $alu cell for $flatten\dot.$add$input.v:179$467: $auto$alumacc.cc:485:replace_alu$796
+  creating $alu cell for $flatten\dot.$add$input.v:190$332: $auto$alumacc.cc:485:replace_alu$799
+  creating $alu cell for $flatten\dot.$add$input.v:191$333: $auto$alumacc.cc:485:replace_alu$802
+  creating $alu cell for $flatten\dot.$add$input.v:192$334: $auto$alumacc.cc:485:replace_alu$805
+  creating $alu cell for $flatten\dot.$add$input.v:193$335: $auto$alumacc.cc:485:replace_alu$808
+  creating $alu cell for $flatten\dot.$add$input.v:194$336: $auto$alumacc.cc:485:replace_alu$811
+  creating $alu cell for $flatten\dot.$add$input.v:195$337: $auto$alumacc.cc:485:replace_alu$814
+  creating $alu cell for $flatten\dot.$add$input.v:196$338: $auto$alumacc.cc:485:replace_alu$817
+  creating $alu cell for $flatten\dot.$add$input.v:197$339: $auto$alumacc.cc:485:replace_alu$820
+  creating $alu cell for $flatten\dot.$add$input.v:202$351: $auto$alumacc.cc:485:replace_alu$823
+  creating $alu cell for $flatten\dot.$add$input.v:212$362: $auto$alumacc.cc:485:replace_alu$826
+  creating $alu cell for $flatten\dot.$add$input.v:213$363: $auto$alumacc.cc:485:replace_alu$829
+  creating $alu cell for $flatten\dot.$add$input.v:214$364: $auto$alumacc.cc:485:replace_alu$832
+  creating $alu cell for $flatten\dot.$add$input.v:215$365: $auto$alumacc.cc:485:replace_alu$835
+  creating $alu cell for $flatten\dot.$sub$input.v:198$341: $auto$alumacc.cc:485:replace_alu$838
+  created 18 $alu and 16 $macc cells.
+
+2.14. Executing SHARE pass (SAT-based resource sharing).
+
+2.15. Executing OPT pass (performing simple optimizations).
+
+2.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~50 debug messages>
+
+2.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.15.9. Finished OPT passes. (There is nothing left to do.)
+
+2.16. Executing MEMORY pass.
+
+2.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.18. Executing OPT pass (performing simple optimizations).
+
+2.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+<suppressed ~337 debug messages>
+
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+Removed 19 unused cells and 122 unused wires.
+<suppressed ~20 debug messages>
+
+2.18.5. Finished fast OPT passes.
+
+2.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.20. Executing OPT pass (performing simple optimizations).
+
+2.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~50 debug messages>
+
+2.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.20.6. Executing OPT_SHARE pass.
+
+2.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$757 ($dffe) from module VDotU (D = \io_in_bits_data_src_2 [18:0], Q = \dot.addendS1 [18:0], rval = 19'0000000000000000000).
+
+2.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \VDotU..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~50 debug messages>
+
+2.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \VDotU.
+Performed a total of 0 changes.
+
+2.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+Removed a total of 0 cells.
+
+2.20.14. Executing OPT_SHARE pass.
+
+2.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+
+2.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+
+2.20.18. Finished OPT passes. (There is nothing left to do.)
+
+2.21. Executing TECHMAP pass (map to technology primitives).
+
+2.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+2.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper maccmap for cells of type $macc.
+  add { \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA [7] \dot.products_enabledA } * { \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 [7] \dot.products_activation_8 } (16x16 bits, unsigned)
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$3bb72ad0665cdca279bbc49ed6a39f403f16497f\_90_alu for cells of type $alu.
+Using template $paramod$12350b8c8422a70d10b7db4eaae1202a7148b784\_90_alu for cells of type $alu.
+  add { \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight [7] \dot.products_weight } * { \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation [7] \dot.products_activation } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 [7] \dot.products_enabledA_7 } * { \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 [7] \dot.products_activation_15 } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 [7] \dot.products_enabledA_6 } * { \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 [7] \dot.products_activation_14 } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 [7] \dot.products_enabledA_5 } * { \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 [7] \dot.products_activation_13 } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 [7] \dot.products_enabledA_4 } * { \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 [7] \dot.products_activation_12 } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 [7] \dot.products_enabledA_3 } * { \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 [7] \dot.products_activation_11 } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 [7] \dot.products_enabledA_2 } * { \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 [7] \dot.products_activation_10 } (16x16 bits, unsigned)
+  add { \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 [7] \dot.products_enabledA_1 } * { \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 [7] \dot.products_activation_9 } (16x16 bits, unsigned)
+  add { \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 [7] \dot.products_weight_7 } * { \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 [7] \dot.products_activation_7 } (16x16 bits, unsigned)
+  add { \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 [7] \dot.products_weight_6 } * { \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 [7] \dot.products_activation_6 } (16x16 bits, unsigned)
+  add { \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 [7] \dot.products_weight_5 } * { \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 [7] \dot.products_activation_5 } (16x16 bits, unsigned)
+  add { \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 [7] \dot.products_weight_4 } * { \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 [7] \dot.products_activation_4 } (16x16 bits, unsigned)
+  add { \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 [7] \dot.products_weight_3 } * { \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 [7] \dot.products_activation_3 } (16x16 bits, unsigned)
+  add { \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 [7] \dot.products_weight_2 } * { \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 [7] \dot.products_activation_2 } (16x16 bits, unsigned)
+  add { \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 [7] \dot.products_weight_1 } * { \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 [7] \dot.products_activation_1 } (16x16 bits, unsigned)
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$c15aee48e26a714a5f3d013cd387ce60c26c192c\_90_alu for cells of type $alu.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$c9a7bafd5440f44ab3df72ebd51ffe4acc7b83da\_90_alu for cells of type $alu.
+Using template $paramod$constmap:cf58e76541d8664b520dc477df4798f06b9c5277$paramod$6b401fce98938c3da90dba3992a2381126d14c86\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$constmap:37b3cc4e06391b7a7ef418215dc52e2abb59f048$paramod$282e2f6c0b1116d84b8f8102ddacd7ff760b6794\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000010010 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000011111 for cells of type $lcu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~6242 debug messages>
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module VDotU.
+<suppressed ~23415 debug messages>
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\VDotU'.
+<suppressed ~14169 debug messages>
+Removed a total of 4723 cells.
+
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \VDotU..
+Removed 4882 unused cells and 4095 unused wires.
+<suppressed ~4883 debug messages>
+
+2.22.5. Finished fast OPT passes.
+
+2.23. Executing HIERARCHY pass (managing design hierarchy).
+
+2.23.1. Analyzing design hierarchy..
+Top module:  \VDotU
+
+2.23.2. Analyzing design hierarchy..
+Top module:  \VDotU
+Removed 0 unused modules.
+
+2.24. Printing statistics.
+
+=== VDotU ===
+
+   Number of wires:               3092
+   Number of wire bits:          39111
+   Number of public wires:         210
+   Number of public wire bits:    3429
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              14018
+     $_AND_                       5710
+     $_DFFE_PP_                    311
+     $_DFF_PP0_                      2
+     $_MUX_                       1165
+     $_NOT_                         96
+     $_OR_                        2273
+     $_SDFFCE_PN0P_                147
+     $_XOR_                       4314
+
+2.25. Executing CHECK pass (checking for obvious problems).
+Checking module VDotU...
+Found and reported 0 problems.
+
+3. Executing Liberty frontend: /mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\VDotU':
+  mapped 2 $_DFF_PN0_ cells to \DFFR_X1 cells.
+  mapped 458 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\VDotU' to `<abc-temp-dir>/input.blif'..
+Extracted 14165 gates and 15071 wires to a netlist network with 904 inputs and 590 outputs.
+
+5.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/mnt/e/codexproject/gemwhu-selection-202612/nangate/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.05 sec
+ABC: Memory =   11.51 MB. Time =     0.05 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:         OAI221_X1 cells:        6
+ABC RESULTS:         AOI221_X1 cells:       12
+ABC RESULTS:          OAI33_X1 cells:       47
+ABC RESULTS:          AOI22_X1 cells:      123
+ABC RESULTS:          NAND3_X1 cells:      327
+ABC RESULTS:            OR3_X1 cells:      187
+ABC RESULTS:           AND3_X1 cells:      171
+ABC RESULTS:            OR2_X1 cells:      463
+ABC RESULTS:         AOI211_X1 cells:      131
+ABC RESULTS:           XOR2_X1 cells:     1296
+ABC RESULTS:          XNOR2_X1 cells:     2292
+ABC RESULTS:          NAND2_X1 cells:     1892
+ABC RESULTS:           MUX2_X1 cells:      183
+ABC RESULTS:           AND2_X1 cells:      671
+ABC RESULTS:          OAI21_X1 cells:     1614
+ABC RESULTS:           AND4_X1 cells:       19
+ABC RESULTS:           NOR3_X1 cells:      279
+ABC RESULTS:          AOI21_X1 cells:     1415
+ABC RESULTS:           NOR2_X1 cells:     1416
+ABC RESULTS:         OAI211_X1 cells:      142
+ABC RESULTS:          OAI22_X1 cells:       46
+ABC RESULTS:            OR4_X1 cells:       21
+ABC RESULTS:           NOR4_X1 cells:       41
+ABC RESULTS:          NAND4_X1 cells:       50
+ABC RESULTS:            INV_X1 cells:      878
+ABC RESULTS:        internal signals:    13577
+ABC RESULTS:           input signals:      904
+ABC RESULTS:          output signals:      590
+Removing temp directory.
+
+6. Executing HILOMAP pass (mapping to constant drivers).
+Removed 2 unused cells and 4640 unused wires.
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module VDotU...
+Found and reported 0 problems.
+
+8. Printing statistics.
+
+=== VDotU ===
+
+   Number of wires:              14155
+   Number of wire bits:          16682
+   Number of public wires:         111
+   Number of public wire bits:    2638
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              14182
+     AND2_X1                       671
+     AND3_X1                       171
+     AND4_X1                        19
+     AOI211_X1                     131
+     AOI21_X1                     1415
+     AOI221_X1                      12
+     AOI22_X1                      123
+     DFFR_X1                         2
+     DFF_X1                        458
+     INV_X1                        878
+     MUX2_X1                       183
+     NAND2_X1                     1892
+     NAND3_X1                      327
+     NAND4_X1                       50
+     NOR2_X1                      1416
+     NOR3_X1                       279
+     NOR4_X1                        41
+     OAI211_X1                     142
+     OAI21_X1                     1614
+     OAI221_X1                       6
+     OAI22_X1                       46
+     OAI33_X1                       47
+     OR2_X1                        463
+     OR3_X1                        187
+     OR4_X1                         21
+     XNOR2_X1                     2292
+     XOR2_X1                      1296
+
+   Chip area for module '\VDotU': 17695.118000
+
+9. Executing Verilog backend.
+Dumping module `\VDotU'.

@@ -1,0 +1,81 @@
+Startpoint: reset (input port clocked by clk)
+Endpoint: _1463_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+Fanout        Cap       Slew      Delay       Time   Description
+-----------------------------------------------------------------------------------------
+                                0.00000    0.00000   clock clk (rise edge)
+                                0.00000    0.00000   clock network delay (propagated)
+                                0.60000    0.60000 v input external delay
+     4   55.55676    0.05000    0.00000    0.60000 v reset (in)
+                                                     reset (net)
+                     0.06064    0.00870    0.60870 v _1315_/A (INV_X1)
+     1    2.84606    0.01898    0.03312    0.64183 ^ _1315_/ZN (INV_X1)
+                                                     _0000_ (net)
+                     0.01898    0.00007    0.64190 ^ _1463_/RN (DFFR_X2)
+                                           0.64190   data arrival time
+
+                                0.00000    0.00000   clock clk (rise edge)
+                                0.18647    0.18647   clock network delay (propagated)
+                                0.00000    0.18647   clock reconvergence pessimism
+                                           0.18647 ^ _1463_/CK (DFFR_X2)
+                                0.19121    0.37768   library removal time
+                                           0.37768   data required time
+-----------------------------------------------------------------------------------------
+                                           0.37768   data required time
+                                          -0.64190   data arrival time
+-----------------------------------------------------------------------------------------
+                                           0.26421   slack (MET)
+
+
+Startpoint: boreChildrenBd_bore_1_wdata[56] (input port clocked by clk)
+Endpoint: data_bank_1.array.array.array_7_ext.ram
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout        Cap       Slew      Delay       Time   Description
+-----------------------------------------------------------------------------------------
+                                0.00000    0.00000   clock clk (rise edge)
+                                0.00000    0.00000   clock network delay (propagated)
+                                0.00000    0.00000 ^ input external delay
+     1    4.85952    0.05000    0.00000    0.00000 ^ boreChildrenBd_bore_1_wdata[56] (in)
+                                                     boreChildrenBd_bore_1_wdata[56] (net)
+                     0.05042    0.00034    0.00034 ^ hold2033/A (CLKBUF_X1)
+     1    4.88245    0.01504    0.05152    0.05186 ^ hold2033/Z (CLKBUF_X1)
+                                                     net2032 (net)
+                     0.01504    0.00052    0.05239 ^ hold910/A (CLKBUF_X1)
+     1    4.97831    0.01433    0.04022    0.09260 ^ hold910/Z (CLKBUF_X1)
+                                                     net909 (net)
+                     0.01433    0.00055    0.09315 ^ hold2034/A (CLKBUF_X1)
+     1    5.14284    0.01466    0.04030    0.13345 ^ hold2034/Z (CLKBUF_X1)
+                                                     net2033 (net)
+                     0.01466    0.00058    0.13403 ^ _1080_/B (MUX2_X1)
+     1    4.93660    0.01524    0.04607    0.18010 ^ _1080_/Z (MUX2_X1)
+                                                     data_bank_1.array.array.array_7_ext.RW0_wdata[56] (net)
+                     0.01524    0.00048    0.18058 ^ hold2035/A (CLKBUF_X1)
+     1    4.62983    0.01363    0.03947    0.22006 ^ hold2035/Z (CLKBUF_X1)
+                                                     net2034 (net)
+                     0.01364    0.00042    0.22047 ^ hold911/A (CLKBUF_X1)
+     1    4.75813    0.01391    0.03914    0.25961 ^ hold911/Z (CLKBUF_X1)
+                                                     net910 (net)
+                     0.01391    0.00027    0.25988 ^ hold2036/A (CLKBUF_X1)
+     1   12.69703    0.03056    0.05811    0.31799 ^ hold2036/Z (CLKBUF_X1)
+                                                     net2035 (net)
+                     0.04587    0.00126    0.31925 ^ data_bank_1.array.array.array_7_ext.ram/wd_in[56] (fakeram45_256x95)
+                                           0.31925   data arrival time
+
+                                0.00000    0.00000   clock clk (rise edge)
+                                0.19907    0.19907   clock network delay (propagated)
+                                0.00000    0.19907   clock reconvergence pessimism
+                                           0.19907 ^ data_bank_1.array.array.array_7_ext.ram/clk (fakeram45_256x95)
+                                0.05000    0.24907   library hold time
+                                           0.24907   data required time
+-----------------------------------------------------------------------------------------
+                                           0.24907   data required time
+                                          -0.31925   data arrival time
+-----------------------------------------------------------------------------------------
+                                           0.07018   slack (MET)
+
+

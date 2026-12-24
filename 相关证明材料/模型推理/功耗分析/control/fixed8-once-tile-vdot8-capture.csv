@@ -1,0 +1,2 @@
+name,pc,token,instructions,cycles,phases,initial_cycles,bytes,operations,issued,extra,valid,inactive,checked,seconds,peak_kib,verify_seconds,source
+once-tile-vdot8,0x80000038,2501,4707742,4084808,8169728,56,1307156480,1592416,1596480,4064,1595839,641,12766712,30210.14,185216,20.282,fixed8-once-tile-vdot8-xs.txt

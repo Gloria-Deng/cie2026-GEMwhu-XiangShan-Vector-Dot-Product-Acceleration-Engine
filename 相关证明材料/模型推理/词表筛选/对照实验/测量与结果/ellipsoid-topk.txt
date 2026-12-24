@@ -1,0 +1,4 @@
+{'k': 1, 'inputs': 217, 'mean': np.float64(7362.949), 'p95': np.float64(7936.0), 'maximum': np.int64(8192), 'extra_full': 5, 'alias_B': 0, 'ids_scores': 224, 'extra_in_top': 0, 'seconds': 2.025, 'ties': 0, 'smallest_positive': 0.023654937744140625, 'charged': np.float64(7394.949)}
+{'k': 5, 'inputs': 217, 'mean': np.float64(7954.876), 'p95': np.float64(8640.0), 'maximum': np.int64(9856), 'extra_full': 5, 'alias_B': 102, 'ids_scores': 1120, 'extra_in_top': 15, 'seconds': 3.7348, 'ties': 0, 'smallest_positive': 0.0012407302856445312, 'charged': np.float64(7986.876)}
+{'k': 20, 'inputs': 217, 'mean': np.float64(8440.037), 'p95': np.float64(9152.0), 'maximum': np.int64(10112), 'extra_full': 5, 'alias_B': 270, 'ids_scores': 4480, 'extra_in_top': 85, 'seconds': 5.1892, 'ties': 0, 'smallest_positive': 8.153915405273438e-05, 'charged': np.float64(8472.037)}
+overall 11.468792100000428

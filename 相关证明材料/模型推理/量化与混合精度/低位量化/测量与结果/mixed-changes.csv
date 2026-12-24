@@ -1,0 +1,5 @@
+tensor,blocks,changed_exp,min_exp,max_exp,before,after
+blk.2.attn_q.weight,2592,333,120,123,88128,44064
+blk.2.attn_k.weight,2592,330,119,124,88128,44064
+blk.2.attn_v.weight,2592,276,119,121,88128,44064
+blk.2.attn_output.weight,2592,279,119,122,88128,44064

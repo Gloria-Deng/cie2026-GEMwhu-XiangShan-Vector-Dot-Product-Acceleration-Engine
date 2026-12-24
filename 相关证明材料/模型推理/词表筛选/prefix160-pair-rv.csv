@@ -1,0 +1,2 @@
+name,positions,checked_bytes,rows,directions,instructions,stack,ok_pc,seconds
+prefix-all,224,2688,385056,71680,57383392,576,0x0000000080000020,22.82

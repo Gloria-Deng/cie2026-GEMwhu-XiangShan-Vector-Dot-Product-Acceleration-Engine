@@ -1,0 +1,2 @@
+scope,positions,pairs,long_pairs,shared,instructions,predicted,switch_cost,i384,i512,vs384,vs512,data,image,added_bytes,seconds,peak_kib
+article-few,9,4,4,4,16761327,16591185,170142,21741516,16767600,22.90636,0.03741,117246928,47981768,5120,11.785,59968

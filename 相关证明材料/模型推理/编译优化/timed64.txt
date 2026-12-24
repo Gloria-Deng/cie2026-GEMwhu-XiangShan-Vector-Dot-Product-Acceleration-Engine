@@ -1,0 +1,104 @@
+fixed16
+Difftest enabled
+V23=00001b53
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 13039, cycleCnt = 13231,
+36.35 151188
+
+fixed8
+Difftest enabled
+V23=00003fd2
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 20819, cycleCnt = 22517,
+125.02 150672
+
+four_hint
+Difftest enabled
+V23=000056d4
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 10770, cycleCnt = 28372,
+172.52 151376
+
+four_rows
+Difftest enabled
+V23=00006212
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 10437, cycleCnt = 31290,
+207.54 150928
+
+group
+Difftest enabled
+V23=00003b54
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 10514, cycleCnt = 21344,
+129.84 151408
+
+noslp
+Difftest enabled
+V23=000037c0
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 11218, cycleCnt = 20419,
+124.57 151248
+
+select23-1
+Difftest enabled
+V23=00003f08
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 20829, cycleCnt = 22357,
+148.05 151072
+
+select23-2
+Difftest enabled
+V23=00001ac1
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 13047, cycleCnt = 13061,
+69.99 151028
+
+select23-3
+Difftest enabled
+V23=00001ac1
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 13047, cycleCnt = 13061,
+85.91 151060
+
+select23
+Difftest enabled
+V23=00005856
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 11612, cycleCnt = 28840,
+167.79 151064
+
+single_row
+Difftest enabled
+V23=000064b5
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 15608, cycleCnt = 31938,
+211.61 151328
+
+standard1
+Difftest enabled
+V23=00006642
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 14579, cycleCnt = 32339,
+87.04 151252
+
+standard2
+Difftest enabled
+V23=00005630
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 13106, cycleCnt = 28222,
+132.12 150824
+
+standard4
+Difftest enabled
+V23=000057c6
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 11602, cycleCnt = 28629,
+106.35 151028
+
+standard8
+Difftest enabled
+V23=000057de
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 10948, cycleCnt = 28684,
+89.48 150780

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "CMakeLists.txt",
+    "path": "samples/custom_dispatch/CMakeLists.txt",
+    "sha": "1e70c9dcf47f989c69b6ef8e33397897c9f86d7b",
+    "size": 241,
+    "url": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/CMakeLists.txt?ref=v3.11.0",
+    "html_url": "https://github.com/iree-org/iree/blob/v3.11.0/samples/custom_dispatch/CMakeLists.txt",
+    "git_url": "https://api.github.com/repos/iree-org/iree/git/blobs/1e70c9dcf47f989c69b6ef8e33397897c9f86d7b",
+    "download_url": "https://raw.githubusercontent.com/iree-org/iree/v3.11.0/samples/custom_dispatch/CMakeLists.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/CMakeLists.txt?ref=v3.11.0",
+      "git": "https://api.github.com/repos/iree-org/iree/git/blobs/1e70c9dcf47f989c69b6ef8e33397897c9f86d7b",
+      "html": "https://github.com/iree-org/iree/blob/v3.11.0/samples/custom_dispatch/CMakeLists.txt"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "samples/custom_dispatch/README.md",
+    "sha": "d446328b56e1ec3e02bdc33e7c23ecc52a92ffe5",
+    "size": 15500,
+    "url": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/README.md?ref=v3.11.0",
+    "html_url": "https://github.com/iree-org/iree/blob/v3.11.0/samples/custom_dispatch/README.md",
+    "git_url": "https://api.github.com/repos/iree-org/iree/git/blobs/d446328b56e1ec3e02bdc33e7c23ecc52a92ffe5",
+    "download_url": "https://raw.githubusercontent.com/iree-org/iree/v3.11.0/samples/custom_dispatch/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/README.md?ref=v3.11.0",
+      "git": "https://api.github.com/repos/iree-org/iree/git/blobs/d446328b56e1ec3e02bdc33e7c23ecc52a92ffe5",
+      "html": "https://github.com/iree-org/iree/blob/v3.11.0/samples/custom_dispatch/README.md"
+    }
+  },
+  {
+    "name": "cpu",
+    "path": "samples/custom_dispatch/cpu",
+    "sha": "7d1169855e4c4d7169d9357b018d18d8ccb74f06",
+    "size": 0,
+    "url": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/cpu?ref=v3.11.0",
+    "html_url": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/cpu",
+    "git_url": "https://api.github.com/repos/iree-org/iree/git/trees/7d1169855e4c4d7169d9357b018d18d8ccb74f06",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/cpu?ref=v3.11.0",
+      "git": "https://api.github.com/repos/iree-org/iree/git/trees/7d1169855e4c4d7169d9357b018d18d8ccb74f06",
+      "html": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/cpu"
+    }
+  },
+  {
+    "name": "cuda",
+    "path": "samples/custom_dispatch/cuda",
+    "sha": "a397f186aa5f37458c411a0144f3d38141e1a88c",
+    "size": 0,
+    "url": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/cuda?ref=v3.11.0",
+    "html_url": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/cuda",
+    "git_url": "https://api.github.com/repos/iree-org/iree/git/trees/a397f186aa5f37458c411a0144f3d38141e1a88c",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/cuda?ref=v3.11.0",
+      "git": "https://api.github.com/repos/iree-org/iree/git/trees/a397f186aa5f37458c411a0144f3d38141e1a88c",
+      "html": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/cuda"
+    }
+  },
+  {
+    "name": "hip",
+    "path": "samples/custom_dispatch/hip",
+    "sha": "1aaf9e22ff567c92e851c263bffdd477758fc227",
+    "size": 0,
+    "url": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/hip?ref=v3.11.0",
+    "html_url": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/hip",
+    "git_url": "https://api.github.com/repos/iree-org/iree/git/trees/1aaf9e22ff567c92e851c263bffdd477758fc227",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/hip?ref=v3.11.0",
+      "git": "https://api.github.com/repos/iree-org/iree/git/trees/1aaf9e22ff567c92e851c263bffdd477758fc227",
+      "html": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/hip"
+    }
+  },
+  {
+    "name": "vulkan",
+    "path": "samples/custom_dispatch/vulkan",
+    "sha": "a9c68bf53ad46c6d33981e53e1e0b6f8b33189df",
+    "size": 0,
+    "url": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/vulkan?ref=v3.11.0",
+    "html_url": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/vulkan",
+    "git_url": "https://api.github.com/repos/iree-org/iree/git/trees/a9c68bf53ad46c6d33981e53e1e0b6f8b33189df",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/iree-org/iree/contents/samples/custom_dispatch/vulkan?ref=v3.11.0",
+      "git": "https://api.github.com/repos/iree-org/iree/git/trees/a9c68bf53ad46c6d33981e53e1e0b6f8b33189df",
+      "html": "https://github.com/iree-org/iree/tree/v3.11.0/samples/custom_dispatch/vulkan"
+    }
+  }
+]

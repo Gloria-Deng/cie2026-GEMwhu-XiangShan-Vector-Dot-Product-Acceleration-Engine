@@ -1,0 +1,115 @@
+patching file /mnt/e/codexproject/gemwhu-final23/rv-group/ggml-cpu.c
+20 hint encodings
+patching file /mnt/e/codexproject/gemwhu-final23/rv-group/quants.c
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:199:25: warning: declaration shadows a local variable [-Wshadow]
+  199 |             for (size_t k = 16; k < vl; k += 16) {
+      |                         ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:122:87: note: previous declaration is here
+  122 | void quantize_row_q8_K(const float * GGML_RESTRICT x, void * GGML_RESTRICT y, int64_t k) {
+      |                                                                                       ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:744:13: warning: unused variable 'temp_01' [-Wunused-variable]
+  744 |     uint8_t temp_01[32] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      |             ^~~~~~~
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:729:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl128' [-Wmissing-prototypes]
+  729 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:729:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  729 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:897:13: warning: unused variable 'atmp' [-Wunused-variable]
+  897 |     uint8_t atmp[16];
+      |             ^~~~
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:884:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl256' [-Wmissing-prototypes]
+  884 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:884:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  884 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1162:14: warning: unused variable 'aux' [-Wunused-variable]
+ 1162 |     uint32_t aux[3];
+      |              ^~~
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1144:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl128' [-Wmissing-prototypes]
+ 1144 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1144:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1144 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1294:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl256' [-Wmissing-prototypes]
+ 1294 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1294:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1294 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1407:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl512' [-Wmissing-prototypes]
+ 1407 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1407:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1407 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1525:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl1024' [-Wmissing-prototypes]
+ 1525 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:1525:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1525 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:4349:13: warning: extension used [-Wlanguage-extension-token]
+ 4349 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:4354:13: warning: extension used [-Wlanguage-extension-token]
+ 4354 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:4427:13: warning: extension used [-Wlanguage-extension-token]
+ 4427 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:4434:13: warning: extension used [-Wlanguage-extension-token]
+ 4434 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:5199:13: warning: extension used [-Wlanguage-extension-token]
+ 5199 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:5205:13: warning: extension used [-Wlanguage-extension-token]
+ 5205 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6372:27: warning: declaration shadows a local variable [-Wshadow]
+ 6372 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py0, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6337:170: note: previous declaration is here
+ 6337 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6383:27: warning: declaration shadows a local variable [-Wshadow]
+ 6383 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py1, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6337:170: note: previous declaration is here
+ 6337 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6393:27: warning: declaration shadows a local variable [-Wshadow]
+ 6393 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py2, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6337:170: note: previous declaration is here
+ 6337 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6402:27: warning: declaration shadows a local variable [-Wshadow]
+ 6402 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py3, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-group/quants.c:6337:170: note: previous declaration is here
+ 6337 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+20 warnings generated.
+128 21140 matched
+256 21140 matched
+512 21140 matched
+{'version': 'rv-group', 'vlen': 128, 'rows': 67, 'cols': 288, 'inputs': 3, 'matching': 201}
+{'version': 'rv-group', 'vlen': 128, 'rows': 32000, 'cols': 288, 'inputs': 3, 'matching': 96000}
+{'version': 'rv-group', 'vlen': 256, 'rows': 67, 'cols': 288, 'inputs': 3, 'matching': 201}
+{'version': 'rv-group', 'vlen': 256, 'rows': 32000, 'cols': 288, 'inputs': 3, 'matching': 96000}
+{'version': 'rv-group', 'vlen': 512, 'rows': 67, 'cols': 288, 'inputs': 3, 'matching': 201}
+{'version': 'rv-group', 'vlen': 512, 'rows': 32000, 'cols': 288, 'inputs': 3, 'matching': 96000}
+{'prompt': 'Once upon a time', 'steps': 32, 'equal_rvv_scores': 1024000, 'host_token_matches': 32, 'tokens': '29892 727 471 263 2217 7826 4257 365 2354 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183 4446 263 4802 29892 2654 8287 297'}
+{'prompt': 'The little bird', 'steps': 32, 'equal_rvv_scores': 1024000, 'host_token_matches': 1, 'tokens': '471 577 24173 29889 2296 750 1063 10534 363 263 1472 931 363 263 1472 931 29889 2296 750 1063 10534 363 263 1472 931 363 263 1472 931 29889 2296 471'}
+{'prompt': 'One day a girl', 'steps': 32, 'equal_rvv_scores': 1024000, 'host_token_matches': 28, 'tokens': '4257 28846 471 8743 297 902 16423 29889 2296 4446 263 4802 29892 2654 6454 1219 322 5131 304 5839 372 29889 2296 7450 714 304 17229 372 29892 541 372 471'}

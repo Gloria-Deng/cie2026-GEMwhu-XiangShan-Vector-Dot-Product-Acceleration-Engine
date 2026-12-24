@@ -1,0 +1,22 @@
+[1/3] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/riscv/quants.c.o
+/mnt/e/codexproject/gemwhu-final23/upstream-26c4f74c/rv/quants-explicit.c:4307:13: warning: extension used [-Wlanguage-extension-token]
+ 4307 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/upstream-26c4f74c/rv/quants-explicit.c:4312:13: warning: extension used [-Wlanguage-extension-token]
+ 4312 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/upstream-26c4f74c/rv/quants-explicit.c:4385:13: warning: extension used [-Wlanguage-extension-token]
+ 4385 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/upstream-26c4f74c/rv/quants-explicit.c:4392:13: warning: extension used [-Wlanguage-extension-token]
+ 4392 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/upstream-26c4f74c/rv/quants-explicit.c:5157:13: warning: extension used [-Wlanguage-extension-token]
+ 5157 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/upstream-26c4f74c/rv/quants-explicit.c:5163:13: warning: extension used [-Wlanguage-extension-token]
+ 5163 |             asm volatile("" ::: "memory");
+      |             ^
+6 warnings generated.
+[2/3] Linking CXX shared library bin/libggml-cpu.so.1.3.0
+[3/3] Creating library symlink bin/libggml-cpu.so.1 bin/libggml-cpu.so

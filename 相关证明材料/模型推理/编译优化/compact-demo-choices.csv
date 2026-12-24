@@ -1,0 +1,4 @@
+k,examples,positions,method,limit,extra_bytes,index_pct,cv_gain_pp,cv_se_pp
+1,8,32,dual,-1.0,27533632,77.9385,-0.4512,0.4512
+5,8,32,dual,-1.0,27533632,88.7023,-0.492,0.3282
+20,8,32,plain,-1.0,0,102.9414,-0.4078,2.1922

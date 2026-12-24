@@ -1,0 +1,4 @@
+mode,case,position,scores,static_dots,stack_accesses,vset,stack_bytes,instructions,seconds,peak_kib
+combined,bos16,1,32000,8,0,3,0,1912026,2.38,29408
+combined,story65,110,32000,8,0,3,0,1912026,2.569,29408
+combined,story65,124,32000,8,0,3,0,1912026,5.182,29408

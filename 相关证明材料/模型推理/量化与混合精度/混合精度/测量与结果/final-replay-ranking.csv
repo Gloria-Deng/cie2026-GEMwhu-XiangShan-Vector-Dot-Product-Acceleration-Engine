@@ -1,0 +1,16 @@
+model_a,model_b,predicted_b_minus_a_cycles,measured_b_minus_a_cycles,same_order
+q8_0,mix_30,119149,105972,True
+q8_0,mix_21,2115947,2110607,True
+q8_0,mix_12,2509368,2503798,True
+q8_0,q4_0,-1255996,-1256741,True
+q8_0,iq4_nl,3064361,3059978,True
+mix_30,mix_21,1996798,2004635,True
+mix_30,mix_12,2390219,2397826,True
+mix_30,q4_0,-1375145,-1362713,True
+mix_30,iq4_nl,2945212,2954006,True
+mix_21,mix_12,393421,393191,True
+mix_21,q4_0,-3371943,-3367348,True
+mix_21,iq4_nl,948414,949371,True
+mix_12,q4_0,-3765364,-3760539,True
+mix_12,iq4_nl,554993,556180,True
+q4_0,iq4_nl,4320357,4316719,True

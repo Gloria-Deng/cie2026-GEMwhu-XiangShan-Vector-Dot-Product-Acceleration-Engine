@@ -1,0 +1,5 @@
+smol-layers-02-03
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 1,881,146, cycleCnt = 2,063,490, IPC = 0.911633
+resource 15182.61 155648

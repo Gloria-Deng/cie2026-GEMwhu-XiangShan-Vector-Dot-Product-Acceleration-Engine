@@ -1,0 +1,2 @@
+job,name,state,start,end,elapsed_s,allocation_h,verified,instructions,cycles,peak_kib
+5111432_0,late-rotate-peak,COMPLETED,2026-12-14T07:32:30,2026-12-14T19:17:20,42290,11.74722,1,3689528,6229073,315264

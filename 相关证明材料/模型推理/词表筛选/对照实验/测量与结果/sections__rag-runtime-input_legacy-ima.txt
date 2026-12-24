@@ -1,0 +1,12 @@
+/mnt/e/codexproject/gemwhu-selection-202612/rag-runtime-input/legacy-image/inference.elf  :
+section                 size         addr
+.text                   5634   2147483648
+.rodata                 1608   2147489288
+.data                    352   2147490896
+.bss                  413928   2147491248
+.weights            16709504   2147905216
+.riscv.attributes        192            0
+.comment                  51            0
+Total               17131269
+
+

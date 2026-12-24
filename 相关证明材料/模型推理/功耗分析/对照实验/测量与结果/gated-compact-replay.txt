@@ -1,0 +1,23 @@
+overlap2-vdot8 old 0 virtual 48909 引脚，34377725 ns，5485965 ns 高电平，2194386 次翻转，0.958966 mW，32967.072561 nJ
+overlap2-vdot8 old 1 virtual 48909 引脚，34377725 ns，6034480 ns 高电平，2413792 次翻转，0.921753 mW，31687.784731 nJ
+old 合计 64654.857292 nJ
+overlap2-vdot8 foldtable 0 virtual 46988 引脚，34377725 ns，5485965 ns 高电平，2194386 次翻转，0.884447 mW，30405.286710 nJ
+overlap2-vdot8 foldtable 1 virtual 46988 引脚，34377725 ns，6034480 ns 高电平，2413792 次翻转，0.844924 mW，29046.550307 nJ
+foldtable 合计 59451.837017 nJ
+overlap2-vdot8　用时 15.28 秒，最高 139,588 KiB
+
+compact-overlap-vdot8 old 0 virtual 48909 引脚，28744585 ns，4946745 ns 高电平，1978698 次翻转，1.019407 mW，29302.426332 nJ
+compact-overlap-vdot8 old 1 virtual 48909 引脚，28744585 ns，5364035 ns 高电平，2145614 次翻转，1.046454 mW，30079.882071 nJ
+old 合计 59382.308403 nJ
+compact-overlap-vdot8 foldtable 0 virtual 46988 引脚，28744585 ns，4946745 ns 高电平，1978698 次翻转，0.939881 mW，27016.477365 nJ
+compact-overlap-vdot8 foldtable 1 virtual 46988 引脚，28744585 ns，5364035 ns 高电平，2145614 次翻转，0.962363 mW，27662.722640 nJ
+foldtable 合计 54679.200005 nJ
+compact-overlap-vdot8　用时 12.58 秒，最高 139,276 KiB
+
+compact-overlap512-vdot8 old 0 virtual 48909 引脚，27709755 ns，4524240 ns 高电平，1809696 次翻转，1.003413 mW，27804.333908 nJ
+compact-overlap512-vdot8 old 1 virtual 48909 引脚，27709755 ns，4727910 ns 高电平，1891164 次翻转，1.024332 mW，28384.001228 nJ
+old 合计 56188.335136 nJ
+compact-overlap512-vdot8 foldtable 0 virtual 46988 引脚，27709755 ns，4524240 ns 高电平，1809696 次翻转，0.927056 mW，25688.496987 nJ
+compact-overlap512-vdot8 foldtable 1 virtual 46988 引脚，27709755 ns，4727910 ns 高电平，1891164 次翻转，0.944944 mW，26184.176704 nJ
+foldtable 合计 51872.673691 nJ
+compact-overlap512-vdot8　用时 12.77 秒，最高 139,420 KiB

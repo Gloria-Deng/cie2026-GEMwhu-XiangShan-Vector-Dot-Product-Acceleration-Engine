@@ -1,0 +1,2 @@
+name,rows,pc,instructions,cycles,first,repeat,phases,initial_cycles,bytes,operations,seconds,peak_kib,source
+reuse,864,0x80000374,374700,261077,134620,113766,522266,56,83562560,62208,2171.41,151976,fixed8-reuse-xs.txt

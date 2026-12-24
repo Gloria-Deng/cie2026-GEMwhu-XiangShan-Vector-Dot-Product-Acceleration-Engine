@@ -1,0 +1,3 @@
+job,name,state,start,end,elapsed_s,allocation_h,verified,instructions,cycles,peak_kib
+5104253_0,late-general-worst,COMPLETED,2026-12-13T17:11:56,2026-12-14T07:34:42,51766,14.37944,1,4624524,7445009,314240
+5104253_1,bal-dense-general-worst,COMPLETED,2026-12-13T17:11:56,2026-12-14T02:33:28,33692,9.35889,1,4755858,4835825,235264

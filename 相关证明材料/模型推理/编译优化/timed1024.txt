@@ -1,0 +1,13 @@
+outer4-hand
+Difftest enabled
+V23=00011312
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 49157, cycleCnt = 78231,
+1749.48 150984
+
+outer4-hoist
+Difftest enabled
+V23=00010ef9
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 48632, cycleCnt = 77226,
+1445.62 150464

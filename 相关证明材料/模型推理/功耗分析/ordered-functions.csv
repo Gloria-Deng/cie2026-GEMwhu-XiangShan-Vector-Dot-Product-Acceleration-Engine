@@ -1,0 +1,14 @@
+layout,function,calls
+dense,stream20,576000
+dense,stripe8,82944
+dense,stripe9,290304
+dict17,stream20,271296
+dict17,stripe8,82944
+dict17,stripe9,290304
+radius17,range17,165888
+radius17,stripe8,82944
+radius17,stripe9,290304
+ellipsoid,range17,129024
+ellipsoid,basis_score17,576
+ellipsoid,stripe8,82944
+ellipsoid,stripe9,290304

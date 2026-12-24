@@ -1,0 +1,7 @@
+version,vlen,rows,cols,inputs,matching
+rv-group,128,67,288,3,201
+rv-group,128,32000,288,3,96000
+rv-group,256,67,288,3,201
+rv-group,256,32000,288,3,96000
+rv-group,512,67,288,3,201
+rv-group,512,32000,288,3,96000

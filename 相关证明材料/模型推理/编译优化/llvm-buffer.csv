@@ -1,0 +1,10 @@
+mode,case,context,instructions,equal_scores,static_dots
+rvv,bos16,1,7024026,32000,0
+rvv,story65,110,7024026,32000,0
+rvv,story65,124,7024026,32000,0
+competition8,bos16,1,10264028,32000,16
+competition8,story65,110,10264028,32000,16
+competition8,story65,124,10264028,32000,16
+competition16,bos16,1,6376026,32000,8
+competition16,story65,110,6376026,32000,8
+competition16,story65,124,6376026,32000,8

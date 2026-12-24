@@ -1,0 +1,4 @@
+arch,plain_steps,plain_ranked,rule_steps,rule_ranked,routes,verified_steps,verified_ranked,elapsed_seconds,peak_kib
+smol,24,208,32,116,3,120,556,496.061,220764
+pythia,24,208,36,128,3,132,592,226.968,138064
+gpt2,24,208,36,164,3,132,700,487.723,268652

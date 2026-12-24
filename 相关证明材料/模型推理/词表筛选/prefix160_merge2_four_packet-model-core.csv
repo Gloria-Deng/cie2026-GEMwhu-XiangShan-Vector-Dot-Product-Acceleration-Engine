@@ -1,0 +1,2 @@
+tokens,ram,kv_bytes,compared,program,nemu,instructions,cycles,reference,saved_pct,pc,difftest,seconds,peak_kib,source
+9038,13406992,13824,first,first,1351997,1352003,1407305,1617618,13.001401,0x80000038,1,6972.27,191476,prefix160_merge2_four_packet-model-first-xs.txt

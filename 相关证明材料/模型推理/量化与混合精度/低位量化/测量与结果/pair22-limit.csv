@@ -1,0 +1,2 @@
+row0,block0,abs_weight,signed8_bound,half1_bound,half2_bound,legal_q8_first,legal_q8_second,correct,wrapped,all_halves_max
+108,8,269,34432,17280,17152,17145,17018,34163,-31373,19712

@@ -1,0 +1,7 @@
+kind,old,new,positions,before,after,saved_pct,less,more,same,worst_extra,worst_case,worst_input,old_instructions,new_instructions,instruction_pct
+text,sections,route,128,133536,58856,55.92499,57,19,52,640,19241,55,29373219,26298901,10.4664
+text,original,route,128,223172,58856,73.62752,122,5,1,124,8246,57,34225383,26298901,23.15966
+generate,sections,route,89,58776,32928,43.97713,28,14,47,280,bird8,15,18653395,17205851,7.76022
+generate,original,route,89,117996,32928,72.09397,80,5,4,48,bos16,10,21865288,17205851,21.30974
+embedding,sections,route,7,70928,64872,8.53824,5,0,2,0,input_row,29889,4827095,4543905,5.86668
+embedding,original,route,7,43888,64872,-47.81261,0,5,2,4204,input_row,320,3423294,4543905,-32.73487

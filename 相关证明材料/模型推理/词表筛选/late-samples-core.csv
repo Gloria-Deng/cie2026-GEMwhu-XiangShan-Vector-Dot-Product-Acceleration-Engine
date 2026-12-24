@@ -1,0 +1,2 @@
+observed,program,expected_pc,diff,verified,state,nemu,instructions,cycles,seconds,peak_kib
+2026-12-15T13:26:06+08:00,late-typical,0x0000000080000020,1,1,verified,1788365,1788371,3272487,41747.80,318660

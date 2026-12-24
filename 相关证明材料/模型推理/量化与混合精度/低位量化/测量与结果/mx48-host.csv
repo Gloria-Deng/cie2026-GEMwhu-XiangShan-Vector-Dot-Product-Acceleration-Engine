@@ -1,0 +1,2 @@
+rows,blocks,codes,tiles,nonzero,nonzero_blocks,both_bytes,mx_bytes,full_bytes,largest_partial,largest_sum,exp_min,exp_max,scales,matches,seconds
+864,7776,248832,7776,7162,1944,256608,132192,256608,3363,6049,119,124,9,864,0.20803

@@ -1,0 +1,3 @@
+index,name,bytes,instructions,ok_pc
+0,story2-shared,59075656,3185334,0x0000000080000020
+1,story2-serial,58827848,3465620,0x0000000080000020

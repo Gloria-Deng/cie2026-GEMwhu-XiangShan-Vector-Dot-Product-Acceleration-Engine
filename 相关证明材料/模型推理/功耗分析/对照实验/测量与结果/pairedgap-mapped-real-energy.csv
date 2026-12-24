@@ -1,0 +1,2 @@
+tag,task,cycles,ns,initialization_cycles,issued,valid,retired,extra_issues,compared,clocked,clocked_pct,internal_mw,switch_mw,leak_mw,mean_mw,dynamic_nj,leak_nj,total_nj,pj_per_retired
+ahead6,512 rows,33795,338505,56,9216,9216,9216,0,73728,30396,44.8968,0.86058941,0.32535175,0.90918937,2.09513053,401.447013,307.765149,709.212161,76.95444

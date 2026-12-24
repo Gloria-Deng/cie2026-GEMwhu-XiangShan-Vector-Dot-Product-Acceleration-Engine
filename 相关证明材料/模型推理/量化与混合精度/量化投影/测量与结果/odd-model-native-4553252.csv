@@ -1,0 +1,4 @@
+rows,columns,method,repeat,instructions,pc
+32,288,ggml_rvv,1,23865,0x800037b0
+32,288,ggml_vdotacc,1,25977,0x800038b8
+32,288,ggml_vdotacc_split,1,27705,0x80003990

@@ -1,0 +1,3 @@
+name,unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive
+once-tile-vdot8,0,8169728,1314573,771020,770755,6166040,33518,8168446,549906
+once-tile-vdot8,1,8169728,1354494,825460,825084,6600672,33518,8168442,617645

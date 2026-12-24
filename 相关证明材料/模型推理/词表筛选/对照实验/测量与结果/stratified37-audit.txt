@@ -1,0 +1,5 @@
+{'sample': 'stratified', 'positions': 16896, 'full_rows': 124588416, 'seed': 12907, 'prefix': 17757152, 'tail': 4182848, 'rows': 22007584, 'mean': np.float64(1302.532), 'p95': 4710, 'maximum': 10628, 'margin': 0.60585809, 'seconds': 31.703, 'peak_kib': 124972}
+{'sample': 'sections-stratified', 'positions': 16896, 'full_rows': 124588416, 'seed': 14248, 'prefix': 7255608, 'tail': 4182848, 'rows': 11506040, 'mean': np.float64(680.992), 'p95': 3161, 'maximum': 10456, 'margin': 0.6676147, 'seconds': 31.234, 'peak_kib': 141748}
+{'sample': 'route-stratified', 'positions': 16896, 'full_rows': 124588416, 'seed': 14305, 'prefix': 3406580, 'tail': 4182848, 'rows': 7657012, 'mean': np.float64(453.185), 'p95': 1484, 'maximum': 9792, 'margin': 0.6676147, 'seconds': 38.5, 'peak_kib': 162324}
+stratified sections rows 11506040 7657012 33.452239 29.829253 36.876619 198 66
+stratified original rows 22007584 7657012 65.207394 63.79834 66.529194 264 0

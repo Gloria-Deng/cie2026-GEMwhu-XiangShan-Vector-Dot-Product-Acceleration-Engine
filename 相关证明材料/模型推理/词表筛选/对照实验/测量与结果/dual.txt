@@ -1,0 +1,25 @@
+shape8 {'seconds': 8.766, 'peak_kib': 285304}
+shape16 {'seconds': 11.016, 'peak_kib': 285304}
+shape32 {'seconds': 13.375, 'peak_kib': 285304}
+shape64 {'seconds': 15.75, 'peak_kib': 285304}
+shape128 {'seconds': 18.109, 'peak_kib': 285304}
+shape576 {'seconds': 22.109, 'peak_kib': 285304}
+unit8 2547.2084 0.04727 {'seconds': 24.656, 'peak_kib': 331760}
+unit16 1967.524 0.05953 {'seconds': 27.234, 'peak_kib': 376040}
+unit32 1517.6839 0.07166 {'seconds': 30.172, 'peak_kib': 385496}
+unit64 1196.0525 0.08635 {'seconds': 33.156, 'peak_kib': 413464}
+scaled8 1128.0523 0.02075 {'seconds': 35.656, 'peak_kib': 439064}
+scaled16 896.6526 0.02654 {'seconds': 38.484, 'peak_kib': 439064}
+scaled32 742.9702 0.03395 {'seconds': 41.328, 'peak_kib': 439064}
+scaled64 626.546 0.04317 {'seconds': 44.375, 'peak_kib': 439064}
+{'split': 'validation', 'method': 'shape64', 'positions': 256, 'hits': np.int64(204), 'first_rows': np.float64(1691.781), 'mean_rows': np.float64(1691.781), 'median': np.float64(696.0), 'p95': np.float64(7128.0), 'maximum': np.int64(16324), 'meta_bytes': np.float64(98304.0), 'setup': 295424, 'warm_percent': np.float64(56.70991), 'cold_percent': np.float64(57.69201), 'over_100': 0, 'scores': 12582912, 'errors': 0, 'seconds': 77.187, 'peak_kib': 439064}
+{'split': 'validation', 'method': 'scaled8', 'positions': 256, 'hits': np.int64(226), 'first_rows': np.float64(1009.328), 'mean_rows': np.float64(1009.328), 'median': np.float64(422.0), 'p95': np.float64(4422.0), 'maximum': np.int64(12016), 'meta_bytes': np.float64(589824.0), 'setup': 41488, 'warm_percent': np.float64(56.95544), 'cold_percent': np.float64(57.09336), 'over_100': 0, 'scores': 12582912, 'errors': 0, 'seconds': 77.187, 'peak_kib': 439064}
+{'split': 'validation', 'method': 'shape16-unit32', 'positions': 256, 'hits': np.int64(204), 'first_rows': np.float64(2374.953), 'mean_rows': np.float64(243.406), 'median': np.float64(84.0), 'p95': np.float64(896.0), 'maximum': np.int64(3640), 'meta_bytes': np.float64(183802.3), 'setup': 221328, 'warm_percent': np.float64(54.04741), 'cold_percent': np.float64(54.78318), 'over_100': 0, 'scores': 12582912, 'errors': 0, 'seconds': 77.203, 'peak_kib': 439064}
+interval0 19583.867 92.78466 388
+diag0 6711.184 66.93723 41
+shape16 2314.73 58.22283 3
+shape64 1676.719 57.66136 1
+unit32 203.422 59.72764 0
+scaled8 855.145 56.77968 0
+shape16-unit32 228.82 54.7463 0
+{'seconds': 157.734, 'peak_kib': 439064}

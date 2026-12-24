@@ -1,0 +1,2 @@
+job,name,state,start,end,elapsed_s,allocation_h,verified,instructions,cycles,peak_kib
+5109564_0,smol-layers-22-23,COMPLETED,2026-12-14T01:12:47,2026-12-14T05:06:06,13999,3.88861,1,1881209,2076633,155776

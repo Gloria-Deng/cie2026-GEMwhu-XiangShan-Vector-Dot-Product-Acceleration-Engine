@@ -1,0 +1,2 @@
+layout,rows,qid_bytes,vocab_bytes,index_bytes,seconds,peak_kib
+had256,49152,196608,31850496,26718784,2.75,95136

@@ -1,0 +1,3 @@
+layout,routed,initial_violations,final_violations,last_iteration,area_um2,wire_um,vias,setup_ns,hold_ns,drc_bytes,timing_issues_bytes,seconds,peak_kib
+in-24-32,1,3797,0,20,59837,229717,32865,9.11838,0.05711,0,0,3990.00,1461128
+in-48-32,1,2710,0,8,59845,222762,28247,9.06691,0.06616,0,0,870.87,1202712

@@ -1,0 +1,2 @@
+model,context_capacity,new_tokens,prompt,tensor_matches,layer_route_matches,image_bytes
+iq4_nl,21,8,"1,9038,2501,263,931,29892,727,471,263,2217,7826,4257,6182,29889",57,42,14522240

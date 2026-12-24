@@ -1,0 +1,12 @@
+rag-classroom/inference.elf  :
+section                 size         addr
+.text                   5626   2147483648
+.rodata                 1608   2147489280
+.data                    352   2147490888
+.bss                  413456   2147491240
+.weights            16709504   2147904704
+.riscv.attributes        192            0
+.comment                  51            0
+Total               17130789
+
+

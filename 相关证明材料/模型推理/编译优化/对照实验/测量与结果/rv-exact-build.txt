@@ -1,0 +1,187 @@
+[1/80] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[2/80] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[3/80] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[4/80] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[5/80] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[6/80] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[7/80] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[8/80] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[9/80] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[10/80] Linking CXX shared library bin/libggml-base.so.1.0.0
+[11/80] Creating library symlink bin/libggml-base.so.1 bin/libggml-base.so
+[12/80] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[13/80] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[14/80] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[15/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[16/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[17/80] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[18/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[19/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[20/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[21/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[22/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[23/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[24/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[25/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[26/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+/mnt/e/codexproject/gemwhu-final23/source/ggml/src/ggml-cpu/vec.cpp:93:42: warning: variable 'vsum' is uninitialized when used here [-Wuninitialized]
+   93 |         vsum = __riscv_vfmv_v_f_f32m8_tu(vsum, 0.0f, vl);
+      |                                          ^~~~
+/mnt/e/codexproject/gemwhu-final23/source/ggml/src/ggml-cpu/vec.cpp:90:9: note: variable 'vsum' is declared here
+   90 |         vfloat32m8_t vsum;
+      |         ^
+1 warning generated.
+[27/80] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/riscv/quants.c.o
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:199:25: warning: declaration shadows a local variable [-Wshadow]
+  199 |             for (size_t k = 16; k < vl; k += 16) {
+      |                         ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:122:87: note: previous declaration is here
+  122 | void quantize_row_q8_K(const float * GGML_RESTRICT x, void * GGML_RESTRICT y, int64_t k) {
+      |                                                                                       ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:707:13: warning: unused variable 'temp_01' [-Wunused-variable]
+  707 |     uint8_t temp_01[32] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      |             ^~~~~~~
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:692:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl128' [-Wmissing-prototypes]
+  692 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:692:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  692 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:860:13: warning: unused variable 'atmp' [-Wunused-variable]
+  860 |     uint8_t atmp[16];
+      |             ^~~~
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:847:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl256' [-Wmissing-prototypes]
+  847 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:847:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  847 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1125:14: warning: unused variable 'aux' [-Wunused-variable]
+ 1125 |     uint32_t aux[3];
+      |              ^~~
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1107:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl128' [-Wmissing-prototypes]
+ 1107 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1107:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1107 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1257:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl256' [-Wmissing-prototypes]
+ 1257 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1257:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1257 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1370:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl512' [-Wmissing-prototypes]
+ 1370 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1370:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1370 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1488:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl1024' [-Wmissing-prototypes]
+ 1488 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:1488:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1488 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:4312:13: warning: extension used [-Wlanguage-extension-token]
+ 4312 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:4317:13: warning: extension used [-Wlanguage-extension-token]
+ 4317 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:4390:13: warning: extension used [-Wlanguage-extension-token]
+ 4390 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:4397:13: warning: extension used [-Wlanguage-extension-token]
+ 4397 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:5162:13: warning: extension used [-Wlanguage-extension-token]
+ 5162 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:5168:13: warning: extension used [-Wlanguage-extension-token]
+ 5168 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6335:27: warning: declaration shadows a local variable [-Wshadow]
+ 6335 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py0, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6346:27: warning: declaration shadows a local variable [-Wshadow]
+ 6346 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py1, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6356:27: warning: declaration shadows a local variable [-Wshadow]
+ 6356 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py2, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6365:27: warning: declaration shadows a local variable [-Wshadow]
+ 6365 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py3, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-exact/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+20 warnings generated.
+[28/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/riscv/repack.cpp.o
+[29/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_11_cxx.cxx.o
+[30/80] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[31/80] Linking CXX shared library bin/libggml-cpu.so.1.0.0
+[32/80] Creating library symlink bin/libggml-cpu.so.1 bin/libggml-cpu.so
+[33/80] Linking CXX shared library bin/libggml.so.1.0.0
+[34/80] Creating library symlink bin/libggml.so.1 bin/libggml.so
+[35/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o
+[36/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o
+[37/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o
+[38/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o
+[39/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o
+[40/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o
+[41/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o
+[42/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o
+[43/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o
+[44/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o
+[45/80] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o
+[46/80] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o
+[47/80] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[48/80] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[49/80] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[50/80] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[51/80] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[52/80] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o
+[53/80] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[54/80] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[55/80] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[56/80] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[57/80] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o
+[58/80] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[59/80] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[60/80] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[61/80] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o
+[62/80] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[63/80] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[64/80] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[65/80] Building CXX object src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o
+[66/80] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[67/80] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[68/80] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o
+[69/80] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[70/80] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[71/80] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[72/80] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[73/80] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o
+[74/80] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[75/80] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[76/80] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[77/80] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[78/80] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o
+[79/80] Linking CXX shared library bin/libllama.so.1.0.0
+[80/80] Creating library symlink bin/libllama.so.1 bin/libllama.so

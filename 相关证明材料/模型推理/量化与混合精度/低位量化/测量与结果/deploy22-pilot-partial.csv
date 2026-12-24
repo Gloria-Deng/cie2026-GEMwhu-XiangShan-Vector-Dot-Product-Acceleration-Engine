@@ -1,0 +1,3 @@
+case,mode,execution,prompt,generated,prefill,batch,ram,image,stack,instructions,kv_bytes,tokens,scores,seconds,same_ids,same_scores,same_kv,saved_pct,saved_ram
+pilot,expanded,nemu,4,4,1,4,18574032,18569924,704,18045848,96768,931 29892 727 471,41ab20e9 41922f64 41842569 415471d2,8.022,1,1,1,0.0,0
+pilot,split,nemu,4,4,1,4,18401744,18397636,704,17994033,96768,931 29892 727 471,41ab20e9 41922f64 41842569 415471d2,7.83,1,1,1,0.28713,172288

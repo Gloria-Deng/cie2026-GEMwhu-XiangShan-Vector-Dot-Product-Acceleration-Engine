@@ -1,0 +1,33 @@
+vocab-vdot8 old 0 virtual 48909 引脚，74370875 ns，11763475 ns 高电平，4705390 次翻转，0.962766 mW，71601.719794 nJ
+vocab-vdot8 old 1 virtual 48909 引脚，74370875 ns，13744570 ns 高电平，5497828 次翻转，0.983650 mW，73154.933654 nJ
+old 合计 144756.653448 nJ
+vocab-vdot8 foldtable 0 virtual 46988 引脚，74370875 ns，11763475 ns 高电平，4705390 次翻转，0.890488 mW，66226.375679 nJ
+vocab-vdot8 foldtable 1 virtual 46988 引脚，74370875 ns，13744570 ns 高电平，5497828 次翻转，0.903950 mW，67227.548068 nJ
+foldtable 合计 133453.923747 nJ
+distinct-vdot8 old 0 virtual 48909 引脚，51124715 ns，7828905 ns 高电平，3131562 次翻转，0.956267 mW，48888.863064 nJ
+distinct-vdot8 old 1 virtual 48909 引脚，51124715 ns，9405665 ns 高电平，3762266 次翻转，0.995925 mW，50916.397533 nJ
+old 合计 99805.260597 nJ
+distinct-vdot8 foldtable 0 virtual 46988 引脚，51124715 ns，7828905 ns 高电平，3131562 次翻转，0.885328 mW，45262.149197 nJ
+distinct-vdot8 foldtable 1 virtual 46988 引脚，51124715 ns，9405665 ns 高电平，3762266 次翻转，0.916203 mW，46840.592871 nJ
+foldtable 合计 92102.742068 nJ
+select-vdot8 old 0 virtual 48909 引脚，35646245 ns，5105790 ns 高电平，2042316 次翻转，0.933766 mW，33285.260984 nJ
+select-vdot8 old 1 virtual 48909 引脚，35646245 ns，6122055 ns 高电平，2448822 次翻转，0.965523 mW，34417.271300 nJ
+old 合计 67702.532284 nJ
+select-vdot8 foldtable 0 virtual 46988 引脚，35646245 ns，5105790 ns 高电平，2042316 次翻转，0.866041 mW，30871.092912 nJ
+select-vdot8 foldtable 1 virtual 46988 引脚，35646245 ns，6122055 ns 高电平，2448822 次翻转，0.889625 mW，31711.796162 nJ
+foldtable 合计 62582.889074 nJ
+select2-vdot8 old 0 virtual 48909 引脚，34897745 ns，5373890 ns 高电平，2149556 次翻转，0.947573 mW，33068.144800 nJ
+select2-vdot8 old 1 virtual 48909 引脚，34897745 ns，6040850 ns 高电平，2416340 次翻转，0.913308 mW，31872.390807 nJ
+old 合计 64940.535607 nJ
+select2-vdot8 foldtable 0 virtual 46988 引脚，34897745 ns，5373890 ns 高电平，2149556 次翻转，0.874762 mW，30527.227842 nJ
+select2-vdot8 foldtable 1 virtual 46988 引脚，34897745 ns，6040850 ns 高电平，2416340 次翻转，0.837337 mW，29221.160647 nJ
+foldtable 合计 59748.388489 nJ
+select-vdot8 3564569 周期，提交 846352 次点积，实际发出 847206 次，其中 117 次未标有效，核对 6776712 个有效写回字
+从 41646392 B 的压缩文件按顺序复算 1140680000 B
+
+用时（秒）和进程峰值（KiB）
+vocab-vdot8 9.59 139668
+distinct-vdot8 9.64 139704
+select-vdot8 11.05 139708
+select2-vdot8 10.06 139664
+trace 21.24 16824

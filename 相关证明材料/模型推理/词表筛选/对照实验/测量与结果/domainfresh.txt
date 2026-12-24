@@ -1,0 +1,13 @@
+0 {'seconds': 2.593, 'peak_kib': 261608}
+128 {'seconds': 9.375, 'peak_kib': 279004}
+256 {'seconds': 16.562, 'peak_kib': 283036}
+384 {'seconds': 22.921, 'peak_kib': 287716}
+512 {'seconds': 30.531, 'peak_kib': 292520}
+640 {'seconds': 38.0, 'peak_kib': 297336}
+768 {'seconds': 45.343, 'peak_kib': 301964}
+896 {'seconds': 53.093, 'peak_kib': 306604}
+1024 {'seconds': 59.687, 'peak_kib': 311272}
+1152 {'seconds': 66.015, 'peak_kib': 316012}
+1280 {'seconds': 72.187, 'peak_kib': 320556}
+1408 {'seconds': 78.718, 'peak_kib': 325304}
+{'category': 'all', 'positions': 1536, 'host_diff': 0, 'read_pct': 60.7961, 'over': 4, 'avg_exact': 417.08, 'max_exact': 13752, 'worst': 739, 'seconds': 84.125, 'peak_kib': 329460}

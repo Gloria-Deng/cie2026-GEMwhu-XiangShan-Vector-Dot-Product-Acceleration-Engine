@@ -1,0 +1,2 @@
+kind,instructions,cycles,elapsed_ticks,start,end,vars,handles,seen,active,bits,events,bit_flips,clock_edges,flips_per_cycle,fst_bytes,simulation_s,peak_kib
+original,50127,112383,112389,0,112388,1052842,562335,562335,257465,6664251,636785290,3130853773,0,27858.78,1173960178,5235.52,970508

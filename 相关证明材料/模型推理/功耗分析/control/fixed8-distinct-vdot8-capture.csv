@@ -1,0 +1,2 @@
+name,pc,token,instructions,cycles,phases,initial_cycles,bytes,operations,issued,extra,valid,inactive,checked,seconds,peak_kib,verify_seconds,source
+distinct-vdot8,0x80000038,9038,7786483,5112416,10224944,56,1635991040,1289088,1289089,1,1289088,1,10312704,33946.51,177152,23.469,fixed8-distinct-vdot8-xs.txt

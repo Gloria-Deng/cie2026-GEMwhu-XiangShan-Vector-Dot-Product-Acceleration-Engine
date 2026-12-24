@@ -1,0 +1,2 @@
+name,pc,token,instructions,cycles,phases,initial_cycles,bytes,operations,issued,extra,valid,inactive,checked,seconds,peak_kib,verify_seconds,source
+select-vdot8,0x80000038,9038,5110244,3564569,7129250,56,1140680000,846352,847206,854,847089,117,6776712,28448.08,165632,14.484,fixed8-select-vdot8-xs.txt

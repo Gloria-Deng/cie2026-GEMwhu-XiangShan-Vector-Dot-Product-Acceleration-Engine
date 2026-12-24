@@ -1,0 +1,4 @@
+Makefile:40: You have set CONFIG_FLASH_IMG_PATH option, but the specified path '""' does not exist!
+Makefile:40: You have set CONFIG_FLASH_IMG_PATH option, but the specified path '""' does not exist!
++ CC src/cpu/cpu-exec.c
++ ccache g++ /mnt/e/codexproject/gemwhu-final25/operands-nemu/build/riscv64-nemu-interpreter-so

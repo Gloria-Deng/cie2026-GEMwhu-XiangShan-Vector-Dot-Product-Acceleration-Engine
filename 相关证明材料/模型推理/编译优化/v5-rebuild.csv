@@ -1,0 +1,5 @@
+mode,steps,ranked,state_bytes,checked,hits
+auto,102,677,12552,505982,88
+mask,102,677,525668,704256,88
+index,102,677,824,1238312,88
+without_index,10,125,12552,100608,8

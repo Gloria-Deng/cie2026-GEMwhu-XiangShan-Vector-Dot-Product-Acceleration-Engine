@@ -1,0 +1,4 @@
+mode,case,position,scores,static_dots,stack_accesses,vset,stack_bytes,instructions,seconds,peak_kib
+unroll,bos16,1,32000,72,0,18,0,2336094,4.45,78180
+unroll,story65,110,32000,72,0,18,0,2336094,2.903,78180
+unroll,story65,124,32000,72,0,18,0,2336094,2.119,78180

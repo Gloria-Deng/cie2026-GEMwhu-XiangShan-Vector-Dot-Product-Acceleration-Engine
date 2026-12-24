@@ -1,0 +1,2 @@
+name,example,count,position,rows,weight_bytes,estimate,instructions,stack,ram,ok_pc,seconds
+late-rotate-tie,rotate-tie,1,0,49152,0,0,8436205,304,58928896,0x0000000080000020,62.336

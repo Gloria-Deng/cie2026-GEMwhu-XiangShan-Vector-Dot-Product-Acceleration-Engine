@@ -1,0 +1,6 @@
+mix 64 seconds 6.187 peak_kib 292096
+{'method': 'title_terms', 'count': 700, 'top1': np.float64(0.1), 'hit5': np.float64(0.204286), 'hit20': np.float64(0.312857), 'ndcg10': np.float64(0.147341), 'recall20': np.float64(0.251914)}
+{'method': 'dense_f32', 'count': 700, 'top1': np.float64(0.254286), 'hit5': np.float64(0.425714), 'hit20': np.float64(0.584286), 'ndcg10': np.float64(0.322787), 'recall20': np.float64(0.501024)}
+{'method': 'dense_i8', 'count': 700, 'top1': np.float64(0.257143), 'hit5': np.float64(0.425714), 'hit20': np.float64(0.585714), 'ndcg10': np.float64(0.322884), 'recall20': np.float64(0.502373)}
+{'method': 'bge64', 'count': 700, 'top1': np.float64(0.22), 'hit5': np.float64(0.334286), 'hit20': np.float64(0.414286), 'ndcg10': np.float64(0.251072), 'recall20': np.float64(0.33949)}
+{'method': 'bge256', 'count': 700, 'top1': np.float64(0.228571), 'hit5': np.float64(0.371429), 'hit20': np.float64(0.485714), 'ndcg10': np.float64(0.277599), 'recall20': np.float64(0.403225)}

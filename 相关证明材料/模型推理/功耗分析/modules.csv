@@ -1,0 +1,3 @@
+module,area_um2,last_pass_ns,first_fail_ns,setup_at_10ns,hold_at_10ns,drc,missing_nets
+VDotU,19145,2.31,2.3,7.695480,0.075612,0,0
+VIMacU,73370,7.7,7.69,2.309411,0.056591,0,0

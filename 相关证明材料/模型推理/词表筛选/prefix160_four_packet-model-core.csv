@@ -1,0 +1,2 @@
+tokens,ram,kv_bytes,compared,program,nemu,instructions,cycles,reference,saved_pct,pc,difftest,seconds,peak_kib,source
+9038,13113488,13824,first,first,1395446,1395452,1462213,1617618,9.607027,0x80000038,1,6421.92,190484,prefix160_four_packet-model-first-xs.txt

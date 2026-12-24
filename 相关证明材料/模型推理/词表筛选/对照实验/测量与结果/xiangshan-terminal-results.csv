@@ -1,0 +1,2 @@
+variant,committed_instructions,total_cycles,retrieval_cycles,next_token_cycles,next_id,candidate_tokens,decode_verification,decoded_token_ids,cycle_reduction_vs_greedy_percent
+rag-mixed,4947889,2628302,67369,2133870,9427,91,,,

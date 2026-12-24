@@ -1,0 +1,3 @@
+matrix,mode,fp32,weights,instructions,done,seconds,peak_kib
+demo,choose48,38,1200,1374,0x0000000080000020,0.179,28412
+layer14,choose48,768,69120,59818,0x0000000080000020,0.318,28412

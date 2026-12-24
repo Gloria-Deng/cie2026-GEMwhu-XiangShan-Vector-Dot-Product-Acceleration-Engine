@@ -1,0 +1,6 @@
+tokens,ram,kv_bytes,compared,program,nemu,instructions,cycles,reference,saved_pct,pc,difftest,seconds,peak_kib,source
+9038,13627984,13824,first,first,1355510,1355516,1403013,1617618,13.266729,0x80000038,1,6233.36,191996,prefix160_route_four_packet-model-first-xs.txt
+"9038,2501,263",13656656,41472,serial,serial,4115779,4115785,4140837,4758743,12.984647,0x800000cc,1,14657.77,192712,prefix160_route_four_packet-model-serial-xs.txt
+"9038,2501,263",13685840,41472,paired,paired,3693145,3693151,3829444,4303956,11.02502,0x800000cc,1,16026.33,191284,prefix160_route_four_packet-model-paired-xs.txt
+"17623,332,681",13698512,82944,reject-serial,reject-serial,6697519,6697525,6789768,7344282,7.550282,0x800000cc,1,23375.46,192032,prefix160_route_four_packet-model-reject-serial-xs.txt
+"17623,332,681",13727824,82944,reject-paired,reject-paired,7520921,7520927,7812975,8264866,5.467614,0x800000cc,1,25531.40,192552,prefix160_route_four_packet-model-reject-paired-xs.txt

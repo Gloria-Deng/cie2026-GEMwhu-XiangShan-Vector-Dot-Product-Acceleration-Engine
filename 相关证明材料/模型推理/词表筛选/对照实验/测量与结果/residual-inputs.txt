@@ -1,0 +1,12 @@
+training 4 2.17
+training 36 16.31
+training 68 33.62
+training 100 48.86
+training 132 63.67
+training 164 77.72
+training 7500 7696 12288 elapsed 93.86 peak 1350684
+validation 4 2.31
+validation 8200 8232 256 elapsed 111.19 peak 1350684
+unseen 4 2.02
+unseen 36 18.0
+unseen 8600 8672 1024 elapsed 142.17 peak 1350684

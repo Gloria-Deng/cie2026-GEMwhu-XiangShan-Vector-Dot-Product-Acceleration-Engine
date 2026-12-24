@@ -1,0 +1,73 @@
+prompt,repeat,mode,steps,init_ms,index_ms,decode_ms,select_ms,rss_KiB
+Once upon a time,0,plain,32,360.448,0.0001,212.6336,0.0,32616
+Once upon a time,0,unique,32,324.694,8.1314,125.4888,62.3583,33460
+Once upon a time,0,bounded,32,330.401,24.6127,140.0917,59.7628,33264
+Once upon a time,0,stock,32,353.938,0,187.1972,0,32888
+The little bird,0,unique,32,352.328,6.9861,188.004,95.32,33460
+The little bird,0,bounded,32,367.34,20.2907,140.3933,64.7806,33212
+The little bird,0,stock,32,305.63,0,122.0158,0,32676
+The little bird,0,plain,32,304.275,0.0,165.1481,0.0,32980
+One day a girl,0,bounded,32,380.114,23.7479,168.1923,77.0486,33324
+One day a girl,0,stock,32,373.48,0,187.8474,0,32836
+One day a girl,0,plain,32,359.572,0.0001,155.0542,0.0,32796
+One day a girl,0,unique,32,386.351,7.1436,138.488,68.7194,33360
+Once upon a time,1,unique,32,367.351,12.5561,144.408,72.3149,33524
+Once upon a time,1,bounded,32,383.579,25.922,124.8538,51.6149,33232
+Once upon a time,1,stock,32,375.787,0,150.3841,0,33176
+Once upon a time,1,plain,32,348.013,0.0,135.6996,0.0,32988
+The little bird,1,bounded,32,401.269,32.2249,162.5659,72.7545,33564
+The little bird,1,stock,32,403.323,0,161.3629,0,33100
+The little bird,1,plain,32,413.619,0.0001,194.4242,0.0,32948
+The little bird,1,unique,32,453.03,17.3014,152.123,83.8221,33380
+One day a girl,1,stock,32,314.113,0,94.2943,0,32740
+One day a girl,1,plain,32,307.61,0.0001,115.9652,0.0,32948
+One day a girl,1,unique,32,372.236,9.5854,86.2781,44.3339,33560
+One day a girl,1,bounded,32,444.372,30.7804,157.8453,70.1004,33464
+Once upon a time,2,bounded,32,427.941,28.2916,136.3268,59.8282,33208
+Once upon a time,2,stock,32,377.743,0,189.7065,0,33028
+Once upon a time,2,plain,32,341.944,0.0001,264.1237,0.0,32868
+Once upon a time,2,unique,32,390.623,11.5439,147.3495,72.0904,33264
+The little bird,2,stock,32,344.932,0,182.047,0,32976
+The little bird,2,plain,32,387.335,0.0,214.2713,0.0,33012
+The little bird,2,unique,32,405.445,7.0207,196.3005,94.7709,33500
+The little bird,2,bounded,32,453.577,33.8866,170.511,74.939,32920
+One day a girl,2,plain,32,294.9,0.0001,139.6443,0.0,33104
+One day a girl,2,unique,32,316.539,7.9658,122.188,63.0399,33268
+One day a girl,2,bounded,32,501.016,45.3768,218.4775,99.8166,33228
+One day a girl,2,stock,32,418.939,0,234.3457,0,33060
+Once upon a time,3,stock,32,417.322,0,229.3244,0,32896
+Once upon a time,3,plain,32,329.103,0.0006,111.3617,0.0,32820
+Once upon a time,3,unique,32,339.886,11.6486,171.5017,83.0225,33620
+Once upon a time,3,bounded,32,401.859,32.4763,150.4539,71.5101,33372
+The little bird,3,plain,32,360.603,0.0,230.7181,0.0,32704
+The little bird,3,unique,32,383.081,4.5029,100.5612,49.0215,33756
+The little bird,3,bounded,32,312.801,28.7695,77.5257,32.4421,33124
+The little bird,3,stock,32,315.814,0,194.2603,0,32836
+One day a girl,3,unique,32,384.06,10.0493,169.9745,85.6658,33468
+One day a girl,3,bounded,32,395.58,31.6976,170.8977,72.3715,33456
+One day a girl,3,stock,32,287.748,0,111.9831,0,33004
+One day a girl,3,plain,32,283.148,0.0001,149.1475,0.0,32820
+Once upon a time,4,plain,32,363.958,0.0002,209.6171,0.0,32896
+Once upon a time,4,unique,32,374.551,9.5017,179.1926,94.7919,33580
+Once upon a time,4,bounded,32,394.13,19.7613,118.6799,54.5262,33596
+Once upon a time,4,stock,32,312.875,0,134.4749,0,32912
+The little bird,4,unique,32,394.458,10.4211,175.9996,89.0046,33372
+The little bird,4,bounded,32,401.961,28.1021,172.3328,77.9775,33088
+The little bird,4,stock,32,456.522,0,111.2176,0,32628
+The little bird,4,plain,32,277.185,0.0,123.5936,0.0,32824
+One day a girl,4,bounded,32,349.227,23.5414,170.7509,71.862,33064
+One day a girl,4,stock,32,358.366,0,141.7963,0,33144
+One day a girl,4,plain,32,358.73,0.0,184.9317,0.0,33012
+One day a girl,4,unique,32,308.385,8.0439,79.5673,40.5024,33212
+Once upon a time,5,unique,32,291.013,9.7102,85.6187,44.0504,33208
+Once upon a time,5,bounded,32,457.391,29.0569,151.8217,66.1325,33600
+Once upon a time,5,stock,32,378.566,0,202.4263,0,32984
+Once upon a time,5,plain,32,418.99,0.0,140.0628,0.0,33032
+The little bird,5,bounded,32,372.753,34.9405,154.7948,67.4226,33372
+The little bird,5,stock,32,486.647,0,361.8692,0,32380
+The little bird,5,plain,32,460.632,0.0001,200.7057,0.0,33052
+The little bird,5,unique,32,326.491,7.1635,107.6304,55.6937,33540
+One day a girl,5,stock,32,303.052,0,124.768,0,32860
+One day a girl,5,plain,32,405.96,0.0001,238.3323,0.0,32872
+One day a girl,5,unique,32,397.279,10.0893,191.4564,102.146,33456
+One day a girl,5,bounded,32,438.475,29.8549,146.5019,67.4176,33560

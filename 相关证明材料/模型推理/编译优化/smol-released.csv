@@ -1,0 +1,13 @@
+model,k,target,cap,arch,method,level,extra,prompt,selected,match,seconds,peak_kib,build_s,build_peak,fit_s,fit_peak,all_indices
+smol,1,read,0,smol,plain,0,0,A child planted a seed in a small pot. The next morning,28 260 5047 49053 284 6679,1,6.87,179684,267.78,297248,680.53,218320,62204112
+smol,1,read,16000000,smol-u6,switch,3,15492016,A child planted a seed in a small pot. The next morning,28 260 5047 49053 284 6679,1,5.33,193892,267.78,297248,680.53,218320,62204112
+smol,1,read,36000000,smol,dual,3,27681088,A child planted a seed in a small pot. The next morning,28 260 5047 49053 284 6679,1,8.12,204040,267.78,297248,680.53,218320,62204112
+smol,1,cpu,36000000,smol,dual,3,27681088,A child planted a seed in a small pot. The next morning,28 260 5047 49053 284 6679,1,7.50,204876,267.78,297248,680.53,218320,62204112
+smol,5,read,0,smol,plain,0,0,Water boils at,216 34 33 34 5027 30,1,2.49,180120,267.78,297248,680.53,218320,62204112
+smol,5,read,16000000,smol,plain,0,0,Water boils at,216 34 33 34 5027 30,1,3.21,179392,267.78,297248,680.53,218320,62204112
+smol,5,read,36000000,smol,dual,3,27681088,Water boils at,216 34 33 34 5027 30,1,6.93,205476,267.78,297248,680.53,218320,62204112
+smol,5,cpu,36000000,smol,dual,3,27681088,Water boils at,216 34 33 34 5027 30,1,4.40,204716,267.78,297248,680.53,218320,62204112
+smol,20,read,0,smol,plain,0,0,The simplest way to sort a list is to,4440 260 2728 47231 30 1423,1,5.04,179980,267.78,297248,680.53,218320,62204112
+smol,20,read,16000000,smol,plain,0,0,The simplest way to sort a list is to,4440 260 2728 47231 30 1423,1,4.86,179140,267.78,297248,680.53,218320,62204112
+smol,20,read,36000000,smol,dual,3,27681088,The simplest way to sort a list is to,4440 260 2728 47231 30 1423,1,2.71,206048,267.78,297248,680.53,218320,62204112
+smol,20,cpu,36000000,smol,dual,3,27681088,The simplest way to sort a list is to,4440 260 2728 47231 30 1423,1,7.48,205968,267.78,297248,680.53,218320,62204112

@@ -1,0 +1,28 @@
+rss_kib=237384
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/gpt2.gguf.plans/gpt2-mean.gguf.dual 34600652
+projection_ms=603.105
+rss_kib=270056
+{'arch': 'gpt2-mean', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 35002684, 'limit': -1.0, 'target': 'read', 'pct': 69.67072}
+{'arch': 'gpt2-mean', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 35002684, 'limit': -1.0, 'target': 'read', 'pct': 79.99707}
+{'arch': 'gpt2-mean', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 35002684, 'limit': -1.0, 'target': 'read', 'pct': 87.89262}
+{'arch': 'gpt2-mean', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 35002684, 'limit': -1.0, 'target': 'cpu', 'pct': 63.51632}
+{'arch': 'gpt2-mean', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 35002684, 'limit': -1.0, 'target': 'cpu', 'pct': 67.59382}
+{'arch': 'gpt2-mean', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 35002684, 'limit': -1.0, 'target': 'cpu', 'pct': 87.21546}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/gpt2.gguf.plans/gpt2-u6.gguf.dual 25353548
+projection_ms=454.637
+rss_kib=263020
+{'arch': 'gpt2-u6', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 25755580, 'limit': -1.0, 'target': 'read', 'pct': 58.25347}
+{'arch': 'gpt2-u6', 'k': 5, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'switch', 'level': 3, 'extra_bytes': 25755580, 'limit': 0.3993289566817, 'pct': 69.48615}
+{'arch': 'gpt2-u6', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'switch', 'level': 3, 'extra_bytes': 25755580, 'limit': 0.3993289566817, 'pct': 80.09445}
+{'arch': 'gpt2-u6', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 0, 'extra_bytes': 25604812, 'limit': -1.0, 'target': 'cpu', 'pct': 77.75627}
+{'arch': 'gpt2-u6', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 0, 'extra_bytes': 25604812, 'limit': -1.0, 'target': 'cpu', 'pct': 87.79774}
+{'arch': 'gpt2-u6', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'cpu', 'method': 'plain', 'level': 0, 'extra_bytes': 0, 'limit': -1.0, 'pct': 100.0}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation/gpt2.gguf.plans/gpt2-u8.gguf.dual 33394508
+projection_ms=569.249
+rss_kib=271184
+{'arch': 'gpt2-u8', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 33796540, 'limit': -1.0, 'target': 'read', 'pct': 67.04849}
+{'arch': 'gpt2-u8', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 33796540, 'limit': -1.0, 'target': 'read', 'pct': 77.22293}
+{'arch': 'gpt2-u8', 'k': 20, 'examples': 8, 'positions': 32, 'target': 'read', 'method': 'switch', 'level': 3, 'extra_bytes': 33796540, 'limit': 0.3770058024986, 'pct': 84.51754}
+{'arch': 'gpt2-u8', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 33796540, 'limit': -1.0, 'target': 'cpu', 'pct': 74.06416}
+{'arch': 'gpt2-u8', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 33796540, 'limit': -1.0, 'target': 'cpu', 'pct': 93.01047}
+{'arch': 'gpt2-u8', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 33796540, 'limit': -1.0, 'target': 'cpu', 'pct': 97.79728}

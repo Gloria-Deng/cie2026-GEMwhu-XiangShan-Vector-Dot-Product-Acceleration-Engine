@@ -1,0 +1,22 @@
+ellipsoid old 0 virtual 48909 引脚，16176735 ns，4268395 ns 高电平，1707358 次翻转，1.365387 mW，22087.499854 nJ
+ellipsoid old 1 virtual 48909 引脚，16176735 ns，4293845 ns 高电平，1717538 次翻转，1.380954 mW，22339.333441 nJ
+old 合计 44426.833294 nJ
+ellipsoid foldtable 0 virtual 46988 引脚，16176735 ns，4268395 ns 高电平，1707358 次翻转，1.237642 mW，20020.999929 nJ
+ellipsoid foldtable 1 virtual 46988 引脚，16176735 ns，4293845 ns 高电平，1717538 次翻转，1.252139 mW，20255.513038 nJ
+foldtable 合计 40276.512967 nJ
+ellipsoid pairedones 0 virtual 60232 引脚，16176735 ns，4268395 ns 高电平，1707358 次翻转，1.589626 mW，25714.963048 nJ
+ellipsoid pairedones 1 virtual 60232 引脚，16176735 ns，4293845 ns 高电平，1717538 次翻转，1.608296 mW，26016.983014 nJ
+pairedones 合计 51731.946062 nJ
+ellipsoid pairedgap 0 virtual 58344 引脚，16176735 ns，4268395 ns 高电平，1707358 次翻转，1.378179 mW，22294.441707 nJ
+ellipsoid pairedgap 1 virtual 58344 引脚，16176735 ns，4293845 ns 高电平，1717538 次翻转，1.392966 mW，22533.644046 nJ
+pairedgap 合计 44828.085753 nJ
+prefix160_route_four_packet old 0 virtual 48909 引脚，14030685 ns，3574685 ns 高电平，1429874 次翻转，1.348156 mW，18915.547902 nJ
+prefix160_route_four_packet old 1 virtual 48909 引脚，14030685 ns，3607655 ns 高电平，1443062 次翻转，1.365851 mW，19163.827593 nJ
+old 合计 38079.375495 nJ
+prefix160_route_four_packet foldtable 0 virtual 46988 引脚，14030685 ns，3574685 ns 高电平，1429874 次翻转，1.223599 mW，17167.931518 nJ
+prefix160_route_four_packet foldtable 1 virtual 46988 引脚，14030685 ns，3607655 ns 高电平，1443062 次翻转，1.239912 mW，17396.819624 nJ
+foldtable 合计 34564.751142 nJ
+
+seconds peak_kib
+ellipsoid 38.58 163068
+prefix160_route_four_packet 18.70 139344

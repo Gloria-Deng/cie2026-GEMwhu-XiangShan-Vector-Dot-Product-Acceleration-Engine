@@ -1,0 +1,2 @@
+name,example,positions,first,instructions,packed_hw,prior,dense,data,old_data,bytes,ok_pc,seconds,peak_kib
+compat-head-few,compat-head-few,4,0,16046432,9405885,11442465,19023310,88516800,97136992,54409544,0x0000000080000020,12.079,61368

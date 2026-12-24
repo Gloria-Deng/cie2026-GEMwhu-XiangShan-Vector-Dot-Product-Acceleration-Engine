@@ -1,0 +1,17 @@
+name,job,instructions,cycles,pc,seconds,peak_kib,source,reference,dense_cycles,saved_pct
+late-rotate-typical,5110984_0,2075279,3727944,0x80000020,26688.29,315264,late-rotate-typical-whu.txt,bal-dense-worst,4835825,22.90987
+late-rotate-peak,5111432_0,3689528,6229073,0x80000020,42290.16,315264,late-rotate-peak-whu.txt,bal-dense-worst,4835825,-28.81097
+late-rotate-worst,5111418_0,3643607,6116754,0x80000020,41920.89,314624,late-rotate-worst-whu.txt,bal-dense-worst,4835825,-26.48832
+late-weave2-typical,5110995_0,1964693,2895457,0x80000020,20281.63,315392,late-weave2-typical-whu.txt,bal-dense-worst,4835825,40.12486
+late-weave2-heavy,5129758_0,3533021,5270590,0x80000020,36189.38,314624,late-weave2-heavy-whu.txt,bal-dense-worst,4835825,-8.9905
+late-weave2-peak,5129760_0,3578942,5387827,0x80000020,36933.08,314752,late-weave2-peak-whu.txt,bal-dense-worst,4835825,-11.41485
+late-weave4-typical,5110986_0,1958549,2911648,0x80000020,20352.80,315520,late-weave4-typical-whu.txt,bal-dense-worst,4835825,39.79005
+late-weave4-heavy,5111404_0,3526877,5284674,0x80000020,36638.07,315648,late-weave4-heavy-whu.txt,bal-dense-worst,4835825,-9.28175
+late-weave4-peak,5129753_0,3572798,5408829,0x80000020,38238.47,315520,late-weave4-peak-whu.txt,bal-dense-worst,4835825,-11.84915
+late-weave4-last-typical,5129756_0,1952881,2849738,0x80000020,19463.23,324480,late-weave4-last-typical-whu.txt,bal-dense-worst,4835825,41.07028
+late-weave4-last-heavy,5111417_0,3140421,4796096,0x80000020,33377.34,325248,late-weave4-last-heavy-whu.txt,bal-dense-worst,4835825,0.82156
+late-weave4-last-peak,5129754_0,3363148,5211424,0x80000020,36811.30,325376,late-weave4-last-peak-whu.txt,bal-dense-worst,4835825,-7.76701
+late-general-typical,5129762_0,2363743,4259057,0x80000020,29278.51,314368,late-general-typical-whu.txt,bal-dense-general-typical,4835825,11.92698
+late-general-worst,5104253_0,4624524,7445009,0x80000020,51766.02,314240,late-general-worst-whu.txt,bal-dense-general-worst,4835825,-53.9553
+p70-typical-centered,5129749_0,1908837,3343749,0x80000020,20834.20,289408,p70-typical-centered-whu.txt,p70-typical-dense,4414125,24.24888
+p70-worst-centered,5129749_2,5256236,8070038,0x80000020,54017.62,289408,p70-worst-centered-whu.txt,p70-worst-dense,4414125,-82.82305

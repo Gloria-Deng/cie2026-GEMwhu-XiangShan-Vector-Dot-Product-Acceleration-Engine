@@ -1,0 +1,6 @@
+IMAGE STACK top=0x811b6b10 low=0x811b6850 bytes=704
+IMAGE PASS pc=0x800000c0 instructions=3081944
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: [32mHIT GOOD TRAP at pc = 0x800000c0
+[0m[35mCore-0 instrCnt = 3081950, cycleCnt = 3383814, IPC = 0.910792
+14110.31 202496

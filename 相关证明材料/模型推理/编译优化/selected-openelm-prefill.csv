@@ -1,0 +1,2 @@
+model,group,label,repeat,order,k,inputs,outputs,tokens,plain_logits,plain_first_us,plain_decode_us,plain_first_wall_us,plain_decode_wall_us,plain_request_wall_us,dual_logits,dual_first_us,dual_decode_us,dual_first_wall_us,dual_decode_wall_us,dual_request_wall_us,last_logits,last_first_us,last_decode_us,last_first_wall_us,last_decode_wall_us,last_request_wall_us
+openelm,short,story,0,plain-dual-last,1,22,1,263,1,177802.516,6.928,187800.291,6.325,189505.684,0,161371.412,4.602,161601.312,2.407,161819.946,0,141235.101,3.950,141444.806,2.623,141617.595

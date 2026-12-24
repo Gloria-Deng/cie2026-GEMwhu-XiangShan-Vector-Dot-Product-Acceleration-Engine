@@ -1,0 +1,3 @@
+bytes=9792000 high_offset=576000 low_offset=5184000 base_mod64=0
+rows=32000 embedding_fp32=9216000 restored_bytes=9792000
+positions=217 scores=6944000 mismatches=0

@@ -1,0 +1,3 @@
+mode,parallel,stride_bytes,codes,scales_radii,seconds,peak_kib
+linear48-weave4,4,16,6291456,393216,3.545,49868
+linear48-weave2,2,16,6291456,393216,3.506,49868

@@ -1,0 +1,2 @@
+name,example,positions,first,instructions,packed_hw,prior,dense,data,old_data,bytes,ok_pc,seconds,peak_kib
+compat-packed-sample,compat-packed-sample,48,15,163763500,73756972,96098767,228279212,523456416,841706336,48147912,0x0000000080000020,78.587,54960

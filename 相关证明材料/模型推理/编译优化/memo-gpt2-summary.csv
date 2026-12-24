@@ -1,0 +1,5 @@
+arch,task,option,requests,positions,ranked,mask,valid_min,valid_max,valid_mean,checked,missed,mean_exact,read_pct,more,cpu_ms,ref_ms
+gpt2-u5,answer,auto,6,18,46,18,1,5,3.33,150963,18,3.33,0.0066,0,1.403,60.577
+gpt2-u5,number,auto,6,60,681,60,698,995,965.3,100642,60,965.3,1.9207,0,1.7442,54.1535
+gpt2-u5,line,auto,6,109,953,4,1,50151,48310.58,56590,69,5401.65,55.1545,2,21.6268,77.8373
+gpt2-u5,record,auto,6,119,913,45,1,50151,31228.24,658941,95,3138.7,35.6413,0,14.8211,59.6076

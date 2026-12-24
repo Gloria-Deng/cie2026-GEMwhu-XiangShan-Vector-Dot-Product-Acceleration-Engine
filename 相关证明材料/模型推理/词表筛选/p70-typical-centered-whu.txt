@@ -1,0 +1,5 @@
+p70-typical-centered
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 1,908,837, cycleCnt = 3,343,749, IPC = 0.570867
+resource 20834.20 289408

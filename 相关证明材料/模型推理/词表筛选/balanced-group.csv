@@ -1,0 +1,2 @@
+name,layout,example,position,count,extended,rows,weight_bytes,hint,instructions,stack,ram,ok_pc,bad_pc,seconds
+bal-two-group,two,group,all,5,100112,58628,118353056,768,15544088,288,52146672,0x0000000080000020,0x0000000080000024,11.057

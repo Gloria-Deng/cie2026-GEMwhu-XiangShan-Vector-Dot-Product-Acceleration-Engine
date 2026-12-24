@@ -1,0 +1,14 @@
+rss_kib=191208
+calibration positions 260 regularization 0.2
+/mnt/e/codexproject/gemwhu-final23/smol-demo-v2/example/model.gguf.dual 27287888
+projection_ms=634.765
+rss_kib=459316
+narrative 8 ('618', '0x1.2259ccp+4')
+code 8 ('6347', '0x1.cdfc58p+4')
+question 8 ('198', '0x1.21c708p+4')
+chinese 8 ('12831', '0x1.ef11a2p+4')
+projection_ms=562.084
+rss_kib=459316
+rss_kib=459316
+{'category': 'all', 'prompts': 4, 'tokens': 32, 'matched_scores': 1572864, 'paired_winners': 32, 'approx_miss': 25, 'second': 40723.5, 'third': 26215.25, 'exact': 2966.375, 'worst': 12680, 'weight_pct': 82.1518, 'over': 6, 'min_slack': 3.48825932, 'seconds': 96.333, 'peak_kib': 459316}
+Once upon a time, a small boat named "The Boat" was sailing on the beautiful blue waters of the Caribbean Sea. The boat was filled with people who

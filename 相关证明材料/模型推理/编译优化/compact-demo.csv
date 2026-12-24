@@ -1,0 +1,13 @@
+k,extra_bytes,method,tokens,text,seconds,peak_kib
+1,0,plain,418 260 6644 30 198 198 18 57,"The cat looked at the open window, then at the door.
+
+""I",19.906,216752
+1,27533632,dual,418 260 6644 30 198 198 18 57,"The cat looked at the open window, then at the door.
+
+""I",11.444,216752
+5,0,plain,1056 418 260 198 8240 1163 28 347,"The cat looked at the open window, then back at the
+door again, as",23.617,216752
+5,27533632,dual,1056 418 260 198 8240 1163 28 347,"The cat looked at the open window, then back at the
+door again, as",17.434,216752
+20,0,plain,5328 418 260 827 1800 2972 28 7003,"The cat looked at the open window, then looked at the two men inside, waiting",17.7,216752
+20,27533632,plain,5328 418 260 827 1800 2972 28 7003,"The cat looked at the open window, then looked at the two men inside, waiting",19.965,216752

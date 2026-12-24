@@ -1,0 +1,15 @@
+{'name': 'small', 'unit': 0, 'phases': 40660, 'clocks': 2588, 'issued': 927, 'valid': 927, 'checked': 7416, 'first_phase': 9144, 'last_phase': 29886, 'consecutive': 60}
+{'name': 'small', 'unit': 1, 'phases': 40660, 'clocks': 3072, 'issued': 1377, 'valid': 1377, 'checked': 11016, 'first_phase': 9140, 'last_phase': 29888, 'consecutive': 591}
+small old 0 virtual 48909 引脚，203295 ns，12940 ns 高电平，5176 次翻转，0.658482 mW，133.866052 nJ
+small old 1 virtual 48909 引脚，203295 ns，15360 ns 高电平，6144 次翻转，0.664917 mW，135.174201 nJ
+old 合计 269.040254 nJ
+small foldtable 0 virtual 46988 引脚，203295 ns，12940 ns 高电平，5176 次翻转，0.619473 mW，125.935807 nJ
+small foldtable 1 virtual 46988 引脚，203295 ns，15360 ns 高电平，6144 次翻转，0.622082 mW，126.466151 nJ
+foldtable 合计 252.401958 nJ
+prefix160_route_four_packet old 0 virtual 48909 引脚，14030685 ns，3574685 ns 高电平，1429874 次翻转，1.348156 mW，18915.547902 nJ
+prefix160_route_four_packet old 1 virtual 48909 引脚，14030685 ns，3607655 ns 高电平，1443062 次翻转，1.365851 mW，19163.827593 nJ
+old 合计 38079.375495 nJ
+prefix160_route_four_packet foldtable 0 virtual 46988 引脚，14030685 ns，3574685 ns 高电平，1429874 次翻转，1.223599 mW，17167.931518 nJ
+prefix160_route_four_packet foldtable 1 virtual 46988 引脚，14030685 ns，3607655 ns 高电平，1443062 次翻转，1.239912 mW，17396.819624 nJ
+foldtable 合计 34564.751142 nJ
+完成

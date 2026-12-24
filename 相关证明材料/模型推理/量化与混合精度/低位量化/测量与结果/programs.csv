@@ -1,0 +1,13 @@
+﻿原始位置,name,image,ok_pc,bad_pc,cache,method,context,batch,generate,dump_address,stack_top,ram_bytes
+测量与输入/deploy22/attn-expanded/programs.csv,f32_dot,f32_dot.bin,0x80000154,0x80000bf4,f32,dot,95,4,32,0x800267a0,0x811b6b90,18574224
+测量与输入/deploy22/attn-lookup/programs.csv,f32_dot,f32_dot.bin,0x80000b98,0x80001764,f32,dot,95,4,32,0x800274c8,0x8118c890,18401424
+测量与输入/deploy22/attn-share/programs.csv,f32_dot,f32_dot.bin,0x80000968,0x80001620,f32,dot,95,4,32,0x80027710,0x8118cad0,18402000
+测量与输入/deploy22/attn-single/programs.csv,f32_dot,f32_dot.bin,0x800003d8,0x80000f98,f32,dot,95,4,32,0x80026cc8,0x8118c090,18399376
+测量与输入/deploy22/attn-split/programs.csv,f32_dot,f32_dot.bin,0x800008cc,0x800015e8,f32,dot,95,4,32,0x800276d0,0x8118ca90,18401936
+测量与输入/deploy22/core-expanded/programs.csv,f32_dot,f32_dot.bin,0x800000c0,0x80000b2c,f32,dot,95,4,32,0x80026718,0x811b6b10,18574096
+测量与输入/deploy22/core-lookup/programs.csv,f32_dot,f32_dot.bin,0x80000b04,0x80001694,f32,dot,95,4,32,0x80027408,0x8118c7d0,18401232
+测量与输入/deploy22/expanded/programs.csv,f32_dot,f32_dot.bin,0x800000c0,0x80000b2c,f32,dot,95,4,32,0x800266d8,0x811b6ad0,18574032
+测量与输入/deploy22/lookup/programs.csv,f32_dot,f32_dot.bin,0x80000b04,0x80001694,f32,dot,95,4,32,0x800273c8,0x8118c790,18401168
+测量与输入/deploy22/share/programs.csv,f32_dot,f32_dot.bin,0x800008d4,0x8000155c,f32,dot,95,4,32,0x80027650,0x8118ca10,18401808
+测量与输入/deploy22/single/programs.csv,f32_dot,f32_dot.bin,0x80000344,0x80000ec8,f32,dot,95,4,32,0x80026c08,0x8118bfd0,18399184
+测量与输入/deploy22/split/programs.csv,f32_dot,f32_dot.bin,0x80000838,0x80001520,f32,dot,95,4,32,0x80027610,0x8118c9d0,18401744

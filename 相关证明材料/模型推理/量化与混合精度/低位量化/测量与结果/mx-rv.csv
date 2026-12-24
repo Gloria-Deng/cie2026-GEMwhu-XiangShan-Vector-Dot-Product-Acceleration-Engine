@@ -1,0 +1,3 @@
+mode,rows,blocks,weights,instructions,stack,ok_pc
+expanded,864,7776,256608,164259,96,0x000000008000001c
+nibbles,864,7776,132192,179815,96,0x000000008000001c

@@ -1,0 +1,2 @@
+name,example,count,position,rows,weight_bytes,estimate,instructions,stack,ram,ok_pc,seconds
+late-rotate-all,rotate-all,1536,multiple,189988,26986612192,3262107878,3260614445,368,59941888,0x0000000080000020,5777.472

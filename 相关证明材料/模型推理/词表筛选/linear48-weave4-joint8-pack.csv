@@ -1,0 +1,2 @@
+mode,parallel,stride_bytes,codes,scales_radii,seconds,peak_kib,reordered_bytes,rows,total_seconds,total_peak_kib
+linear48-weave4-joint8,4,16,6291456,393216,2.549,101624,45613056,49152,22.019,101624

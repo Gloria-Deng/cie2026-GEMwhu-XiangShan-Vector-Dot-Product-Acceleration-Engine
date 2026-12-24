@@ -1,0 +1,9 @@
+reconstruction 2.600907799933873e-07 guard [2.89967569e-04 1.09951417e-05] {'seconds': 14.625, 'peak_kib': 449496}
+0 {'seconds': 15.5, 'peak_kib': 449496}
+192 {'seconds': 20.922, 'peak_kib': 449496}
+384 {'seconds': 26.203, 'peak_kib': 449496}
+576 {'seconds': 31.5, 'peak_kib': 449496}
+768 {'seconds': 36.328, 'peak_kib': 449496}
+960 {'seconds': 41.0, 'peak_kib': 449496}
+{'layout': 'single', 'count': 1024, 'seed_hits': np.int64(721), 'first': np.float64(5253.688), 'exact': np.float64(5257.688), 'median': np.float64(2418.0), 'p95': np.float64(21125.399999999987), 'maximum': np.int64(49140), 'read_pct': np.float64(62.48595), 'over': np.int64(39), 'min_slack': np.float64(2.140677), 'errors': 0, 'seconds': 42.031, 'peak_kib': 449496}
+{'layout': 'two', 'count': 1024, 'seed_hits': np.int64(660), 'first': np.float64(15047.418), 'exact': np.float64(1890.098), 'median': np.float64(856.0), 'p95': np.float64(6164.599999999993), 'maximum': np.int64(49144), 'read_pct': np.float64(52.1832), 'over': np.int64(15), 'min_slack': np.float64(1.785235), 'errors': 0, 'seconds': 42.031, 'peak_kib': 449496}

@@ -1,0 +1,3 @@
+name,tokens,drafted,accepted,instructions,original,ram,original_ram,stack,rows,kv_bytes,ok_pc,bad_pc
+reject-serial,"17623,332,681",0,0,6697519,7130514,13698512,11816208,944,15072,82944,0x800000cc,0x80001804
+reject-paired,"17623,332,681",1,0,7520921,8232795,13727824,11846416,1024,15072,82944,0x800000cc,0x80001d30

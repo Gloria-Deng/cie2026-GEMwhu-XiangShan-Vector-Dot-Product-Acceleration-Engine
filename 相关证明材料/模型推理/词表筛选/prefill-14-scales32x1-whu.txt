@@ -1,0 +1,5 @@
+prefill-14-scales32x1
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 1,951,779, cycleCnt = 2,275,194, IPC = 0.857852
+resource 15438.88 150144

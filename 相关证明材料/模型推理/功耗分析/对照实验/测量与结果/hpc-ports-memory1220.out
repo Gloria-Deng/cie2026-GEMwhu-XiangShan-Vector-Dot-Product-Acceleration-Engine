@@ -1,0 +1,15 @@
+上传到自用免费计算目录 release_pages.py 674 0.02
+5232951 started
+5232953 started
+5232950 started
+5232951 143 srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-12-21T04:22:24.678] error: *** STEP 5232951.0 ON n0337 CANCELLED AT 2026-12-21T04:22:24 DUE to SIGNAL Terminated ***
+srun: error: n0337: task
+5232953 143 [2026-12-21T00:13:00.495] error: *** STEP 5232953.0 ON n0337 CANCELLED AT 2026-12-21T00:13:00 DUE to SIGNAL Terminated ***
+srun: error: n0337: task 0: Terminated
+srun: Force Terminated StepId=5232953.0
+
+5232950 143 [2026-12-20T22:41:19.618] error: *** STEP 5232950.1 ON n0373 CANCELLED AT 2026-12-20T22:41:19 DUE to SIGNAL Terminated ***
+srun: error: n0373: task 0: Terminated
+srun: Force Terminated StepId=5232950.1
+

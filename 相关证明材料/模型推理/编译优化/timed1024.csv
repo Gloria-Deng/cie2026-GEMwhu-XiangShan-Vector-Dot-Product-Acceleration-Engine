@@ -1,0 +1,3 @@
+target,rows,columns,score_matches,projection_cycles,total_cycles,total_instructions,seconds,peak_kib
+outer4-hand,1024,288,1024,70418,78231,49157,1749.48,150984
+outer4-hoist,1024,288,1024,69369,77226,48632,1445.62,150464

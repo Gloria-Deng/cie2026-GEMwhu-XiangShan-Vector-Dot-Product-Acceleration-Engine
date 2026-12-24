@@ -1,0 +1,49 @@
+projection_ms=374.738
+rss_kib=221764
+story11000 32 ('260', '0x1.5e146cp+4')
+story11001 32 ('284', '0x1.57a408p+4')
+story11002 32 ('1963', '0x1.c215c8p+2')
+story11003 32 ('502', '0x1.2f931p+2')
+projection_ms=375.033
+rss_kib=221932
+story11004 32 ('564', '0x1.7f9304p+4')
+story11005 32 ('282', '0x1.bcf07p+4')
+story11006 32 ('1194', '0x1.54d394p+4')
+story11007 32 ('253', '0x1.6430d6p+4')
+projection_ms=396.137
+rss_kib=221476
+story11008 32 ('761', '0x1.c7a9bp+3')
+story11009 32 ('502', '0x1.3f7984p+2')
+story11010 32 ('28', '0x1.b7fe5cp+4')
+story11011 32 ('1194', '0x1.5fa968p+4')
+projection_ms=468.657
+rss_kib=220812
+story11012 32 ('359', '0x1.d97ea4p+4')
+story11013 32 ('253', '0x1.3151bp+4')
+story11014 32 ('4041', '0x1.ceadbcp+4')
+story11015 32 ('874', '0x1.7fb64cp+2')
+projection_ms=395.260
+rss_kib=221780
+facts0 32 ('216', '0x1.ade33p+4')
+facts1 32 ('314', '0x1.c54358p+4')
+facts2 32 ('253', '0x1.a3a1bep+4')
+facts3 32 ('216', '0x1.a59de4p+4')
+projection_ms=409.162
+rss_kib=221264
+code0 32 ('472', '0x1.fda2ecp+4')
+code1 32 ('1003', '0x1.4fa364p+4')
+code2 32 ('472', '0x1.db17ap+4')
+code3 32 ('2121', '0x1.500f14p+4')
+projection_ms=430.972
+rss_kib=221612
+chinese0 32 ('40940', '0x1.d714ep+4')
+chinese1 32 ('18645', '0x1.eed9aep+4')
+chinese2 32 ('12831', '0x1.d8d936p+4')
+chinese3 32 ('198', '0x1.a4d5d8p+4')
+projection_ms=380.133
+rss_kib=221964
+math0 32 ('216', '0x1.ab3708p+4')
+math1 32 ('216', '0x1.b5f4fcp+4')
+math2 32 ('260', '0x1.2be7e8p+4')
+math3 32 ('582', '0x1.a27e04p+4')
+{'category': 'all', 'prompts': 32, 'tokens': 1024, 'matched_scores': 50331648, 'paired_winners': 1024, 'approx_miss': 552, 'second': 31268.547, 'third': 19331.289, 'exact': 1892.898, 'worst': 43096, 'weight_pct': 72.3635, 'over': 122, 'min_slack': 1.5429889, 'seconds': 359.232, 'peak_kib': 221964}

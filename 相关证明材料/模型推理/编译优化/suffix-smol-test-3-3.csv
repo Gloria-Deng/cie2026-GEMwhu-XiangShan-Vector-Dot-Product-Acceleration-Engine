@@ -1,0 +1,4 @@
+arch,split,level,depth,k,positions,read_pct,more_than_full,fourth,exact,median_us,full_us,order_us,seconds,peak_kib,min_slack
+smol-tail-u4,test,3,3,1,3917,41.88552,4,0,2361.199,5456.53,10310.151,185.16,166.272,178508,2.92127037
+smol-tail-u4,test,3,3,5,3917,54.47228,132,0,6818.723,6906.786,10310.151,191.008,166.272,178508,2.92127037
+smol-tail-u4,test,3,3,20,3917,70.34266,491,0,13408.774,9134.43,10310.151,191.389,166.272,178508,2.92127037

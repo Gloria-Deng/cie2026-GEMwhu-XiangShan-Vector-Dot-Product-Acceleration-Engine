@@ -1,0 +1,8 @@
+documents queries terms postings 32176 876 5585 165233 max matches 13
+calibration 1
+{'method': 'mix64', 'count': 700, 'top1': np.float64(0.095714), 'hit5': np.float64(0.204286), 'hit20': np.float64(0.321429), 'ndcg10': np.float64(0.146237), 'recall20': np.float64(0.258319)}
+{'method': 'mix256', 'count': 700, 'top1': np.float64(0.095714), 'hit5': np.float64(0.204286), 'hit20': np.float64(0.322857), 'ndcg10': np.float64(0.146237), 'recall20': np.float64(0.258795)}
+{'method': 'title_terms', 'count': 700, 'top1': np.float64(0.1), 'hit5': np.float64(0.204286), 'hit20': np.float64(0.312857), 'ndcg10': np.float64(0.147341), 'recall20': np.float64(0.251914)}
+{'method': 'lsa_float', 'count': 700, 'top1': np.float64(0.041429), 'hit5': np.float64(0.088571), 'hit20': np.float64(0.16), 'ndcg10': np.float64(0.060007), 'recall20': np.float64(0.117952)}
+{'method': 'lsa_int8', 'count': 700, 'top1': np.float64(0.038571), 'hit5': np.float64(0.081429), 'hit20': np.float64(0.155714), 'ndcg10': np.float64(0.056109), 'recall20': np.float64(0.11581)}
+{'documents': 32176, 'questions': 876, 'terms': 5585, 'postings': 165233, 'dimension': 128, 'weight': 1, 'corpus_vectors': 4118528, 'basis': 1429760, 'lists': 683276, 'peak_kib': 409884, 'seconds': 9.08}

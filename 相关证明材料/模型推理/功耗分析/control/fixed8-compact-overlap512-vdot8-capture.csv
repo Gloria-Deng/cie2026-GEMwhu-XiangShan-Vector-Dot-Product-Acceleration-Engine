@@ -1,0 +1,2 @@
+name,pc,token,instructions,cycles,phases,initial_cycles,bytes,operations,issued,extra,valid,inactive,checked,seconds,peak_kib,verify_seconds,source
+compact-overlap512-vdot8,0x80000038,9038,2940914,2770920,5541952,56,886712320,846352,849582,3230,848948,634,6791584,16445.03,182400,14.281,fixed8-compact-overlap512-vdot8-xs.txt

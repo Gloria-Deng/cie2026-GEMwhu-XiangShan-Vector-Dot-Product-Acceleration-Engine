@@ -1,0 +1,5 @@
+story2-serial
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 3,465,626, cycleCnt = 6,287,043, IPC = 0.551233
+resource 47286.54 314880

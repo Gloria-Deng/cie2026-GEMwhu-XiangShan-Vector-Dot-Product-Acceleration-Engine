@@ -1,0 +1,1000 @@
+.TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_bypassNetwork2vfExuBlock
+1 1 clock
+3590 1 reset
+78 1 io_in_ready
+36449 1 io_in_valid
+36450 36 io_in_bits_fuType [35:0]
+36451 9 io_in_bits_fuOpType [8:0]
+36936 128 io_in_bits_src_0 [127:0]
+36937 128 io_in_bits_src_1 [127:0]
+36938 128 io_in_bits_src_2 [127:0]
+36939 128 io_in_bits_src_3 [127:0]
+36940 128 io_in_bits_src_4 [127:0]
+36457 1 io_in_bits_robIdx_flag
+36458 8 io_in_bits_robIdx_value [7:0]
+36459 7 io_in_bits_pdest [6:0]
+36460 1 io_in_bits_vecWen
+36461 1 io_in_bits_v0Wen
+36462 1 io_in_bits_fpu_wflags
+36463 1 io_in_bits_vpu_vill
+36464 1 io_in_bits_vpu_vma
+36465 1 io_in_bits_vpu_vta
+36466 2 io_in_bits_vpu_vsew [1:0]
+36467 3 io_in_bits_vpu_vlmul [2:0]
+36468 1 io_in_bits_vpu_vm
+36469 8 io_in_bits_vpu_vstart [7:0]
+36470 7 io_in_bits_vpu_vuopIdx [6:0]
+36471 1 io_in_bits_vpu_isExt
+36472 1 io_in_bits_vpu_isNarrow
+36473 1 io_in_bits_vpu_isDstMask
+36474 1 io_in_bits_vpu_isOpMask
+36480 1 io_in_bits_perfDebugInfo_eliminatedMove
+36481 64 io_in_bits_perfDebugInfo_renameTime [63:0]
+36482 64 io_in_bits_perfDebugInfo_dispatchTime [63:0]
+36483 64 io_in_bits_perfDebugInfo_enqRsTime [63:0]
+36484 64 io_in_bits_perfDebugInfo_selectTime [63:0]
+36485 64 io_in_bits_perfDebugInfo_issueTime [63:0]
+36486 64 io_in_bits_perfDebugInfo_writebackTime [63:0]
+36487 64 io_in_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+36488 64 io_in_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+36489 64 io_in_bits_perfDebugInfo_tlbRespTime [63:0]
+36490 56 io_in_bits_debug_seqNum_seqNum [55:0]
+36491 8 io_in_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_out_ready
+37479 1 io_out_valid
+37480 36 io_out_bits_fuType [35:0]
+37481 9 io_out_bits_fuOpType [8:0]
+37482 128 io_out_bits_src_0 [127:0]
+37483 128 io_out_bits_src_1 [127:0]
+37484 128 io_out_bits_src_2 [127:0]
+37485 128 io_out_bits_src_3 [127:0]
+37486 128 io_out_bits_src_4 [127:0]
+37487 1 io_out_bits_robIdx_flag
+37488 8 io_out_bits_robIdx_value [7:0]
+37489 7 io_out_bits_pdest [6:0]
+37490 1 io_out_bits_vecWen
+37491 1 io_out_bits_v0Wen
+37492 1 io_out_bits_fpu_wflags
+37493 1 io_out_bits_vpu_vill
+37494 1 io_out_bits_vpu_vma
+37495 1 io_out_bits_vpu_vta
+37496 2 io_out_bits_vpu_vsew [1:0]
+37497 3 io_out_bits_vpu_vlmul [2:0]
+37498 1 io_out_bits_vpu_vm
+37499 8 io_out_bits_vpu_vstart [7:0]
+37500 7 io_out_bits_vpu_vuopIdx [6:0]
+37501 1 io_out_bits_vpu_isExt
+37502 1 io_out_bits_vpu_isNarrow
+37503 1 io_out_bits_vpu_isDstMask
+37504 1 io_out_bits_vpu_isOpMask
+37505 1 io_out_bits_perfDebugInfo_eliminatedMove
+37506 64 io_out_bits_perfDebugInfo_renameTime [63:0]
+37507 64 io_out_bits_perfDebugInfo_dispatchTime [63:0]
+37508 64 io_out_bits_perfDebugInfo_enqRsTime [63:0]
+37509 64 io_out_bits_perfDebugInfo_selectTime [63:0]
+37510 64 io_out_bits_perfDebugInfo_issueTime [63:0]
+37511 64 io_out_bits_perfDebugInfo_writebackTime [63:0]
+37512 64 io_out_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37513 64 io_out_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37514 64 io_out_bits_perfDebugInfo_tlbRespTime [63:0]
+37515 56 io_out_bits_debug_seqNum_seqNum [55:0]
+37516 8 io_out_bits_debug_seqNum_uopIdx [7:0]
+37479 1 io_rightOutFire
+37517 1 io_isFlush
+37479 1 valid
+78 1 io_in_ready_0
+37480 36 data_fuType [35:0]
+37481 9 data_fuOpType [8:0]
+37482 128 data_src_0 [127:0]
+37483 128 data_src_1 [127:0]
+37484 128 data_src_2 [127:0]
+37485 128 data_src_3 [127:0]
+37486 128 data_src_4 [127:0]
+37487 1 data_robIdx_flag
+37488 8 data_robIdx_value [7:0]
+37489 7 data_pdest [6:0]
+37490 1 data_vecWen
+37491 1 data_v0Wen
+37492 1 data_fpu_wflags
+37493 1 data_vpu_vill
+37494 1 data_vpu_vma
+37495 1 data_vpu_vta
+37496 2 data_vpu_vsew [1:0]
+37497 3 data_vpu_vlmul [2:0]
+37498 1 data_vpu_vm
+37499 8 data_vpu_vstart [7:0]
+37500 7 data_vpu_vuopIdx [6:0]
+37501 1 data_vpu_isExt
+37502 1 data_vpu_isNarrow
+37503 1 data_vpu_isDstMask
+37504 1 data_vpu_isOpMask
+37505 1 data_perfDebugInfo_eliminatedMove
+37506 64 data_perfDebugInfo_renameTime [63:0]
+37507 64 data_perfDebugInfo_dispatchTime [63:0]
+37508 64 data_perfDebugInfo_enqRsTime [63:0]
+37509 64 data_perfDebugInfo_selectTime [63:0]
+37510 64 data_perfDebugInfo_issueTime [63:0]
+37511 64 data_perfDebugInfo_writebackTime [63:0]
+37512 64 data_perfDebugInfo_runahead_checkpoint_id [63:0]
+37513 64 data_perfDebugInfo_tlbFirstReqTime [63:0]
+37514 64 data_perfDebugInfo_tlbRespTime [63:0]
+37515 56 data_debug_seqNum_seqNum [55:0]
+37516 8 data_debug_seqNum_uopIdx [7:0]
+.TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_bypassNetwork2vfExuBlock_1
+1 1 clock
+3590 1 reset
+78 1 io_in_ready
+36399 1 io_in_valid
+36400 36 io_in_bits_fuType [35:0]
+36401 9 io_in_bits_fuOpType [8:0]
+36931 128 io_in_bits_src_0 [127:0]
+36932 128 io_in_bits_src_1 [127:0]
+36933 128 io_in_bits_src_2 [127:0]
+36934 128 io_in_bits_src_3 [127:0]
+36935 128 io_in_bits_src_4 [127:0]
+36407 1 io_in_bits_robIdx_flag
+36408 8 io_in_bits_robIdx_value [7:0]
+36409 8 io_in_bits_pdest [7:0]
+36410 1 io_in_bits_rfWen
+36411 1 io_in_bits_fpWen
+36412 1 io_in_bits_vecWen
+36413 1 io_in_bits_v0Wen
+36414 1 io_in_bits_vlWen
+36415 1 io_in_bits_fpu_wflags
+36416 1 io_in_bits_vpu_vma
+36417 1 io_in_bits_vpu_vta
+36418 2 io_in_bits_vpu_vsew [1:0]
+36419 3 io_in_bits_vpu_vlmul [2:0]
+36420 1 io_in_bits_vpu_specVill
+36421 2 io_in_bits_vpu_specVsew [1:0]
+36422 3 io_in_bits_vpu_specVlmul [2:0]
+36423 1 io_in_bits_vpu_vm
+36424 8 io_in_bits_vpu_vstart [7:0]
+36425 1 io_in_bits_vpu_fpu_isFoldTo1_2
+36426 1 io_in_bits_vpu_fpu_isFoldTo1_4
+36427 1 io_in_bits_vpu_fpu_isFoldTo1_8
+36428 7 io_in_bits_vpu_vuopIdx [6:0]
+36429 1 io_in_bits_vpu_lastUop
+36430 1 io_in_bits_vpu_isNarrow
+36431 1 io_in_bits_vpu_isDstMask
+36437 1 io_in_bits_perfDebugInfo_eliminatedMove
+36438 64 io_in_bits_perfDebugInfo_renameTime [63:0]
+36439 64 io_in_bits_perfDebugInfo_dispatchTime [63:0]
+36440 64 io_in_bits_perfDebugInfo_enqRsTime [63:0]
+36441 64 io_in_bits_perfDebugInfo_selectTime [63:0]
+36442 64 io_in_bits_perfDebugInfo_issueTime [63:0]
+36443 64 io_in_bits_perfDebugInfo_writebackTime [63:0]
+36444 64 io_in_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+36445 64 io_in_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+36446 64 io_in_bits_perfDebugInfo_tlbRespTime [63:0]
+36447 56 io_in_bits_debug_seqNum_seqNum [55:0]
+36448 8 io_in_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_out_ready
+37518 1 io_out_valid
+37519 36 io_out_bits_fuType [35:0]
+37520 9 io_out_bits_fuOpType [8:0]
+37521 128 io_out_bits_src_0 [127:0]
+37522 128 io_out_bits_src_1 [127:0]
+37523 128 io_out_bits_src_2 [127:0]
+37524 128 io_out_bits_src_3 [127:0]
+37525 128 io_out_bits_src_4 [127:0]
+37526 1 io_out_bits_robIdx_flag
+37527 8 io_out_bits_robIdx_value [7:0]
+37528 8 io_out_bits_pdest [7:0]
+37529 1 io_out_bits_rfWen
+37530 1 io_out_bits_fpWen
+37531 1 io_out_bits_vecWen
+37532 1 io_out_bits_v0Wen
+37533 1 io_out_bits_vlWen
+37534 1 io_out_bits_fpu_wflags
+37535 1 io_out_bits_vpu_vma
+37536 1 io_out_bits_vpu_vta
+37537 2 io_out_bits_vpu_vsew [1:0]
+37538 3 io_out_bits_vpu_vlmul [2:0]
+37539 1 io_out_bits_vpu_specVill
+37540 2 io_out_bits_vpu_specVsew [1:0]
+37541 3 io_out_bits_vpu_specVlmul [2:0]
+37542 1 io_out_bits_vpu_vm
+37543 8 io_out_bits_vpu_vstart [7:0]
+37544 1 io_out_bits_vpu_fpu_isFoldTo1_2
+37545 1 io_out_bits_vpu_fpu_isFoldTo1_4
+37546 1 io_out_bits_vpu_fpu_isFoldTo1_8
+37547 7 io_out_bits_vpu_vuopIdx [6:0]
+37548 1 io_out_bits_vpu_lastUop
+37549 1 io_out_bits_vpu_isNarrow
+37550 1 io_out_bits_vpu_isDstMask
+37551 1 io_out_bits_perfDebugInfo_eliminatedMove
+37552 64 io_out_bits_perfDebugInfo_renameTime [63:0]
+37553 64 io_out_bits_perfDebugInfo_dispatchTime [63:0]
+37554 64 io_out_bits_perfDebugInfo_enqRsTime [63:0]
+37555 64 io_out_bits_perfDebugInfo_selectTime [63:0]
+37556 64 io_out_bits_perfDebugInfo_issueTime [63:0]
+37557 64 io_out_bits_perfDebugInfo_writebackTime [63:0]
+37558 64 io_out_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37559 64 io_out_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37560 64 io_out_bits_perfDebugInfo_tlbRespTime [63:0]
+37561 56 io_out_bits_debug_seqNum_seqNum [55:0]
+37562 8 io_out_bits_debug_seqNum_uopIdx [7:0]
+37518 1 io_rightOutFire
+37563 1 io_isFlush
+37518 1 valid
+78 1 io_in_ready_0
+37519 36 data_fuType [35:0]
+37520 9 data_fuOpType [8:0]
+37521 128 data_src_0 [127:0]
+37522 128 data_src_1 [127:0]
+37523 128 data_src_2 [127:0]
+37524 128 data_src_3 [127:0]
+37525 128 data_src_4 [127:0]
+37526 1 data_robIdx_flag
+37527 8 data_robIdx_value [7:0]
+37528 8 data_pdest [7:0]
+37529 1 data_rfWen
+37530 1 data_fpWen
+37531 1 data_vecWen
+37532 1 data_v0Wen
+37533 1 data_vlWen
+37534 1 data_fpu_wflags
+37535 1 data_vpu_vma
+37536 1 data_vpu_vta
+37537 2 data_vpu_vsew [1:0]
+37538 3 data_vpu_vlmul [2:0]
+37539 1 data_vpu_specVill
+37540 2 data_vpu_specVsew [1:0]
+37541 3 data_vpu_specVlmul [2:0]
+37542 1 data_vpu_vm
+37543 8 data_vpu_vstart [7:0]
+37544 1 data_vpu_fpu_isFoldTo1_2
+37545 1 data_vpu_fpu_isFoldTo1_4
+37546 1 data_vpu_fpu_isFoldTo1_8
+37547 7 data_vpu_vuopIdx [6:0]
+37548 1 data_vpu_lastUop
+37549 1 data_vpu_isNarrow
+37550 1 data_vpu_isDstMask
+37551 1 data_perfDebugInfo_eliminatedMove
+37552 64 data_perfDebugInfo_renameTime [63:0]
+37553 64 data_perfDebugInfo_dispatchTime [63:0]
+37554 64 data_perfDebugInfo_enqRsTime [63:0]
+37555 64 data_perfDebugInfo_selectTime [63:0]
+37556 64 data_perfDebugInfo_issueTime [63:0]
+37557 64 data_perfDebugInfo_writebackTime [63:0]
+37558 64 data_perfDebugInfo_runahead_checkpoint_id [63:0]
+37559 64 data_perfDebugInfo_tlbFirstReqTime [63:0]
+37560 64 data_perfDebugInfo_tlbRespTime [63:0]
+37561 56 data_debug_seqNum_seqNum [55:0]
+37562 8 data_debug_seqNum_uopIdx [7:0]
+.TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_bypassNetwork2vfExuBlock_2
+1 1 clock
+3590 1 reset
+78 1 io_in_ready
+36356 1 io_in_valid
+36357 36 io_in_bits_fuType [35:0]
+36358 9 io_in_bits_fuOpType [8:0]
+36926 128 io_in_bits_src_0 [127:0]
+36927 128 io_in_bits_src_1 [127:0]
+36928 128 io_in_bits_src_2 [127:0]
+36929 128 io_in_bits_src_3 [127:0]
+36930 128 io_in_bits_src_4 [127:0]
+36364 1 io_in_bits_robIdx_flag
+36365 8 io_in_bits_robIdx_value [7:0]
+36366 7 io_in_bits_pdest [6:0]
+36367 1 io_in_bits_vecWen
+36368 1 io_in_bits_v0Wen
+36369 1 io_in_bits_fpu_wflags
+36370 1 io_in_bits_vpu_vill
+36371 1 io_in_bits_vpu_vma
+36372 1 io_in_bits_vpu_vta
+36373 2 io_in_bits_vpu_vsew [1:0]
+36374 3 io_in_bits_vpu_vlmul [2:0]
+36375 1 io_in_bits_vpu_vm
+36376 8 io_in_bits_vpu_vstart [7:0]
+36377 7 io_in_bits_vpu_vuopIdx [6:0]
+36378 1 io_in_bits_vpu_isExt
+36379 1 io_in_bits_vpu_isNarrow
+36380 1 io_in_bits_vpu_isDstMask
+36381 1 io_in_bits_vpu_isOpMask
+36387 1 io_in_bits_perfDebugInfo_eliminatedMove
+36388 64 io_in_bits_perfDebugInfo_renameTime [63:0]
+36389 64 io_in_bits_perfDebugInfo_dispatchTime [63:0]
+36390 64 io_in_bits_perfDebugInfo_enqRsTime [63:0]
+36391 64 io_in_bits_perfDebugInfo_selectTime [63:0]
+36392 64 io_in_bits_perfDebugInfo_issueTime [63:0]
+36393 64 io_in_bits_perfDebugInfo_writebackTime [63:0]
+36394 64 io_in_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+36395 64 io_in_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+36396 64 io_in_bits_perfDebugInfo_tlbRespTime [63:0]
+36397 56 io_in_bits_debug_seqNum_seqNum [55:0]
+36398 8 io_in_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_out_ready
+37564 1 io_out_valid
+37565 36 io_out_bits_fuType [35:0]
+37566 9 io_out_bits_fuOpType [8:0]
+37567 128 io_out_bits_src_0 [127:0]
+37568 128 io_out_bits_src_1 [127:0]
+37569 128 io_out_bits_src_2 [127:0]
+37570 128 io_out_bits_src_3 [127:0]
+37571 128 io_out_bits_src_4 [127:0]
+37572 1 io_out_bits_robIdx_flag
+37573 8 io_out_bits_robIdx_value [7:0]
+37574 7 io_out_bits_pdest [6:0]
+37575 1 io_out_bits_vecWen
+37576 1 io_out_bits_v0Wen
+37577 1 io_out_bits_fpu_wflags
+37578 1 io_out_bits_vpu_vill
+37579 1 io_out_bits_vpu_vma
+37580 1 io_out_bits_vpu_vta
+37581 2 io_out_bits_vpu_vsew [1:0]
+37582 3 io_out_bits_vpu_vlmul [2:0]
+37583 1 io_out_bits_vpu_vm
+37584 8 io_out_bits_vpu_vstart [7:0]
+37585 7 io_out_bits_vpu_vuopIdx [6:0]
+37586 1 io_out_bits_vpu_isExt
+37587 1 io_out_bits_vpu_isNarrow
+37588 1 io_out_bits_vpu_isDstMask
+37589 1 io_out_bits_vpu_isOpMask
+37590 1 io_out_bits_perfDebugInfo_eliminatedMove
+37591 64 io_out_bits_perfDebugInfo_renameTime [63:0]
+37592 64 io_out_bits_perfDebugInfo_dispatchTime [63:0]
+37593 64 io_out_bits_perfDebugInfo_enqRsTime [63:0]
+37594 64 io_out_bits_perfDebugInfo_selectTime [63:0]
+37595 64 io_out_bits_perfDebugInfo_issueTime [63:0]
+37596 64 io_out_bits_perfDebugInfo_writebackTime [63:0]
+37597 64 io_out_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37598 64 io_out_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37599 64 io_out_bits_perfDebugInfo_tlbRespTime [63:0]
+37600 56 io_out_bits_debug_seqNum_seqNum [55:0]
+37601 8 io_out_bits_debug_seqNum_uopIdx [7:0]
+37564 1 io_rightOutFire
+37602 1 io_isFlush
+37564 1 valid
+78 1 io_in_ready_0
+37565 36 data_fuType [35:0]
+37566 9 data_fuOpType [8:0]
+37567 128 data_src_0 [127:0]
+37568 128 data_src_1 [127:0]
+37569 128 data_src_2 [127:0]
+37570 128 data_src_3 [127:0]
+37571 128 data_src_4 [127:0]
+37572 1 data_robIdx_flag
+37573 8 data_robIdx_value [7:0]
+37574 7 data_pdest [6:0]
+37575 1 data_vecWen
+37576 1 data_v0Wen
+37577 1 data_fpu_wflags
+37578 1 data_vpu_vill
+37579 1 data_vpu_vma
+37580 1 data_vpu_vta
+37581 2 data_vpu_vsew [1:0]
+37582 3 data_vpu_vlmul [2:0]
+37583 1 data_vpu_vm
+37584 8 data_vpu_vstart [7:0]
+37585 7 data_vpu_vuopIdx [6:0]
+37586 1 data_vpu_isExt
+37587 1 data_vpu_isNarrow
+37588 1 data_vpu_isDstMask
+37589 1 data_vpu_isOpMask
+37590 1 data_perfDebugInfo_eliminatedMove
+37591 64 data_perfDebugInfo_renameTime [63:0]
+37592 64 data_perfDebugInfo_dispatchTime [63:0]
+37593 64 data_perfDebugInfo_enqRsTime [63:0]
+37594 64 data_perfDebugInfo_selectTime [63:0]
+37595 64 data_perfDebugInfo_issueTime [63:0]
+37596 64 data_perfDebugInfo_writebackTime [63:0]
+37597 64 data_perfDebugInfo_runahead_checkpoint_id [63:0]
+37598 64 data_perfDebugInfo_tlbFirstReqTime [63:0]
+37599 64 data_perfDebugInfo_tlbRespTime [63:0]
+37600 56 data_debug_seqNum_seqNum [55:0]
+37601 8 data_debug_seqNum_uopIdx [7:0]
+.TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_bypassNetwork2vfExuBlock_3
+1 1 clock
+3590 1 reset
+78 1 io_in_ready
+36311 1 io_in_valid
+36312 36 io_in_bits_fuType [35:0]
+36313 9 io_in_bits_fuOpType [8:0]
+36921 128 io_in_bits_src_0 [127:0]
+36922 128 io_in_bits_src_1 [127:0]
+36923 128 io_in_bits_src_2 [127:0]
+36924 128 io_in_bits_src_3 [127:0]
+36925 128 io_in_bits_src_4 [127:0]
+36319 1 io_in_bits_robIdx_flag
+36320 8 io_in_bits_robIdx_value [7:0]
+36321 8 io_in_bits_pdest [7:0]
+36322 1 io_in_bits_fpWen
+36323 1 io_in_bits_vecWen
+36324 1 io_in_bits_v0Wen
+36325 1 io_in_bits_fpu_wflags
+36326 1 io_in_bits_vpu_vma
+36327 1 io_in_bits_vpu_vta
+36328 2 io_in_bits_vpu_vsew [1:0]
+36329 3 io_in_bits_vpu_vlmul [2:0]
+36330 1 io_in_bits_vpu_vm
+36331 8 io_in_bits_vpu_vstart [7:0]
+36332 1 io_in_bits_vpu_fpu_isFoldTo1_2
+36333 1 io_in_bits_vpu_fpu_isFoldTo1_4
+36334 1 io_in_bits_vpu_fpu_isFoldTo1_8
+36335 7 io_in_bits_vpu_vuopIdx [6:0]
+36336 1 io_in_bits_vpu_lastUop
+36337 1 io_in_bits_vpu_isNarrow
+36338 1 io_in_bits_vpu_isDstMask
+36344 1 io_in_bits_perfDebugInfo_eliminatedMove
+36345 64 io_in_bits_perfDebugInfo_renameTime [63:0]
+36346 64 io_in_bits_perfDebugInfo_dispatchTime [63:0]
+36347 64 io_in_bits_perfDebugInfo_enqRsTime [63:0]
+36348 64 io_in_bits_perfDebugInfo_selectTime [63:0]
+36349 64 io_in_bits_perfDebugInfo_issueTime [63:0]
+36350 64 io_in_bits_perfDebugInfo_writebackTime [63:0]
+36351 64 io_in_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+36352 64 io_in_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+36353 64 io_in_bits_perfDebugInfo_tlbRespTime [63:0]
+36354 56 io_in_bits_debug_seqNum_seqNum [55:0]
+36355 8 io_in_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_out_ready
+37603 1 io_out_valid
+37604 36 io_out_bits_fuType [35:0]
+37605 9 io_out_bits_fuOpType [8:0]
+37606 128 io_out_bits_src_0 [127:0]
+37607 128 io_out_bits_src_1 [127:0]
+37608 128 io_out_bits_src_2 [127:0]
+37609 128 io_out_bits_src_3 [127:0]
+37610 128 io_out_bits_src_4 [127:0]
+37611 1 io_out_bits_robIdx_flag
+37612 8 io_out_bits_robIdx_value [7:0]
+37613 8 io_out_bits_pdest [7:0]
+37614 1 io_out_bits_fpWen
+37615 1 io_out_bits_vecWen
+37616 1 io_out_bits_v0Wen
+37617 1 io_out_bits_fpu_wflags
+37618 1 io_out_bits_vpu_vma
+37619 1 io_out_bits_vpu_vta
+37620 2 io_out_bits_vpu_vsew [1:0]
+37621 3 io_out_bits_vpu_vlmul [2:0]
+37622 1 io_out_bits_vpu_vm
+37623 8 io_out_bits_vpu_vstart [7:0]
+37624 1 io_out_bits_vpu_fpu_isFoldTo1_2
+37625 1 io_out_bits_vpu_fpu_isFoldTo1_4
+37626 1 io_out_bits_vpu_fpu_isFoldTo1_8
+37627 7 io_out_bits_vpu_vuopIdx [6:0]
+37628 1 io_out_bits_vpu_lastUop
+37629 1 io_out_bits_vpu_isNarrow
+37630 1 io_out_bits_vpu_isDstMask
+37631 1 io_out_bits_perfDebugInfo_eliminatedMove
+37632 64 io_out_bits_perfDebugInfo_renameTime [63:0]
+37633 64 io_out_bits_perfDebugInfo_dispatchTime [63:0]
+37634 64 io_out_bits_perfDebugInfo_enqRsTime [63:0]
+37635 64 io_out_bits_perfDebugInfo_selectTime [63:0]
+37636 64 io_out_bits_perfDebugInfo_issueTime [63:0]
+37637 64 io_out_bits_perfDebugInfo_writebackTime [63:0]
+37638 64 io_out_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37639 64 io_out_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37640 64 io_out_bits_perfDebugInfo_tlbRespTime [63:0]
+37641 56 io_out_bits_debug_seqNum_seqNum [55:0]
+37642 8 io_out_bits_debug_seqNum_uopIdx [7:0]
+37603 1 io_rightOutFire
+37643 1 io_isFlush
+37603 1 valid
+37276 1 io_in_ready_0
+37604 36 data_fuType [35:0]
+37605 9 data_fuOpType [8:0]
+37606 128 data_src_0 [127:0]
+37607 128 data_src_1 [127:0]
+37608 128 data_src_2 [127:0]
+37609 128 data_src_3 [127:0]
+37610 128 data_src_4 [127:0]
+37611 1 data_robIdx_flag
+37612 8 data_robIdx_value [7:0]
+37613 8 data_pdest [7:0]
+37614 1 data_fpWen
+37615 1 data_vecWen
+37616 1 data_v0Wen
+37617 1 data_fpu_wflags
+37618 1 data_vpu_vma
+37619 1 data_vpu_vta
+37620 2 data_vpu_vsew [1:0]
+37621 3 data_vpu_vlmul [2:0]
+37622 1 data_vpu_vm
+37623 8 data_vpu_vstart [7:0]
+37624 1 data_vpu_fpu_isFoldTo1_2
+37625 1 data_vpu_fpu_isFoldTo1_4
+37626 1 data_vpu_fpu_isFoldTo1_8
+37627 7 data_vpu_vuopIdx [6:0]
+37628 1 data_vpu_lastUop
+37629 1 data_vpu_isNarrow
+37630 1 data_vpu_isDstMask
+37631 1 data_perfDebugInfo_eliminatedMove
+37632 64 data_perfDebugInfo_renameTime [63:0]
+37633 64 data_perfDebugInfo_dispatchTime [63:0]
+37634 64 data_perfDebugInfo_enqRsTime [63:0]
+37635 64 data_perfDebugInfo_selectTime [63:0]
+37636 64 data_perfDebugInfo_issueTime [63:0]
+37637 64 data_perfDebugInfo_writebackTime [63:0]
+37638 64 data_perfDebugInfo_runahead_checkpoint_id [63:0]
+37639 64 data_perfDebugInfo_tlbFirstReqTime [63:0]
+37640 64 data_perfDebugInfo_tlbRespTime [63:0]
+37641 56 data_debug_seqNum_seqNum [55:0]
+37642 8 data_debug_seqNum_uopIdx [7:0]
+.TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_bypassNetwork2vfExuBlock_4
+1 1 clock
+3590 1 reset
+36267 1 io_in_ready
+36268 1 io_in_valid
+36269 36 io_in_bits_fuType [35:0]
+36270 9 io_in_bits_fuOpType [8:0]
+36916 128 io_in_bits_src_0 [127:0]
+36917 128 io_in_bits_src_1 [127:0]
+36918 128 io_in_bits_src_2 [127:0]
+36919 128 io_in_bits_src_3 [127:0]
+36920 128 io_in_bits_src_4 [127:0]
+36276 1 io_in_bits_robIdx_flag
+36277 8 io_in_bits_robIdx_value [7:0]
+36278 7 io_in_bits_pdest [6:0]
+36279 1 io_in_bits_vecWen
+36280 1 io_in_bits_v0Wen
+36281 1 io_in_bits_fpu_wflags
+36282 1 io_in_bits_vpu_vill
+36283 1 io_in_bits_vpu_vma
+36284 1 io_in_bits_vpu_vta
+36285 2 io_in_bits_vpu_vsew [1:0]
+36286 3 io_in_bits_vpu_vlmul [2:0]
+36287 1 io_in_bits_vpu_vm
+36288 8 io_in_bits_vpu_vstart [7:0]
+36289 7 io_in_bits_vpu_vuopIdx [6:0]
+36290 1 io_in_bits_vpu_isExt
+36291 1 io_in_bits_vpu_isNarrow
+36292 1 io_in_bits_vpu_isDstMask
+36293 1 io_in_bits_vpu_isOpMask
+36299 1 io_in_bits_perfDebugInfo_eliminatedMove
+36300 64 io_in_bits_perfDebugInfo_renameTime [63:0]
+36301 64 io_in_bits_perfDebugInfo_dispatchTime [63:0]
+36302 64 io_in_bits_perfDebugInfo_enqRsTime [63:0]
+36303 64 io_in_bits_perfDebugInfo_selectTime [63:0]
+36304 64 io_in_bits_perfDebugInfo_issueTime [63:0]
+36305 64 io_in_bits_perfDebugInfo_writebackTime [63:0]
+36306 64 io_in_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+36307 64 io_in_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+36308 64 io_in_bits_perfDebugInfo_tlbRespTime [63:0]
+36309 56 io_in_bits_debug_seqNum_seqNum [55:0]
+36310 8 io_in_bits_debug_seqNum_uopIdx [7:0]
+37644 1 io_out_ready
+37645 1 io_out_valid
+37646 36 io_out_bits_fuType [35:0]
+37647 9 io_out_bits_fuOpType [8:0]
+37648 128 io_out_bits_src_0 [127:0]
+37649 128 io_out_bits_src_1 [127:0]
+37650 128 io_out_bits_src_2 [127:0]
+37651 128 io_out_bits_src_3 [127:0]
+37652 128 io_out_bits_src_4 [127:0]
+37653 1 io_out_bits_robIdx_flag
+37654 8 io_out_bits_robIdx_value [7:0]
+37655 7 io_out_bits_pdest [6:0]
+37656 1 io_out_bits_vecWen
+37657 1 io_out_bits_v0Wen
+37658 1 io_out_bits_fpu_wflags
+37659 1 io_out_bits_vpu_vill
+37660 1 io_out_bits_vpu_vma
+37661 1 io_out_bits_vpu_vta
+37662 2 io_out_bits_vpu_vsew [1:0]
+37663 3 io_out_bits_vpu_vlmul [2:0]
+37664 1 io_out_bits_vpu_vm
+37665 8 io_out_bits_vpu_vstart [7:0]
+37666 7 io_out_bits_vpu_vuopIdx [6:0]
+37667 1 io_out_bits_vpu_isExt
+37668 1 io_out_bits_vpu_isNarrow
+37669 1 io_out_bits_vpu_isDstMask
+37670 1 io_out_bits_vpu_isOpMask
+37671 1 io_out_bits_perfDebugInfo_eliminatedMove
+37672 64 io_out_bits_perfDebugInfo_renameTime [63:0]
+37673 64 io_out_bits_perfDebugInfo_dispatchTime [63:0]
+37674 64 io_out_bits_perfDebugInfo_enqRsTime [63:0]
+37675 64 io_out_bits_perfDebugInfo_selectTime [63:0]
+37676 64 io_out_bits_perfDebugInfo_issueTime [63:0]
+37677 64 io_out_bits_perfDebugInfo_writebackTime [63:0]
+37678 64 io_out_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37679 64 io_out_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37680 64 io_out_bits_perfDebugInfo_tlbRespTime [63:0]
+37681 56 io_out_bits_debug_seqNum_seqNum [55:0]
+37682 8 io_out_bits_debug_seqNum_uopIdx [7:0]
+37683 1 io_rightOutFire
+37684 1 io_isFlush
+37645 1 valid
+36267 1 io_in_ready_0
+37646 36 data_fuType [35:0]
+37647 9 data_fuOpType [8:0]
+37648 128 data_src_0 [127:0]
+37649 128 data_src_1 [127:0]
+37650 128 data_src_2 [127:0]
+37651 128 data_src_3 [127:0]
+37652 128 data_src_4 [127:0]
+37653 1 data_robIdx_flag
+37654 8 data_robIdx_value [7:0]
+37655 7 data_pdest [6:0]
+37656 1 data_vecWen
+37657 1 data_v0Wen
+37658 1 data_fpu_wflags
+37659 1 data_vpu_vill
+37660 1 data_vpu_vma
+37661 1 data_vpu_vta
+37662 2 data_vpu_vsew [1:0]
+37663 3 data_vpu_vlmul [2:0]
+37664 1 data_vpu_vm
+37665 8 data_vpu_vstart [7:0]
+37666 7 data_vpu_vuopIdx [6:0]
+37667 1 data_vpu_isExt
+37668 1 data_vpu_isNarrow
+37669 1 data_vpu_isDstMask
+37670 1 data_vpu_isOpMask
+37671 1 data_perfDebugInfo_eliminatedMove
+37672 64 data_perfDebugInfo_renameTime [63:0]
+37673 64 data_perfDebugInfo_dispatchTime [63:0]
+37674 64 data_perfDebugInfo_enqRsTime [63:0]
+37675 64 data_perfDebugInfo_selectTime [63:0]
+37676 64 data_perfDebugInfo_issueTime [63:0]
+37677 64 data_perfDebugInfo_writebackTime [63:0]
+37678 64 data_perfDebugInfo_runahead_checkpoint_id [63:0]
+37679 64 data_perfDebugInfo_tlbFirstReqTime [63:0]
+37680 64 data_perfDebugInfo_tlbRespTime [63:0]
+37681 56 data_debug_seqNum_seqNum [55:0]
+37682 8 data_debug_seqNum_uopIdx [7:0]
+.TOP.SimTop.cpu.l_soc.core_with_l2.core.backend.inner_vfExuBlock
+1 1 clock
+3590 1 reset
+37706 1 io_flush_valid
+37708 1 io_flush_bits_robIdx_flag
+37709 8 io_flush_bits_robIdx_value [7:0]
+37713 1 io_flush_bits_level
+37644 1 io_in_2_0_ready
+37645 1 io_in_2_0_valid
+37646 36 io_in_2_0_bits_fuType [35:0]
+37647 9 io_in_2_0_bits_fuOpType [8:0]
+37648 128 io_in_2_0_bits_src_0 [127:0]
+37649 128 io_in_2_0_bits_src_1 [127:0]
+37650 128 io_in_2_0_bits_src_2 [127:0]
+37651 128 io_in_2_0_bits_src_3 [127:0]
+37652 128 io_in_2_0_bits_src_4 [127:0]
+37653 1 io_in_2_0_bits_robIdx_flag
+37654 8 io_in_2_0_bits_robIdx_value [7:0]
+37655 7 io_in_2_0_bits_pdest [6:0]
+37656 1 io_in_2_0_bits_vecWen
+37657 1 io_in_2_0_bits_v0Wen
+37658 1 io_in_2_0_bits_fpu_wflags
+37660 1 io_in_2_0_bits_vpu_vma
+37661 1 io_in_2_0_bits_vpu_vta
+37662 2 io_in_2_0_bits_vpu_vsew [1:0]
+37663 3 io_in_2_0_bits_vpu_vlmul [2:0]
+37664 1 io_in_2_0_bits_vpu_vm
+37665 8 io_in_2_0_bits_vpu_vstart [7:0]
+37666 7 io_in_2_0_bits_vpu_vuopIdx [6:0]
+37668 1 io_in_2_0_bits_vpu_isNarrow
+37669 1 io_in_2_0_bits_vpu_isDstMask
+37671 1 io_in_2_0_bits_perfDebugInfo_eliminatedMove
+37672 64 io_in_2_0_bits_perfDebugInfo_renameTime [63:0]
+37673 64 io_in_2_0_bits_perfDebugInfo_dispatchTime [63:0]
+37674 64 io_in_2_0_bits_perfDebugInfo_enqRsTime [63:0]
+37675 64 io_in_2_0_bits_perfDebugInfo_selectTime [63:0]
+37676 64 io_in_2_0_bits_perfDebugInfo_issueTime [63:0]
+37677 64 io_in_2_0_bits_perfDebugInfo_writebackTime [63:0]
+37678 64 io_in_2_0_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37679 64 io_in_2_0_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37680 64 io_in_2_0_bits_perfDebugInfo_tlbRespTime [63:0]
+37681 56 io_in_2_0_bits_debug_seqNum_seqNum [55:0]
+37682 8 io_in_2_0_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_in_1_1_ready
+37603 1 io_in_1_1_valid
+37604 36 io_in_1_1_bits_fuType [35:0]
+37605 9 io_in_1_1_bits_fuOpType [8:0]
+37606 128 io_in_1_1_bits_src_0 [127:0]
+37607 128 io_in_1_1_bits_src_1 [127:0]
+37608 128 io_in_1_1_bits_src_2 [127:0]
+37609 128 io_in_1_1_bits_src_3 [127:0]
+37610 128 io_in_1_1_bits_src_4 [127:0]
+37611 1 io_in_1_1_bits_robIdx_flag
+37612 8 io_in_1_1_bits_robIdx_value [7:0]
+37613 8 io_in_1_1_bits_pdest [7:0]
+37614 1 io_in_1_1_bits_fpWen
+37615 1 io_in_1_1_bits_vecWen
+37616 1 io_in_1_1_bits_v0Wen
+37617 1 io_in_1_1_bits_fpu_wflags
+37618 1 io_in_1_1_bits_vpu_vma
+37619 1 io_in_1_1_bits_vpu_vta
+37620 2 io_in_1_1_bits_vpu_vsew [1:0]
+37621 3 io_in_1_1_bits_vpu_vlmul [2:0]
+37622 1 io_in_1_1_bits_vpu_vm
+37623 8 io_in_1_1_bits_vpu_vstart [7:0]
+37624 1 io_in_1_1_bits_vpu_fpu_isFoldTo1_2
+37625 1 io_in_1_1_bits_vpu_fpu_isFoldTo1_4
+37626 1 io_in_1_1_bits_vpu_fpu_isFoldTo1_8
+37627 7 io_in_1_1_bits_vpu_vuopIdx [6:0]
+37628 1 io_in_1_1_bits_vpu_lastUop
+37629 1 io_in_1_1_bits_vpu_isNarrow
+37630 1 io_in_1_1_bits_vpu_isDstMask
+37631 1 io_in_1_1_bits_perfDebugInfo_eliminatedMove
+37632 64 io_in_1_1_bits_perfDebugInfo_renameTime [63:0]
+37633 64 io_in_1_1_bits_perfDebugInfo_dispatchTime [63:0]
+37634 64 io_in_1_1_bits_perfDebugInfo_enqRsTime [63:0]
+37635 64 io_in_1_1_bits_perfDebugInfo_selectTime [63:0]
+37636 64 io_in_1_1_bits_perfDebugInfo_issueTime [63:0]
+37637 64 io_in_1_1_bits_perfDebugInfo_writebackTime [63:0]
+37638 64 io_in_1_1_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37639 64 io_in_1_1_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37640 64 io_in_1_1_bits_perfDebugInfo_tlbRespTime [63:0]
+37641 56 io_in_1_1_bits_debug_seqNum_seqNum [55:0]
+37642 8 io_in_1_1_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_in_1_0_ready
+37564 1 io_in_1_0_valid
+37565 36 io_in_1_0_bits_fuType [35:0]
+37566 9 io_in_1_0_bits_fuOpType [8:0]
+37567 128 io_in_1_0_bits_src_0 [127:0]
+37568 128 io_in_1_0_bits_src_1 [127:0]
+37569 128 io_in_1_0_bits_src_2 [127:0]
+37570 128 io_in_1_0_bits_src_3 [127:0]
+37571 128 io_in_1_0_bits_src_4 [127:0]
+37572 1 io_in_1_0_bits_robIdx_flag
+37573 8 io_in_1_0_bits_robIdx_value [7:0]
+37574 7 io_in_1_0_bits_pdest [6:0]
+37575 1 io_in_1_0_bits_vecWen
+37576 1 io_in_1_0_bits_v0Wen
+37577 1 io_in_1_0_bits_fpu_wflags
+37579 1 io_in_1_0_bits_vpu_vma
+37580 1 io_in_1_0_bits_vpu_vta
+37581 2 io_in_1_0_bits_vpu_vsew [1:0]
+37582 3 io_in_1_0_bits_vpu_vlmul [2:0]
+37583 1 io_in_1_0_bits_vpu_vm
+37584 8 io_in_1_0_bits_vpu_vstart [7:0]
+37585 7 io_in_1_0_bits_vpu_vuopIdx [6:0]
+37586 1 io_in_1_0_bits_vpu_isExt
+37587 1 io_in_1_0_bits_vpu_isNarrow
+37588 1 io_in_1_0_bits_vpu_isDstMask
+37589 1 io_in_1_0_bits_vpu_isOpMask
+37590 1 io_in_1_0_bits_perfDebugInfo_eliminatedMove
+37591 64 io_in_1_0_bits_perfDebugInfo_renameTime [63:0]
+37592 64 io_in_1_0_bits_perfDebugInfo_dispatchTime [63:0]
+37593 64 io_in_1_0_bits_perfDebugInfo_enqRsTime [63:0]
+37594 64 io_in_1_0_bits_perfDebugInfo_selectTime [63:0]
+37595 64 io_in_1_0_bits_perfDebugInfo_issueTime [63:0]
+37596 64 io_in_1_0_bits_perfDebugInfo_writebackTime [63:0]
+37597 64 io_in_1_0_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37598 64 io_in_1_0_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37599 64 io_in_1_0_bits_perfDebugInfo_tlbRespTime [63:0]
+37600 56 io_in_1_0_bits_debug_seqNum_seqNum [55:0]
+37601 8 io_in_1_0_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_in_0_1_ready
+37518 1 io_in_0_1_valid
+37519 36 io_in_0_1_bits_fuType [35:0]
+37520 9 io_in_0_1_bits_fuOpType [8:0]
+37521 128 io_in_0_1_bits_src_0 [127:0]
+37522 128 io_in_0_1_bits_src_1 [127:0]
+37523 128 io_in_0_1_bits_src_2 [127:0]
+37524 128 io_in_0_1_bits_src_3 [127:0]
+37525 128 io_in_0_1_bits_src_4 [127:0]
+37526 1 io_in_0_1_bits_robIdx_flag
+37527 8 io_in_0_1_bits_robIdx_value [7:0]
+37528 8 io_in_0_1_bits_pdest [7:0]
+37529 1 io_in_0_1_bits_rfWen
+37530 1 io_in_0_1_bits_fpWen
+37531 1 io_in_0_1_bits_vecWen
+37532 1 io_in_0_1_bits_v0Wen
+37533 1 io_in_0_1_bits_vlWen
+37534 1 io_in_0_1_bits_fpu_wflags
+37535 1 io_in_0_1_bits_vpu_vma
+37536 1 io_in_0_1_bits_vpu_vta
+37537 2 io_in_0_1_bits_vpu_vsew [1:0]
+37538 3 io_in_0_1_bits_vpu_vlmul [2:0]
+37539 1 io_in_0_1_bits_vpu_specVill
+37540 2 io_in_0_1_bits_vpu_specVsew [1:0]
+37541 3 io_in_0_1_bits_vpu_specVlmul [2:0]
+37542 1 io_in_0_1_bits_vpu_vm
+37543 8 io_in_0_1_bits_vpu_vstart [7:0]
+37544 1 io_in_0_1_bits_vpu_fpu_isFoldTo1_2
+37545 1 io_in_0_1_bits_vpu_fpu_isFoldTo1_4
+37546 1 io_in_0_1_bits_vpu_fpu_isFoldTo1_8
+37547 7 io_in_0_1_bits_vpu_vuopIdx [6:0]
+37548 1 io_in_0_1_bits_vpu_lastUop
+37549 1 io_in_0_1_bits_vpu_isNarrow
+37550 1 io_in_0_1_bits_vpu_isDstMask
+37551 1 io_in_0_1_bits_perfDebugInfo_eliminatedMove
+37552 64 io_in_0_1_bits_perfDebugInfo_renameTime [63:0]
+37553 64 io_in_0_1_bits_perfDebugInfo_dispatchTime [63:0]
+37554 64 io_in_0_1_bits_perfDebugInfo_enqRsTime [63:0]
+37555 64 io_in_0_1_bits_perfDebugInfo_selectTime [63:0]
+37556 64 io_in_0_1_bits_perfDebugInfo_issueTime [63:0]
+37557 64 io_in_0_1_bits_perfDebugInfo_writebackTime [63:0]
+37558 64 io_in_0_1_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37559 64 io_in_0_1_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37560 64 io_in_0_1_bits_perfDebugInfo_tlbRespTime [63:0]
+37561 56 io_in_0_1_bits_debug_seqNum_seqNum [55:0]
+37562 8 io_in_0_1_bits_debug_seqNum_uopIdx [7:0]
+78 1 io_in_0_0_ready
+37479 1 io_in_0_0_valid
+37480 36 io_in_0_0_bits_fuType [35:0]
+37481 9 io_in_0_0_bits_fuOpType [8:0]
+37482 128 io_in_0_0_bits_src_0 [127:0]
+37483 128 io_in_0_0_bits_src_1 [127:0]
+37484 128 io_in_0_0_bits_src_2 [127:0]
+37485 128 io_in_0_0_bits_src_3 [127:0]
+37486 128 io_in_0_0_bits_src_4 [127:0]
+37487 1 io_in_0_0_bits_robIdx_flag
+37488 8 io_in_0_0_bits_robIdx_value [7:0]
+37489 7 io_in_0_0_bits_pdest [6:0]
+37490 1 io_in_0_0_bits_vecWen
+37491 1 io_in_0_0_bits_v0Wen
+37492 1 io_in_0_0_bits_fpu_wflags
+37493 1 io_in_0_0_bits_vpu_vill
+37494 1 io_in_0_0_bits_vpu_vma
+37495 1 io_in_0_0_bits_vpu_vta
+37496 2 io_in_0_0_bits_vpu_vsew [1:0]
+37497 3 io_in_0_0_bits_vpu_vlmul [2:0]
+37498 1 io_in_0_0_bits_vpu_vm
+37499 8 io_in_0_0_bits_vpu_vstart [7:0]
+37500 7 io_in_0_0_bits_vpu_vuopIdx [6:0]
+37501 1 io_in_0_0_bits_vpu_isExt
+37502 1 io_in_0_0_bits_vpu_isNarrow
+37503 1 io_in_0_0_bits_vpu_isDstMask
+37504 1 io_in_0_0_bits_vpu_isOpMask
+37505 1 io_in_0_0_bits_perfDebugInfo_eliminatedMove
+37506 64 io_in_0_0_bits_perfDebugInfo_renameTime [63:0]
+37507 64 io_in_0_0_bits_perfDebugInfo_dispatchTime [63:0]
+37508 64 io_in_0_0_bits_perfDebugInfo_enqRsTime [63:0]
+37509 64 io_in_0_0_bits_perfDebugInfo_selectTime [63:0]
+37510 64 io_in_0_0_bits_perfDebugInfo_issueTime [63:0]
+37511 64 io_in_0_0_bits_perfDebugInfo_writebackTime [63:0]
+37512 64 io_in_0_0_bits_perfDebugInfo_runahead_checkpoint_id [63:0]
+37513 64 io_in_0_0_bits_perfDebugInfo_tlbFirstReqTime [63:0]
+37514 64 io_in_0_0_bits_perfDebugInfo_tlbRespTime [63:0]
+37515 56 io_in_0_0_bits_debug_seqNum_seqNum [55:0]
+37516 8 io_in_0_0_bits_debug_seqNum_uopIdx [7:0]
+257199 1 io_out_2_0_ready
+257200 1 io_out_2_0_valid
+43134 128 io_out_2_0_bits_data_0 [127:0]
+43134 128 io_out_2_0_bits_data_1 [127:0]
+43134 128 io_out_2_0_bits_data_2 [127:0]
+43135 7 io_out_2_0_bits_pdest [6:0]
+43136 1 io_out_2_0_bits_robIdx_flag
+43137 8 io_out_2_0_bits_robIdx_value [7:0]
+43138 1 io_out_2_0_bits_vecWen
+43139 1 io_out_2_0_bits_v0Wen
+43140 5 io_out_2_0_bits_fflags [4:0]
+43141 1 io_out_2_0_bits_wflags
+43142 1 io_out_2_0_bits_debugInfo_eliminatedMove
+43143 64 io_out_2_0_bits_debugInfo_renameTime [63:0]
+43144 64 io_out_2_0_bits_debugInfo_dispatchTime [63:0]
+43145 64 io_out_2_0_bits_debugInfo_enqRsTime [63:0]
+43146 64 io_out_2_0_bits_debugInfo_selectTime [63:0]
+43147 64 io_out_2_0_bits_debugInfo_issueTime [63:0]
+257201 64 io_out_2_0_bits_debugInfo_writebackTime [63:0]
+43148 64 io_out_2_0_bits_debugInfo_runahead_checkpoint_id [63:0]
+43149 64 io_out_2_0_bits_debugInfo_tlbFirstReqTime [63:0]
+43150 64 io_out_2_0_bits_debugInfo_tlbRespTime [63:0]
+43151 56 io_out_2_0_bits_debug_seqNum_seqNum [55:0]
+43152 8 io_out_2_0_bits_debug_seqNum_uopIdx [7:0]
+43153 1 io_out_1_1_valid
+43154 128 io_out_1_1_bits_data_0 [127:0]
+43154 128 io_out_1_1_bits_data_1 [127:0]
+43154 128 io_out_1_1_bits_data_2 [127:0]
+43154 128 io_out_1_1_bits_data_3 [127:0]
+43155 8 io_out_1_1_bits_pdest [7:0]
+43156 1 io_out_1_1_bits_robIdx_flag
+43157 8 io_out_1_1_bits_robIdx_value [7:0]
+43158 1 io_out_1_1_bits_fpWen
+43159 1 io_out_1_1_bits_vecWen
+43160 1 io_out_1_1_bits_v0Wen
+43161 5 io_out_1_1_bits_fflags [4:0]
+43162 1 io_out_1_1_bits_wflags
+43163 1 io_out_1_1_bits_debugInfo_eliminatedMove
+43164 64 io_out_1_1_bits_debugInfo_renameTime [63:0]
+43165 64 io_out_1_1_bits_debugInfo_dispatchTime [63:0]
+43166 64 io_out_1_1_bits_debugInfo_enqRsTime [63:0]
+43167 64 io_out_1_1_bits_debugInfo_selectTime [63:0]
+43168 64 io_out_1_1_bits_debugInfo_issueTime [63:0]
+257202 64 io_out_1_1_bits_debugInfo_writebackTime [63:0]
+43169 64 io_out_1_1_bits_debugInfo_runahead_checkpoint_id [63:0]
+43170 64 io_out_1_1_bits_debugInfo_tlbFirstReqTime [63:0]
+43171 64 io_out_1_1_bits_debugInfo_tlbRespTime [63:0]
+43172 56 io_out_1_1_bits_debug_seqNum_seqNum [55:0]
+43173 8 io_out_1_1_bits_debug_seqNum_uopIdx [7:0]
+43174 1 io_out_1_0_valid
+43175 128 io_out_1_0_bits_data_0 [127:0]
+43175 128 io_out_1_0_bits_data_1 [127:0]
+43175 128 io_out_1_0_bits_data_2 [127:0]
+43176 7 io_out_1_0_bits_pdest [6:0]
+43177 1 io_out_1_0_bits_robIdx_flag
+43178 8 io_out_1_0_bits_robIdx_value [7:0]
+43179 1 io_out_1_0_bits_vecWen
+43180 1 io_out_1_0_bits_v0Wen
+43181 5 io_out_1_0_bits_fflags [4:0]
+43182 1 io_out_1_0_bits_wflags
+43183 1 io_out_1_0_bits_vxsat
+43184 1 io_out_1_0_bits_debugInfo_eliminatedMove
+43185 64 io_out_1_0_bits_debugInfo_renameTime [63:0]
+43186 64 io_out_1_0_bits_debugInfo_dispatchTime [63:0]
+43187 64 io_out_1_0_bits_debugInfo_enqRsTime [63:0]
+43188 64 io_out_1_0_bits_debugInfo_selectTime [63:0]
+43189 64 io_out_1_0_bits_debugInfo_issueTime [63:0]
+257203 64 io_out_1_0_bits_debugInfo_writebackTime [63:0]
+43190 64 io_out_1_0_bits_debugInfo_runahead_checkpoint_id [63:0]
+43191 64 io_out_1_0_bits_debugInfo_tlbFirstReqTime [63:0]
+43192 64 io_out_1_0_bits_debugInfo_tlbRespTime [63:0]
+43193 56 io_out_1_0_bits_debug_seqNum_seqNum [55:0]
+43194 8 io_out_1_0_bits_debug_seqNum_uopIdx [7:0]
+43195 1 io_out_0_1_valid
+43196 128 io_out_0_1_bits_data_0 [127:0]
+43197 128 io_out_0_1_bits_data_1 [127:0]
+43198 128 io_out_0_1_bits_data_2 [127:0]
+43199 128 io_out_0_1_bits_data_3 [127:0]
+43199 128 io_out_0_1_bits_data_4 [127:0]
+43200 128 io_out_0_1_bits_data_5 [127:0]
+43201 8 io_out_0_1_bits_pdest [7:0]
+43202 1 io_out_0_1_bits_robIdx_flag
+43203 8 io_out_0_1_bits_robIdx_value [7:0]
+43204 1 io_out_0_1_bits_intWen
+43205 1 io_out_0_1_bits_fpWen
+43206 1 io_out_0_1_bits_vecWen
+43207 1 io_out_0_1_bits_v0Wen
+43208 1 io_out_0_1_bits_vlWen
+43209 5 io_out_0_1_bits_fflags [4:0]
+43210 1 io_out_0_1_bits_wflags
+43211 1 io_out_0_1_bits_exceptionVec_2
+43212 1 io_out_0_1_bits_debugInfo_eliminatedMove
+43213 64 io_out_0_1_bits_debugInfo_renameTime [63:0]
+43214 64 io_out_0_1_bits_debugInfo_dispatchTime [63:0]
+43215 64 io_out_0_1_bits_debugInfo_enqRsTime [63:0]
+43216 64 io_out_0_1_bits_debugInfo_selectTime [63:0]
+43217 64 io_out_0_1_bits_debugInfo_issueTime [63:0]
+257204 64 io_out_0_1_bits_debugInfo_writebackTime [63:0]
+43218 64 io_out_0_1_bits_debugInfo_runahead_checkpoint_id [63:0]
+43219 64 io_out_0_1_bits_debugInfo_tlbFirstReqTime [63:0]
+43220 64 io_out_0_1_bits_debugInfo_tlbRespTime [63:0]
+43221 56 io_out_0_1_bits_debug_seqNum_seqNum [55:0]
+43222 8 io_out_0_1_bits_debug_seqNum_uopIdx [7:0]
+43223 1 io_out_0_0_valid
+43224 128 io_out_0_0_bits_data_0 [127:0]
+43224 128 io_out_0_0_bits_data_1 [127:0]
+43224 128 io_out_0_0_bits_data_2 [127:0]
+43225 7 io_out_0_0_bits_pdest [6:0]
+43226 1 io_out_0_0_bits_robIdx_flag
+43227 8 io_out_0_0_bits_robIdx_value [7:0]
+43228 1 io_out_0_0_bits_vecWen
+43229 1 io_out_0_0_bits_v0Wen
+43230 5 io_out_0_0_bits_fflags [4:0]
+43231 1 io_out_0_0_bits_wflags
+43232 1 io_out_0_0_bits_vxsat
+43233 1 io_out_0_0_bits_exceptionVec_2
+43234 1 io_out_0_0_bits_debugInfo_eliminatedMove
+43235 64 io_out_0_0_bits_debugInfo_renameTime [63:0]
+43236 64 io_out_0_0_bits_debugInfo_dispatchTime [63:0]
+43237 64 io_out_0_0_bits_debugInfo_enqRsTime [63:0]
+43238 64 io_out_0_0_bits_debugInfo_selectTime [63:0]
+43239 64 io_out_0_0_bits_debugInfo_issueTime [63:0]
+257205 64 io_out_0_0_bits_debugInfo_writebackTime [63:0]
+43240 64 io_out_0_0_bits_debugInfo_runahead_checkpoint_id [63:0]
+43241 64 io_out_0_0_bits_debugInfo_tlbFirstReqTime [63:0]
+43242 64 io_out_0_0_bits_debugInfo_tlbRespTime [63:0]
+43243 56 io_out_0_0_bits_debug_seqNum_seqNum [55:0]
+43244 8 io_out_0_0_bits_debug_seqNum_uopIdx [7:0]
+107837 3 io_frm [2:0]
+133531 2 io_vxrm [1:0]
+257206 1 io_vtype_valid
+257207 1 io_vtype_bits_illegal
+257208 1 io_vtype_bits_vma
+257209 1 io_vtype_bits_vta
+257210 2 io_vtype_bits_vsew [1:0]
+257211 3 io_vtype_bits_vlmul [2:0]
+43099 1 io_vlIsZero
+43100 1 io_vlIsVlmax
+3519 1 cg_bore_cgen
+3519 1 cg_bore_1_cgen
+3519 1 cg_bore_2_cgen
+3519 1 cg_bore_3_cgen
+3519 1 cg_bore_4_cgen
+3519 1 cg_bore_5_cgen
+3519 1 cg_bore_6_cgen
+3519 1 cg_bore_7_cgen
+3519 1 cg_bore_8_cgen
+3519 1 cg_bore_9_cgen
+3519 1 cg_bore_10_cgen
+3519 1 cg_bore_11_cgen
+3519 1 cg_bore_12_cgen
+257212 3 exus_io_frm_REG [2:0]
+257213 3 exus_io_frm_REG_1 [2:0]
+257214 3 exus_io_frm_REG_2 [2:0]
+257215 3 exus_io_frm_REG_3 [2:0]
+257216 3 exus_io_frm_REG_4 [2:0]

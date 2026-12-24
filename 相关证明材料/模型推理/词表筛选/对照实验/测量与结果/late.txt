@@ -1,0 +1,24 @@
+built {'seconds': 15.891, 'peak_kib': 469588}
+validation 0 {'seconds': 17.578, 'peak_kib': 469588}
+validation 128 {'seconds': 29.297, 'peak_kib': 469588}
+288-448-s4-staged 2111581 3398370 52.5556
+256-384-512-s4-staged 2148346 3358220 49.2434
+256-448-s4-online 1975679 3275408 51.602
+256-384-512-s4-online 1885956 3112460 48.8048
+unseen 0 {'seconds': 40.719, 'peak_kib': 469588}
+unseen 128 {'seconds': 48.672, 'peak_kib': 469588}
+unseen 256 {'seconds': 57.453, 'peak_kib': 469588}
+unseen 384 {'seconds': 66.11, 'peak_kib': 469588}
+unseen 512 {'seconds': 73.047, 'peak_kib': 469588}
+unseen 640 {'seconds': 79.953, 'peak_kib': 469588}
+unseen 768 {'seconds': 86.953, 'peak_kib': 469588}
+unseen 896 {'seconds': 94.0, 'peak_kib': 469588}
+288-448-s4-staged 2102191 3468704 52.3102
+256-384-512-s4-staged 2135394 3939152 48.8954
+256-448-s4-online 1966579 4501712 51.3525
+256-384-512-s4-online 1878754 3347832 48.6117
+256-384-s1-staged 2167881 7202486 52.1832
+256-384-s4-staged 2122735 7202624 51.1237
+256-512-s4-staged 2155822 3619760 53.8653
+256-512-s4-online 2018272 3195160 53.4413
+{'seconds': 100.36, 'peak_kib': 469588}

@@ -1,0 +1,5 @@
+variant,image,dump_address,ok_pc,nemu_instructions,token_ids
+greedy,greedy.bin,0x80020c40,0x800000d4,70165677,"9038,2501,263,931,29892"
+full-draft,full-draft.bin,0x800a0da8,0x800000d4,73567412,"9038,2501,263,931,29892"
+fixed-shortlist,fixed-shortlist.bin,0x800a1140,0x80000124,75189878,"9038,2501,263,931,29892"
+adaptive-shortlist,adaptive-shortlist.bin,0x800a1200,0x80000124,59136861,"9038,2501,263,931,29892"

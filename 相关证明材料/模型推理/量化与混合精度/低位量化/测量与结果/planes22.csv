@@ -1,0 +1,3 @@
+mode,rows,matched,weights,table,lookup_values,scale_ops,table_loads,table_bytes,vector_gathers,build_with_start,projection_with_check,instructions,image
+planes22,864,864,163296,2304,311040,7776,3888,124416,19440,3617,236063,239680,175168
+planes22-ahead,864,864,163296,2304,311040,7776,3888,124416,19440,3617,238493,242110,175168

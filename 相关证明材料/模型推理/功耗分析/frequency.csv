@@ -1,0 +1,7 @@
+reference,variant,before,after,saved,required_freq_pct,time_change_pct_if_1pct_slower
+original,dual,63503,63458,45,99.929137,0.93852
+original,late_wakeup_dual_simple_decode,63503,53858,9645,84.811741,-14.33157
+original,wakeup,63503,63035,468,99.263027,0.26568
+original,wakeup_dual,63503,62832,671,98.943357,-0.05722
+original,wakeup_dual_simple_decode,63503,54191,9312,85.336126,-13.80189
+wakeup_dual_simple_decode,late_wakeup_dual_simple_decode,54191,53858,333,99.385507,0.3894

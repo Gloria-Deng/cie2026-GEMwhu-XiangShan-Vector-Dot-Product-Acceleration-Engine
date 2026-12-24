@@ -1,0 +1,7 @@
+arch,task,option,requests,positions,ranked,mask,valid_min,valid_max,valid_mean,checked,missed,mean_exact,read_pct,more,cpu_ms,ref_ms
+pythia-u5,answer,auto,6,18,46,18,1,5,3.33,906624,17,3.33,0.0066,0,6.6647,38.5752
+pythia-u5,answer,mask,6,18,46,18,1,5,3.33,905472,17,3.33,0.0066,0,7.9577,48.971
+pythia-u5,answer,index,6,18,46,0,1,5,3.33,604726,17,39768.61,126.0913,14,64.8566,49.2571
+pythia-u5,record,auto,6,18,82,16,2,50012,5572.89,806126,18,580.83,5.442,0,7.5958,43.8213
+pythia-u5,record,mask,6,18,82,18,2,50012,5572.89,905472,18,5572.89,11.0784,0,10.7795,41.9268
+pythia-u5,record,index,6,18,82,0,2,50012,5572.89,431099,18,36104.0,117.8711,14,39.9539,40.4478

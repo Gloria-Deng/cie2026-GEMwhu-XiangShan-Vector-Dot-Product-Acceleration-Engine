@@ -1,0 +1,7 @@
+127.0.0.1 - - [13/Dec/2026 11:57:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 11:57:03] "POST /report HTTP/1.1" 204 -
+Traceback (most recent call last):
+  File "D:\Desktop\全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道\决赛研究\19\demo.py", line 84, in <module>
+    if s not in line: raise ValueError(line)
+                      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 首选 合并相同行 · 椭球上界　35,414,467 条指令　备选 合并相同行 · 公共方向上界

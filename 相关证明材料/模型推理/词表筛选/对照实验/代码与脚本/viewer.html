@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精确选词 · 五位筛选</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#133730;background:#f3f3ec;font:17px/1.55 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1360px;padding:24px 4vw 40px;margin:auto}header,.line,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{font:bold 16px Arial;color:#216959;letter-spacing:2px}h1{font-size:clamp(27px,3vw,43px);margin:15px 0 2px;letter-spacing:-1px}a{color:inherit;letter-spacing:0}p{margin:4px 0 15px}
+nav{padding:13px 0;border-block:1px solid #bbcbc3}select,button{padding:7px 10px;border:1px solid #93aea4;border-radius:7px;font:inherit;color:inherit;background:white;cursor:pointer}label{white-space:nowrap}button{background:#154f43;color:#fff}
+section{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;margin-top:20px}
+article{background:white;padding:20px 24px;border-radius:16px;box-shadow:0 3px 8px #13373007;min-width:0}
+h2{font-size:22px;margin:0 0 10px}small{font-size:15px;color:#41615b}strong{font:700 34px Arial;color:#126b55}#cost{margin:12px 0}.track{height:25px;border-radius:5px;background:#edf2ef;display:flex;overflow:hidden;margin:6px 0 12px}
+i{display:block;background:#197562}i+i{background:#eda553}.base{background:#849b98}#chart{display:flex;align-items:end;gap:1px;height:154px;margin:7px 0 3px;border-bottom:1px solid #abc3bb;background:repeating-linear-gradient(to bottom,#e7ede8 0 1px,transparent 1px 33.33%)}#chart span{flex:1;background:#287e6d;min-height:2px}#chart .sel{background:#c05126}input{width:100%;accent-color:#146654}#point{font-weight:bold}footer{padding:13px 0;color:#41615b;font-size:15px}b{color:#9a4b1f}
+@media(max-width:900px){section{grid-template-columns:1fr}article{padding:16px}nav{justify-content:flex-start}}
+</style>
+<main><header>GEMWHU　/　SMOLLM2-135M<a href="../决赛演示/现场演示.html">返回现场演示</a></header>
+<h1>多读一位，能少算多少行？</h1>
+<p>每步在 49,152 个词中选出最高分。先精算一组四行，再补算所有可能打平或胜出的组。</p>
+<nav>
+<label>输入 <select id="dataset"><option value="smol-extra">新文本 · 96 处</option><option value="smol">首批 · 176 处</option></select></label>
+<label>先读 <select id="bits"><option>4</option><option selected>5</option><option>6</option></select> 位</label>
+<label>首组 <select id="seed"><option value="mid">最高中值</option><option value="upper">最高上界</option></select></label>
+<label>上界 <select id="bound"><option value="tight">整数修正</option><option value="rounded">向上取整</option></select></label>
+<button id="old">原四位方案</button><button id="best">五位方案</button></nav>
+<section><article>
+<div class="line"><h2>每个位置要补算多少行</h2><small>纵轴为对数刻度</small></div>
+<div class="line"><div>平均 <strong id="mean"></strong> 行</div><div id="hit"></div></div>
+<div id="chart"></div><input aria-label="选择输入位置" id="at" type="range" min="0" value="0">
+<div id="point"></div><small id="detail"></small>
+</article><article>
+<h2>预计读取量占完整 Q8 的比例</h2><div class="line"><strong id="ratio"></strong><span id="worse"></span></div>
+<div id="cost"></div><div class="track"><i id="head"></i><i id="tail"></i></div>
+完整 Q8　30,081,024 字节<div class="track"><i class="base" id="base"></i></div>
+<small>绿色为全部高位和比例，橙色为候选行完整重读。只计数据字节，未计缓存行和临时数组。</small>
+</article></section>
+<section style="margin-top:14px"><article><h2>五位方案实测 · AVX2 单线程</h2><div id="host"></div><small>固定使用中值首组和整数修正。各位置计时五次取中位数，再对全部位置取中位数。</small></article>
+<article><h2>五位方案实测 · RISC-V</h2><div id="rv"></div><small>仅取新文本三个位置，使用十六项累加和向量恢复。这里比较 NEMU 指令数。</small></article></section>
+<footer>词号和最高分均与相同输入的完整 Q8 一致。词表总容量不变。移动滑块查看每次补算的代价。</footer></main>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id),fmt=n=>n.toLocaleString("en-US",{maximumFractionDigits:2});
+function median(a){a.sort((x,y)=>x-y);return (a[(a.length>>1)-1]+a[a.length>>1])/2}
+function update(){
+ const d=data[el("dataset").value],bits=+el("bits").value;
+ const r=d.groups[bits+el("bound").value+el("seed").value],n=r.length;
+ const a=r.reduce((s,p)=>s+p[0],0)/n,h=(4*bits+2)/34,t=a/49152,m=Math.max(1,h+t);
+ el("mean").textContent=fmt(a);el("hit").textContent="首组含正确词　"+r.reduce((s,p)=>s+p[1],0)+" / "+n;
+ el("ratio").textContent=((h+t)*100).toFixed(2)+"%";
+ el("worse").textContent=r.filter(p=>h+p[0]/49152>1).length+" 处超过完整读取";
+ el("head").style.width=100*h/m+"%";el("tail").style.width=100*t/m+"%";el("base").style.width=100/m+"%";
+ el("cost").textContent="高位和比例 "+(100*h).toFixed(2)+"%　重读 "+(100*t).toFixed(2)+"%";
+ el("at").max=n-1;const i=+el("at").value,p=d.cases[i];
+ el("chart").innerHTML=r.map(([k],j)=>'<span class="'+(j===i?'sel':'')+'" style="height:'+100*Math.log2(k)/Math.log2(49152)+'%" title="'+k+' 行"></span>').join("");
+ el("point").textContent="第 "+(i+1)+" 处　补算 "+fmt(r[i][0])+" 行　"+(r[i][1]?"首组选中":"补算后找到");
+ el("detail").textContent=(+p[0]<3?"生成样例 ":"文档 ")+p[0]+"　上下文 "+p[1]+"　最终词号 "+p[2];
+ const x=median(d.cases.map(p=>p[3])),y=median(d.cases.map(p=>p[4]));
+ el("host").innerHTML="完整 Q8 "+(x/1000).toFixed(3)+" → 五位 "+(y/1000).toFixed(3)+" ms　<b>减少 "+(100*(1-y/x)).toFixed(2)+"%</b>";
+ const rv=data.rv.slice(3);el("rv").textContent="完整 "+fmt(Math.round(data.rv[0]/1e4))+" 万，五位 "+fmt(Math.round(Math.min(...rv)/1e4))+" 至 "+fmt(Math.round(Math.max(...rv)/1e4))+" 万条";
+}
+for(const id of ["dataset","bits","seed","bound","at"])el(id).oninput=update;
+function preset(b,s,u){el("bits").value=b;el("seed").value=s;el("bound").value=u;update()}
+el("old").onclick=()=>preset(4,"upper","rounded");el("best").onclick=()=>preset(5,"mid","tight");update();
+</script></html>

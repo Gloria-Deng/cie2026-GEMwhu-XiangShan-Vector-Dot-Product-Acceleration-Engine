@@ -1,0 +1,105 @@
+[1/5] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/riscv/quants.c.o
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:199:25: warning: declaration shadows a local variable [-Wshadow]
+  199 |             for (size_t k = 16; k < vl; k += 16) {
+      |                         ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:122:87: note: previous declaration is here
+  122 | void quantize_row_q8_K(const float * GGML_RESTRICT x, void * GGML_RESTRICT y, int64_t k) {
+      |                                                                                       ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:731:13: warning: unused variable 'temp_01' [-Wunused-variable]
+  731 |     uint8_t temp_01[32] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      |             ^~~~~~~
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:716:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl128' [-Wmissing-prototypes]
+  716 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:716:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  716 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:884:13: warning: unused variable 'atmp' [-Wunused-variable]
+  884 |     uint8_t atmp[16];
+      |             ^~~~
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:871:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl256' [-Wmissing-prototypes]
+  871 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:871:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  871 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1149:14: warning: unused variable 'aux' [-Wunused-variable]
+ 1149 |     uint32_t aux[3];
+      |              ^~~
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1131:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl128' [-Wmissing-prototypes]
+ 1131 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1131:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1131 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1281:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl256' [-Wmissing-prototypes]
+ 1281 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1281:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1281 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1394:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl512' [-Wmissing-prototypes]
+ 1394 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1394:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1394 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1512:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl1024' [-Wmissing-prototypes]
+ 1512 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:1512:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1512 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:4336:13: warning: extension used [-Wlanguage-extension-token]
+ 4336 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:4341:13: warning: extension used [-Wlanguage-extension-token]
+ 4341 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:4414:13: warning: extension used [-Wlanguage-extension-token]
+ 4414 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:4421:13: warning: extension used [-Wlanguage-extension-token]
+ 4421 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:5186:13: warning: extension used [-Wlanguage-extension-token]
+ 5186 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:5192:13: warning: extension used [-Wlanguage-extension-token]
+ 5192 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6359:27: warning: declaration shadows a local variable [-Wshadow]
+ 6359 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py0, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6324:170: note: previous declaration is here
+ 6324 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6370:27: warning: declaration shadows a local variable [-Wshadow]
+ 6370 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py1, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6324:170: note: previous declaration is here
+ 6324 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6380:27: warning: declaration shadows a local variable [-Wshadow]
+ 6380 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py2, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6324:170: note: previous declaration is here
+ 6324 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6389:27: warning: declaration shadows a local variable [-Wshadow]
+ 6389 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py3, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-shared/quants-explicit.c:6324:170: note: previous declaration is here
+ 6324 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+20 warnings generated.
+[2/5] Linking CXX shared library bin/libggml-cpu.so.1.0.0
+[3/5] Creating library symlink bin/libggml-cpu.so.1 bin/libggml-cpu.so
+[4/5] Linking CXX shared library bin/libggml.so.1.0.0
+[5/5] Creating library symlink bin/libggml.so.1 bin/libggml.so

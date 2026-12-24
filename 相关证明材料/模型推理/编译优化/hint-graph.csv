@@ -1,0 +1,7 @@
+version,vlen,rows,cols,inputs,matching
+rv-hint,128,67,288,3,201
+rv-hint,128,32000,288,3,96000
+rv-hint,256,67,288,3,201
+rv-hint,256,32000,288,3,96000
+rv-hint,512,67,288,3,201
+rv-hint,512,32000,288,3,96000

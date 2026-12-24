@@ -1,0 +1,9 @@
+0 {'seconds': 1.906, 'peak_kib': 245704}
+128 {'seconds': 11.265, 'peak_kib': 262332}
+256 {'seconds': 20.0, 'peak_kib': 267072}
+384 {'seconds': 28.547, 'peak_kib': 271816}
+512 {'seconds': 37.593, 'peak_kib': 276696}
+640 {'seconds': 45.64, 'peak_kib': 281448}
+768 {'seconds': 53.453, 'peak_kib': 286196}
+896 {'seconds': 61.64, 'peak_kib': 290884}
+{'source': 'clients', 'width': 4, 'batches': 256, 'positions': 1024, 'separate': np.int64(21972530528), 'shared_first': np.int64(12006864224), 'shared_all': np.int64(7013437024), 'first_saved_pct': np.float64(45.3551), 'all_saved_pct': np.float64(68.0809), 'second_saved_pct': np.float64(67.3346), 'third_saved_pct': np.float64(64.9791), 'exact_saved_pct': np.float64(24.8361), 'rv_vs_host': 0, 'seconds': 69.672, 'peak_kib': 295044}

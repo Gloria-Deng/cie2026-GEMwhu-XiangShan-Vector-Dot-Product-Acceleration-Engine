@@ -1,0 +1,5 @@
+fullwide-124
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000024
+Core-0 instrCnt = 3,696,074, cycleCnt = 2,121,943, IPC = 1.741835
+resource 14793.28 172800

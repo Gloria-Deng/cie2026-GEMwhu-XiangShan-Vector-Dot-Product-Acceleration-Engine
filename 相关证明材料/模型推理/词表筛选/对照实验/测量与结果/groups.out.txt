@@ -1,0 +1,6 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-text.elf has a LOAD segment with RWX permissions
+prefix160-merge2-chain4-packet {'name': 'prefix-text', 'positions': 128, 'checked_bytes': 1536, 'rows': 59936, 'directions': 40960, 'instructions': '25904414', 'stack': '1040', 'ok_pc': '0x0000000080000020', 'seconds': 10.545}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-generate.elf has a LOAD segment with RWX permissions
+prefix160-merge2-chain4-packet {'name': 'prefix-generate', 'positions': 89, 'checked_bytes': 1068, 'rows': 33344, 'directions': 28480, 'instructions': '16914031', 'stack': '1040', 'ok_pc': '0x0000000080000020', 'seconds': 7.191}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-embedding.elf has a LOAD segment with RWX permissions
+prefix160-merge2-chain4-packet {'name': 'prefix-embedding', 'positions': 7, 'checked_bytes': 84, 'rows': 65184, 'directions': 2240, 'instructions': '4535546', 'stack': '1040', 'ok_pc': '0x0000000080000020', 'seconds': 2.252}

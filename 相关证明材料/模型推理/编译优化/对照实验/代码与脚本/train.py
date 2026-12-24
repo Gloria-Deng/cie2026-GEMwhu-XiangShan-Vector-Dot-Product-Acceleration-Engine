@@ -1,0 +1,158 @@
+"""Prepare dual Q8 bounds in row blocks and place their codes directly in the final file."""
+from pathlib import Path
+import argparse,os,sys,time,struct,zlib
+os.environ.setdefault("OPENBLAS_NUM_THREADS","1")
+import numpy as np
+import gguf
+widths=(256,384,512)
+def decode(x):
+    return (x[0][:,:,None]*x[1]).reshape(len(x[0]),-1).astype("f8")
+
+def norms(w):
+    return np.einsum("ij,ij->i",w,w)
+
+def half_up(a):
+    return np.nextafter(a.astype("f2"),np.float16(np.inf)).astype("f8")
+
+def pack(c):
+    t=c.T.reshape(-1,18,32)
+    d=half_up(np.max(np.abs(t),axis=2)/127)
+    q=np.clip(np.rint(t/d[:,:,None]),-127,127).astype("f4")
+    matrix=(d[:,:,None]*q).reshape(576,576).T
+    return matrix,(d.astype("f4"),q)
+
+def blocks(w,raw):
+    d,q=w;dx,z=raw
+    y=np.zeros((len(z),len(d)),"f4")
+    for k in range(18):
+        dot=np.ascontiguousarray(z[:,k])@np.ascontiguousarray(q[:,k]).T
+        y+=dot*(dx[:,k,None]*d[None,:,k])
+    return y
+
+def rotate(c,size,seed=17):
+    out=c.copy()
+    rng=np.random.default_rng(seed)
+    for start,end in ((0,256),(256,384),(384,512)):
+        width=min(size,end-start)
+        h=np.ones((1,1))
+        while len(h)<width:h=np.block([[h,h],[h,-h]])
+        h/=np.sqrt(width)
+        for i in range(start,end,width):
+            sign=rng.choice([-1.,1.],size=width)
+            out[:,i:i+width]=(c[:,i:i+width]*sign)@h
+    return out
+
+def decode_blocks(a):
+    blocks=a.reshape(-1,18,34)
+    d=blocks[:,:,:2].copy().view("<f2")[:,:,0].astype("<f4")
+    return d,blocks[:,:,2:].view("i1").astype("<f4")
+
+def parts(data):
+    for i in range(0,len(data),1024):
+        sl=slice(i,min(len(data),i+1024))
+        yield sl,decode_blocks(data[sl])
+def coordinates(w,t,ridge):
+    a=np.zeros((576,576))
+    b=np.zeros_like(a)
+    for sl,v in parts(w):
+        x=decode(v)
+        a+=x.T@x
+    for sl,v in parts(t):
+        x=decode(v)
+        x/=np.sqrt(norms(x))[:,None]
+        b+=x.T@x
+    a/=len(w);b/=len(t)
+    a/=np.trace(a);b/=np.trace(b)
+    shrink=ridge*np.eye(576)/576
+    d,u=np.linalg.eigh(a+shrink)
+    h=(u*np.sqrt(d))@u.T
+    values,v=np.linalg.eigh(h@(b+shrink)@h)
+    return ((h@v)*np.power(values,-.25))[:,::-1]
+def query_norms(tr,t):
+    summary=np.zeros((3,3))
+    for sl,raw in parts(t):
+        z=blocks(tr,raw).astype("f8")
+        z/=np.linalg.norm(z,axis=1,keepdims=True)
+        d=half_up(np.max(np.abs(z[:,:512]),axis=1)/127)
+        q=np.rint(z[:,:512]/d[:,None])
+        for j,k in enumerate(widths):
+            summary[j]+=[norms(z[:,:k]).sum(),norms(z[:,k:]).sum(),norms(z[:,:k]-q[:,:k]*d[:,None]).sum()]
+    return summary/len(t)
+def fit_rows(w,mat,tr,query,out):
+    inv=np.linalg.inv(mat)
+    size=len(w)
+    stats=np.empty((3,3,size))
+    s=np.empty(size,dtype="<f4")
+    correction=np.empty((3,size),dtype="<i4")
+    meta=[]
+    offset=80+576*612
+    for lo,hi in zip((0,256,384),widths):
+        meta.append(offset)
+        offset+=size*(12+hi-lo)
+    high=dist=maxw=0.
+    for sl,raw in parts(w):
+        x=decode(raw)
+        r=(x@inv.T).astype("f4").astype("f8")
+        rr=norms(r)
+        high=max(high,np.sqrt(rr.max()))
+        maxw=max(maxw,np.sqrt(norms(x).max()))
+        dist=max(dist,np.sqrt(norms(x-r@mat.T)).max())
+        sc=half_up(np.max(np.abs(r[:,:512]),axis=1)/127)
+        s[sl]=sc
+        code=np.rint(r[:,:512]/sc[:,None]).astype("i1")
+        for j,(lo,hi) in enumerate(zip((0,256,384),widths)):
+            stripe=np.ascontiguousarray(code[:,lo:hi])
+            correction[j,sl]=-128*stripe.sum(axis=1,dtype="i4")
+            out.seek(meta[j]+size*12+sl.start*(hi-lo))
+            stripe.tofile(out)
+            prefix=r[:,:hi]
+            wq=code[:,:hi]*sc[:,None]
+            stats[j,:,sl]=norms(prefix-wq),norms(wq),rr-norms(prefix)
+    params=[2.e-6*(maxw+np.linalg.norm(mat)*high)+dist+1.e-9,3.e-6*high]
+    for j in range(3):
+        ew,pw,tail=stats[j]
+        qfull,qtail,qerror=query[j]
+        a=np.sqrt(qfull/ew.mean()*tail.mean()/qtail)
+        b=np.sqrt(qerror/pw.mean()*tail.mean()/qtail)
+        params.extend([a,b])
+        r=half_up(np.sqrt(tail+a*ew+b*pw))
+        data=np.empty((size//4,3,4),"<f4")
+        data[:,0]=s.reshape(-1,4)
+        data[:,1]=r.reshape(-1,4)
+        data.view("<i4")[:,2]=correction[j].reshape(-1,4)
+        out.seek(meta[j])
+        data.tofile(out)
+    out.seek(0)
+    out.write(struct.pack("<8sII",b"GEMwhu3",zlib.crc32(w),576))
+    np.asarray(params,"<f8").tofile(out)
+    basis=np.empty((576,18,34),"u1")
+    basis[:,:,:2].view("<f2")[:,:,0]=tr[0]
+    basis[:,:,2:].view("i1")[:]=tr[1]
+    basis.tofile(out)
+def export(model,database,regularization,rotated=True):
+    reader=gguf.GGUFReader(model)
+    names={t.name:t for t in reader.tensors}
+    tensor=names.get("output.weight",names["token_embd.weight"])
+    if tensor.tensor_type!=gguf.GGMLQuantizationType.Q8_0 or tuple(tensor.shape)!=(576,49152):
+        raise ValueError("expected a 49152 by 576 Q8_0 output")
+    w=tensor.data.reshape(49152,612)
+    t=np.memmap(database,mode="r",dtype="u1").reshape(-1,612)
+    c=coordinates(w,t,regularization)
+    if rotated:c=rotate(c,256)
+    mat,tr=pack(c)
+    q=query_norms(tr,t)
+    path=Path(str(model)+".dual")
+    with path.open("wb") as f:fit_rows(w,mat,tr,q,f)
+    print(path,path.stat().st_size)
+if __name__=="__main__":
+    parser=argparse.ArgumentParser()
+    parser.add_argument("model",type=Path)
+    parser.add_argument("calibration",type=Path)
+    parser.add_argument("--regularization",type=float)
+    parser.add_argument("--no-rotate",action="store_true")
+    args=parser.parse_args()
+    start=time.perf_counter()
+    ridge=args.regularization
+    if ridge is None:ridge=.2 if args.calibration.stat().st_size<576*612 else .01
+    export(args.model,args.calibration,ridge,not args.no_rotate)
+    print(f"elapsed={time.perf_counter()-start:.3f}")

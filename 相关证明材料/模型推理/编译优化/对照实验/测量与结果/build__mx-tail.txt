@@ -1,0 +1,136 @@
+[1/29] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[2/29] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[3/29] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[4/29] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[5/29] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[6/29] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[7/29] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[8/29] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[9/29] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[10/29] Linking CXX shared library bin/libggml-base.so.1.0.0
+[11/29] Creating library symlink bin/libggml-base.so.1 bin/libggml-base.so
+[12/29] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[13/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[14/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[15/29] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[16/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[17/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[18/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[19/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[20/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[21/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[22/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[23/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+/mnt/e/codexproject/gemwhu-final23/clean/ggml/src/ggml-cpu/vec.cpp:93:42: warning: variable 'vsum' is uninitialized when used here [-Wuninitialized]
+   93 |         vsum = __riscv_vfmv_v_f_f32m8_tu(vsum, 0.0f, vl);
+      |                                          ^~~~
+/mnt/e/codexproject/gemwhu-final23/clean/ggml/src/ggml-cpu/vec.cpp:90:9: note: variable 'vsum' is declared here
+   90 |         vfloat32m8_t vsum;
+      |         ^
+1 warning generated.
+[24/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[25/29] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/riscv/quants.c.o
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:199:25: warning: declaration shadows a local variable [-Wshadow]
+  199 |             for (size_t k = 16; k < vl; k += 16) {
+      |                         ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:122:87: note: previous declaration is here
+  122 | void quantize_row_q8_K(const float * GGML_RESTRICT x, void * GGML_RESTRICT y, int64_t k) {
+      |                                                                                       ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:707:13: warning: unused variable 'temp_01' [-Wunused-variable]
+  707 |     uint8_t temp_01[32] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+      |             ^~~~~~~
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:692:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl128' [-Wmissing-prototypes]
+  692 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:692:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  692 | void ggml_vec_dot_q2_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:860:13: warning: unused variable 'atmp' [-Wunused-variable]
+  860 |     uint8_t atmp[16];
+      |             ^~~~
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:847:6: warning: no previous prototype for function 'ggml_vec_dot_q2_K_q8_K_vl256' [-Wmissing-prototypes]
+  847 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:847:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  847 | void ggml_vec_dot_q2_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1125:14: warning: unused variable 'aux' [-Wunused-variable]
+ 1125 |     uint32_t aux[3];
+      |              ^~~
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1107:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl128' [-Wmissing-prototypes]
+ 1107 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1107:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1107 | void ggml_vec_dot_q3_K_q8_K_vl128(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1257:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl256' [-Wmissing-prototypes]
+ 1257 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1257:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1257 | void ggml_vec_dot_q3_K_q8_K_vl256(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1370:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl512' [-Wmissing-prototypes]
+ 1370 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1370:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1370 | void ggml_vec_dot_q3_K_q8_K_vl512(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1488:6: warning: no previous prototype for function 'ggml_vec_dot_q3_K_q8_K_vl1024' [-Wmissing-prototypes]
+ 1488 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |      ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:1488:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+ 1488 | void ggml_vec_dot_q3_K_q8_K_vl1024(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      | ^
+      | static 
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:4312:13: warning: extension used [-Wlanguage-extension-token]
+ 4312 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:4317:13: warning: extension used [-Wlanguage-extension-token]
+ 4317 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:4390:13: warning: extension used [-Wlanguage-extension-token]
+ 4390 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:4397:13: warning: extension used [-Wlanguage-extension-token]
+ 4397 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:5162:13: warning: extension used [-Wlanguage-extension-token]
+ 5162 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:5168:13: warning: extension used [-Wlanguage-extension-token]
+ 5168 |             asm volatile("" ::: "memory");
+      |             ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6335:27: warning: declaration shadows a local variable [-Wshadow]
+ 6335 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py0, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6346:27: warning: declaration shadows a local variable [-Wshadow]
+ 6346 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py1, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6356:27: warning: declaration shadows a local variable [-Wshadow]
+ 6356 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py2, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6365:27: warning: declaration shadows a local variable [-Wshadow]
+ 6365 |                 vint8m2_t vy = __riscv_vle8_v_i8m2(py3, vl);
+      |                           ^
+/mnt/e/codexproject/gemwhu-final23/rv-mx-fixed/quants-explicit.c:6300:170: note: previous declaration is here
+ 6300 | static NOINLINE void ggml_vec_dot_tq2_0_q8_K_vl128(const int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+      |                                                                                                                                                                          ^
+20 warnings generated.
+[26/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/riscv/repack.cpp.o
+[27/29] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[28/29] Linking CXX shared library bin/libggml-cpu.so.1.0.0
+[29/29] Creating library symlink bin/libggml-cpu.so.1 bin/libggml-cpu.so

@@ -1,0 +1,5 @@
+name,blocks,codes,expanded,packed,minimum,maximum
+blk.2.attn_k.weight,2592,82944,88128,44064,119,124
+blk.2.attn_output.weight,2592,82944,88128,44064,119,122
+blk.2.attn_q.weight,2592,82944,88128,44064,120,123
+blk.2.attn_v.weight,2592,82944,88128,44064,119,121

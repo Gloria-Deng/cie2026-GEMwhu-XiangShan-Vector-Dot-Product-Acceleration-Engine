@@ -1,0 +1,2 @@
+method,case,prompt,generated,tokens,kv_bytes,last_score,last_bits,min_slack,exact_rows,shifts,vdot_sites,ram,nemu,pc,seconds,instructions,cycles,core_seconds,peak_kib
+tile-vdot8,once,2,1,2501,27648,25.30536460876465,1103786339,1.0016889572143555,4,-64,256,14528208,7964970,0x80000038,5.05,7964976,6680515,46833.18,184320

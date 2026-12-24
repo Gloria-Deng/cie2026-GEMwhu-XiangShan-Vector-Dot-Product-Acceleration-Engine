@@ -1,0 +1,2 @@
+model,group,label,repeat,order,k,inputs,outputs,tokens,plain_logits,plain_first_us,plain_decode_us,plain_first_wall_us,plain_decode_wall_us,plain_request_wall_us,dual_logits,dual_first_us,dual_decode_us,dual_first_wall_us,dual_decode_wall_us,dual_request_wall_us,last_logits,last_first_us,last_decode_us,last_first_wall_us,last_decode_wall_us,last_request_wall_us
+qwen,short,q1,0,plain-dual-last,1,24,1,1,1,326554.760,12.319,341012.071,11.158,347491.473,0,316055.762,5.088,322035.270,2.183,322485.169,0,278517.999,17.605,283237.987,5.345,283493.784

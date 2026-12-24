@@ -1,0 +1,27 @@
+tokenizer.json 711396
+onnx/model.onnx 133093490
+['input_ids', 'attention_mask', 'token_type_ids'] [('last_hidden_state', ['batch_size', 'sequence_length', 384])] 12.5
+queries 0 876 0.03
+queries 64 876 1.76
+queries 128 876 3.39
+queries 192 876 4.95
+queries 256 876 6.47
+queries 320 876 8.06
+queries 384 876 9.51
+queries 448 876 11.01
+queries 512 876 12.47
+queries 576 876 14.0
+queries 640 876 15.56
+queries 704 876 17.14
+queries 768 876 18.53
+queries 832 876 19.98
+{'part': 'queries', 'rows': 876, 'dim': 384, 'tokens': 11936, 'batch': 1, 'threads': 2, 'seconds': 20.921, 'median_batch_ms': 31.0, 'p95_batch_ms': 32.0, 'peak_kib': 376356}
+corpus 0 32176 0.5
+corpus 4096 32176 37.88
+corpus 8192 32176 82.2
+corpus 12288 32176 132.66
+corpus 16384 32176 187.44
+corpus 20480 32176 246.38
+corpus 24576 32176 312.39
+corpus 28672 32176 387.17
+{'part': 'corpus', 'rows': 32176, 'dim': 384, 'tokens': 444355, 'batch': 64, 'threads': 2, 'seconds': 467.25, 'median_batch_ms': 875.0, 'p95_batch_ms': 1531.0, 'peak_kib': 711140}

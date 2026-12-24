@@ -1,0 +1,3 @@
+kind,gguf,weights,blocks,tensors
+attn2-raw,16703008,15975936,15960960,56
+attn2-tuned,16703008,15975936,15960960,56

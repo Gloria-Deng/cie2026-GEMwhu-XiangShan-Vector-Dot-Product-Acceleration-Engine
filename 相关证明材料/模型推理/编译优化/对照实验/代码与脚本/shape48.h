@@ -1,0 +1,1 @@
+enum { ROWS=19, BLOCKS=3, STEPS=2 };

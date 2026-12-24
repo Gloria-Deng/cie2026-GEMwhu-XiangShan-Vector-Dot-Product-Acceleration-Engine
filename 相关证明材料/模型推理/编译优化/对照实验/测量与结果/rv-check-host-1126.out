@@ -1,0 +1,21 @@
+host 0-openelm-center4 4.87 s 0 Matched 8 ranked tokens and FP32 scores. Rescored 6800 of 256000 rows.
+Matched 8 output tokens
+
+x86 text True ids True Once upon a time, there was a man named John.
+exact 6800 all 256000 top 8 usage 4.86 329796
+host 1-qwen-center4 27.13 s 0 Matched 3 ranked tokens and FP32 scores. Rescored 75 of 455808 rows.
+Matched 3 output tokens
+
+x86 text True ids True 42
+exact 75 all 455808 top 3 usage 29.20 799716
+host 2-openelm-rotate4 9.78 s 0 Matched 80 ranked tokens and FP32 scores. Rescored 5651 of 512000 rows.
+Matched 16 output tokens
+
+x86 text True ids True A small boat drifted toward the shore. The first person to see it was the young 
+exact 5651 all 512000 top 80 usage 9.75 336236
+host 3-qwen-rotate4 26.82 s 0 Matched 160 ranked tokens and FP32 scores. Rescored 83091 of 4861952 rows.
+Matched 32 output tokens
+
+x86 text True ids True 向量点积是一种向量运算，通常用于计算两个向量的内积。内积是一种向量空间中两个向量之间的内积
+exact 83091 all 4861952 top 160 usage 29.65 799976
+total host 68.64

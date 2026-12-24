@@ -1,0 +1,7 @@
+compact-overlap512-vdot8 old 0 virtual 48909 引脚，27709755 ns，4524240 ns 高电平，1809696 次翻转，1.003413 mW，27804.333908 nJ
+compact-overlap512-vdot8 old 1 virtual 48909 引脚，27709755 ns，4727910 ns 高电平，1891164 次翻转，1.024332 mW，28384.001228 nJ
+old 合计 56188.335136 nJ
+compact-overlap512-vdot8 foldtable 0 virtual 46988 引脚，27709755 ns，4524240 ns 高电平，1809696 次翻转，0.927056 mW，25688.496987 nJ
+compact-overlap512-vdot8 foldtable 1 virtual 46988 引脚，27709755 ns，4727910 ns 高电平，1891164 次翻转，0.944944 mW，26184.176704 nJ
+foldtable 合计 51872.673691 nJ
+15.89 139528

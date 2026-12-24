@@ -1,0 +1,3 @@
+job,name,state,start,end,elapsed_s,allocation_h,verified,instructions,cycles,peak_kib
+5104175_0,story2-shared,COMPLETED,2026-12-13T14:37:44,2026-12-13T22:08:39,27055,7.51528,1,3185340,3780616,315392
+5104175_1,story2-serial,COMPLETED,2026-12-13T16:17:46,2026-12-14T05:25:53,47287,13.13528,1,3465626,6287043,314880

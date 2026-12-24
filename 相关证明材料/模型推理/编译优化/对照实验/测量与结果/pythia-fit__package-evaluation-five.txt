@@ -1,0 +1,19 @@
+rss_kib=113448
+/mnt/e/codexproject/gemwhu-final23/package-evaluation-five/pythia.gguf.plans/pythia-u5.gguf.dual 13056404
+projection_ms=315.515
+rss_kib=124160
+{'arch': 'pythia-u5', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 13458820, 'limit': -1.0, 'target': 'read', 'pct': 30.73354}
+{'arch': 'pythia-u5', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 13458820, 'limit': -1.0, 'target': 'read', 'pct': 39.01545}
+{'arch': 'pythia-u5', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 13458820, 'limit': -1.0, 'target': 'read', 'pct': 48.17319}
+{'arch': 'pythia-u5', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 0, 'extra_bytes': 13307908, 'limit': -1.0, 'target': 'cpu', 'pct': 49.18419}
+{'arch': 'pythia-u5', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 13458820, 'limit': -1.0, 'target': 'cpu', 'pct': 68.61061}
+{'arch': 'pythia-u5', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 13458820, 'limit': -1.0, 'target': 'cpu', 'pct': 83.02015}
+/mnt/e/codexproject/gemwhu-final23/package-evaluation-five/pythia.gguf.plans/pythia-axis-u6.gguf.dual 15470996
+projection_ms=453.417
+rss_kib=127716
+{'arch': 'pythia-axis-u6', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15873412, 'limit': -1.0, 'target': 'read', 'pct': 33.54676}
+{'arch': 'pythia-axis-u6', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15873412, 'limit': -1.0, 'target': 'read', 'pct': 41.10192}
+{'arch': 'pythia-axis-u6', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15873412, 'limit': -1.0, 'target': 'read', 'pct': 48.6964}
+{'arch': 'pythia-axis-u6', 'k': 1, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 0, 'extra_bytes': 15722500, 'limit': -1.0, 'target': 'cpu', 'pct': 53.51608}
+{'arch': 'pythia-axis-u6', 'k': 5, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15873412, 'limit': -1.0, 'target': 'cpu', 'pct': 65.90764}
+{'arch': 'pythia-axis-u6', 'k': 20, 'examples': 8, 'positions': 32, 'method': 'dual', 'level': 3, 'extra_bytes': 15873412, 'limit': -1.0, 'target': 'cpu', 'pct': 75.24184}

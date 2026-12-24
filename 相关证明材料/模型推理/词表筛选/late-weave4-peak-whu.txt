@@ -1,0 +1,5 @@
+late-weave4-peak
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 3,572,798, cycleCnt = 5,408,829, IPC = 0.660549
+resource 38238.47 315520

@@ -1,0 +1,7 @@
+variant,observed_cycles,committed_instructions,stored_count,token_ids
+greedy,2542197,2373027,0,"0,0,0,0,0"
+full-draft,2543102,2365658,0,"0,0,0,0,0"
+fixed-shortlist,2288390,2141981,0,"0,0,0,0,0"
+adaptive-shortlist,1363754,1322170,0,"0,0,0,0,0"
+greedy,15824029,13965532,1,"9038,0,0,0,0"
+greedy,31428229,27969220,2,"9038,2501,0,0,0"
