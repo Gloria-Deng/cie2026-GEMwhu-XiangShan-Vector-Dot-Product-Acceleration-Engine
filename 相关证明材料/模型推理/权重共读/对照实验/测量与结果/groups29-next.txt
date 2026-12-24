@@ -1,0 +1,17 @@
+2026-12-19T00:24:32+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-text.elf has a LOAD segment with RWX permissions
+prefix160-balanced-chain4-packet {'name': 'prefix-text', 'positions': 128, 'checked_bytes': 1536, 'rows': 181332, 'directions': 40960, 'instructions': '32038724', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 17.472}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-generate.elf has a LOAD segment with RWX permissions
+prefix160-balanced-chain4-packet {'name': 'prefix-generate', 'positions': 89, 'checked_bytes': 1068, 'rows': 90260, 'directions': 28480, 'instructions': '20415761', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 11.62}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-embedding.elf has a LOAD segment with RWX permissions
+prefix160-balanced-chain4-packet {'name': 'prefix-embedding', 'positions': 7, 'checked_bytes': 84, 'rows': 65820, 'directions': 2240, 'instructions': '4569266', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 3.167}
+text 128 194940 181332 6.98061 112 10 96 10995/53 2.17108
+generate 89 96376 90260 6.34598 72 3 108 story65/92 1.54119
+embedding 7 43764 65820 -50.39759 0 5 4420 input_row/320 -33.72783
+natural 217 291316 271592 6.77065 184 13 108 story65/92 1.92688
+all 224 335080 337412 -0.69595 184 18 4420 input_row/320 -0.21411
+held 5120 4279288 4028912 5.85088 3876 247 196 6741/46 1.16174
+original joint 5.027261 4.85813 5.197687
+joint balanced 1.161739 1.068546 1.262168
+original balanced 6.130596 5.913282 6.345724
+2026-12-19T00:25:06+08:00

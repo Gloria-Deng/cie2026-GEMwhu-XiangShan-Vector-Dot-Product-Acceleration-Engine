@@ -1,0 +1,5 @@
+2026-12-17T10:50:50+08:00
+{'rows': 864, 'blocks': 7776, 'codes': 248832, 'tiles': 7776, 'nonzero': 7162, 'nonzero_blocks': 1944, 'both_bytes': 256608, 'mx_bytes': 132192, 'full_bytes': 256608, 'largest_partial': 3363, 'largest_sum': 6049, 'exp_min': 119, 'exp_max': 124, 'scales': 9, 'matches': 864, 'seconds': 0.20803}
+host 0.47 peak 47088
+-rwxrwxrwx 1 root root 774832 Dec 17 10:56 build/riscv64-nemu-interpreter-so
+2026-12-17T10:56:12+08:00

@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+q4-story-dense,q4_0,dense,16,466002667,184320,9792,103630320,91794688,304,0x0000000080000020,0x0000000080000024,235536,231.875

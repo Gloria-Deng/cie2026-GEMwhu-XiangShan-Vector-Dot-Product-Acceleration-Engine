@@ -1,0 +1,34 @@
+2026-12-19T03:57:39+08:00
+start illegal_mask 0x8000005c 30200
+{'name': 'illegal_mask', 'kind': 'illegal', 'cases': 1, 'bytes': 96, 'assembled_equal': 1, 'pc': '0x8000005c', 'difftest': 1, 'instructions': 25907, 'cycles': 30200, 'seconds': '150.92', 'peak_kib': '151776', 'source': 'fixed8-illegal_mask-xs.txt'}
+start corpus_vl8_ta1 0x80000088 217800
+{'name': 'corpus_vl8_ta1', 'kind': 'functional', 'cases': 939, 'bytes': 1093680, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 170887, 'cycles': 217800, 'seconds': '1129.27', 'peak_kib': '151224', 'source': 'fixed8-corpus_vl8_ta1-xs.txt'}
+start scope_vl0_ta0 0x80000088 64200
+{'name': 'scope_vl0_ta0', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '330.58', 'peak_kib': '151720', 'source': 'fixed8-scope_vl0_ta0-xs.txt'}
+start scope_vl1_ta1 0x80000088 64200
+{'name': 'scope_vl1_ta1', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '320.00', 'peak_kib': '151520', 'source': 'fixed8-scope_vl1_ta1-xs.txt'}
+start scope_vl4_ta0 0x80000088 64200
+{'name': 'scope_vl4_ta0', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '323.56', 'peak_kib': '151520', 'source': 'fixed8-scope_vl4_ta0-xs.txt'}
+start scope_vl8_ta0 0x80000088 64200
+{'name': 'scope_vl8_ta0', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '303.63', 'peak_kib': '150700', 'source': 'fixed8-scope_vl8_ta0-xs.txt'}
+start scope_vl16_ta1 0x80000088 64200
+{'name': 'scope_vl16_ta1', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '296.52', 'peak_kib': '151740', 'source': 'fixed8-scope_vl16_ta1-xs.txt'}
+start alias_v0 0x80000088 64200
+{'name': 'alias_v0', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51902, 'cycles': 64200, 'seconds': '294.07', 'peak_kib': '151484', 'source': 'fixed8-alias_v0-xs.txt'}
+start alias_v8 0x80000088 64200
+{'name': 'alias_v8', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '281.99', 'peak_kib': '150968', 'source': 'fixed8-alias_v8-xs.txt'}
+start alias_v9 0x80000088 64200
+{'name': 'alias_v9', 'kind': 'functional', 'cases': 171, 'bytes': 1056816, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 51834, 'cycles': 64200, 'seconds': '266.01', 'peak_kib': '151188', 'source': 'fixed8-alias_v9-xs.txt'}
+start vadd_full_register 0x80000088 32200
+{'name': 'vadd_full_register', 'kind': 'vadd', 'cases': 11, 'bytes': 1049136, 'assembled_equal': 1, 'pc': '0x80000088', 'difftest': 1, 'instructions': 27304, 'cycles': 32200, 'seconds': '128.91', 'peak_kib': '151184', 'source': 'fixed8-vadd_full_register-xs.txt'}
+start illegal_sew 0x8000005c 30200
+{'name': 'illegal_sew', 'kind': 'illegal', 'cases': 1, 'bytes': 96, 'assembled_equal': 1, 'pc': '0x8000005c', 'difftest': 1, 'instructions': 25907, 'cycles': 30200, 'seconds': '121.64', 'peak_kib': '151776', 'source': 'fixed8-illegal_sew-xs.txt'}
+start illegal_lmul 0x8000005c 30200
+{'name': 'illegal_lmul', 'kind': 'illegal', 'cases': 1, 'bytes': 96, 'assembled_equal': 1, 'pc': '0x8000005c', 'difftest': 1, 'instructions': 25907, 'cycles': 30200, 'seconds': '119.61', 'peak_kib': '151736', 'source': 'fixed8-illegal_lmul-xs.txt'}
+start illegal_fractional_lmul 0x8000005c 30200
+{'name': 'illegal_fractional_lmul', 'kind': 'illegal', 'cases': 1, 'bytes': 96, 'assembled_equal': 1, 'pc': '0x8000005c', 'difftest': 1, 'instructions': 25907, 'cycles': 30200, 'seconds': '121.02', 'peak_kib': '151736', 'source': 'fixed8-illegal_fractional_lmul-xs.txt'}
+start illegal_restart 0x80000064 30200
+{'name': 'illegal_restart', 'kind': 'illegal', 'cases': 1, 'bytes': 104, 'assembled_equal': 1, 'pc': '0x80000064', 'difftest': 1, 'instructions': 25877, 'cycles': 30200, 'seconds': '120.76', 'peak_kib': '151776', 'source': 'fixed8-illegal_restart-xs.txt'}
+start illegal_vill 0x8000005c 30200
+{'name': 'illegal_vill', 'kind': 'illegal', 'cases': 1, 'bytes': 96, 'assembled_equal': 1, 'pc': '0x8000005c', 'difftest': 1, 'instructions': 25907, 'cycles': 30200, 'seconds': '121.48', 'peak_kib': '151740', 'source': 'fixed8-illegal_vill-xs.txt'}
+2026-12-19T05:11:33+08:00

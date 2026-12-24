@@ -1,0 +1,4 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: batch.elf has a LOAD segment with RWX permissions
+IMAGE STACK top=0x80513780 low=0x80513540 bytes=576
+IMAGE PASS pc=0x80000020 instructions=89814737
+

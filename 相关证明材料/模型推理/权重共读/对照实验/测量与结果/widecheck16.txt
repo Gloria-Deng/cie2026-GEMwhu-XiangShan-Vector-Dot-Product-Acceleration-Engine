@@ -1,0 +1,11 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f384-few.elf has a LOAD segment with RWX permissions
+simulate twin17-f384-few 11
+{'scope': 'few', 'positions': 11, 'pairs': 5, 'shared': 5, 'singles': 1, 'instructions': 14682642, 'previous': 19116548, 'saved': 23.19407, 'data': 97137072, 'old_data': 146289072, 'saved_data': 33.59923, 'seconds': 32.608, 'peak_kib': 98108}
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/twin_rv.py", line 67, in <module>
+    for scope in a.scope:execute(scope,a.columns)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/twin_rv.py", line 21, in execute
+    texts=[int(r["article"]) for r in ref]
+               ~^^^^^^^^^^^
+KeyError: 'article'

@@ -1,0 +1,530 @@
+2026-12-19T04:12:43+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+703 39564 13236372
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+474 66096 14621396
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+346 52104 13917358
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+505 21184 12306499
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+979 39168 13239902
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+199 47020 13670247
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+981 28880 12694008
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+80 62156 14443703
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+633 31216 12823739
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+155 79760 15358024
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+29 38784 13228001
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+517 43316 13443003
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1538 18208 12156558
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1226 29944 12781280
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1161 25068 12523688
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1303 20320 12275512
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1399 32804 12908419
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1496 44152 13494198
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1745 26824 12603750
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1768 23532 12430338
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1555 23376 12434272
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1117 23812 12438626
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1402 35768 13052022
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+1448 30084 12766845
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2460 29060 12710979
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2139 79960 15377110
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2984 21440 12323882
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2360 17744 12133985
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2786 19880 12258642
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2918 24472 12483779
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2702 28524 12707814
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2543 26220 12578257
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2788 44020 13503397
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2138 69580 14841361
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2502 35632 13065526
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+2711 26908 12617666
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3049 28372 12687637
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3968 112160 17045995
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3566 30756 12812056
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3086 18048 12155746
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3593 42336 13421902
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3383 37420 13124371
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3002 14344 11967048
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3672 30260 12779800
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3919 22776 12400323
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3565 69816 14834834
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3324 21272 12313010
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+3229 48952 13756739
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4058 32728 12922680
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4642 22512 12391684
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4475 41148 13333357
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4533 41980 13379994
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4379 28336 12679892
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4336 24220 12477397
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4591 32960 12930305
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4503 36880 13123686
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4154 62416 14455617
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4909 16308 12059845
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4524 29236 12734713
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+4888 25864 12571090
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5654 49112 13775758
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5414 32204 12875957
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5840 30180 12771519
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5446 43040 13432227
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5559 56704 14164194
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5706 49864 13815911
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5631 31772 12858956
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5364 58432 14223126
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5347 31204 12815891
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5415 35716 13052391
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5411 31876 12861334
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+5971 23612 12435349
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6886 32896 12917374
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6923 35572 13044585
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6823 43260 13443054
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6652 35840 13053995
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6005 32072 12883130
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6022 58512 14214295
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6144 32904 12936786
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6334 36664 13118242
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6294 33892 12982767
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6230 112300 17044007
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6099 29312 12732301
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+6649 37012 13120965
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7495 33736 12943378
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7116 23984 12471688
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7895 49624 13799857
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7878 38592 13196144
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7516 39976 13284168
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7433 26124 12570317
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7455 14692 11983386
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7370 22412 12372657
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7936 51536 13889205
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7181 39348 13260077
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7857 15696 12034393
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+7788 62008 14411037
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8522 97968 16295967
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8793 23936 12454019
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8002 46692 13649522
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8823 19108 12204753
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8555 92504 16024883
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8146 61120 14348870
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8571 128208 17865027
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8351 38304 13182193
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8638 90904 15924216
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8363 15768 12042570
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8072 21920 12365427
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+8629 51944 13921102
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9922 25372 12540813
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9292 27068 12618856
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9351 24092 12455449
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9392 39596 13271691
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9777 54524 14050318
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9729 40096 13300725
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9643 33552 12968383
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9432 22260 12364304
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9812 33204 12951864
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9644 42440 13424005
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9032 17544 12123860
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+9975 37092 13141824
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10502 56832 14149680
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10810 26596 12600634
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10339 104680 16654247
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10177 50016 13808597
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10853 32920 12932045
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10674 25624 12533953
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10681 40956 13323373
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10463 29404 12732356
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10713 35516 13064024
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10732 35720 13074414
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10898 46244 13616154
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+10441 24920 12496859
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11945 39012 13240150
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11779 29236 12723385
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11750 27828 12643780
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11427 54708 14023250
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11633 27412 12620010
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11369 27964 12647241
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11857 40148 13266260
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11864 41904 13384009
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11111 46252 13623855
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11030 124768 17696230
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11781 71476 14894040
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+11918 32084 12886215
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12727 14144 11960509
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12368 42144 13370656
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12074 49452 13794427
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12055 28560 12701447
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12731 22688 12382981
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12485 72896 15006159
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12989 15840 12040814
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12237 42128 13387388
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12015 35376 13058100
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12920 28836 12705015
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12148 35560 13049616
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+12834 33400 12931272
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13497 50808 13854677
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13233 38064 13174224
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13789 62416 14468137
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13147 19332 12216164
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13271 24384 12472544
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13833 110136 16942662
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13361 38912 13239922
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13919 27320 12645129
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13306 31384 12854383
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13990 30880 12824781
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13666 68376 14771649
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13266 16756 12086331
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14965 23316 12417318
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14109 48632 13725451
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14872 37524 13168940
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14553 20324 12279534
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14225 51660 13887431
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14547 34064 12977340
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14430 51600 13893496
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14566 41572 13351702
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14765 44096 13509670
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14715 34300 12985619
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+13993 38836 13245313
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+14051 33512 12941491
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15693 22880 12391114
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15591 90236 15888209
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15780 22544 12389526
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15573 70704 14892424
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15244 39224 13222907
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15101 51252 13858507
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15336 34620 13004714
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15930 29552 12740239
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15989 53452 13998898
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15496 23688 12458117
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15505 50404 13826300
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+15078 38296 13202285
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16135 38136 13183057
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16749 132864 18099674
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16924 80492 15386230
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16060 29456 12726851
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16341 42340 13413662
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16466 93400 16069489
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16103 39304 13229487
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16020 28340 12683477
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16893 112472 17053897
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16589 102444 16537471
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16550 73860 15056298
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+16515 27800 12664972
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17534 105996 16711084
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17088 29352 12751948
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17415 103004 16565984
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17403 107204 16806428
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17452 62848 14471383
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17011 99844 16403927
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17071 39452 13271828
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17201 41396 13360325
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17498 94352 16120553
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17483 50800 13853620
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17183 52652 13941692
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+17028 80836 15424406
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18830 127780 17871816
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18456 33436 12952345
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18721 62336 14452746
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18391 68088 14751899
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18844 115116 17200337
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18033 25576 12548625
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18031 36628 13118053
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18130 32344 12895312
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18489 28364 12689733
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18056 38980 13251577
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18372 45120 13562408
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+18671 38324 13207852
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19840 45920 13601758
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19636 36456 13090355
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19559 25884 12556519
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19591 20856 12289857
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19333 77168 15216543
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19144 53612 13997239
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19037 52388 13924960
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19835 51392 13878856
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19380 47020 13626633
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19715 35512 13036686
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19766 32520 12884464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+19706 19544 12232683
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20436 47024 13651533
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20184 81840 15449309
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20394 101972 16502705
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20499 17824 12142685
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20213 96756 16238212
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20459 38300 13188890
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20800 28688 12683367
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20894 25684 12552036
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20815 29248 12723378
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20678 25192 12510856
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20493 33444 12936762
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+20605 37372 13132575
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21306 37572 13150749
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21132 53052 13963764
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21455 39348 13266506
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21896 33712 12965676
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21532 87480 15745191
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21205 17260 12119718
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21673 20840 12311859
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21115 42052 13394663
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21273 25372 12522181
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21714 33480 12925102
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21320 18012 12152667
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stratified-work.elf has a LOAD segment with RWX permissions
+21693 42632 13408516
+2026-12-19T04:51:51+08:00

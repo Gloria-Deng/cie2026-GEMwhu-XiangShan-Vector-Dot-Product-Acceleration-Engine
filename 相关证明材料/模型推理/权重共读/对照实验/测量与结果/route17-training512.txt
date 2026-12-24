@@ -1,0 +1,5 @@
+2026-12-17T09:59:52+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route17-f512.elf has a LOAD segment with RWX permissions
+simulate route17-f512 1536
+{'columns': 512, 'positions': 1536, 'shared': 768, 'instructions': 1353644656, 'data': 10902580704, 'seconds': 1036.931, 'peak_kib': 56484}
+2026-12-17T10:17:49+08:00

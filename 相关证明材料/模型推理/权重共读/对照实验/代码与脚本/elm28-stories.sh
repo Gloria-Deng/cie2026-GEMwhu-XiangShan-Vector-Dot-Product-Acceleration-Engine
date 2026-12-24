@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/elm28-stories.pid"; exec >"$root/elm28-stories.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/elm28-stories.usage" bash -eu -o pipefail -c 'export OPENBLAS_NUM_THREADS=1;elm=/mnt/e/codexproject/gemwhu-final27/openelm;app=/mnt/e/codexproject/gemwhu-final27/openelm-app;python3 -B 决赛研究/27/openelm_requests.py "$elm/openelm.gguf" "$elm/rotate4.idx" --build "$app/out" --repeat 4 --steps 16 --save "决赛研究/27/openelm-live.csv"'; date -Is

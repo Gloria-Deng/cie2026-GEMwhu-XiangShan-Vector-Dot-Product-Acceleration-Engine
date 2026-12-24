@@ -1,0 +1,51 @@
+f32_dot: 12,455,704 NEMU instructions
+NEMU: 5 generated IDs, 0 score checks across 1 programs
+Cacheable calls:    749 / 858 (87.30%)
+  Hits:             742 / 749 (99.07%)
+    Direct:         742 / 742 (100.0%)
+    Preprocessed:     0 / 742 ( 0.00%)
+  Misses:             7 / 749 ( 0.93%)
+Uncacheable calls:  109 / 858 (12.70%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:             742 / 749 (99.07%)
+  Misses:             7 / 749 ( 0.93%)
+f32_dot: 52,437,289 NEMU instructions
+NEMU: 16 generated IDs, 0 score checks across 1 programs
+Cacheable calls:    749 / 858 (87.30%)
+  Hits:             742 / 749 (99.07%)
+    Direct:         742 / 742 (100.0%)
+    Preprocessed:     0 / 742 ( 0.00%)
+  Misses:             7 / 749 ( 0.93%)
+Uncacheable calls:  109 / 858 (12.70%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:             742 / 749 (99.07%)
+  Misses:             7 / 749 ( 0.93%)
+f32_dot: 108,860,748 NEMU instructions
+NEMU: 12 generated IDs, 0 score checks across 1 programs
+f32_dot: 127,894,452 NEMU instructions
+Cacheable calls:    763 / 874 (87.30%)
+  Hits:             756 / 763 (99.08%)
+    Direct:         756 / 756 (100.0%)
+    Preprocessed:     0 / 756 ( 0.00%)
+  Misses:             7 / 763 ( 0.92%)
+Uncacheable calls:  111 / 874 (12.70%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:             756 / 763 (99.08%)
+  Misses:             7 / 763 ( 0.92%)
+NEMU: 7 generated IDs, 0 score checks across 1 programs
+Cacheable calls:    763 / 874 (87.30%)
+  Hits:             756 / 763 (99.08%)
+    Direct:         756 / 756 (100.0%)
+    Preprocessed:     0 / 756 ( 0.00%)
+  Misses:             7 / 763 ( 0.92%)
+Uncacheable calls:  111 / 874 (12.70%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:             756 / 763 (99.08%)
+  Misses:             7 / 763 ( 0.92%)
+f32_dot: 149,141,882 NEMU instructions
+NEMU: 8 generated IDs, 0 score checks across 1 programs
+决赛研究/20/auxiliary.sh: line 33: 20: command not found

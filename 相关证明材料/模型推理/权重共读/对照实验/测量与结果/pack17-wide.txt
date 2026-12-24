@@ -1,0 +1,36 @@
+2026-12-17T10:41:43+08:00
+live-dot48-dense-1024-kv8-v8cache 62400 91972928 0
+live-dot48-dense-2048-kv8-v8cache 66496 92235072 0
+live-dot48-dense-256-v8cache 58304 91776320 0
+live-dot48-dense-32-v8cache 57408 91776320 0
+live-dot48-dense-96-v8cache 57664 91776320 0
+live-dot48-indexed-1024-kv8-v10cache 68032 91972928 14335104
+live-dot48-indexed-2048-kv8-v10cache 72128 92235072 14335104
+live-dot48-indexed-256-v10cache 64000 91776320 14335104
+live-dot48-indexed-32-v10cache 63040 91776320 14335104
+live-dot48-indexed-512-v10cache 64960 91841856 14335104
+live-dot48-indexed-96-v10cache 63360 91776320 14335104
+live-dot48-dense-768-v8cache 60352 91907392 0
+live-dot48-indexed-1024-kv8-v11cache 68352 91972928 16104640
+live-dot48-indexed-2048-kv8-v11cache 72448 92235072 16104640
+live-dot48-indexed-256-v11cache 64320 91776320 16104640
+live-dot48-indexed-32-v11cache 63360 91776320 16104640
+live-dot48-indexed-512-v11cache 65280 91841856 16104640
+live-dot48-indexed-96-v11cache 63680 91776320 16104640
+live-pair48-indexed-1024-kv8-v12cache 61312 91972928 16104640
+live-pair48-indexed-2048-kv8-v12cache 65408 92235072 16104640
+live-pair48-indexed-256-v12cache 57280 91776320 16104640
+live-pair48-indexed-32-v12cache 56320 91776320 16104640
+live-pair48-indexed-512-v12cache 58240 91841856 16104640
+live-pair48-indexed-96-v12cache 56640 91776320 16104640
+live-pair48-indexed-1024-kv8-v17f384cache 64768 91972928 15711424
+live-pair48-indexed-2048-kv8-v17f384cache 68864 92235072 15711424
+live-pair48-indexed-256-v17f384cache 60800 91776320 15711424
+live-pair48-indexed-32-v17f384cache 59840 91776320 15711424
+live-pair48-indexed-512-v17f384cache 61696 91841856 15711424
+live-pair48-indexed-96-v17f384cache 60096 91776320 15711424
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/26/GEMwhu_三十层分组共读.zip 30 104387001 80.127 35260
+选用 live-pair48-indexed-2048-kv8-v17f384cache.bin  内存 133,824,384 B  文件 108,015,360 B  缓存 2048 位置 q8  实测 60,238,219 条指令
+指令参考同一提示的 6 个输入和 4 个输出
+live-pair48-indexed-1024-kv8-v17f384cache 缓存少 1024 个位置
+2026-12-17T10:43:17+08:00

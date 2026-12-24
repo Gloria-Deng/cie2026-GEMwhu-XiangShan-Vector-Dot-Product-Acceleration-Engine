@@ -1,0 +1,4 @@
+story65-serial-archive 0x800000d4 1550068864
+{'case': 'story65-serial-archive', 'rv64': 1550068864, 'project': 1093403648, 'other': 456665216, 'rows288': 4129792, 'rows768': 221184, 'other_rows': 0, 'compared': 535584, 'seconds': 158.596, 'peak_kib': 51040}
+story65-serial-new 0x800000cc 1707055744
+{'case': 'story65-serial-new', 'rv64': 1707055744, 'project': 1250256896, 'other': 456798848, 'rows288': 4129792, 'rows768': 221184, 'other_rows': 0, 'compared': 535584, 'seconds': 150.59, 'peak_kib': 51040}

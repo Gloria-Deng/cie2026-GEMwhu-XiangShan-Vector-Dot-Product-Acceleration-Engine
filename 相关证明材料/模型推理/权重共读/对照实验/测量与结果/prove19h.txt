@@ -1,0 +1,4 @@
+2026-12-17T18:20:46+08:00
+{'unit': 'mxpacked', 'part': 'compatibility', 'op': 'all', 'products': 0, 'patterns': 0, 'cycles': 3, 'seconds': 3.7973, 'yosys_seconds': '3.76', 'yosys_kib': '62380', 'python_kib': 14368}
+{'unit': 'mxshift', 'part': 'compatibility', 'op': 'all', 'products': 0, 'patterns': 0, 'cycles': 3, 'seconds': 3.5405, 'yosys_seconds': '3.50', 'yosys_kib': '62848', 'python_kib': 14368}
+2026-12-17T18:20:53+08:00

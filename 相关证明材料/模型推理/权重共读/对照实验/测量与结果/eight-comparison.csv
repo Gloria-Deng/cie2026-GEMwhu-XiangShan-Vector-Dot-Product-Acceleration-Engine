@@ -1,0 +1,4 @@
+layer,input_positions,batch,old,eight,saved_pct,saved_vs_four_serial_pct,saved_vs_eight_serial_pct,file_delta,ram_delta,cpu_old,cpu_eight,cpu_saved_pct
+14,4,1,3044053,2375641,21.95796,21.95796,0.0,2880,2880,,,
+14,4,2,2601548,2064442,20.64563,32.18114,13.09958,4992,4992,,,
+14,4,4,2265416,1951746,13.84602,35.88331,17.84339,11072,11072,,,

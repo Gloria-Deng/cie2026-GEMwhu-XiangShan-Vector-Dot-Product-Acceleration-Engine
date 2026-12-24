@@ -1,0 +1,12 @@
+2026-12-17T18:07:44+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: legacy384-pilot.elf has a LOAD segment with RWX permissions
+simulate legacy384-pilot 4
+{'scope': 'pilot', 'positions': 4, 'shared': 2, 'instructions': 2977465, 'previous': 2977407, 'data': 22448928, 'old_data': 22448928, 'last': 1704, 'old_last': 1704, 'exact': 920, 'old_exact': 920, 'changed_last': 0, 'changed_exact': 0, 'seconds': 4.632, 'peak_kib': 55068}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: reload384-pilot.elf has a LOAD segment with RWX permissions
+simulate reload384-pilot 4
+{'scope': 'pilot', 'positions': 4, 'shared': 2, 'instructions': 2961022, 'previous': 2977407, 'data': 22347984, 'old_data': 22448928, 'last': 1492, 'old_last': 1704, 'exact': 776, 'old_exact': 920, 'changed_last': 4, 'changed_exact': 4, 'seconds': 4.777, 'peak_kib': 54536}
+reload pilot 4 matched
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: reload384-train.elf has a LOAD segment with RWX permissions
+simulate reload384-train 1536
+{'scope': 'train', 'positions': 1536, 'shared': 768, 'instructions': 1242411042, 'previous': 1249080614, 'data': 9136334160, 'old_data': 9176793264, 'last': 1133284, 'old_last': 1256996, 'exact': 488060, 'old_exact': 543624, 'changed_last': 1426, 'changed_exact': 1391, 'seconds': 1026.221, 'peak_kib': 55268}
+2026-12-17T18:25:03+08:00

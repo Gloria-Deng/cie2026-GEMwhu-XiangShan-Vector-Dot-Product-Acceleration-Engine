@@ -1,0 +1,14 @@
+2026-12-18T10:23:06+08:00
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/../lib/gcc/riscv-none-elf/14.2.0/../../../../riscv-none-elf/bin/ld: warning: small.elf has a LOAD segment with RWX permissions
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/../lib/gcc/riscv-none-elf/14.2.0/../../../../riscv-none-elf/bin/ld: warning: small.elf has a LOAD segment with RWX permissions
+small 128 4 44239 -3.58966
+small 256 8 84979 -3.67591
+small 512 16 166472 -3.73121
+small 1024 17 287952 9.31217
+small 2048 27 552996 12.44189
+small 121 4 42523 -3.44467
+small 249 8 83279 -3.58729
+small 505 16 164788 -3.66111
+small 1017 17 286393 9.40256
+small 2041 36 576561 8.54089
+2026-12-18T10:23:12+08:00

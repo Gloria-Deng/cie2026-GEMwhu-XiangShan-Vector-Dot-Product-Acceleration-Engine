@@ -1,0 +1,32 @@
+2026-12-19T03:31:40+08:00
+prefix160_four 1 ----
+Total                6.62224425e-04 5.26410004e-04 4.23046120e-04 1.61168049e-03 100.0%
+                              41.1%          32.7%          26.2%
+sta 5.23 139896
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,2935844,757214,227793,227792,1822336,22632,2934516,27485,22565578,20858178,19795483,11929371
+sim 446.94 26024
+duration 14679215
+elapsed 444.864
+
+prefix160 1 ----
+Total                6.42204832e-04 5.04416996e-04 4.23170131e-04 1.56979193e-03 100.0%
+                              40.9%          32.1%          27.0%
+sta 5.20 139624
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,3105760,799039,227848,227848,1822784,22574,3104398,18925,22385889,20257771,18778646,11036993
+sim 485.92 26136
+duration 15528795
+elapsed 482.954
+
+prefix160_four_packet 1 ----
+Total                6.63943996e-04 5.28503617e-04 4.23040736e-04 1.61548832e-03 100.0%
+                              41.1%          32.7%          26.2%
+sta 5.55 139928
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,2924538,756994,227809,227809,1822472,22840,2923230,27608,22635236,20949676,19861005,11937409
+sim 490.16 26380
+duration 14622685
+elapsed 484.000
+
+2026-12-19T03:55:40+08:00

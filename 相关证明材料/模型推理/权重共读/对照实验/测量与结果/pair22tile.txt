@@ -1,0 +1,29 @@
+2026-12-17T18:41:39+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-serial-1-ahead.elf has a LOAD segment with RWX permissions
+p21000-serial-1-ahead 165243 528768 166336
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-share-2-ahead.elf has a LOAD segment with RWX permissions
+p21000-share-2-ahead 143261 264384 165824
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-share-4-ahead.elf has a LOAD segment with RWX permissions
+p21000-share-4-ahead 133865 264384 166080
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-share-8-ahead.elf has a LOAD segment with RWX permissions
+p21000-share-8-ahead 129167 264384 166592
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-q4pair-2-ahead.elf has a LOAD segment with RWX permissions
+p21000-q4pair-2-ahead 161350 513216 291200
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-q4pair-4-ahead.elf has a LOAD segment with RWX permissions
+p21000-q4pair-4-ahead 153898 513216 291520
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-q4pair-8-ahead.elf has a LOAD segment with RWX permissions
+p21000-q4pair-8-ahead 150172 513216 292032
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-split-2-ahead.elf has a LOAD segment with RWX permissions
+p21000-split-2-ahead 134134 264384 166720
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-split-4-ahead.elf has a LOAD segment with RWX permissions
+p21000-split-4-ahead 126682 264384 166976
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-split-8-ahead.elf has a LOAD segment with RWX permissions
+p21000-split-8-ahead 122956 264384 167424
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-rare-2-ahead.elf has a LOAD segment with RWX permissions
+p21000-rare-2-ahead 138026 264384 166784
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-rare-4-ahead.elf has a LOAD segment with RWX permissions
+p21000-rare-4-ahead 128630 264384 166976
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: p21000-rare-8-ahead.elf has a LOAD segment with RWX permissions
+p21000-rare-8-ahead 123932 264384 167424
+seconds 8.741234395999982 peak 36108
+2026-12-17T18:41:48+08:00

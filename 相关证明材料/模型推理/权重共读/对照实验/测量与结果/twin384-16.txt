@@ -1,0 +1,6 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f384-all.elf has a LOAD segment with RWX permissions
+simulate twin17-f384-all 1536
+{'scope': 'all', 'positions': 1536, 'pairs': 768, 'shared': 768, 'singles': 0, 'instructions': 1518530451, 'previous': 2199602479, 'saved': 30.96341, 'data': 10090712736, 'old_data': 17640459936, 'saved_data': 42.7979, 'seconds': 891.562, 'peak_kib': 99904}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f384-articles.elf has a LOAD segment with RWX permissions
+simulate twin17-f384-articles 3917
+{'scope': 'articles', 'positions': 3917, 'pairs': 1958, 'shared': 1958, 'singles': 1, 'instructions': 5021311865, 'previous': 6757689215, 'saved': 25.69484, 'data': 32626424160, 'old_data': 51874347360, 'saved_data': 37.1049, 'seconds': 2988.307, 'peak_kib': 102940}

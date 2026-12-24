@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+dot48-pre32-indexed,block32,indexed,32,231646685,368640,19584,120105168,107909056,592,0x0000000080000020,0x0000000080000024,214808,147.829

@@ -1,0 +1,18 @@
+2026-12-19T01:36:24+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-1.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-1', 'positions': 1, 'checked_bytes': 12, 'rows': 8, 'directions': 320, 'instructions': '176244', 'stack': '928', 'ok_pc': '0x0000000080000020', 'seconds': 1.012}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-110.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-110', 'positions': 1, 'checked_bytes': 12, 'rows': 1972, 'directions': 320, 'instructions': '279386', 'stack': '928', 'ok_pc': '0x0000000080000020', 'seconds': 1.021}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-124.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-124', 'positions': 1, 'checked_bytes': 12, 'rows': 120, 'directions': 320, 'instructions': '182178', 'stack': '928', 'ok_pc': '0x0000000080000020', 'seconds': 0.972}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-all.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-all', 'positions': 224, 'checked_bytes': 2688, 'rows': 263240, 'directions': 71680, 'instructions': '52983634', 'stack': '976', 'ok_pc': '0x0000000080000020', 'seconds': 28.731}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-1.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-1', 'positions': 1, 'checked_bytes': 12, 'rows': 8, 'directions': 320, 'instructions': '176246', 'stack': '928', 'ok_pc': '0x0000000080000020', 'seconds': 1.0}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-110.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-110', 'positions': 1, 'checked_bytes': 12, 'rows': 1972, 'directions': 320, 'instructions': '280254', 'stack': '928', 'ok_pc': '0x0000000080000020', 'seconds': 1.15}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-124.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-124', 'positions': 1, 'checked_bytes': 12, 'rows': 120, 'directions': 320, 'instructions': '182236', 'stack': '928', 'ok_pc': '0x0000000080000020', 'seconds': 1.078}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-all.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-all', 'positions': 224, 'checked_bytes': 2688, 'rows': 263240, 'directions': 71680, 'instructions': '53070294', 'stack': '976', 'ok_pc': '0x0000000080000020', 'seconds': 28.943}
+2026-12-19T01:37:29+08:00

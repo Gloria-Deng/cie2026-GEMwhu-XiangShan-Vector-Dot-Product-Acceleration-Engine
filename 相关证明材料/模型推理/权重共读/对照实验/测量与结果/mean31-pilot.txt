@@ -1,0 +1,8 @@
+2026-12-19T01:40:59+08:00
+992 pilot skip-1 tokens 64 changes 3 delta PPL % 2.352147 absolute loss difference 0.06778819 KV saved % 23.32644
+992 pilot mean-1 tokens 64 changes 2 delta PPL % 1.483449 absolute loss difference 0.06143331 KV saved % 22.72142
+992 pilot peaks-1 tokens 64 changes 2 delta PPL % 0.820896 absolute loss difference 0.05666138 KV saved % 21.18593
+992 pilot skip-0.1 tokens 64 changes 2 delta PPL % 1.858189 absolute loss difference 0.05400638 KV saved % 11.02895
+992 pilot mean-0.1 tokens 64 changes 2 delta PPL % 0.816896 absolute loss difference 0.05812627 KV saved % 10.67334
+992 pilot peaks-0.1 tokens 64 changes 3 delta PPL % 0.808666 absolute loss difference 0.05387093 KV saved % 9.96224
+2026-12-19T01:42:01+08:00

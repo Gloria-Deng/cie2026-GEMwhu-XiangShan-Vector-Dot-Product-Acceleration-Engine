@@ -1,0 +1,23 @@
+2026-12-18T18:58:45+08:00
+same-centered
+matched 11 tokens at k 1 | 把 7、3、9、2 从小到大排序，只输出数字。
+matched 11 tokens at k 5 | 把 7、3、9、2 从小到大排序，只输出数字。
+matched 11 tokens at k 20 | 把 7、3、9、2 从小到大排序，只输出数字。
+requests per method 3 full ms 1969.42 screened ms 1748.53
+rss_kib=812180
+input=27 outputs=11 first_us=262699.492 decode_us=352934.048 logits=0
+rss_kib=800476
+把 7、3、9、2 从小到大排序，只输出数字。2, 3, 7, 9
+17 11 220 18 11 220 22 11 220 24 151645 
+matched 11 tokens at k 1 | 把 7、3、9、2 从小到大排序，只输出数字。
+matched 11 tokens at k 5 | 把 7、3、9、2 从小到大排序，只输出数字。
+matched 11 tokens at k 20 | 把 7、3、9、2 从小到大排序，只输出数字。
+requests per method 3 full ms 1807.29 screened ms 1774.45
+rss_kib=812040
+same-features
+minimum_upper_slack=0.554384947
+rss_kib=789940
+k 1 positions 4096 mean Q8 rows 922.96 CPU time vs full 73.0 %
+k 5 positions 4096 mean Q8 rows 3035.95 CPU time vs full 74.45 %
+k 20 positions 4096 mean Q8 rows 7446.83 CPU time vs full 81.17 %
+2026-12-18T19:10:18+08:00

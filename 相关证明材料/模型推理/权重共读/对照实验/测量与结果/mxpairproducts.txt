@@ -1,0 +1,12 @@
+2026-12-17T18:58:58+08:00
+{'unit': 'mxpair', 'part': 'product', 'op': '110', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.3921, 'yosys_seconds': '2.21', 'yosys_kib': '61736', 'python_kib': 27828}
+{'unit': 'mxpair', 'part': 'product', 'op': '111', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.5159, 'yosys_seconds': '2.36', 'yosys_kib': '61968', 'python_kib': 32936}
+{'unit': 'mxpair', 'part': 'product', 'op': '112', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.5216, 'yosys_seconds': '2.33', 'yosys_kib': '61928', 'python_kib': 35244}
+{'unit': 'mxpair', 'part': 'product', 'op': '113', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 4.2474, 'yosys_seconds': '4.01', 'yosys_kib': '114920', 'python_kib': 46004}
+{'unit': 'mxpair', 'part': 'product', 'op': '114', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 4.3486, 'yosys_seconds': '4.14', 'yosys_kib': '110720', 'python_kib': 55916}
+{'unit': 'mxpair', 'part': 'product', 'op': '130', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.577, 'yosys_seconds': '2.39', 'yosys_kib': '64052', 'python_kib': 55916}
+{'unit': 'mxpair', 'part': 'product', 'op': '131', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.6967, 'yosys_seconds': '2.50', 'yosys_kib': '63156', 'python_kib': 55916}
+{'unit': 'mxpair', 'part': 'product', 'op': '132', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.9594, 'yosys_seconds': '2.78', 'yosys_kib': '63440', 'python_kib': 55916}
+{'unit': 'mxpair', 'part': 'product', 'op': '133', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 4.91, 'yosys_seconds': '4.69', 'yosys_kib': '112768', 'python_kib': 58340}
+{'unit': 'mxpair', 'part': 'product', 'op': '134', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 5.154, 'yosys_seconds': '4.92', 'yosys_kib': '111728', 'python_kib': 59904}
+2026-12-17T18:59:33+08:00

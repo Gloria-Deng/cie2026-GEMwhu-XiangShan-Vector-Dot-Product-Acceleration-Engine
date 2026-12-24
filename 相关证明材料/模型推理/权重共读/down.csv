@@ -1,0 +1,3 @@
+name,instructions,stack,bytes,outputs,ok_pc
+original,204215,0,235008,288,0x000000008000001c
+stripe,40042,128,235008,288,0x000000008000001c

@@ -1,0 +1,4 @@
+2026-12-17T18:15:36+08:00
+{'unit': 'mxpacked', 'part': 'product', 'op': '130', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.8178, 'yosys_seconds': '2.67', 'yosys_kib': '64236', 'python_kib': 29352}
+{'unit': 'mxpacked', 'part': 'product', 'op': '113', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 4.5737, 'yosys_seconds': '4.35', 'yosys_kib': '111264', 'python_kib': 43276}
+2026-12-17T18:15:44+08:00

@@ -1,0 +1,20 @@
+2026-12-17T09:50:36+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits17-f512-few.elf has a LOAD segment with RWX permissions
+simulate bits17-f512-few 11
+{'scope': 'few', 'positions': 11, 'pairs': 5, 'shared': 5, 'singles': 1, 'instructions': 11689693, 'previous': 18394301, 'saved': 36.44938, 'data': 91532384, 'old_data': 156413024, 'saved_data': 41.48033, 'seconds': 8.972, 'peak_kib': 57684}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits17-f512-article-few.elf has a LOAD segment with RWX permissions
+simulate bits17-f512-article-few 9
+{'scope': 'article-few', 'positions': 9, 'pairs': 4, 'shared': 4, 'singles': 1, 'instructions': 16745097, 'previous': 22057923, 'saved': 24.08579, 'data': 119774208, 'old_data': 171678720, 'saved_data': 30.23352, 'seconds': 10.723, 'peak_kib': 63164}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits17-f512-sample.elf has a LOAD segment with RWX permissions
+simulate bits17-f512-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'shared': 48, 'singles': 0, 'instructions': 85135983, 'previous': 150069174, 'saved': 43.26884, 'data': 683669952, 'old_data': 1306524096, 'saved_data': 47.67261, 'seconds': 60.697, 'peak_kib': 63164}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits17-f384-few.elf has a LOAD segment with RWX permissions
+simulate bits17-f384-few 11
+{'scope': 'few', 'positions': 11, 'pairs': 5, 'shared': 5, 'singles': 1, 'instructions': 14241798, 'previous': 19116548, 'saved': 25.50016, 'data': 97137072, 'old_data': 146289072, 'saved_data': 33.59923, 'seconds': 8.667, 'peak_kib': 55096}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits17-f384-article-few.elf has a LOAD segment with RWX permissions
+simulate bits17-f384-article-few 9
+{'scope': 'article-few', 'positions': 9, 'pairs': 4, 'shared': 4, 'singles': 1, 'instructions': 21658313, 'previous': 25275201, 'saved': 14.31003, 'data': 140325168, 'old_data': 179646768, 'saved_data': 21.88829, 'seconds': 11.267, 'peak_kib': 59168}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits17-f384-sample.elf has a LOAD segment with RWX permissions
+simulate bits17-f384-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'shared': 48, 'singles': 0, 'instructions': 87094857, 'previous': 135784017, 'saved': 35.8578, 'data': 620425872, 'old_data': 1092285072, 'saved_data': 43.19927, 'seconds': 51.121, 'peak_kib': 59168}
+2026-12-17T09:53:14+08:00

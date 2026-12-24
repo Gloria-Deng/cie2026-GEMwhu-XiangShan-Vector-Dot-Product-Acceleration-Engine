@@ -1,0 +1,7 @@
+2026-12-19T00:58:22+08:00
+Traceback (most recent call last):
+  File "/mnt/e/codexproject/gemwhu-final23/selected/unpacked/openelm/elm_corpus.py", line 29, in <module>
+    for raw in source(Path(sys.argv[2])):
+  File "/mnt/e/codexproject/gemwhu-final23/selected/unpacked/openelm/elm_corpus.py", line 5, in wiki
+    import pyarrow.parquet as pq
+ModuleNotFoundError: No module named 'pyarrow'

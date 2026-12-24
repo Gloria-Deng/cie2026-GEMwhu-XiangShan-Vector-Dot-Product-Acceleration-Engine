@@ -1,0 +1,29 @@
+2026-12-17T19:25:13+08:00
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/22/deploy22_build.py", line 112, in <module>
+    build(sys.argv[1],sys.argv[2],Path(work))
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/22/deploy22_build.py", line 101, in build
+    experiment.main()
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 820, in main
+    args.action(args)
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 529, in build
+    link(variant, args.out, defines, mode, method, context, args.batch, args.generate)
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 347, in link
+    command([gcc, *FLAGS, *flags, *includes, *link_flags,
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/22/deploy22_build.py", line 94, in command
+    return original_command(argv,*args,**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/gemm/benchmark.py", line 41, in command
+    raise RuntimeError(result.stdout+result.stderr)
+RuntimeError: /mnt/e/codexproject/gemwhu-final22/deploy22/expanded/mx22infer.c: In function 'classify':
+/mnt/e/codexproject/gemwhu-final22/deploy22/expanded/mx22infer.c:935:21: error: passing argument 2 of 'batch20' from incompatible pointer type [-Wincompatible-pointer-types]
+  935 |     batch20(dense20,activation,ggml_table_f32_f16,1,&scratch,&picked);
+      |                     ^~~~~~~~~~
+      |                     |
+      |                     block_q8_0 *
+In file included from /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/20/outer20.h:15,
+                 from /mnt/e/codexproject/gemwhu-final22/deploy22/expanded/mx22infer.c:65:
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/20/batch.h:123:48: note: expected 'const block17 *' but argument is of type 'block_q8_0 *'
+  123 | void batch20(const weights20 *w,const block17 *x,const float *lut,int n,
+      |                                 ~~~~~~~~~~~~~~~^
+

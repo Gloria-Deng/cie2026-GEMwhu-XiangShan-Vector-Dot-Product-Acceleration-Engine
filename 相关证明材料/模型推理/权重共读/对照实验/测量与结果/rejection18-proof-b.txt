@@ -1,0 +1,11 @@
+2026-12-17T10:05:35+08:00
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 824, in <module>
+    main()
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 820, in main
+    args.action(args)
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 150, in build
+    args.out.mkdir(parents=True)
+  File "/usr/lib/python3.12/pathlib.py", line 1313, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/mnt/e/codexproject/gemwhu-final20/ellipsoid-reject-serial'

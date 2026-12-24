@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+vector-first-indexed,block32,indexed,2,47767977,23040,1224,130636864,118559872,576,0x0000000080000020,0x0000000080000024,235532,31.708

@@ -1,0 +1,11 @@
+2026-12-17T18:56:25+08:00
+1728 1 152064
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: sp4zero.elf has a LOAD segment with RWX permissions
+{'name': 'sp4zero', 'instructions': 40042, 'stack': 128, 'bytes': 235008, 'outputs': 288, 'ok_pc': '0x000000008000001c', 'ram': 506416}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: sp4mask.elf has a LOAD segment with RWX permissions
+{'name': 'sp4mask', 'instructions': 51974, 'stack': 96, 'bytes': 152064, 'outputs': 288, 'ok_pc': '0x000000008000001c', 'ram': 422256}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: sp4zeroahead.elf has a LOAD segment with RWX permissions
+{'name': 'sp4zeroahead', 'instructions': 43498, 'stack': 128, 'bytes': 235008, 'outputs': 288, 'ok_pc': '0x000000008000001c', 'ram': 506544}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: sp4maskahead.elf has a LOAD segment with RWX permissions
+{'name': 'sp4maskahead', 'instructions': 54134, 'stack': 96, 'bytes': 152064, 'outputs': 288, 'ok_pc': '0x000000008000001c', 'ram': 422256}
+2026-12-17T18:56:28+08:00

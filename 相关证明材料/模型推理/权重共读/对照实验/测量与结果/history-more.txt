@@ -1,0 +1,48 @@
+f32_dot: 215,256,353 NEMU instructions
+NEMU: 7 generated IDs, 0 score checks across 1 programs
+Cacheable calls:     14 /  16 (87.50%)
+  Hits:               7 /  14 (50.00%)
+    Direct:           7 /   7 (100.0%)
+    Preprocessed:     0 /   7 ( 0.00%)
+  Misses:             7 /  14 (50.00%)
+Uncacheable calls:    2 /  16 (12.50%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:               7 /  14 (50.00%)
+  Misses:             7 /  14 (50.00%)
+f32_dot: 176,964,087 NEMU instructions
+NEMU: 12 generated IDs, 0 score checks across 1 programs
+Cacheable calls:     21 /  24 (87.50%)
+  Hits:              14 /  21 (66.67%)
+    Direct:          14 /  14 (100.0%)
+    Preprocessed:     0 /  14 ( 0.00%)
+  Misses:             7 /  21 (33.33%)
+Uncacheable calls:    3 /  24 (12.50%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:              14 /  21 (66.67%)
+  Misses:             7 /  21 (33.33%)
+f32_dot: 249,240,352 NEMU instructions
+NEMU: 8 generated IDs, 0 score checks across 1 programs
+Cacheable calls:     42 /  48 (87.50%)
+  Hits:              35 /  42 (83.33%)
+    Direct:          35 /  35 (100.0%)
+    Preprocessed:     0 /  35 ( 0.00%)
+  Misses:             7 /  42 (16.67%)
+Uncacheable calls:    6 /  48 (12.50%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:              35 /  42 (83.33%)
+  Misses:             7 /  42 (16.67%)
+f32_dot: 15,446,893 NEMU instructions
+NEMU: 5 generated IDs, 0 score checks across 1 programs
+Cacheable calls:     49 /  56 (87.50%)
+  Hits:              42 /  49 (85.71%)
+    Direct:          42 /  42 (100.0%)
+    Preprocessed:     0 /  42 ( 0.00%)
+  Misses:             7 /  49 (14.29%)
+Uncacheable calls:    7 /  56 (12.50%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:              42 /  49 (85.71%)
+  Misses:             7 /  49 (14.29%)

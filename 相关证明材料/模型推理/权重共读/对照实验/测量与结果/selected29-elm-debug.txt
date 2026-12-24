@@ -1,0 +1,21 @@
+2026-12-19T00:24:06+08:00
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 22
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 22
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+rss_kib=372708
+request,method,k,inputs,outputs,first_us,decode_us,first_wall_us,decode_wall_us,request_wall_us,logits,tokens
+0,plain,1,22,1,177802.516,6.928,187800.291,6.325,189505.684,1,263
+1,dual,1,22,1,161371.412,4.602,161601.312,2.407,161819.946,0,263
+2,last,1,22,1,141235.101,3.950,141444.806,2.623,141617.595,0,263
+openelm short matched triples 1 output tokens per method 1 input range 22 22
+prefill outputs expected in order [1, 22, 1] observed [1, 1, 22, 22, 1, 1]
+2026-12-19T00:24:09+08:00

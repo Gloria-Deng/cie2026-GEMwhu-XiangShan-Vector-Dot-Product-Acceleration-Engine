@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/route20-model.pid"; exec >"$root/route20-model.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/route20-model.usage" bash -eu -o pipefail -c 'python3 -B 决赛研究/18/live_model.py build --wide pair48 --remember --tail64 --paired-head --columns 384 --masked --route --serial --context 96; for i in 121 81 91; do python3 -B 决赛研究/18/live_model.py live-pair48-indexed-96-v20f384cache --doc $i --count 24 --name cqa$i;done'; date -Is

@@ -1,0 +1,2 @@
+mode,positions,batch,outputs,weight_bytes,packed,kernel_cycles,cycles_per_input,full_instructions,full_cycles,ok,seconds,peak_kib
+row32,4,1,768,248832,0x80009740,75846,18961.5,51771,83357,0x80000020,1404.47,151096

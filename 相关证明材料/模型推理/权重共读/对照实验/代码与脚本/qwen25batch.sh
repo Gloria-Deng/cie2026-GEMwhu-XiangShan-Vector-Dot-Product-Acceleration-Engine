@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/qwen25batch.pid"; exec >"$root/qwen25batch.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/qwen25batch.usage" bash -eu -o pipefail -c 'bash 决赛研究/27/qwen25.sh chat-batch;cd /mnt/e/codexproject/gemwhu-final27/transfer/qwen25;export LD_LIBRARY_PATH="$PWD/hidden";for method in plain dual; do /usr/bin/time -f "%e %M" -o batch-$method.time ./chat-batch qwen.gguf "$method" 1 16 0.8 49152 "用一句话说明向量点积是什么。">batch-$method.txt;done; cmp batch-plain.txt batch-dual.txt; cat batch-plain.txt'; date -Is

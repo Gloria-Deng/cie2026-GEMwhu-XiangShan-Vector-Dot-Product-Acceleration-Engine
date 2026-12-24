@@ -1,0 +1,20 @@
+2026-12-19T03:33:19+08:00
+f32_dot: 6,660,445 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 7,483,847 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+prefix160_sections_four_packet-first outer4+zbb 9038 1393731 13824
+prefix160_sections_four_packet-serial outer4+zbb 9038,2501,263 4231696 41472
+prefix160_sections_four_packet-paired outer4+zbb 9038,2501,263 3809062 41472
+prefix160_sections_four_packet-reject-serial outer4+zbb 17623,332,681 6660445 82944
+prefix160_sections_four_packet-reject-paired outer4+zbb 17623,332,681 7483847 82944
+f32_dot: 1,393,734 NEMU instructions
+NEMU: 1 generated IDs, 0 score checks across 1 programs
+f32_dot: 4,231,705 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 3,809,071 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+prefix160_sections_four_rvv-first outer4 9038 1393734 13824
+prefix160_sections_four_rvv-serial outer4 9038,2501,263 4231705 41472
+prefix160_sections_four_rvv-paired outer4 9038,2501,263 3809071 41472
+2026-12-19T03:35:18+08:00

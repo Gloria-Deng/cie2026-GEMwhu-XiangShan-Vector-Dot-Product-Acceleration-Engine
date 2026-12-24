@@ -1,0 +1,114 @@
+.section .weights,"a",@progbits
+.balign 64
+weight_image:
+.incbin "weights.bin"
+.globl layer0_attn_norm
+.set layer0_attn_norm, weight_image + 0
+.globl layer0_ffn_norm
+.set layer0_ffn_norm, weight_image + 1152
+.globl layer0_qkv
+.set layer0_qkv, weight_image + 2304
+.globl layer0_attn_output
+.set layer0_attn_output, weight_image + 266688
+.globl layer0_ffn_gate
+.set layer0_ffn_gate, weight_image + 354816
+.globl layer0_ffn_up
+.set layer0_ffn_up, weight_image + 589824
+.globl layer0_ffn_down
+.set layer0_ffn_down, weight_image + 824832
+.globl layer1_attn_norm
+.set layer1_attn_norm, weight_image + 1059840
+.globl layer1_ffn_norm
+.set layer1_ffn_norm, weight_image + 1060992
+.globl layer1_qkv
+.set layer1_qkv, weight_image + 1062144
+.globl layer1_attn_output
+.set layer1_attn_output, weight_image + 1326528
+.globl layer1_ffn_gate
+.set layer1_ffn_gate, weight_image + 1414656
+.globl layer1_ffn_up
+.set layer1_ffn_up, weight_image + 1649664
+.globl layer1_ffn_down
+.set layer1_ffn_down, weight_image + 1884672
+.globl layer2_attn_norm
+.set layer2_attn_norm, weight_image + 2119680
+.globl layer2_ffn_norm
+.set layer2_ffn_norm, weight_image + 2120832
+.globl layer2_qkv
+.set layer2_qkv, weight_image + 2121984
+.globl layer2_attn_output
+.set layer2_attn_output, weight_image + 2386368
+.globl layer2_ffn_gate
+.set layer2_ffn_gate, weight_image + 2474496
+.globl layer2_ffn_up
+.set layer2_ffn_up, weight_image + 2709504
+.globl layer2_ffn_down
+.set layer2_ffn_down, weight_image + 2944512
+.globl layer3_attn_norm
+.set layer3_attn_norm, weight_image + 3179520
+.globl layer3_ffn_norm
+.set layer3_ffn_norm, weight_image + 3180672
+.globl layer3_qkv
+.set layer3_qkv, weight_image + 3181824
+.globl layer3_attn_output
+.set layer3_attn_output, weight_image + 3446208
+.globl layer3_ffn_gate
+.set layer3_ffn_gate, weight_image + 3534336
+.globl layer3_ffn_up
+.set layer3_ffn_up, weight_image + 3769344
+.globl layer3_ffn_down
+.set layer3_ffn_down, weight_image + 4004352
+.globl layer4_attn_norm
+.set layer4_attn_norm, weight_image + 4239360
+.globl layer4_ffn_norm
+.set layer4_ffn_norm, weight_image + 4240512
+.globl layer4_qkv
+.set layer4_qkv, weight_image + 4241664
+.globl layer4_attn_output
+.set layer4_attn_output, weight_image + 4506048
+.globl layer4_ffn_gate
+.set layer4_ffn_gate, weight_image + 4594176
+.globl layer4_ffn_up
+.set layer4_ffn_up, weight_image + 4829184
+.globl layer4_ffn_down
+.set layer4_ffn_down, weight_image + 5064192
+.globl layer5_attn_norm
+.set layer5_attn_norm, weight_image + 5299200
+.globl layer5_ffn_norm
+.set layer5_ffn_norm, weight_image + 5300352
+.globl layer5_qkv
+.set layer5_qkv, weight_image + 5301504
+.globl layer5_attn_output
+.set layer5_attn_output, weight_image + 5565888
+.globl layer5_ffn_gate
+.set layer5_ffn_gate, weight_image + 5654016
+.globl layer5_ffn_up
+.set layer5_ffn_up, weight_image + 5889024
+.globl layer5_ffn_down
+.set layer5_ffn_down, weight_image + 6124032
+.globl embeddings
+.set embeddings, weight_image + 6359040
+.globl prompt_tokens
+.set prompt_tokens, weight_image + 11242368
+.globl rope_table
+.set rope_table, weight_image + 11242432
+.globl ggml_table_f32_f16
+.set ggml_table_f32_f16, weight_image + 11243968
+.globl token_to_row17
+.set token_to_row17, weight_image + 11506112
+.globl row_to_token17
+.set row_to_token17, weight_image + 11570112
+.globl ends17
+.set ends17, weight_image + 11600256
+.globl radii17
+.set radii17, weight_image + 11600576
+.globl basis17
+.set basis17, weight_image + 11609280
+.globl beta17
+.set beta17, weight_image + 11619648
+.globl normpad17
+.set normpad17, weight_image + 11619904
+.globl output_norm
+.set output_norm, weight_image + 11619968
+.globl check_positions
+.set check_positions, weight_image + 11621120

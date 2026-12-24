@@ -1,0 +1,102 @@
+pairedones routed
+/mnt/e/codexproject/gemwhu-final25/pairedones-routed-count
+fixed-pair48x2-pairedones.txt 6912 138260 13.829
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+fixed-pair48x4-pairedones.txt 6912 138260 13.053
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+pairedones pair48x4 456.028723
+fixed-dot48x2-pairedones.txt 13824 276500 21.531
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+pairedones pair48x4 456.028723
+pairedones dot48x2 811.163638
+fixed-tile32-pairedones.txt 27648 552980 37.942
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+pairedones pair48x4 456.028723
+pairedones dot48x2 811.163638
+pairedones tile32 1351.107287
+fixed-direct32-pairedones.txt 27648 552980 37.023
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+pairedones pair48x4 456.028723
+pairedones dot48x2 811.163638
+pairedones tile32 1351.107287
+pairedones direct32 1557.675185
+ahead6 0 -------------------------------
+Total                7.94536027e-04 4.94648761e-04 5.10060228e-04 1.79924502e-03 100.0%
+                              44.2%          27.5%          28.3%
+sta 4.85 163456
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773
+sim 9.87 31464
+duration 338505
+elapsed 14.916
+
+ahead6 1 -------------------------------
+Total                8.00375885e-04 5.02171752e-04 5.09936595e-04 1.81248423e-03 100.0%
+                              44.2%          27.7%          28.1%
+sta 4.63 163664
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,67702,15189,4610,4610,36880,8854,67324,730,385253,323292,351792,257969
+sim 9.37 31268
+duration 338505
+elapsed 14.192
+

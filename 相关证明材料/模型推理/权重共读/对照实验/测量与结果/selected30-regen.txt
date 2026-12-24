@@ -1,0 +1,47 @@
+2026-12-19T00:58:57+08:00
+wiki-ok
+rows 32000 calibration 1024 bytes 24910192 allowance 0.0007202132635296328
+seconds 118.919 peak KiB 244308
+openelm-index-ok
+rows 151936 calibration 1024 bytes 78037464 allowance 0.0003155164078087073
+seconds 191.613 peak KiB 275476
+qwen-index-ok
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 22
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 22
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 22
+ubatch_print:   n_outputs  = 1
+rss_kib=372564
+request,method,k,inputs,outputs,first_us,decode_us,first_wall_us,decode_wall_us,request_wall_us,logits,tokens
+0,plain,1,22,1,153225.420,6.523,169687.019,6.282,171444.444,1,263
+1,dual,1,22,1,150779.317,8.538,156666.235,2.901,156878.474,0,263
+2,last,1,22,1,137130.343,4.729,142481.505,2.450,142671.196,0,263
+openelm short matched triples 1 output tokens per method 1 input range 22 22
+prefill outputs expected in order [1, 22, 1] observed [1, 1, 22, 22, 1, 1]
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 24
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 24
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+rss_kib=823188
+request,method,k,inputs,outputs,first_us,decode_us,first_wall_us,decode_wall_us,request_wall_us,logits,tokens
+0,plain,1,24,1,285832.504,6.127,293548.323,5.512,299925.484,1,1
+1,dual,1,24,1,254315.177,5.873,254597.606,3.142,254824.307,0,1
+2,last,1,24,1,244430.147,6.782,244438.839,3.647,244653.245,0,1
+qwen short matched triples 1 output tokens per method 1 input range 24 24
+prefill outputs expected in order [1, 24, 1] observed [1, 1, 24, 24, 1, 1]
+2026-12-19T01:07:56+08:00

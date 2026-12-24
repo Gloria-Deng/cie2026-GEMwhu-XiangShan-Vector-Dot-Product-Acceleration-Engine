@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+fp16pair-story-indexed,block32,indexed,32,814497306,368640,19584,130610880,118513984,560,0x0000000080000020,0x0000000080000024,235564,1315.569

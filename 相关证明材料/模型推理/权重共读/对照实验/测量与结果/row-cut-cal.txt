@@ -1,0 +1,7 @@
+2026-12-18T11:28:21+08:00
+[{'groups': 1, 'positions': 384, 'cut256': 6168, 'cut384': 5846, 'cut512': 274, 'predicted_extra': -44291.32}, {'groups': 4, 'positions': 384, 'cut256': 6208, 'cut384': 5824, 'cut512': 256, 'predicted_extra': -42849.65}, {'groups': 16, 'positions': 384, 'cut256': 6240, 'cut384': 5792, 'cut512': 256, 'predicted_extra': -42472.73}, {'groups': 64, 'positions': 384, 'cut256': 6144, 'cut384': 5888, 'cut512': 256, 'predicted_extra': -42353.73}]
+train {'policy': 'bins1', 'positions': 96, 'change384': -11594.9, 'change512': -227248.56, 'win384': 54, 'win512': 79, 'worst384': 192948, 'best384': -152267}
+all {'policy': 'bins1', 'positions': 192, 'change384': 51401.42, 'change512': -47414.32, 'win384': 66, 'win512': 116, 'worst384': 1084694, 'best384': -150201}
+articles {'policy': 'bins1', 'positions': 192, 'change384': 118212.26, 'change512': 234608.85, 'win384': 19, 'win512': 45, 'worst384': 393621, 'best384': -1103327}
+61.230350314000134 199732
+2026-12-18T11:29:28+08:00

@@ -1,0 +1,4 @@
+emu compiled at Nov 28 2026, 00:10:07
+Using simulated 1048576B flash
+Waveform is unsupported in this simulator or disabled.
+If you are using Verilator, please compile with EMU_TRACE=1 to enable it.

@@ -1,0 +1,11 @@
+2026-12-17T10:21:59+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route17-few.elf has a LOAD segment with RWX permissions
+simulate route17-few 11
+{'scope': 'few', 'positions': 11, 'pairs': 5, 'long_pairs': 3, 'shared': 5, 'instructions': 11047227, 'predicted': 10918027, 'switch_cost': 129200, 'i384': 14304206, 'i512': 11708453, 'vs384': 22.76938, 'vs512': 5.64742, 'data': 82747072, 'image': 47983112, 'added_bytes': 5120, 'seconds': 9.574, 'peak_kib': 57892}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route17-article-few.elf has a LOAD segment with RWX permissions
+simulate route17-article-few 9
+{'scope': 'article-few', 'positions': 9, 'pairs': 4, 'long_pairs': 4, 'shared': 4, 'instructions': 16761327, 'predicted': 16591185, 'switch_cost': 170142, 'i384': 21741516, 'i512': 16767600, 'vs384': 22.90636, 'vs512': 0.03741, 'data': 117246928, 'image': 47981768, 'added_bytes': 5120, 'seconds': 11.785, 'peak_kib': 59968}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route17-sample.elf has a LOAD segment with RWX permissions
+simulate route17-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'long_pairs': 27, 'shared': 48, 'instructions': 83224196, 'predicted': 82206048, 'switch_cost': 1018148, 'i384': 87395515, 'i512': 85164552, 'vs384': 4.77292, 'vs512': 2.27836, 'data': 635850400, 'image': 48039176, 'added_bytes': 5056, 'seconds': 60.552, 'peak_kib': 59968}
+2026-12-17T10:23:24+08:00

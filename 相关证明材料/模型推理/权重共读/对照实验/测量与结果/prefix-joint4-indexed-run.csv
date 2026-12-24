@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+prefix-joint4-indexed,block32,indexed,4,66845534,46080,2448,130896768,118721344,464,0x0000000080000020,0x0000000080000024,235528,89.048

@@ -1,0 +1,4 @@
+2026-12-18T23:53:58+08:00
+{'layout': 'prefix160', 'program': 'prefix160-first', 'token': 9038, 'instructions': 1405433, 'issues': 450904, 'initialized': 49195, 'checked': 1803616, 'bytes': 32465088, 'seconds': 6.564}
+{'layout': 'prefix160_four', 'program': 'prefix160_four-first', 'token': 9038, 'instructions': 1410809, 'issues': 450904, 'initialized': 54571, 'checked': 1803616, 'bytes': 32465088, 'seconds': 6.714}
+2026-12-18T23:54:13+08:00

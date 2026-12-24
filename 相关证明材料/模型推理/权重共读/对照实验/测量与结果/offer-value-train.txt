@@ -1,0 +1,6 @@
+2026-12-18T10:34:29+08:00
+{'target': 'opportunity', 'feature': 'support', 'prior': 4, 'steps': 4032, 'offers': 604, 'accepted': 574, 'rejected': 30, 'gain': 3.6745713, 'faster': 9, 'worse': 4, 'extra_per_step_pct': 0.09114}
+{'target': 'immediate', 'feature': 'drift', 'prior': 4, 'steps': 4032, 'offers': 656, 'accepted': 603, 'rejected': 53, 'gain': -2.4031368, 'faster': 24, 'worse': 25, 'extra_per_step_pct': -0.0596}
+{'target': 'original', 'feature': 'drift', 'prior': 4, 'steps': 4032, 'offers': 619, 'accepted': 582, 'rejected': 37, 'gain': 1.5560017, 'faster': 17, 'worse': 14, 'extra_per_step_pct': 0.03859}
+seconds 0.9307910640000046
+2026-12-18T10:34:30+08:00

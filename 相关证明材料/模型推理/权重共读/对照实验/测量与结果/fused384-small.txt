@@ -1,0 +1,12 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: linear48-weave4-f384-tail64-article-few.elf has a LOAD segment with RWX permissions
+simulate linear48-weave4-f384-tail64-article-few 8
+{'prefix': 384, 'scope': 'article-few', 'count': 8, 'instructions': 18184357, 'previous': 19985380, 'saved': 9.0117, 'faster': 8, 'data': 133307040, 'old_data': 134864448, 'exact': 48632, 'peak': 6871885, 'seconds': 8.847, 'peak_kib': 97600}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: linear48-weave4-f384-tail64-few.elf has a LOAD segment with RWX permissions
+simulate linear48-weave4-f384-tail64-few 4
+{'prefix': 384, 'scope': 'few', 'count': 4, 'instructions': 8606666, 'previous': 9405885, 'saved': 8.49701, 'faster': 4, 'data': 63120336, 'old_data': 63350976, 'exact': 15572, 'peak': 2799427, 'seconds': 5.219, 'peak_kib': 97600}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: linear48-weave4-f384-tail64-sample.elf has a LOAD segment with RWX permissions
+simulate linear48-weave4-f384-tail64-sample 48
+{'prefix': 384, 'scope': 'sample', 'count': 48, 'instructions': 68399570, 'previous': 73756972, 'saved': 7.26359, 'faster': 39, 'data': 549297648, 'old_data': 523456416, 'exact': 17656, 'peak': 2165294, 'seconds': 30.723, 'peak_kib': 97600}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: linear48-weave4-f384-tail64-article-sample.elf has a LOAD segment with RWX permissions
+simulate linear48-weave4-f384-tail64-article-sample 248
+{'prefix': 384, 'scope': 'article-sample', 'count': 248, 'instructions': 420644907, 'previous': 472414930, 'saved': 10.95859, 'faster': 232, 'data': 3240121728, 'old_data': 3262012944, 'exact': 212616, 'peak': 2892476, 'seconds': 194.244, 'peak_kib': 97856}

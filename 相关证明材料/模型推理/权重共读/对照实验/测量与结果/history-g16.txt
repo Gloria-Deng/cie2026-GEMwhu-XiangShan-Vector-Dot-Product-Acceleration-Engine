@@ -1,0 +1,4 @@
+story65-guess-archive 0x80000124 1687314586
+{'case': 'story65-guess-archive', 'rv64': 1687314586, 'project': 767630656, 'other': 919683930, 'rows288': 2617280, 'rows768': 266112, 'other_rows': 0, 'compared': 535584, 'seconds': 177.614, 'peak_kib': 52064}
+story65-guess-new 0x8000011c 1798594018
+{'case': 'story65-guess-new', 'rv64': 1798594018, 'project': 878749312, 'other': 919844706, 'rows288': 2617280, 'rows768': 266112, 'other_rows': 0, 'compared': 535584, 'seconds': 167.408, 'peak_kib': 52064}

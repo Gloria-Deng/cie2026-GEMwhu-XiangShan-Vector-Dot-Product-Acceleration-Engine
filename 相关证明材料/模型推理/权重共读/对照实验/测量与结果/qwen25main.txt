@@ -1,0 +1,10 @@
+2026-12-18T11:39:30+08:00
+english 107.65 725308
+/mnt/e/codexproject/gemwhu-final27/transfer/qwen25/qwen.gguf.dual 75606548
+index 75606548
+fit 244.52 287388
+chinese 251.58 725296
+minimum_upper_slack=1.7441237
+rss_kib=786628
+check 250.30 786628
+决赛研究/27/qwen25.sh: line 40: syntax error near unexpected token `then'

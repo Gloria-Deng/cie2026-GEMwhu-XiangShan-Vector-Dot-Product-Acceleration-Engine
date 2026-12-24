@@ -1,0 +1,3 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: linear48-weave4-f384-tail64-all.elf has a LOAD segment with RWX permissions
+simulate linear48-weave4-f384-tail64-all 1536
+{'prefix': 384, 'scope': 'all', 'count': 1536, 'instructions': 2199602479, 'previous': 2350603775, 'saved': 6.42394, 'faster': 1123, 'data': 17640459936, 'old_data': 16689687552, 'exact': 587576, 'peak': 2799415, 'seconds': 1116.005, 'peak_kib': 99136}

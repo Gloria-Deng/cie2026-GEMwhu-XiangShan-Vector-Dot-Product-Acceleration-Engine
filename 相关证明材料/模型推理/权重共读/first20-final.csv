@@ -1,0 +1,16 @@
+label,cycles,instructions,source
+original,5405921,7764512,first20-core.csv
+allstripe,3385476,3094479,first20-core.csv
+hint666,2998128,3331791,first20-core.csv
+hint666combined,2888551,2910544,first20-core.csv
+hint666soft,2886507,2708423,first20-core.csv
+dict17,2021467,1918188,../17/dict17-core.csv
+radius17,1721198,1653734,../17/radius17-core.csv
+ellipsoid,1617618,1559626,../17/ellipsoid-core.csv
+single160,1552824,1405439,../17/prefix160-model-core.csv
+four160,1467866,1410815,../17/prefix160_four-model-core.csv
+packet160,1462213,1395452,../17/prefix160_four_packet-model-core.csv
+joint160,1471389,1395240,../17/prefix160_joint_four_packet-model-core.csv
+sections224,1457129,1393737,../17/prefix160_sections_four_packet-model-core.csv
+route224,1403013,1355516,../17/prefix160_route_four_packet-model-core.csv
+merge2,1407305,1352003,../17/prefix160_merge2_four_packet-model-core.csv

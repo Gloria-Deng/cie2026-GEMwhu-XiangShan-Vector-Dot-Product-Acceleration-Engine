@@ -1,0 +1,9 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-few.elf has a LOAD segment with RWX permissions
+simulate twin17-few 11
+{'scope': 'few', 'positions': 11, 'pairs': 5, 'shared': 5, 'singles': 1, 'instructions': 17082394, 'previous': 20141180, 'saved': 15.18673, 'data': 106019856, 'old_data': 139443216, 'saved_data': 23.96915, 'seconds': 8.012, 'peak_kib': 98568}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-article-few.elf has a LOAD segment with RWX permissions
+simulate twin17-article-few 9
+{'scope': 'article-few', 'positions': 9, 'pairs': 4, 'shared': 4, 'singles': 1, 'instructions': 25044318, 'previous': 27491344, 'saved': 8.90108, 'data': 155974272, 'old_data': 182712960, 'saved_data': 14.63426, 'seconds': 10.403, 'peak_kib': 98568}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-sample.elf has a LOAD segment with RWX permissions
+simulate twin17-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'shared': 48, 'singles': 0, 'instructions': 116008459, 'previous': 145374214, 'saved': 20.20011, 'data': 712761264, 'old_data': 1033625520, 'saved_data': 31.0426, 'seconds': 43.102, 'peak_kib': 98568}

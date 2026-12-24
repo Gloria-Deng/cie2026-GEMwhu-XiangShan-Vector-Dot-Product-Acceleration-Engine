@@ -1,0 +1,5 @@
+2026-12-17T19:23:36+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: row16-scalar-all.elf has a LOAD segment with RWX permissions
+simulate row16-scalar-all 1536
+{'mode': 'scalar', 'scope': 'all', 'positions': 1536, 'instructions': 2020905069, 'previous': 2119969389, 'saved': 4.67291, 'seconds': 1440.606, 'peak_kib': 55728}
+2026-12-17T19:47:39+08:00

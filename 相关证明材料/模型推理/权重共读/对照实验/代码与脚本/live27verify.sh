@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/live27verify.pid"; exec >"$root/live27verify.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/live27verify.usage" bash -eu -o pipefail -c 'cd /mnt/e/codexproject/gemwhu-final26/live160-check; chmod +x runtime/run_image; python3 -B live160.py "Once upon a time" --compare -n 4; python3 -B live160.py "The little bird" --ram 13000000 -n 4; python3 -B live160.py "The little bird" --ram 14500000 -n 4; python3 -B live160_check.py'; date -Is

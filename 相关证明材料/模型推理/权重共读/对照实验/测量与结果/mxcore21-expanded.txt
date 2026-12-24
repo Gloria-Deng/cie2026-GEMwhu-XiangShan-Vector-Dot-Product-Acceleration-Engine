@@ -1,0 +1,5 @@
+2026-12-17T19:31:52+08:00
+IMAGE STACK top=0x811b6b10 low=0x811b6850 bytes=704
+IMAGE PASS pc=0x800000c0 instructions=3081944
+{'mode': 'expanded', 'token': 9038, 'bits': '41452a79', 'ram': '18574096', 'nemu': 3081944, 'instructions': 3081950, 'cycles': 3383814, 'seconds': '14110.31', 'peak_kib': '202496', 'ok_pc': '0x800000c0'}
+2026-12-17T23:27:05+08:00

@@ -1,0 +1,80 @@
+pairedgap-decoder-keys-dot48-ports 0 IMAGE STACK top=0x80027000 low=0x80026fb0 bytes=80
+IMAGE PASS pc=0x80000020 instructions=30912
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-dot48-ports', 'rv64': 30912, 'custom': 13824, 'checked_words': 55296, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 26.88, 'peak_kib': 58508}
+pairedgap-decoder-keys-dot48x4-ports 0 IMAGE STACK top=0x80027000 low=0x80026ff0 bytes=16
+IMAGE PASS pc=0x80000020 instructions=29374
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-dot48x4-ports', 'rv64': 29374, 'custom': 13824, 'checked_words': 55296, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 1.568, 'peak_kib': 58772}
+fixed-dot48-pairedgap.txt 13824 276500 24.006
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+pairedones pair48x4 456.028723
+pairedones dot48x2 811.163638
+pairedones tile32 1351.107287
+pairedones direct32 1557.675185
+pairedgap pair48x2 433.726959
+pairedgap pair48x4 432.175788
+pairedgap dot48x2 693.136862
+pairedgap tile32 1186.47465
+pairedgap direct32 1319.54584
+pairedgap dot48 697.17355
+fixed-dot48x4-pairedgap.txt 13824 276500 28.094
+old tile32 1241.483865
+direct tile32 1267.124418
+direct direct32 1455.063087
+foldtable tile32 1112.404797
+direct twinsrow 1505.635486
+foldtable row32 1135.12041
+direct twinsneighbor 1528.772567
+widesplit dot48 713.229738
+widesplit dot48x2 708.390816
+widesplit dot48x4 706.30637
+widesplit tile32 1129.492862
+widesplit direct32 1323.714338
+pairedones pair48x2 457.830921
+pairedones pair48x4 456.028723
+pairedones dot48x2 811.163638
+pairedones tile32 1351.107287
+pairedones direct32 1557.675185
+pairedgap pair48x2 433.726959
+pairedgap pair48x4 432.175788
+pairedgap dot48x2 693.136862
+pairedgap tile32 1186.47465
+pairedgap direct32 1319.54584
+pairedgap dot48 697.17355
+pairedgap dot48x4 691.3391
+pairedones-decoder-keys-dot48-ports 0 IMAGE STACK top=0x80027000 low=0x80026fb0 bytes=80
+IMAGE PASS pc=0x80000020 instructions=30912
+RTL decoder
+
+{'task': 'pairedones-decoder-keys-dot48-ports', 'rv64': 30912, 'custom': 13824, 'checked_words': 55296, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 32.332, 'peak_kib': 58564}
+pairedones-decoder-keys-dot48x4-ports 0 IMAGE STACK top=0x80027000 low=0x80026ff0 bytes=16
+IMAGE PASS pc=0x80000020 instructions=29374
+RTL decoder
+
+{'task': 'pairedones-decoder-keys-dot48x4-ports', 'rv64': 29374, 'custom': 13824, 'checked_words': 55296, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 29.394, 'peak_kib': 58808}
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/25/fixed_key.py", line 87, in <module>
+    simulate(layout,variant)
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/25/fixed_key.py", line 44, in simulate
+    duration=report(cwd,variant,"routed",output)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/25/count_power.py", line 44, in report
+    sp.run(["/usr/bin/time","-f","sta %e %M",sta,"-exit",tcl],cwd=net/name,
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/time', '-f', 'sta %e %M', PosixPath('/mnt/e/codexproject/gemwhu-selection-202612/eda/sta'), '-exit', PosixPath('/tmp/tmp2bjj4ei0/read.tcl')]' returned non-zero exit status 1.

@@ -1,0 +1,92 @@
+pairedones mapped
+/mnt/e/codexproject/gemwhu-final25/pairedones-mapped-count
+ahead6 0 -------------------------------
+Total                4.71079897e-04 1.96385387e-04 4.69028892e-04 1.13649410e-03 100.0%
+                              41.5%          17.3%          41.3%
+sta 1.17 97784
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773
+sim 12.32 30804
+duration 338505
+elapsed 13.618
+
+ahead6 1 -------------------------------
+Total                4.76491783e-04 2.01856848e-04 4.68822866e-04 1.14717148e-03 100.0%
+                              41.5%          17.6%          40.9%
+sta 1.61 97792
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,67702,15189,4610,4610,36880,8854,67324,730,385253,323292,351792,257969
+sim 11.26 30856
+duration 338505
+elapsed 13.008
+
+ahead6 9216 9216 773.032249 44.8968
+pairedsign mapped
+/mnt/e/codexproject/gemwhu-final25/pairedsign-mapped-count
+ahead6 0 ---------------------------------
+Total                4.32019850e-04 1.64236655e-04 4.68748651e-04 1.06500520e-03 100.0%
+                              40.6%          15.4%          44.0%
+sta 1.45 97580
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773
+sim 7.12 30808
+duration 338505
+elapsed 8.761
+
+ahead6 1 ---------------------------------
+Total                4.35721071e-04 1.68252242e-04 4.68476559e-04 1.07244984e-03 100.0%
+                              40.6%          15.7%          43.7%
+sta 1.42 97776
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,67702,15189,4610,4610,36880,8854,67324,730,385253,323292,351792,257969
+sim 7.10 30936
+duration 338505
+elapsed 8.668
+
+ahead6 9216 9216 723.539214 44.8968
+pairedcold mapped
+/mnt/e/codexproject/gemwhu-final25/pairedcold-mapped-count
+ahead6 0 -------------------------------
+Total                4.38078248e-04 1.60120660e-04 4.77348251e-04 1.07554719e-03 100.0%
+                              40.7%          14.9%          44.4%
+sta 2.07 97664
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773
+sim 10.16 30640
+duration 338505
+elapsed 12.454
+
+ahead6 1 --------------------------------
+Total                4.41862736e-04 1.63972712e-04 4.77685884e-04 1.08352141e-03 100.0%
+                              40.8%          15.1%          44.1%
+sta 1.64 97260
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,67702,15189,4610,4610,36880,8854,67324,730,385253,323292,351792,257969
+sim 9.23 30848
+duration 338505
+elapsed 11.069
+
+ahead6 9216 9216 730.855479 44.8968
+pairedmix mapped
+/mnt/e/codexproject/gemwhu-final25/pairedmix-mapped-count
+ahead6 0 ------------------------------
+Total                4.70680214e-04 2.03852629e-04 5.95739461e-04 1.27027230e-03 100.0%
+                              37.1%          16.0%          46.9%
+sta 1.91 110380
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,67702,15207,4606,4606,36848,8848,67318,725,371739,306401,335224,259773
+sim 11.66 37880
+duration 338505
+elapsed 13.873
+
+ahead6 1 ------------------------------
+Total                4.74814209e-04 2.08309342e-04 5.94502024e-04 1.27762556e-03 100.0%
+                              37.2%          16.3%          46.5%
+sta 1.69 110284
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+1,67702,15189,4610,4610,36880,8854,67324,730,385253,323292,351792,257969
+sim 10.37 37984
+duration 338505
+elapsed 12.275
+
+ahead6 9216 9216 862.476171 44.8968

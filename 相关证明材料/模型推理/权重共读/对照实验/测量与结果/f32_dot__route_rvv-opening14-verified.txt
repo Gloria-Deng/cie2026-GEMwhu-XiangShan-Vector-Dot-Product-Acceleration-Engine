@@ -1,0 +1,2 @@
+IMAGE STACK top=0x80d5ee10 low=0x80d5ea20 bytes=1008
+IMAGE PASS pc=0x800000cc instructions=32955757

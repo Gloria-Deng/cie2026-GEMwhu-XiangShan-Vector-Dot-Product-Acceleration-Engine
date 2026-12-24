@@ -1,0 +1,8 @@
+2026-12-17T10:05:59+08:00
+f32_dot: 7,130,514 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 8,232,795 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+{'method': 'serial', 'inputs': '1 2259 471 385', 'generated': '17623,332,681', 'drafted': '0', 'accepted': '0', 'recomputed': '', 'kv_bytes': 82944, 'instructions': '7130514', 'ram': '11816208', 'ok_pc': '0x800000cc', 'bad_pc': '0x8000147c', 'seconds': 2.508, 'peak_kib': 27136}
+{'method': 'paired', 'inputs': '1 2259 471 385', 'generated': '17623,332,681', 'drafted': '1', 'accepted': '0', 'recomputed': 5, 'kv_bytes': 82944, 'instructions': '8232795', 'ram': '11846416', 'ok_pc': '0x800000cc', 'bad_pc': '0x80001d6c', 'seconds': 5.545, 'peak_kib': 27136}
+2026-12-17T10:07:05+08:00

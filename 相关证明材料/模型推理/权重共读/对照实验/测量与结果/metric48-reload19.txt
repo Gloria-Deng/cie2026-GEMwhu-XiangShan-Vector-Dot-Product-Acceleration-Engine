@@ -1,0 +1,9 @@
+2026-12-17T18:12:40+08:00
+fit 0.4046871140003532 115892
+{'method': 'prior', 'scope': 'all', 'count': 96, 'middle': 6135.875, 'last': 701.0, 'exact': 301.79167, 'read': 10868820.0, 'remainder': 135869.33333, 'min_slack': 2.446038246154785, 'seconds': 6.662, 'peak_kib': 132864}
+{'method': 'global', 'scope': 'all', 'count': 96, 'middle': 6126.20833, 'last': 700.125, 'exact': 301.66667, 'read': 10868011.5, 'remainder': 135693.79167, 'min_slack': 2.4462814331054688, 'seconds': 6.663, 'peak_kib': 132864}
+{'method': 'tile64', 'scope': 'all', 'count': 96, 'middle': 6036.91667, 'last': 664.33333, 'exact': 266.16667, 'read': 10837290.0, 'remainder': 130251.0, 'min_slack': 2.3591833114624023, 'seconds': 6.665, 'peak_kib': 132864}
+{'method': 'tile32', 'scope': 'all', 'count': 96, 'middle': 6037.5, 'last': 664.0, 'exact': 264.33333, 'read': 10836132.0, 'remainder': 130066.66667, 'min_slack': 2.35971736907959, 'seconds': 6.666, 'peak_kib': 132864}
+{'method': 'tile8', 'scope': 'all', 'count': 96, 'middle': 6037.41667, 'last': 664.08333, 'exact': 261.41667, 'read': 10834239.0, 'remainder': 129762.75, 'min_slack': 2.360309600830078, 'seconds': 6.667, 'peak_kib': 132864}
+{'method': 'diagonal', 'scope': 'all', 'count': 96, 'middle': 6048.79167, 'last': 667.33333, 'exact': 258.20833, 'read': 10833096.0, 'remainder': 129640.33333, 'min_slack': 2.348733901977539, 'seconds': 6.668, 'peak_kib': 132864}
+2026-12-17T18:12:48+08:00

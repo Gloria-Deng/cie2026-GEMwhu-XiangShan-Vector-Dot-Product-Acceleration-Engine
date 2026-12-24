@@ -1,0 +1,39 @@
+2026-12-17T11:02:16+08:00
+mxshift Chisel and decoder prepared
+mxlookup Chisel and decoder prepared
+warning: 46 feature warnings; re-run with -feature for details
+1 warning
+mxshift emitted
+mxlookup emitted
+QKV trace 1057536
+10445,3477,436,4791,1555,1741
+       7776
+   Chip area for module '\DotControl': 22148.224000
+Startpoint: _34983_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _35079_ (rising edge-triggered flip-flop clocked by clk)
+               7.996820   slack (MET)
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _34669_ (rising edge-triggered flip-flop clocked by clk)
+               4.132392   slack (MET)
+Startpoint: _34619_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.398967   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _34702_ (rising edge-triggered flip-flop clocked by clk)
+               0.012460   slack (MET)
+10445,3477,436,4791,1555,1741
+       7776
+   Chip area for module '\DotControl': 32554.144000
+Startpoint: _52952_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _53016_ (rising edge-triggered flip-flop clocked by clk)
+               7.897715   slack (MET)
+Startpoint: op[4] (input port clocked by clk)
+Endpoint: _52638_ (rising edge-triggered flip-flop clocked by clk)
+               1.254508   slack (MET)
+Startpoint: _52588_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[33] (output port clocked by clk)
+               9.383520   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _52637_ (rising edge-triggered flip-flop clocked by clk)
+               0.012461   slack (MET)
+2026-12-17T11:04:16+08:00

@@ -1,0 +1,5 @@
+stream,method,case,policy,start,width,kept,instructions,stack,union,tokens,score_bits
+1,segment,0,single,49,1,1,1582843,304,4,2462,1099120158
+1,segment,bos16,single,1,1,1,1580453,304,2,9038,1094977399
+1,segment,story65,single,110,1,1,1584038,304,5,25271,1101639467
+1,segment,story65,single,124,1,1,1590026,304,10,322,1099687636

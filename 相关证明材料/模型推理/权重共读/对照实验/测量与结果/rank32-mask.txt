@@ -1,0 +1,8 @@
+2026-12-19T01:45:39+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mask-top20.elf has a LOAD segment with RWX permissions
+{'layout': 'mask', 'k': 20, 'positions': 224, 'checked_bytes': 36736, 'instructions': 96896554, 'stack': 1568, 'ok_pc': '0x000000008000001c', 'seconds': 52.224}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mask-top5.elf has a LOAD segment with RWX permissions
+{'layout': 'mask', 'k': 5, 'positions': 224, 'checked_bytes': 9856, 'instructions': 88029857, 'stack': 1600, 'ok_pc': '0x000000008000001c', 'seconds': 48.404}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mask-top1.elf has a LOAD segment with RWX permissions
+{'layout': 'mask', 'k': 1, 'positions': 224, 'checked_bytes': 2688, 'instructions': 81189794, 'stack': 1568, 'ok_pc': '0x000000008000001c', 'seconds': 46.391}
+2026-12-19T01:48:12+08:00

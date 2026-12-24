@@ -1,0 +1,3 @@
+method,case,policy,start,width,kept,instructions,stack,union,tokens,score_bits,ok_pc,bad_pc
+full,story65,single,124,1,1,1344248,176,0,322,1099687636,0x0000000080000028,0x000000008000002c
+segment,story65,single,124,1,1,2022031,304,10,322,1099687636,0x0000000080000028,0x000000008000002c

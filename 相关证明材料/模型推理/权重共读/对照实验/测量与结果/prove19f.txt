@@ -1,0 +1,13 @@
+2026-12-17T18:18:42+08:00
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/prove_modes.py", line 216, in <module>
+    if task=="prior":compatible(unit)
+                     ^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/prove_modes.py", line 211, in compatible
+    cost=yosys(unit+"-prior",code,flow)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/prove_modes.py", line 34, in yosys
+    subprocess.run(["/usr/bin/time","-f","%e %M","-o",use,"yosys","-p",script],cwd=folder,
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/time', '-f', '%e %M', '-o', PosixPath('/mnt/e/codexproject/gemwhu-final24/proof-pair/mxpacked-prior.usage'), 'yosys', '-p', 'read_verilog -sv -D EIGHT_COLUMNS -D PACKED_OUTER -D DUAL_POS mxpacked-prior.sv; prep -flatten -top Check; opt_clean -purge; memory_map; opt -full; techmap; opt -full; opt_clean -purge; sat -verify -seq 3 -prove-skip 2 -prove ok 1']' returned non-zero exit status 143.

@@ -1,0 +1,46 @@
+2026-12-19T00:24:40+08:00
+openelm short matched triples 144 output tokens per method 2304 input range 18 24
+all first_wall_us plain last 0.5495 -0.78859 1.83006
+all first_wall_us dual last 6.40019 4.97211 7.90673
+all decode_wall_us plain last 4.00764 2.74361 5.1675
+all decode_wall_us dual last 0.40707 -0.70185 1.60895
+all request_wall_us plain last 3.23829 2.01117 4.34523
+all request_wall_us dual last 1.84126 0.68033 3.10344
+1 request_wall_us plain last 5.27569 3.20719 7.18778
+1 request_wall_us dual last 1.47839 -0.62278 4.297
+5 request_wall_us plain last 2.20145 -0.07612 4.29283
+5 request_wall_us dual last 1.28679 -0.42564 3.0866
+20 request_wall_us plain last 2.18948 -0.05673 4.68453
+20 request_wall_us dual last 2.73571 0.64094 5.22939
+openelm long matched triples 18 output tokens per method 72 input range 80 209
+all first_wall_us plain last 1.89094 -2.00533 6.14306
+all first_wall_us dual last 9.46533 7.83096 11.34209
+all decode_wall_us plain last 4.7379 -3.09054 8.74498
+all decode_wall_us dual last 4.63387 0.60477 7.74441
+all request_wall_us plain last 2.21137 -0.77388 4.48933
+all request_wall_us dual last 8.94079 7.80694 10.24147
+1 request_wall_us plain last 2.21137 -0.77388 4.48933
+1 request_wall_us dual last 8.94079 7.80694 10.24147
+qwen short matched triples 108 output tokens per method 1308 input range 17 27
+all first_wall_us plain last 2.08658 1.36651 3.00333
+all first_wall_us dual last 2.44939 1.52779 3.28613
+all decode_wall_us plain last 8.81938 7.00366 11.09835
+all decode_wall_us dual last 0.49369 -0.48569 1.33862
+all request_wall_us plain last 7.07048 5.68272 8.44642
+all request_wall_us dual last 1.03527 0.2402 1.70589
+1 request_wall_us plain last 7.56878 4.22855 11.16384
+1 request_wall_us dual last 1.45767 -0.90898 4.72429
+5 request_wall_us plain last 6.78118 4.42302 8.87344
+5 request_wall_us dual last -0.34389 -3.22311 2.42618
+20 request_wall_us plain last 6.85956 5.28812 7.91621
+20 request_wall_us dual last 1.91845 0.50702 3.37312
+qwen long matched triples 18 output tokens per method 66 input range 62 184
+all first_wall_us plain last 2.36658 0.17656 6.78472
+all first_wall_us dual last 2.40064 -0.13042 8.30479
+all decode_wall_us plain last 15.05802 9.2513 23.20784
+all decode_wall_us dual last -3.54508 -12.54652 3.80849
+all request_wall_us plain last 4.32867 1.91088 7.32958
+all request_wall_us dual last 1.61117 -2.11126 7.53573
+1 request_wall_us plain last 4.32867 1.91088 7.32958
+1 request_wall_us dual last 1.61117 -2.11126 7.53573
+2026-12-19T00:37:11+08:00

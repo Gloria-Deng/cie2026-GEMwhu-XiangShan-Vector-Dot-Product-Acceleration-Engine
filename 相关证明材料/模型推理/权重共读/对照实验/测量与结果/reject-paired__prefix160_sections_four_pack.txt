@@ -1,0 +1,7 @@
+emu compiled at Nov 28 2026, 00:10:07
+Using simulated 1048576B flash
+Core  0's Commit SHA is: e7327ca97e, dirty: 1
+Using simulated 128MB RAM
+The image is /mnt/e/codexproject/gemwhu-final20/prefix160_sections_four_packet-reject-paired/f32_dot.bin
+The reference model is /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/codex-gemwhu-07/kunshan-portable/nemu.so
+The first instruction of core 0 has commited. Difftest enabled. 

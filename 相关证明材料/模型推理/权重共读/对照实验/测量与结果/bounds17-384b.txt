@@ -1,0 +1,11 @@
+2026-12-17T09:33:42+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mask17-f384-all.elf has a LOAD segment with RWX permissions
+simulate mask17-f384-all 1536
+{'scope': 'all', 'positions': 1536, 'pairs': 768, 'shared': 768, 'singles': 0, 'instructions': 1429451683, 'previous': 2199602479, 'saved': 35.01318, 'data': 10090712736, 'old_data': 17640459936, 'saved_data': 42.7979, 'seconds': 784.091, 'peak_kib': 55544}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mask17-f384-articles.elf has a LOAD segment with RWX permissions
+simulate mask17-f384-articles 3917
+{'scope': 'articles', 'positions': 3917, 'pairs': 1958, 'shared': 1958, 'singles': 1, 'instructions': 4950585007, 'previous': 6757689215, 'saved': 26.74145, 'data': 32626424160, 'old_data': 51874347360, 'saved_data': 37.1049, 'seconds': 2592.043, 'peak_kib': 60036}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: stripe17-f384-articles.elf has a LOAD segment with RWX permissions
+simulate stripe17-f384-articles 3917
+{'scope': 'articles', 'positions': 3917, 'pairs': 1958, 'shared': 1958, 'singles': 1, 'instructions': 4985973881, 'previous': 6757689215, 'saved': 26.21777, 'data': 32626424160, 'old_data': 51874347360, 'saved_data': 37.1049, 'seconds': 3008.929, 'peak_kib': 60036}
+2026-12-17T11:24:19+08:00

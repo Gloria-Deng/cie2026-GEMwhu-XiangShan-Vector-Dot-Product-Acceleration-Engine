@@ -1,0 +1,8 @@
+2026-12-17T19:07:05+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route20-articles.elf has a LOAD segment with RWX permissions
+simulate route20-articles 3917
+{'scope': 'articles', 'positions': 3917, 'pairs': 1958, 'long_pairs': 1619, 'shared': 1958, 'instructions': 3976279923, 'predicted': 3911115136, 'switch_cost': 65164787, 'i384': 4931512376, 'i512': 3932564562, 'vs384': 19.36997, 'vs512': -1.11162, 'data': 29644338480, 'image': 50565256, 'added_bytes': 5376, 'seconds': 3660.737, 'peak_kib': 68780}
+all 62 3976279923 65164787 19.36997 -1.11162 -1.42119 -0.76246 13
+wiki 62 3976279923 65164787 19.36997 -1.11162 -1.42119 -0.76246 13
+seconds 0.116 peak_kib 41096
+2026-12-17T20:08:19+08:00

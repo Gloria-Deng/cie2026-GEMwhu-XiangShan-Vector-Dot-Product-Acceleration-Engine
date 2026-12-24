@@ -1,0 +1,14 @@
+2026-12-19T01:26:44+08:00
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80000020
+[0m[35mCore-0 instrCnt = 278090, cycleCnt = 381722, IPC = 0.728514
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80000020
+[0m[35mCore-0 instrCnt = 182097, cycleCnt = 255373, IPC = 0.713063
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80000020
+[0m[35mCore-0 instrCnt = 176247, cycleCnt = 247178, IPC = 0.713037
+prefix-110 381722 5.742767
+prefix-124 255373 34.714762
+prefix-1 247178 36.842078
+2026-12-19T02:32:00+08:00

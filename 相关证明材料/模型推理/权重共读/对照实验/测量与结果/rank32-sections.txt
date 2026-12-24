@@ -1,0 +1,10 @@
+2026-12-19T01:51:10+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: learned-5-1.elf has a LOAD segment with RWX permissions
+{'k': 5, 'seed': 1, 'positions': 224, 'checked_bytes': 9856, 'rows': 417496, 'table_bytes': 1468416, 'aliases': 102, 'instructions': 71372285, 'stack': 1312, 'ok_pc': '0x000000008000001c', 'seconds': 40.903}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: learned-20-1.elf has a LOAD segment with RWX permissions
+{'k': 20, 'seed': 1, 'positions': 224, 'checked_bytes': 36736, 'rows': 597536, 'table_bytes': 1678080, 'aliases': 270, 'instructions': 88073208, 'stack': 1280, 'ok_pc': '0x000000008000001c', 'seconds': 49.692}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: learned-5-0.elf has a LOAD segment with RWX permissions
+{'k': 5, 'seed': 0, 'positions': 224, 'checked_bytes': 9856, 'rows': 467432, 'table_bytes': 1468416, 'aliases': 102, 'instructions': 74216312, 'stack': 1312, 'ok_pc': '0x000000008000001c', 'seconds': 42.384}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: learned-20-0.elf has a LOAD segment with RWX permissions
+{'k': 20, 'seed': 0, 'positions': 224, 'checked_bytes': 36736, 'rows': 612224, 'table_bytes': 1678080, 'aliases': 270, 'instructions': 89769758, 'stack': 1280, 'ok_pc': '0x000000008000001c', 'seconds': 51.539}
+2026-12-19T01:54:23+08:00

@@ -1,0 +1,5 @@
+2026-12-18T11:20:47+08:00
+[{'groups': 1, 'positions': 384, 'cut256': 5969, 'cut384': 6037, 'cut512': 282, 'predicted_extra': -41572.43}, {'groups': 4, 'positions': 384, 'cut256': 6024, 'cut384': 6008, 'cut512': 256, 'predicted_extra': -40106.84}, {'groups': 16, 'positions': 384, 'cut256': 6032, 'cut384': 6000, 'cut512': 256, 'predicted_extra': -39723.29}, {'groups': 64, 'positions': 384, 'cut256': 6144, 'cut384': 5888, 'cut512': 256, 'predicted_extra': -39595.45}]
+train {'policy': 'bins1', 'positions': 96, 'change384': -10258.86, 'change512': -220147.03, 'win384': 54, 'win512': 78, 'worst384': 186484, 'best384': -144534}
+30.137806145000013 164604
+2026-12-18T11:21:22+08:00

@@ -1,0 +1,12 @@
+2026-12-17T19:09:48+08:00
+739 4096 -9605 8816 [813 313 184 229]
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: old.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: old-xs.elf has a LOAD segment with RWX permissions
+{'mode': 'old', 'position': 739, 'rows': 4096, 'matched': 20512, 'instructions': 14396}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar-xs.elf has a LOAD segment with RWX permissions
+{'mode': 'scalar', 'position': 739, 'rows': 4096, 'matched': 20512, 'instructions': 9293}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: segment.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: segment-xs.elf has a LOAD segment with RWX permissions
+{'mode': 'segment', 'position': 739, 'rows': 4096, 'matched': 20512, 'instructions': 7757}
+2026-12-17T19:09:51+08:00

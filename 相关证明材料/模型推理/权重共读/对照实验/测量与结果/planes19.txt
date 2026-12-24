@@ -1,0 +1,7 @@
+2026-12-17T18:30:46+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: planes22.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: planes22-ahead.elf has a LOAD segment with RWX permissions
+{'mode': 'planes22', 'rows': 864, 'matched': 864, 'weights': 163296, 'table': 2304, 'lookup_values': 311040, 'scale_ops': 7776, 'table_loads': 3888, 'table_bytes': 124416, 'vector_gathers': 19440, 'build_with_start': 3617, 'projection_with_check': 236063, 'instructions': 239680, 'image': 175168}
+{'mode': 'planes22-ahead', 'rows': 864, 'matched': 864, 'weights': 163296, 'table': 2304, 'lookup_values': 311040, 'scale_ops': 7776, 'table_loads': 3888, 'table_bytes': 124416, 'vector_gathers': 19440, 'build_with_start': 3617, 'projection_with_check': 238493, 'instructions': 242110, 'image': 175168}
+1.0991 36476
+2026-12-17T18:30:48+08:00

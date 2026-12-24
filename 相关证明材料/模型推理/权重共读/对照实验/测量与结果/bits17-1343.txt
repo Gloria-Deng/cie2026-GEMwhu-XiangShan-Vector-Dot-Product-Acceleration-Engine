@@ -1,0 +1,9 @@
+2026-12-17T09:54:09+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tracewalk-1343.elf has a LOAD segment with RWX permissions
+simulate tracewalk-1343 1
+{'position': 1343, 'token': 216, 'bits': 1103780623, 'seeds': 3, 'initial': 25.294462203979492, 'groups_before': 135, 'groups_visited': 135, 'q8_rows': 132}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bits-xs.elf has a LOAD segment with RWX permissions
+XiangShan 1343 bits-xs 26073
+{'position': 1343, 'token': 216, 'bits': 1103780623, 'seeds': 3, 'initial': 25.294462203979492, 'groups_before': 135, 'groups_visited': 135, 'q8_rows': 132, 'method': 'bits', 'nemu': 26073, 'image': 34164800, 'cycles': 59627, 'full_instructions': '26210', 'full_cycles': '65773', 'seconds': '284.45', 'peak_kib': '250792'}
+2026-12-17T09:59:05+08:00

@@ -1,0 +1,2 @@
+layer,positions,outputs,integers,blocks,activation_min,activation_max,product_min,product_max,sum_min,sum_max,reference_ops,pair_ops,seconds,peak_kib
+14,4,768,55296,13824,-127,127,-3028,2747,-4679,4528,13824,6912,0.04163,34092

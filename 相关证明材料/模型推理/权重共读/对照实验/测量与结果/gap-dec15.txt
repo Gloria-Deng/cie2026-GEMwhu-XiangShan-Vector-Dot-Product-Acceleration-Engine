@@ -1,0 +1,41 @@
+/mnt/e/codexproject/gemwhu-final24/paired-eight/xs-pairedgap
+VDotU 24 OPMVV latency 2
+warning: 45 feature warnings; re-run with -feature for details
+1 warning
+ops 18
+ 0x0000000000000001 (NEEDED)             Shared library: [/mnt/e/codexproject/gemwhu-final24/paired-eight/direct-pairedgap/decoder.so]
+pairedgap-decoder-keys-pair48x2-ports 0 IMAGE STACK top=0x80027000 low=0x80026ff0 bytes=16
+IMAGE PASS pc=0x80000020 instructions=23229
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-pair48x2-ports', 'rv64': 23229, 'custom': 6912, 'checked_words': 27648, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 1.444, 'peak_kib': 58528}
+pairedgap-decoder-keys-pair48x4-ports 0 IMAGE STACK top=0x80027000 low=0x80026ff0 bytes=16
+IMAGE PASS pc=0x80000020 instructions=23306
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-pair48x4-ports', 'rv64': 23306, 'custom': 6912, 'checked_words': 27648, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 1.443, 'peak_kib': 58584}
+pairedgap-decoder-keys-dot48x2-ports 0 IMAGE STACK top=0x80027000 low=0x80026ff0 bytes=16
+IMAGE PASS pc=0x80000020 instructions=29271
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-dot48x2-ports', 'rv64': 29271, 'custom': 13824, 'checked_words': 55296, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 1.59, 'peak_kib': 58584}
+pairedgap-decoder-keys-tile32-ports 0 IMAGE STACK top=0x80027000 low=0x80026fb0 bytes=80
+IMAGE PASS pc=0x80000020 instructions=51632
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-tile32-ports', 'rv64': 51632, 'custom': 27648, 'checked_words': 110592, 'same_as_rs1': 432, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 1.957, 'peak_kib': 58644}
+pairedgap-decoder-keys-direct32-ports 0 IMAGE STACK top=0x80027000 low=0x80026fb0 bytes=80
+IMAGE PASS pc=0x80000020 instructions=44720
+RTL decoder
+
+{'task': 'pairedgap-decoder-keys-direct32-ports', 'rv64': 44720, 'custom': 27648, 'checked_words': 110592, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 768, 'positions': 4, 'kv_floats': 0, 'seconds': 1.857, 'peak_kib': 58704}
+pairedgap-decoder-pair48-pre32 0 IMAGE STACK top=0x87289b50 low=0x87289900 bytes=592
+IMAGE PASS pc=0x80000020 instructions=184900186
+RTL decoder
+
+{'task': 'pairedgap-decoder-pair48-pre32', 'rv64': 184900186, 'custom': 53700056, 'checked_words': 214800224, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 0, 'positions': 32, 'kv_floats': 368640, 'seconds': 398.821, 'peak_kib': 214792}
+pairedgap-decoder-dot48-tail64 0 IMAGE STACK top=0x87272650 low=0x87272440 bytes=528
+IMAGE PASS pc=0x80000020 instructions=282139727
+RTL decoder
+
+{'task': 'pairedgap-decoder-dot48-tail64', 'rv64': 282139727, 'custom': 127134832, 'checked_words': 508539328, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 0, 'positions': 32, 'kv_floats': 368640, 'seconds': 729.721, 'peak_kib': 214792}

@@ -1,0 +1,12 @@
+f32_dot: 58,012,138 NEMU instructions
+NEMU: 16 generated IDs, 0 score checks across 1 programs
+Cacheable calls:    350 / 402 (87.06%)
+  Hits:             343 / 350 (98.00%)
+    Direct:         343 / 343 (100.0%)
+    Preprocessed:     0 / 343 ( 0.00%)
+  Misses:             7 / 350 ( 2.00%)
+Uncacheable calls:   52 / 402 (12.94%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:             343 / 350 (98.00%)
+  Misses:             7 / 350 ( 2.00%)

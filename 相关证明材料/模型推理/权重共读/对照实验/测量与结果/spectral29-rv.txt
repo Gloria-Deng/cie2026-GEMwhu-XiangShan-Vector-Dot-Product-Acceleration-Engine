@@ -1,0 +1,176 @@
+2026-12-19T00:36:21+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-1.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-1', 'positions': 1, 'checked_bytes': 12, 'rows': 8, 'directions': 320, 'instructions': '177563', 'stack': '864', 'ok_pc': '0x0000000080000020', 'seconds': 1.057}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-110.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-110', 'positions': 1, 'checked_bytes': 12, 'rows': 2352, 'directions': 320, 'instructions': '299260', 'stack': '864', 'ok_pc': '0x0000000080000020', 'seconds': 1.06}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-124.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-124', 'positions': 1, 'checked_bytes': 12, 'rows': 300, 'directions': 320, 'instructions': '192853', 'stack': '864', 'ok_pc': '0x0000000080000020', 'seconds': 1.061}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-all.elf has a LOAD segment with RWX permissions
+{'name': 'prefix-all', 'positions': 224, 'checked_bytes': 2688, 'rows': 306128, 'directions': 71680, 'instructions': '55390690', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 33.195}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-text.elf has a LOAD segment with RWX permissions
+prefix160-spectral-chain4-packet {'name': 'prefix-text', 'positions': 128, 'checked_bytes': 1536, 'rows': 160232, 'directions': 40960, 'instructions': '30937111', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 18.809}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-generate.elf has a LOAD segment with RWX permissions
+prefix160-spectral-chain4-packet {'name': 'prefix-generate', 'positions': 89, 'checked_bytes': 1068, 'rows': 77944, 'directions': 28480, 'instructions': '19772945', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 12.348}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: prefix-embedding.elf has a LOAD segment with RWX permissions
+prefix160-spectral-chain4-packet {'name': 'prefix-embedding', 'positions': 7, 'checked_bytes': 84, 'rows': 67952, 'directions': 2240, 'instructions': '4680699', 'stack': '912', 'ok_pc': '0x0000000080000020', 'seconds': 3.309}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6700 40864 13423755
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6701 42764 13509785
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6702 51684 13975707
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6703 40272 13377422
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6704 38940 13323300
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6705 31104 12923751
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6706 50800 13935589
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6707 48536 13818588
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6708 24080 12552071
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6709 42272 13494246
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6710 20112 12359531
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6711 29824 12841345
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6712 58812 14351102
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6713 44048 13575799
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6714 48184 13785972
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6715 50772 13918347
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6716 51688 13966557
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6717 23704 12537176
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6718 51972 13973876
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6719 34652 13093091
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6720 66584 14738993
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6721 65616 14688569
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6722 27552 12738658
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6723 32500 12981170
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6724 37492 13238443
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6725 43724 13566684
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6726 30820 12907000
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6727 42184 13479034
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6728 46148 13700213
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6729 49692 13877802
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6730 51636 13965631
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6731 29860 12846845
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6732 36940 13206495
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6733 60904 14437187
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6734 86664 15778774
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6735 31376 12928650
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6736 25104 12608044
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6737 61564 14482407
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6738 35468 13130153
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6739 54608 14130811
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6740 35884 13165317
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6741 61200 14475973
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6742 44920 13610601
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6743 54492 14111868
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6744 54040 14100706
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6745 29368 12810010
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6746 50660 13921645
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6747 30424 12887734
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6748 44840 13619382
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6749 24492 12583201
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6750 32628 12985559
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6751 32496 12987616
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6752 25836 12635639
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6753 43032 13540819
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6754 36752 13210471
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6755 56132 14212111
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6756 43728 13574375
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6757 41576 13455471
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6758 47556 13747161
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6759 41224 13437694
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6760 41800 13462965
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6761 42304 13496374
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6762 40676 13403908
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6763 17484 12218252
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6764 32388 12980192
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6765 44076 13578647
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6766 32844 12995948
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6767 31316 12915886
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6768 49308 13855131
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6769 48072 13793786
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6770 48560 13808156
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6771 55744 14204065
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6772 42384 13473913
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6773 26140 12659827
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6774 46900 13733115
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6775 46100 13689942
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6776 43012 13522479
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6777 47416 13761396
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6778 28956 12799319
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: held-work.elf has a LOAD segment with RWX permissions
+6779 77652 15298525
+2026-12-19T00:49:19+08:00

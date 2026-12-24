@@ -1,0 +1,17 @@
+2026-12-17T19:08:36+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: row16-segment-few.elf has a LOAD segment with RWX permissions
+simulate row16-segment-few 9
+{'mode': 'segment', 'scope': 'few', 'positions': 9, 'instructions': 15524677, 'previous': 16271001, 'saved': 4.58684, 'seconds': 13.139, 'peak_kib': 56380}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: row16-segment-article-few.elf has a LOAD segment with RWX permissions
+simulate row16-segment-article-few 9
+{'mode': 'segment', 'scope': 'article-few', 'positions': 9, 'instructions': 24598627, 'previous': 0, 'saved': None, 'seconds': 17.338, 'peak_kib': 62536}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: row16-segment-sample.elf has a LOAD segment with RWX permissions
+simulate row16-segment-sample 96
+{'mode': 'segment', 'scope': 'sample', 'positions': 96, 'instructions': 122633101, 'previous': 130594033, 'saved': 6.09594, 'seconds': 91.842, 'peak_kib': 62536}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: row16-scalar-few.elf has a LOAD segment with RWX permissions
+simulate row16-scalar-few 9
+{'mode': 'scalar', 'scope': 'few', 'positions': 9, 'instructions': 15690565, 'previous': 16271001, 'saved': 3.5673, 'seconds': 13.861, 'peak_kib': 62536}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: row16-scalar-sample.elf has a LOAD segment with RWX permissions
+simulate row16-scalar-sample 96
+{'mode': 'scalar', 'scope': 'sample', 'positions': 96, 'instructions': 124402573, 'previous': 130594033, 'saved': 4.741, 'seconds': 91.564, 'peak_kib': 62536}
+2026-12-17T19:12:27+08:00

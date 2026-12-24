@@ -1,0 +1,28 @@
+2026-12-17T19:06:06+08:00
+[INFO DRT-0267] cpu time = 00:02:01, elapsed time = 00:01:02, memory = 1432.62 (MB), peak = 1452.79 (MB)
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:04, elapsed time = 00:00:02, memory = 1432.63 (MB), peak = 1473.05 (MB)
+[INFO DRT-0267] cpu time = 00:14:55, elapsed time = 00:07:39, memory = 1432.70 (MB), peak = 1473.05 (MB)
+Design area 23551 um^2 25% utilization.
+worst slack max 7.24
+worst slack min 0.07
+tns max 0.00
+tns min 0.00
+Startpoint: _34760_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _35110_ (rising edge-triggered flip-flop clocked by clk)
+               7.722326   slack (MET)
+Startpoint: op[7] (input port clocked by clk)
+Endpoint: _34791_ (rising edge-triggered flip-flop clocked by clk)
+               7.239799   slack (MET)
+Startpoint: _34692_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.223009   slack (MET)
+Startpoint: previous[2] (input port clocked by clk)
+Endpoint: _34880_ (rising edge-triggered flip-flop clocked by clk)
+               0.068554   slack (MET)
+Found 565 unannotated drivers.
+Found 0 partially unannotated drivers.
+pairedgap 21574 2.206177 pairs_2[1] -> io_vd_low[30] 391.97 0.073084
+mxpacked 22914 2.209205 pairs_3[1] -> io_vd_low[30] 388.16 0.074598
+mxpair 23551 2.277674 pairs_3[1] -> io_vd_low[30] 362.29 0.068554
+2026-12-17T19:16:24+08:00

@@ -1,0 +1,122 @@
+2026-12-17T18:45:43+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n4-u1-ahead 168587 528768 165888
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n4-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n4-u2-ahead 160811 528768 165888
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n4-u4-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n4-u4-ahead 156923 528768 165888
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n8-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n8-u1-ahead 162107 528768 166208
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n8-u2-ahead 154331 528768 166144
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n8-u4-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n8-u4-ahead 150443 528768 166144
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n12-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n12-u1-ahead 159947 528768 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n12-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n12-u2-ahead 152171 528768 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n12-u4-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n12-u4-ahead 148283 528768 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m2-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m2-n4-u1-ahead 130085 264384 166080
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m2-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m2-n4-u1-ahead 122794 264384 166976
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m2-n4-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m2-n4-u2-ahead 126197 264384 166080
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m2-n4-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m2-n4-u2-ahead 116962 264384 166912
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m2-n8-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m2-n8-u1-ahead 125333 264384 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m2-n8-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m2-n8-u1-ahead 119068 264384 167360
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m2-n8-u2-ahead 121445 264384 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m2-n8-u2-ahead 113236 264384 167360
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m4-n4-u1-ahead 110849 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m4-n4-u1-ahead 101615 132192 167808
+11.975
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n12-u4.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n12-u4 140507 528768 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21000-share-m2-n8-u2 117557 264384 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21000-split-m2-n8-u2 109348 264384 167296
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21000-share-m4-n4-u1 108905 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21000-split-m4-n4-u1 99671 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-single-m1-n12-u4-ahead.elf has a LOAD segment with RWX permissions
+g21000-single-m1-n12-u4-ahead 148283 528768 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m2-n8-u2-ahead 121445 264384 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m2-n8-u2-ahead 113236 264384 167360
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-share-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-share-m4-n4-u1-ahead 110849 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21000-split-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21000-split-m4-n4-u1-ahead 101615 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-single-m1-n12-u4.elf has a LOAD segment with RWX permissions
+g21007-single-m1-n12-u4 140507 528768 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-share-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21007-share-m2-n8-u2 117557 264384 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-split-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21007-split-m2-n8-u2 109348 264384 167296
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-share-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21007-share-m4-n4-u1 108905 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-split-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21007-split-m4-n4-u1 99671 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-single-m1-n12-u4-ahead.elf has a LOAD segment with RWX permissions
+g21007-single-m1-n12-u4-ahead 148283 528768 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-share-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21007-share-m2-n8-u2-ahead 121445 264384 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-split-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21007-split-m2-n8-u2-ahead 113236 264384 167360
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-share-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21007-share-m4-n4-u1-ahead 110849 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21007-split-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21007-split-m4-n4-u1-ahead 101615 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-single-m1-n12-u4.elf has a LOAD segment with RWX permissions
+g21020-single-m1-n12-u4 140507 528768 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-share-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21020-share-m2-n8-u2 117557 264384 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-split-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21020-split-m2-n8-u2 109348 264384 167296
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-share-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21020-share-m4-n4-u1 108905 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-split-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21020-split-m4-n4-u1 99671 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-single-m1-n12-u4-ahead.elf has a LOAD segment with RWX permissions
+g21020-single-m1-n12-u4-ahead 148283 528768 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-share-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21020-share-m2-n8-u2-ahead 121445 264384 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-split-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21020-split-m2-n8-u2-ahead 113236 264384 167360
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-share-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21020-share-m4-n4-u1-ahead 110849 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21020-split-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21020-split-m4-n4-u1-ahead 101615 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-single-m1-n12-u4.elf has a LOAD segment with RWX permissions
+g21057-single-m1-n12-u4 140507 528768 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-share-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21057-share-m2-n8-u2 117557 264384 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-split-m2-n8-u2.elf has a LOAD segment with RWX permissions
+g21057-split-m2-n8-u2 109348 264384 167296
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-share-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21057-share-m4-n4-u1 108905 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-split-m4-n4-u1.elf has a LOAD segment with RWX permissions
+g21057-split-m4-n4-u1 99671 132192 167808
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-single-m1-n12-u4-ahead.elf has a LOAD segment with RWX permissions
+g21057-single-m1-n12-u4-ahead 148283 528768 166464
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-share-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21057-share-m2-n8-u2-ahead 121445 264384 166528
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-split-m2-n8-u2-ahead.elf has a LOAD segment with RWX permissions
+g21057-split-m2-n8-u2-ahead 113236 264384 167360
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-share-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21057-share-m4-n4-u1-ahead 110849 132192 166400
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: g21057-split-m4-n4-u1-ahead.elf has a LOAD segment with RWX permissions
+g21057-split-m4-n4-u1-ahead 101615 132192 167808
+25.534
+2026-12-17T18:46:22+08:00

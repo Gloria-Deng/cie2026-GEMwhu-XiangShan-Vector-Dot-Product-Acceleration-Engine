@@ -1,0 +1,3 @@
+name,width,outputs,weight_bytes,activation_bytes,instructions,stack,ok_pc
+pack0,4,3456,264384,250056,142853,1392,0x0000000080000020
+pack6,4,3456,264384,250056,146741,1392,0x0000000080000020

@@ -1,0 +1,5 @@
+2026-12-17T10:23:43+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route17-all.elf has a LOAD segment with RWX permissions
+simulate route17-all 1536
+{'scope': 'all', 'positions': 1536, 'pairs': 768, 'long_pairs': 457, 'shared': 768, 'instructions': 1335738841, 'predicted': 1318458035, 'switch_cost': 17280806, 'i384': 1429451683, 'i512': 1368057604, 'vs384': 6.55586, 'vs512': 2.36238, 'data': 10229348496, 'image': 48990984, 'added_bytes': 5056, 'seconds': 1043.718, 'peak_kib': 61276}
+2026-12-17T10:41:44+08:00

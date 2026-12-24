@@ -1,0 +1,19 @@
+#ifdef VOCAB16_20
+#include "compact_vocab.h"
+#else
+#include "batch.h"
+static const weights20 *const dense20=(const void *)embeddings;
+static void dense_embed20(float *out,int token) {
+    int g=token/4,j=token%4;
+    for (int b=0;b<BLOCKS;++b)
+        for (int i=0;i<32;++i)
+            out[32*b+i]=(int8_t)dense20->hi[g][b][(i/4)*16+j*4+i%4]*dense20->scale[g][b][j];
+}
+static int outer20(const void *activation) {
+    static workspace20 scratch;
+    static answers20 scores;
+    batch20(dense20,activation,ggml_table_f32_f16,1,&scratch,&scores);
+    return scores.pick[0].token;
+}
+
+#endif

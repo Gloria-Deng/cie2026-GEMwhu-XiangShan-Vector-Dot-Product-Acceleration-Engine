@@ -1,0 +1,24 @@
+2026-12-17T09:39:28+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tracewalk-248.elf has a LOAD segment with RWX permissions
+simulate tracewalk-248 1
+{'position': 248, 'token': 1492, 'bits': 1102039082, 'seeds': 4, 'initial': 21.972736358642578, 'groups_before': 905, 'groups_visited': 905, 'q8_rows': 1696}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vector.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vector-xs.elf has a LOAD segment with RWX permissions
+XiangShan 248 vector-xs 239660
+{'position': 248, 'token': 1492, 'bits': 1102039082, 'seeds': 4, 'initial': 21.972736358642578, 'groups_before': 905, 'groups_visited': 905, 'q8_rows': 1696, 'method': 'mask', 'nemu': 239660, 'image': 34164800, 'cycles': 416406, 'full_instructions': '239797', 'full_cycles': '422557', 'seconds': '1708.36', 'peak_kib': '250528'}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar-xs.elf has a LOAD segment with RWX permissions
+XiangShan 248 scalar-xs 313548
+{'position': 248, 'token': 1492, 'bits': 1102039082, 'seeds': 4, 'initial': 21.972736358642578, 'groups_before': 905, 'groups_visited': 905, 'q8_rows': 1696, 'method': 'scalar', 'nemu': 313548, 'image': 34164672, 'cycles': 415994, 'full_instructions': '313685', 'full_cycles': '422094', 'seconds': '1952.84', 'peak_kib': '251184'}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tracewalk-739.elf has a LOAD segment with RWX permissions
+simulate tracewalk-739 1
+{'position': 739, 'token': 17912, 'bits': 1100986274, 'seeds': 4, 'initial': 19.964664459228516, 'groups_before': 6988, 'groups_visited': 6988, 'q8_rows': 3252}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vector.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vector-xs.elf has a LOAD segment with RWX permissions
+XiangShan 739 vector-xs 813572
+{'position': 739, 'token': 17912, 'bits': 1100986274, 'seeds': 4, 'initial': 19.964664459228516, 'groups_before': 6988, 'groups_visited': 6988, 'q8_rows': 3252, 'method': 'mask', 'nemu': 813572, 'image': 34164800, 'cycles': 1256190, 'full_instructions': '813709', 'full_cycles': '1262240', 'seconds': '5362.25', 'peak_kib': '251356'}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar-xs.elf has a LOAD segment with RWX permissions
+XiangShan 739 scalar-xs 826630
+{'position': 739, 'token': 17912, 'bits': 1100986274, 'seeds': 4, 'initial': 19.964664459228516, 'groups_before': 6988, 'groups_visited': 6988, 'q8_rows': 3252, 'method': 'scalar', 'nemu': 826630, 'image': 34164672, 'cycles': 1252752, 'full_instructions': '826767', 'full_cycles': '1258854', 'seconds': '3805.99', 'peak_kib': '251084'}
+2026-12-17T13:13:44+08:00

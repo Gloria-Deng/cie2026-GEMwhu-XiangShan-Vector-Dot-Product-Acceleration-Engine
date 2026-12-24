@@ -1,0 +1,15 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f384-article-few.elf has a LOAD segment with RWX permissions
+simulate twin17-f384-article-few 9
+{'scope': 'article-few', 'positions': 9, 'pairs': 4, 'shared': 4, 'singles': 1, 'instructions': 21728078, 'previous': 25275201, 'saved': 14.03401, 'data': 140325168, 'old_data': 179646768, 'saved_data': 21.88829, 'seconds': 10.973, 'peak_kib': 97856}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f384-sample.elf has a LOAD segment with RWX permissions
+simulate twin17-f384-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'shared': 48, 'singles': 0, 'instructions': 93217063, 'previous': 135784017, 'saved': 31.34902, 'data': 620425872, 'old_data': 1092285072, 'saved_data': 43.19927, 'seconds': 53.91, 'peak_kib': 98112}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f512-few.elf has a LOAD segment with RWX permissions
+simulate twin17-f512-few 11
+{'scope': 'few', 'positions': 11, 'pairs': 5, 'shared': 5, 'singles': 1, 'instructions': 12692662, 'previous': 18394301, 'saved': 30.99677, 'data': 91532384, 'old_data': 156413024, 'saved_data': 41.48033, 'seconds': 10.225, 'peak_kib': 98112}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f512-article-few.elf has a LOAD segment with RWX permissions
+simulate twin17-f512-article-few 9
+{'scope': 'article-few', 'positions': 9, 'pairs': 4, 'shared': 4, 'singles': 1, 'instructions': 17496616, 'previous': 22057923, 'saved': 20.67877, 'data': 119774208, 'old_data': 171678720, 'saved_data': 30.23352, 'seconds': 10.818, 'peak_kib': 98112}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: twin17-f512-sample.elf has a LOAD segment with RWX permissions
+simulate twin17-f512-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'shared': 48, 'singles': 0, 'instructions': 95332074, 'previous': 150069174, 'saved': 36.47458, 'data': 683669952, 'old_data': 1306524096, 'saved_data': 47.67261, 'seconds': 61.728, 'peak_kib': 98112}

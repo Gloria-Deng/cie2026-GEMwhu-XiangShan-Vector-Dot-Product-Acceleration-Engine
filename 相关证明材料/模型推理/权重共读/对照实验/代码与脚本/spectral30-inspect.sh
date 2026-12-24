@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/spectral30-inspect.pid"; exec >"$root/spectral30-inspect.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/spectral30-inspect.usage" bash -eu -o pipefail -c 'base=/mnt/e/codexproject;cd "$base/gemwhu-final17/inspect-doc20016";"$base/gemwhu-selection-202612/delivery-09/runtime/run_image" "$base/gemwhu-final20/nemu.so" fresh-work.bin 0x80000024 0x80000020 0 400000000 0x80001dc0 768 stopped-at-error.bin'; date -Is

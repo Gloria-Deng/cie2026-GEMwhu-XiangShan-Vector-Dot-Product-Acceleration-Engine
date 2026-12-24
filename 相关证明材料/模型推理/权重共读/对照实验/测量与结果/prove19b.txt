@@ -1,0 +1,13 @@
+2026-12-17T18:15:58+08:00
+{'unit': 'mxpacked', 'part': 'product', 'op': '110', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.5129, 'yosys_seconds': '2.36', 'yosys_kib': '62484', 'python_kib': 27972}
+{'unit': 'mxpacked', 'part': 'product', 'op': '111', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.4811, 'yosys_seconds': '2.34', 'yosys_kib': '62936', 'python_kib': 32800}
+{'unit': 'mxpacked', 'part': 'product', 'op': '112', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.4105, 'yosys_seconds': '2.27', 'yosys_kib': '62172', 'python_kib': 34884}
+{'unit': 'mxpacked', 'part': 'product', 'op': '114', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 4.1211, 'yosys_seconds': '3.94', 'yosys_kib': '110952', 'python_kib': 46128}
+{'unit': 'mxpacked', 'part': 'product', 'op': '131', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 3.2712, 'yosys_seconds': '3.07', 'yosys_kib': '63924', 'python_kib': 48452}
+{'unit': 'mxpacked', 'part': 'product', 'op': '132', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 3.0658, 'yosys_seconds': '2.92', 'yosys_kib': '63696', 'python_kib': 48452}
+{'unit': 'pairedgap', 'part': 'product', 'op': '110', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.7547, 'yosys_seconds': '2.60', 'yosys_kib': '62924', 'python_kib': 27732}
+{'unit': 'pairedgap', 'part': 'product', 'op': '111', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.4448, 'yosys_seconds': '2.31', 'yosys_kib': '62732', 'python_kib': 33012}
+{'unit': 'pairedgap', 'part': 'product', 'op': '112', 'products': 32, 'patterns': 131072, 'cycles': 0, 'seconds': 2.7857, 'yosys_seconds': '2.65', 'yosys_kib': '63244', 'python_kib': 35380}
+{'unit': 'pairedgap', 'part': 'product', 'op': '113', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 3.9912, 'yosys_seconds': '3.83', 'yosys_kib': '112136', 'python_kib': 45944}
+{'unit': 'pairedgap', 'part': 'product', 'op': '114', 'products': 64, 'patterns': 262144, 'cycles': 0, 'seconds': 5.8745, 'yosys_seconds': '5.59', 'yosys_kib': '113012', 'python_kib': 56216}
+2026-12-17T18:16:34+08:00

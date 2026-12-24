@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+tile32-story-indexed,block32,indexed,32,454656480,368640,19584,130830144,118733248,528,0x0000000080000020,0x0000000080000024,235528,2020.5

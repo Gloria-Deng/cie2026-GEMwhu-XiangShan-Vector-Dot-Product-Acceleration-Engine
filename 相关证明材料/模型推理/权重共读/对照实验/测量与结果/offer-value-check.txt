@@ -1,0 +1,7 @@
+2026-12-18T10:34:47+08:00
+{'policy': 'min4', 'group': 'all', 'documents': 64, 'steps': 4032, 'accepted': 658, 'rejected': 56, 'offers': 714, 'gain': 0.0, 'low': 0.0, 'high': 0.0, 'faster': 0, 'worse': 0}
+{'policy': 'opportunity', 'group': 'all', 'documents': 64, 'steps': 4032, 'accepted': 656, 'rejected': 53, 'offers': 709, 'gain': 1.372857, 'low': -6.325429, 'high': 9.420284, 'faster': 11, 'worse': 13}
+{'policy': 'immediate', 'group': 'all', 'documents': 64, 'steps': 4032, 'accepted': 688, 'rejected': 78, 'offers': 766, 'gain': -5.077708, 'low': -23.196278, 'high': 12.740332, 'faster': 28, 'worse': 24}
+{'policy': 'original', 'group': 'all', 'documents': 64, 'steps': 4032, 'accepted': 659, 'rejected': 61, 'offers': 720, 'gain': -3.047428, 'low': -12.023714, 'high': 5.650857, 'faster': 13, 'worse': 13}
+seconds 0.3705311700000493
+2026-12-18T10:34:48+08:00

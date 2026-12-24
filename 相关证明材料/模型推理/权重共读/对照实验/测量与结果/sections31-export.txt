@@ -1,0 +1,6 @@
+sections [[224, 89], [192, 299], [160, 858], [128, 364], [96, 147], [64, 35]] short table bytes 1110272
+{'sample': 'sections-sample', 'positions': 224, 'full_rows': 1686944, 'seed': 179, 'prefix': 172904, 'tail': 89440, 'rows': 263240, 'mean': np.float64(1175.179), 'p95': 4862, 'maximum': 14188, 'margin': 0.00693768, 'seconds': 0.406, 'peak_kib': 135908}
+{'sample': 'sections-validation', 'positions': 2560, 'full_rows': 18906432, 'seed': 2169, 'prefix': 617688, 'tail': 655040, 'rows': 1282968, 'mean': np.float64(501.159), 'p95': 1920, 'maximum': 7716, 'margin': 0.6676147, 'seconds': 3.485, 'peak_kib': 135908}
+{'sample': 'sections-held', 'positions': 5120, 'full_rows': 37770752, 'seed': 4340, 'prefix': 1348244, 'tail': 1303168, 'rows': 2671892, 'mean': np.float64(521.854), 'p95': 2048, 'maximum': 8056, 'margin': 0.6676147, 'seconds': 6.375, 'peak_kib': 135908}
+{'sample': 'sections-fresh', 'positions': 8192, 'full_rows': 60663104, 'seed': 6715, 'prefix': 7279976, 'tail': 2183360, 'rows': 9496104, 'mean': np.float64(1159.192), 'p95': 5163, 'maximum': 9020, 'margin': 0.6676147, 'seconds': 10.829, 'peak_kib': 135908}
+seconds 22.579 peak KiB 135908

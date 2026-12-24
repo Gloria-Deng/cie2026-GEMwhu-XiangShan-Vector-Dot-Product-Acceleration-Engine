@@ -1,0 +1,19 @@
+2026-12-17T11:27:20+08:00
+ 0x0000000000000001 (NEEDED)             Shared library: [decoder.so]
+mxpacked q4twice 62208 864
+mxpacked q4twice-biased 62208 864
+mxpacked q4twice-ahead 62208 864
+mxpacked q4twice-ahead-biased 62208 864
+mxpacked mxs48 31104 864
+mxpacked mxs48-biased 31104 864
+mxpacked mxs48-ahead 31104 864
+mxpacked mxs48-ahead-biased 31104 864
+mxshift q4twice 62208 864
+mxshift q4twice-biased 62208 864
+mxshift q4twice-ahead 62208 864
+mxshift q4twice-ahead-biased 62208 864
+mxshift mx48 31104 864
+mxshift mx48-biased 31104 864
+mxshift mx48-ahead 31104 864
+mxshift mx48-ahead-biased 31104 864
+2026-12-17T11:34:30+08:00

@@ -1,0 +1,10 @@
+pairedones-decoder-pair48-pre32 0 IMAGE STACK top=0x87289b50 low=0x87289900 bytes=592
+IMAGE PASS pc=0x80000020 instructions=184900186
+RTL decoder
+
+{'task': 'pairedones-decoder-pair48-pre32', 'rv64': 184900186, 'custom': 53700056, 'checked_words': 214800224, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 0, 'positions': 32, 'kv_floats': 368640, 'seconds': 379.953, 'peak_kib': 215044}
+pairedones-decoder-dot48-tail64 0 IMAGE STACK top=0x87272650 low=0x87272440 bytes=528
+IMAGE PASS pc=0x80000020 instructions=282139727
+RTL decoder
+
+{'task': 'pairedones-decoder-dot48-tail64', 'rv64': 282139727, 'custom': 127134832, 'checked_words': 508539328, 'same_as_rs1': 0, 'same_as_rs2': 0, 'keys': 0, 'positions': 32, 'kv_floats': 368640, 'seconds': 774.715, 'peak_kib': 215044}

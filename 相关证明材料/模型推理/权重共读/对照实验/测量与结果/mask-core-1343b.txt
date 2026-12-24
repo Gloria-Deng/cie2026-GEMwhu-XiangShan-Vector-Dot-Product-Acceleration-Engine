@@ -1,0 +1,13 @@
+2026-12-17T09:33:25+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tracewalk-1343.elf has a LOAD segment with RWX permissions
+simulate tracewalk-1343 1
+{'position': 1343, 'token': 216, 'bits': 1103780623, 'seeds': 3, 'initial': 25.294462203979492, 'groups_before': 135, 'groups_visited': 135, 'q8_rows': 132}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vector.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vector-xs.elf has a LOAD segment with RWX permissions
+XiangShan 1343 vector-xs 26208
+{'position': 1343, 'token': 216, 'bits': 1103780623, 'seeds': 3, 'initial': 25.294462203979492, 'groups_before': 135, 'groups_visited': 135, 'q8_rows': 132, 'method': 'mask', 'nemu': 26208, 'image': 34164800, 'cycles': 60006, 'full_instructions': '26345', 'full_cycles': '66136', 'seconds': '301.43', 'peak_kib': '250444'}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: scalar-xs.elf has a LOAD segment with RWX permissions
+XiangShan 1343 scalar-xs 107796
+{'position': 1343, 'token': 216, 'bits': 1103780623, 'seeds': 3, 'initial': 25.294462203979492, 'groups_before': 135, 'groups_visited': 135, 'q8_rows': 132, 'method': 'scalar', 'nemu': 107796, 'image': 34164672, 'cycles': 65580, 'full_instructions': '107933', 'full_cycles': '71687', 'seconds': '229.48', 'peak_kib': '250804'}
+2026-12-17T09:42:30+08:00

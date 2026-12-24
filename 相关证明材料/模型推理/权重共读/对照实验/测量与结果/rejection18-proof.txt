@@ -1,0 +1,15 @@
+2026-12-17T10:04:49+08:00
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 824, in <module>
+    main()
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 820, in main
+    args.action(args)
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/transformer_layer/sequence/experiment.py", line 152, in build
+    link_flags = build_ggml(args.out, gcc, objcopy, args.ggml_source, ["ggml_vdotacc"])["ggml_vdotacc"]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/q8_gemv/measure.py", line 145, in build_ggml
+    command([gcc, *FLAGS, *flags, "-Dggml_vec_dot_q8_0_q8_0=ggml_reference_q8",
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/相关证明材料/applications/gemm/benchmark.py", line 41, in command
+    raise RuntimeError(result.stdout+result.stderr)
+RuntimeError: ccache: error: execute_noreturn of /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/riscv-none-elf-gcc failed: No such file or directory
+

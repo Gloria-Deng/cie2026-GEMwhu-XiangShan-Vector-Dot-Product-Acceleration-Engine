@@ -1,0 +1,2 @@
+name,width,outputs,weight_bytes,activation_bytes,instructions,stack,ok_pc
+ahead6,4,3456,1057536,1224,204565,128,0x0000000080000020

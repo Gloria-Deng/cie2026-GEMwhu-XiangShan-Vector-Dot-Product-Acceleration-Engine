@@ -1,0 +1,21 @@
+2026-12-19T00:24:16+08:00
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 24
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 24
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+ubatch_print:   n_tokens     = 24
+ubatch_print:   n_outputs  = 1
+rss_kib=822824
+request,method,k,inputs,outputs,first_us,decode_us,first_wall_us,decode_wall_us,request_wall_us,logits,tokens
+0,plain,1,24,1,326554.760,12.319,341012.071,11.158,347491.473,1,1
+1,dual,1,24,1,316055.762,5.088,322035.270,2.183,322485.169,0,1
+2,last,1,24,1,278517.999,17.605,283237.987,5.345,283493.784,0,1
+qwen short matched triples 1 output tokens per method 1 input range 24 24
+prefill outputs expected in order [1, 24, 1] observed [1, 1, 24, 24, 1, 1]
+2026-12-19T00:24:32+08:00

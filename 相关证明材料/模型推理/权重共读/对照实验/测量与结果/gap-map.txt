@@ -1,0 +1,47 @@
+/mnt/e/codexproject/gemwhu-final24/paired-eight/xs-pairedgap
+/mnt/e/codexproject/gemwhu-final24/paired-eight/xs-pairedmask
+/mnt/e/codexproject/gemwhu-final24/paired-eight/xs-pairedsep
+warning: 45 feature warnings; re-run with -feature for details
+1 warning
+10445,3477,436,4791,1555,1741
+   Chip area for module '\DotControl': 20341.286000
+10445,3477,436,4791,1555,1741
+   Chip area for module '\DotControl': 21069.328000
+10445,3477,436,4791,1555,1741
+   Chip area for module '\DotControl': 20194.188000
+Startpoint: _31875_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _31971_ (rising edge-triggered flip-flop clocked by clk)
+               7.975923   slack (MET)
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _31629_ (rising edge-triggered flip-flop clocked by clk)
+               5.031333   slack (MET)
+Startpoint: _31496_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.396200   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _31628_ (rising edge-triggered flip-flop clocked by clk)
+               0.012460   slack (MET)
+Startpoint: _33187_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _33283_ (rising edge-triggered flip-flop clocked by clk)
+               7.055488   slack (MET)
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _32924_ (rising edge-triggered flip-flop clocked by clk)
+               5.003554   slack (MET)
+Startpoint: _32808_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.443075   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _32923_ (rising edge-triggered flip-flop clocked by clk)
+               0.012460   slack (MET)
+Startpoint: _31382_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _31349_ (rising edge-triggered flip-flop clocked by clk)
+               7.904321   slack (MET)
+Startpoint: op[4] (input port clocked by clk)
+Endpoint: _31625_ (rising edge-triggered flip-flop clocked by clk)
+               3.135087   slack (MET)
+Startpoint: _31238_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.398967   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _31253_ (rising edge-triggered flip-flop clocked by clk)
+               0.012495   slack (MET)

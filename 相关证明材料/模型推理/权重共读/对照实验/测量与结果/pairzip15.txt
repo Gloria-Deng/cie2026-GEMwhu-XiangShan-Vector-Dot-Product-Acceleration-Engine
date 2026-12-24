@@ -1,0 +1,54 @@
+/mnt/e/codexproject/gemwhu-final23/pair-release-Dekdyp
+38 FP32 outputs agree; 1026 bytes of Q4_0 packed as 1200
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvv48.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: dot48.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 1
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tile4.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tile16.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 8
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: tile32.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 1
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair4.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 2
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair8.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair16.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 8
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair32.elf has a LOAD segment with RWX permissions
+DEMO contents agree
+768 FP32 outputs agree; 62208 bytes of Q4_0 packed as 69120
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvv48.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: dot48.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 1
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair4.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 2
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair8.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair16.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 8
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair32.elf has a LOAD segment with RWX permissions
+Layer 14 contents agree

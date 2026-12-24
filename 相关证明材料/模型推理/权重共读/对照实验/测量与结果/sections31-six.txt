@@ -1,0 +1,11 @@
+2026-12-19T01:27:35+08:00
+f32_dot: 1,393,731 NEMU instructions
+NEMU: 1 generated IDs, 0 score checks across 1 programs
+f32_dot: 4,231,696 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 3,809,062 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+{'name': 'first', 'tokens': '9038', 'drafted': '0', 'accepted': '0', 'instructions': '1393731', 'original': '2708417', 'ram': '13078608', 'original_ram': '17256400', 'stack': '896', 'rows': 15072, 'kv_bytes': 13824, 'ok_pc': '0x80000038', 'bad_pc': '0x800017c0'}
+{'name': 'serial', 'tokens': '9038,2501,263', 'drafted': '0', 'accepted': '0', 'instructions': '4231696', 'original': '8166475', 'ram': '13107280', 'original_ram': '17287184', 'stack': '944', 'rows': 15072, 'kv_bytes': 41472, 'ok_pc': '0x800000cc', 'bad_pc': '0x800018c0'}
+{'name': 'paired', 'tokens': '9038,2501,263', 'drafted': '1', 'accepted': '1', 'instructions': '3809062', 'original': '7439790', 'ram': '13136464', 'original_ram': '17321040', 'stack': '1024', 'rows': 15072, 'kv_bytes': 41472, 'ok_pc': '0x800000cc', 'bad_pc': '0x80001db0'}
+2026-12-19T01:28:36+08:00

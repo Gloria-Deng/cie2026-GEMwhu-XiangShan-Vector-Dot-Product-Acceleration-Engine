@@ -1,0 +1,3 @@
+2026-12-18T19:50:57+08:00
+{'label': 'live-pair48-indexed-96-v21f384cache', 'variant': 'pairedgap', 'doc': 121, 'prompt': 24, 'generated': 24, 'offered': 4, 'accepted': 3, 'rejected': 1, 'rv64': 333839218, 'custom': 119938352, 'pair_init': 13418496, 'pair_acc': 42024960, 'checked_words': 479753408, 'compared_kv': 2165760, 'seconds': 956.71, 'peak_kib': 118624}
+2026-12-18T20:07:43+08:00

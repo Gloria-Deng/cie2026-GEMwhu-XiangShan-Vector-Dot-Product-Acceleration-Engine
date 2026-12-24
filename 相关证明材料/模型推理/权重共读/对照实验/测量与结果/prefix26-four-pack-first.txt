@@ -1,0 +1,5 @@
+2026-12-18T23:33:48+08:00
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x80000038
+[0m[35mCore-0 instrCnt = 1395452, cycleCnt = 1462213, IPC = 0.954342
+2026-12-19T01:20:51+08:00

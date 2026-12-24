@@ -1,0 +1,10 @@
+dense 0 ---
+Total                6.63810410e-04 5.23297407e-04 4.23482183e-04 1.61058991e-03 100.0%
+                              41.2%          32.5%          26.3%
+sta 5.15 139536
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,5773126,1580655,473649,473649,3789192,22086,5772646,66942,42274565,37357950,37540228,24639947
+sim 778.58 26316
+duration 28865625
+elapsed 784.089
+

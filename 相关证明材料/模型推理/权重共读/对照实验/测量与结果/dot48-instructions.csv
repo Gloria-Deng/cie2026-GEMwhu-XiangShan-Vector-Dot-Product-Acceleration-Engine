@@ -1,0 +1,4 @@
+mode,positions,batch,outputs,weight_bytes,packed,instructions,seconds,peak_kib
+dot48,4,1,768,248832,0x80009740,30912,2.05,58756
+dot48,4,2,768,124416,0x80009740,29271,2.548,58756
+dot48,4,4,768,62208,0x80009740,29374,4.095,58756

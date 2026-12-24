@@ -1,0 +1,18 @@
+2026-12-17T18:48:19+08:00
+QKV trace 1057536
+10445,3477,436,4791,1555,1741
+       7776
+   Chip area for module '\DotControl': 22275.106000
+Startpoint: _35079_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _35207_ (rising edge-triggered flip-flop clocked by clk)
+               7.980328   slack (MET)
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _34808_ (rising edge-triggered flip-flop clocked by clk)
+               4.075528   slack (MET)
+Startpoint: _34692_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.411506   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _34839_ (rising edge-triggered flip-flop clocked by clk)
+               0.012460   slack (MET)
+2026-12-17T18:49:08+08:00

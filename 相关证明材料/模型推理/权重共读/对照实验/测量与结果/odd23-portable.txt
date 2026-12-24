@@ -1,0 +1,17 @@
+2026-12-17T10:30:20+08:00
+Explicit policies 19
+old done
+fixed done
+old IQ4_NL 288 480
+old MXFP4 288 480
+fixed IQ4_NL 0 480
+fixed MXFP4 0 480
+Compared 90 groups 2880 RVV results plus 320 x86 results
+odd-verify-2Sko43
+/mnt/e/codexproject/gemwhu-final23/unpack-upstream-HIjbvy
+old IQ4_NL 288 of 480 outputs differ
+old MXFP4 288 of 480 outputs differ
+fixed IQ4_NL 0 of 480 outputs differ
+fixed MXFP4 0 of 480 outputs differ
+matched
+2026-12-17T10:31:33+08:00

@@ -1,0 +1,23 @@
+[INFO DRT-0267] cpu time = 00:01:33, elapsed time = 00:00:51, memory = 1401.59 (MB), peak = 1425.26 (MB)
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:02, memory = 1401.60 (MB), peak = 1440.15 (MB)
+[INFO DRT-0267] cpu time = 00:11:48, elapsed time = 00:06:07, memory = 1401.75 (MB), peak = 1440.15 (MB)
+Design area 21574 um^2 26% utilization.
+worst slack max 7.45
+worst slack min 0.07
+tns max 0.00
+tns min 0.00
+Startpoint: _31547_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _31906_ (rising edge-triggered flip-flop clocked by clk)
+               7.793823   slack (MET)
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _31612_ (rising edge-triggered flip-flop clocked by clk)
+               7.448773   slack (MET)
+Startpoint: _31496_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[108] (output port clocked by clk)
+               9.304147   slack (MET)
+Startpoint: weight[48] (input port clocked by clk)
+Endpoint: _31807_ (rising edge-triggered flip-flop clocked by clk)
+               0.073084   slack (MET)
+Found 562 unannotated drivers.
+Found 0 partially unannotated drivers.

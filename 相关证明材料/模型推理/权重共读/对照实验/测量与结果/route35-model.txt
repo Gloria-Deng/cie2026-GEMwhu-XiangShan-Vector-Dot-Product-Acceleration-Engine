@@ -1,0 +1,11 @@
+2026-12-19T03:50:02+08:00
+f32_dot: 1,355,510 NEMU instructions
+NEMU: 1 generated IDs, 0 score checks across 1 programs
+f32_dot: 4,115,779 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 3,693,145 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+prefix160_route_four_packet-first outer4+zbb 9038 1355510 13824
+prefix160_route_four_packet-serial outer4+zbb 9038,2501,263 4115779 41472
+prefix160_route_four_packet-paired outer4+zbb 9038,2501,263 3693145 41472
+2026-12-19T03:51:13+08:00

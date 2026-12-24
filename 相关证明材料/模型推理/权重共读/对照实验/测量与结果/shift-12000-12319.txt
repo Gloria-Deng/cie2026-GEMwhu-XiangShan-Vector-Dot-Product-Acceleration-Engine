@@ -1,0 +1,16 @@
+emu compiled at Nov 27 2026, 17:02:30
+Using simulated 1048576B flash
+dump wave to /mnt/e/codexproject/gemwhu-final20/scale_window/shift-12000-12319.fst...
+Core  0's Commit SHA is: c6ef223443, dirty: 1
+Using simulated 128MB RAM
+The image is /mnt/e/codexproject/gemwhu-final20/scale_window/shift.bin
+The reference model is /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-task11/threaded/nemu.so
+The first instruction of core 0 has commited. Difftest enabled. 
+[1;34m[src/memory/paddr.c:296,check_paddr] isa pma check failed, vaddr=0x0000000000000000, paddr=0x0000000000000000, len=0x2, type=0x0, mode=0x3[0m
+[1;34m[src/memory/paddr.c:296,check_paddr] isa pma check failed, vaddr=0x0000000000000000, paddr=0x0000000000000000, len=0x2, type=0x0, mode=0x3[0m
+Core 0 dump: [31mHIT CRITICAL ERROR: please check if software cause a double trap. 
+[0mCore 0: [32mHIT GOOD TRAP at pc = 0xe
+[0m[35mCore-0 instrCnt = 76, cycleCnt = 4468, IPC = 0.017010
+[0m[34mSeed=0 Guest cycle spent: 4474 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 6001ms
+[0m

@@ -1,0 +1,67 @@
+2026-12-17T18:20:09+08:00
+live-dot48-dense-1024-kv8-v8cache 62400 91972928 0
+live-dot48-dense-2048-kv8-v8cache 66496 92235072 0
+live-dot48-dense-256-v8cache 58304 91776320 0
+live-dot48-dense-32-v8cache 57408 91776320 0
+live-dot48-dense-96-v8cache 57664 91776320 0
+live-dot48-indexed-1024-kv8-v10cache 68032 91972928 14335104
+live-dot48-indexed-2048-kv8-v10cache 72128 92235072 14335104
+live-dot48-indexed-256-v10cache 64000 91776320 14335104
+live-dot48-indexed-32-v10cache 63040 91776320 14335104
+live-dot48-indexed-512-v10cache 64960 91841856 14335104
+live-dot48-indexed-96-v10cache 63360 91776320 14335104
+live-dot48-dense-768-v8cache 60352 91907392 0
+live-dot48-indexed-1024-kv8-v11cache 68352 91972928 16104640
+live-dot48-indexed-2048-kv8-v11cache 72448 92235072 16104640
+live-dot48-indexed-256-v11cache 64320 91776320 16104640
+live-dot48-indexed-32-v11cache 63360 91776320 16104640
+live-dot48-indexed-512-v11cache 65280 91841856 16104640
+live-dot48-indexed-96-v11cache 63680 91776320 16104640
+live-pair48-indexed-1024-kv8-v12cache 61312 91972928 16104640
+live-pair48-indexed-2048-kv8-v12cache 65408 92235072 16104640
+live-pair48-indexed-256-v12cache 57280 91776320 16104640
+live-pair48-indexed-32-v12cache 56320 91776320 16104640
+live-pair48-indexed-512-v12cache 58240 91841856 16104640
+live-pair48-indexed-96-v12cache 56640 91776320 16104640
+live-pair48-indexed-1024-kv8-v19f384cache 64768 91972928 15711424
+live-pair48-indexed-2048-kv8-v19f384cache 68864 92235072 15711424
+live-pair48-indexed-256-v19f384cache 60800 91776320 15711424
+live-pair48-indexed-32-v19f384cache 59840 91776320 15711424
+live-pair48-indexed-512-v19f384cache 61760 91841856 15711424
+live-pair48-indexed-96-v19f384cache 60160 91776320 15711424
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/26/GEMwhu_三十层精确共读.zip 30 104387515 61.531 35124
+选用 live-pair48-indexed-2048-kv8-v19f384cache.bin  内存 133,824,384 B  文件 108,015,360 B  缓存 2048 位置 q8  实测 60,220,735 条指令
+指令参考同一提示的 6 个输入和 4 个输出
+live-pair48-indexed-1024-kv8-v19f384cache 缓存少 1024 个位置
+{'label': 'live-dot48-dense-32-v8cache', 'min_context': 24, 'ram_mib': 96, 'context': '32', 'ram': '93496512', 'head': 'dense', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 18334100, 'repeat': 4755716, 'reused': 2, 'elapsed': 13.948, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-32-v10cache', 'min_context': 24, 'ram_mib': 104, 'context': '32', 'ram': '108085872', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15385715, 'repeat': 1807294, 'reused': 2, 'elapsed': 24.245, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-32-v11cache', 'min_context': 24, 'ram_mib': 105, 'context': '32', 'ram': '109855792', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15312932, 'repeat': 1734511, 'reused': 2, 'elapsed': 34.484, 'peak_kib': 178556}
+{'label': 'live-dot48-dense-96-v8cache', 'min_context': 64, 'ram_mib': 96, 'context': '96', 'ram': '96447680', 'head': 'dense', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 18334102, 'repeat': 4755718, 'reused': 2, 'elapsed': 46.051, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-96-v10cache', 'min_context': 64, 'ram_mib': 106, 'context': '96', 'ram': '111037104', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15385725, 'repeat': 1807300, 'reused': 2, 'elapsed': 57.379, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-96-v11cache', 'min_context': 64, 'ram_mib': 108, 'context': '96', 'ram': '112807024', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15312942, 'repeat': 1734517, 'reused': 2, 'elapsed': 67.695, 'peak_kib': 178556}
+{'label': 'live-dot48-dense-256-v8cache', 'min_context': 192, 'ram_mib': 100, 'context': '256', 'ram': '103825600', 'head': 'dense', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 18334101, 'repeat': 4755717, 'reused': 2, 'elapsed': 80.438, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-256-v10cache', 'min_context': 192, 'ram_mib': 113, 'context': '256', 'ram': '118415024', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15385721, 'repeat': 1807296, 'reused': 2, 'elapsed': 92.76, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-256-v11cache', 'min_context': 192, 'ram_mib': 115, 'context': '256', 'ram': '120184944', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15312938, 'repeat': 1734513, 'reused': 2, 'elapsed': 104.786, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-512-v10cache', 'min_context': 448, 'ram_mib': 125, 'context': '512', 'ram': '130285168', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15385715, 'repeat': 1807293, 'reused': 2, 'elapsed': 118.04, 'peak_kib': 178556}
+{'label': 'live-dot48-indexed-512-v11cache', 'min_context': 448, 'ram_mib': 128, 'context': '512', 'ram': '132055088', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 15312932, 'repeat': 1734510, 'reused': 2, 'elapsed': 130.712, 'peak_kib': 178556}
+{'label': 'live-dot48-dense-768-v8cache', 'min_context': 640, 'ram_mib': 128, 'context': '768', 'ram': '127566016', 'head': 'dense', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 18334101, 'repeat': 4755717, 'reused': 2, 'elapsed': 145.053, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-32-v12cache', 'min_context': 24, 'ram_mib': 105, 'context': '32', 'ram': '109848752', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12411002, 'repeat': 1734511, 'reused': 2, 'elapsed': 159.325, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-96-v12cache', 'min_context': 64, 'ram_mib': 108, 'context': '96', 'ram': '112799984', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12411012, 'repeat': 1734517, 'reused': 2, 'elapsed': 173.555, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-256-v12cache', 'min_context': 192, 'ram_mib': 115, 'context': '256', 'ram': '120177904', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12411008, 'repeat': 1734513, 'reused': 2, 'elapsed': 187.77, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-512-v12cache', 'min_context': 448, 'ram_mib': 128, 'context': '512', 'ram': '132048048', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12411002, 'repeat': 1734510, 'reused': 2, 'elapsed': 202.081, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-32-v19f384cache', 'min_context': 24, 'ram_mib': 106, 'context': '32', 'ram': '109705664', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12116019, 'repeat': 1439528, 'reused': 2, 'elapsed': 217.146, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-96-v19f384cache', 'min_context': 64, 'ram_mib': 108, 'context': '96', 'ram': '112656896', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12116021, 'repeat': 1439530, 'reused': 2, 'elapsed': 230.637, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-256-v19f384cache', 'min_context': 192, 'ram_mib': 115, 'context': '256', 'ram': '120034816', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12116026, 'repeat': 1439531, 'reused': 2, 'elapsed': 244.491, 'peak_kib': 178556}
+{'label': 'live-pair48-indexed-512-v19f384cache', 'min_context': 448, 'ram_mib': 128, 'context': '512', 'ram': '131904960', 'head': 'indexed', 'cache': 'fp32', 'token': 260, 'bits': 1100355747, 'first': 12116022, 'repeat': 1439530, 'reused': 2, 'elapsed': 257.884, 'peak_kib': 178556}
+{'label': 'live-dot48-dense-1024-kv8-v8cache', 'min_context': 896, 'ram_mib': 100, 'context': '1024', 'ram': '104786624', 'head': 'dense', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 18908665, 'repeat': 4755712, 'reused': 2, 'elapsed': 273.78, 'peak_kib': 179068}
+{'label': 'live-dot48-indexed-1024-kv8-v10cache', 'min_context': 896, 'ram_mib': 114, 'context': '1024', 'ram': '119375984', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 15991572, 'repeat': 1838551, 'reused': 2, 'elapsed': 285.82, 'peak_kib': 179068}
+{'label': 'live-dot48-indexed-1024-kv8-v11cache', 'min_context': 896, 'ram_mib': 116, 'context': '1024', 'ram': '121145904', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 15915029, 'repeat': 1762008, 'reused': 2, 'elapsed': 297.703, 'peak_kib': 179068}
+{'label': 'live-dot48-dense-2048-kv8-v8cache', 'min_context': 1792, 'ram_mib': 114, 'context': '2048', 'ram': '117615296', 'head': 'dense', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 18908666, 'repeat': 4755713, 'reused': 2, 'elapsed': 311.398, 'peak_kib': 179068}
+{'label': 'live-dot48-indexed-2048-kv8-v10cache', 'min_context': 1792, 'ram_mib': 127, 'context': '2048', 'ram': '132204656', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 15991573, 'repeat': 1838552, 'reused': 2, 'elapsed': 323.85, 'peak_kib': 179068}
+{'label': 'live-dot48-indexed-2048-kv8-v11cache', 'min_context': 1792, 'ram_mib': 128, 'context': '2048', 'ram': '133974576', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 15915030, 'repeat': 1762009, 'reused': 2, 'elapsed': 336.384, 'peak_kib': 179068}
+{'label': 'live-pair48-indexed-1024-kv8-v12cache', 'min_context': 896, 'ram_mib': 116, 'context': '1024', 'ram': '121138864', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 13013249, 'repeat': 1762008, 'reused': 2, 'elapsed': 350.952, 'peak_kib': 179068}
+{'label': 'live-pair48-indexed-2048-kv8-v12cache', 'min_context': 1792, 'ram_mib': 128, 'context': '2048', 'ram': '133967536', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 13013250, 'repeat': 1762009, 'reused': 2, 'elapsed': 365.433, 'peak_kib': 179068}
+{'label': 'live-pair48-indexed-1024-kv8-v19f384cache', 'min_context': 896, 'ram_mib': 116, 'context': '1024', 'ram': '120995712', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 12724167, 'repeat': 1472926, 'reused': 2, 'elapsed': 380.394, 'peak_kib': 179068}
+{'label': 'live-pair48-indexed-2048-kv8-v19f384cache', 'min_context': 1792, 'ram_mib': 128, 'context': '2048', 'ram': '133824384', 'head': 'indexed', 'cache': 'q8', 'token': 346, 'bits': 1100380898, 'first': 12724168, 'repeat': 1472927, 'reused': 2, 'elapsed': 394.695, 'peak_kib': 179068}
+different programs 30 30
+2026-12-17T18:27:53+08:00

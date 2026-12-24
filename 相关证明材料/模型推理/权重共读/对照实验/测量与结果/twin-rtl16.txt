@@ -1,0 +1,1 @@
+{'label': 'live-pair48-indexed-96-v15cache', 'variant': 'pairedgap', 'doc': 121, 'prompt': 24, 'generated': 24, 'offered': 4, 'accepted': 3, 'rejected': 1, 'rv64': 339314653, 'custom': 119005392, 'pair_init': 13369344, 'pair_acc': 41287680, 'checked_words': 476021568, 'compared_kv': 2165760, 'seconds': 720.483, 'peak_kib': 215044}

@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+prefix-hw1-indexed,block32,indexed,4,92997985,46080,2448,130634880,118558592,448,0x0000000080000020,0x0000000080000024,235244,47.432

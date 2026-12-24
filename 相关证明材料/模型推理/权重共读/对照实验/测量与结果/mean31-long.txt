@@ -1,0 +1,14 @@
+2026-12-19T01:42:17+08:00
+992 all skip-1 tokens 384 changes 17 delta PPL % 0.501089 absolute loss difference 0.06863308 KV saved % 21.07628
+992 all mean-1 tokens 384 changes 16 delta PPL % 0.204692 absolute loss difference 0.06372804 KV saved % 20.49586
+992 all peaks-1 tokens 384 changes 14 delta PPL % -0.264583 absolute loss difference 0.05940602 KV saved % 19.1278
+992 all skip-0.1 tokens 384 changes 14 delta PPL % 0.039719 absolute loss difference 0.06009837 KV saved % 10.16262
+992 all mean-0.1 tokens 384 changes 17 delta PPL % -0.077083 absolute loss difference 0.05525247 KV saved % 9.84491
+992 all peaks-0.1 tokens 384 changes 18 delta PPL % 0.207772 absolute loss difference 0.06123462 KV saved % 9.18656
+2016 all skip-1 tokens 256 changes 9 delta PPL % 0.613863 absolute loss difference 0.05644247 KV saved % 26.35959
+2016 all mean-1 tokens 256 changes 8 delta PPL % -0.984088 absolute loss difference 0.05377602 KV saved % 25.63537
+2016 all peaks-1 tokens 256 changes 8 delta PPL % 0.548476 absolute loss difference 0.05623684 KV saved % 23.93268
+2016 all skip-0.1 tokens 256 changes 4 delta PPL % -0.316911 absolute loss difference 0.0548916 KV saved % 16.45213
+2016 all mean-0.1 tokens 256 changes 4 delta PPL % 0.260412 absolute loss difference 0.05402736 KV saved % 15.93459
+2016 all peaks-0.1 tokens 256 changes 7 delta PPL % 0.063186 absolute loss difference 0.04981395 KV saved % 14.87447
+2026-12-19T02:00:49+08:00

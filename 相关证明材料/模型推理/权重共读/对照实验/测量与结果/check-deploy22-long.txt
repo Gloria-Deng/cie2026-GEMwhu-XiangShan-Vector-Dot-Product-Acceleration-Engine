@@ -1,0 +1,11 @@
+2026-12-18T10:30:27+08:00
+选择 attn-split，所需指令 mxpair，连续内存 18,401,936 B，源文件 16,703,008 B。
+参考请求 long，输入 64，输出 8，NEMU 204,531,040 条。
+同格式在 llama.cpp 逐词评价 4,096 个位置的困惑度为 5.1645553。
+实际输出词号 4123 7826 1925 278 6505 373 263 6287
+最高分位型 4141d1c0 41848235 413aa813 417dbad1 41563801 4179adaa 413ae4f4 414641e3
+故事 Once there was a young girl who loved to collect rare things. She had a box full of special things that she kept. One day, she found something that she thought was very special - a watch. She was so excited that she wanted to weigh it to see if it was valuable.
+So, the young girl put the watch on a scale
+实际执行 204,531,040 条，保留历史 981,504 B，耗时 39.269 秒。
+另运行 attn-expanded，词号、最高分和全部有效历史相同。该次复核使用独立内存。
+2026-12-18T10:31:51+08:00

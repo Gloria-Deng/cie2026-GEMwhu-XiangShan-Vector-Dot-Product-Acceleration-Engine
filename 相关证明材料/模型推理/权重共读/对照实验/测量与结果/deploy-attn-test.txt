@@ -1,0 +1,15 @@
+2026-12-18T10:16:17+08:00
+ready attn-expanded
+qkv split 132192
+attn_output split 44064
+ready attn-split
+qkv single 132192
+attn_output single 44064
+ready attn-single
+qkv share 132192
+attn_output share 44064
+ready attn-share
+qkv lookup 132192
+attn_output lookup 44064
+ready attn-lookup
+2026-12-18T10:18:17+08:00

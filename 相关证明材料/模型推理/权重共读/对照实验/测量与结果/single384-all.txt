@@ -1,0 +1,6 @@
+2026-12-17T18:26:24+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: single384-all.elf has a LOAD segment with RWX permissions
+simulate single384-all 1536
+{'scope': 'all', 'positions': 1536, 'shared': 0, 'instructions': 2119969389, 'previous': 1429451683, 'data': 17612778240, 'old_data': 10090712736, 'last': 2099232, 'old_last': 2231112, 'exact': 552184, 'old_exact': 587576, 'changed_last': 1441, 'changed_exact': 1397, 'seconds': 1372.016, 'peak_kib': 55788}
+single all 1536 matched
+2026-12-17T18:49:18+08:00

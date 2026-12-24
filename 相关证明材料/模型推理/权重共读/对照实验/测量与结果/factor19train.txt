@@ -1,0 +1,17 @@
+2026-12-17T18:24:15+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: factor48-prior-96.elf has a LOAD segment with RWX permissions
+simulate factor48-prior-96 96
+{'method': 'prior', 'count': 96, 'extra_bytes': 0, 'instructions': 121224787, 'data': 1043406720, 'exact': 28972, 'seconds': 84.47, 'peak_kib': 54652}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: factor48-norm-96.elf has a LOAD segment with RWX permissions
+simulate factor48-norm-96 96
+{'method': 'norm', 'count': 96, 'extra_bytes': 0, 'instructions': 121073349, 'data': 1043406720, 'exact': 28972, 'seconds': 83.221, 'peak_kib': 54652}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: factor48-tile64-96.elf has a LOAD segment with RWX permissions
+simulate factor48-tile64-96 96
+{'method': 'tile64', 'count': 96, 'extra_bytes': 432, 'instructions': 120571490, 'data': 1040379840, 'exact': 25552, 'seconds': 87.454, 'peak_kib': 54652}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: factor48-tile32-96.elf has a LOAD segment with RWX permissions
+simulate factor48-tile32-96 96
+{'method': 'tile32', 'count': 96, 'extra_bytes': 864, 'instructions': 120613789, 'data': 1040268672, 'exact': 25376, 'seconds': 86.996, 'peak_kib': 54656}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: factor48-tile8-96.elf has a LOAD segment with RWX permissions
+simulate factor48-tile8-96 96
+{'method': 'tile8', 'count': 96, 'extra_bytes': 3456, 'instructions': 120759932, 'data': 1040086944, 'exact': 25096, 'seconds': 85.079, 'peak_kib': 54656}
+2026-12-17T18:31:25+08:00

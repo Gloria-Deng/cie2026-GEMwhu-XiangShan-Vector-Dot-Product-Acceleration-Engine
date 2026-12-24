@@ -1,0 +1,49 @@
+2026-12-17T11:07:01+08:00
+weights 248832 shifts 21820 bytes 124416 outputs 864 seconds 0.05869
+-rwxrwxrwx 1 root root 782704 Dec 17 11:07 build/riscv64-nemu-interpreter-so
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice.elf has a LOAD segment with RWX permissions
+q4twice 256608 47153
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice-biased.elf has a LOAD segment with RWX permissions
+q4twice-biased 256608 45209
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice-ahead.elf has a LOAD segment with RWX permissions
+q4twice-ahead 256608 51041
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice-ahead-biased.elf has a LOAD segment with RWX permissions
+q4twice-ahead-biased 256608 49097
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48.elf has a LOAD segment with RWX permissions
+mx48 132192 39377
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48-biased.elf has a LOAD segment with RWX permissions
+mx48-biased 132192 37433
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48-ahead.elf has a LOAD segment with RWX permissions
+mx48-ahead 132192 41321
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48-ahead-biased.elf has a LOAD segment with RWX permissions
+mx48-ahead-biased 132192 39377
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mxs48.elf has a LOAD segment with RWX permissions
+mxs48 132192 39377
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mxs48-biased.elf has a LOAD segment with RWX permissions
+mxs48-biased 132192 37433
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mxs48-ahead.elf has a LOAD segment with RWX permissions
+mxs48-ahead 132192 41321
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mxs48-ahead-biased.elf has a LOAD segment with RWX permissions
+mxs48-ahead-biased 132192 39377
+seconds 6.1561185999999 peak 33432
+mxpacked Chisel and decoder prepared
+warning: 46 feature warnings; re-run with -feature for details
+1 warning
+mxpacked emitted
+QKV trace 1057536
+10445,3477,436,4791,1555,1741
+       7776
+   Chip area for module '\DotControl': 21555.842000
+Startpoint: _34125_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _34221_ (rising edge-triggered flip-flop clocked by clk)
+               8.007497   slack (MET)
+Startpoint: op[8] (input port clocked by clk)
+Endpoint: _33880_ (rising edge-triggered flip-flop clocked by clk)
+               2.781024   slack (MET)
+Startpoint: _33746_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.397597   slack (MET)
+Startpoint: fire (input port clocked by clk)
+Endpoint: _33861_ (rising edge-triggered flip-flop clocked by clk)
+               0.012460   slack (MET)
+2026-12-17T11:09:08+08:00

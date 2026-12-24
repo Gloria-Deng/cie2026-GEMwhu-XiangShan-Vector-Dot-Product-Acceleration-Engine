@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+math-story-indexed,block32,indexed,32,729853211,368640,19584,130610880,118513984,528,0x0000000080000020,0x0000000080000024,235272,1554.932

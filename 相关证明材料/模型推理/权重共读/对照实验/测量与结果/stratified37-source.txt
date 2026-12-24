@@ -1,0 +1,11 @@
+2026-12-19T04:10:06+08:00
+/usr/bin/ld: cannot find -llama: No such file or directory
+collect2: error: ld returned 1 exit status
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/metric_stratified.py", line 95, in <module>
+    main()
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/metric_stratified.py", line 75, in main
+    subprocess.run(["g++","-std=c++17","-O2",here/"metric_stratified.cpp",
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['g++', '-std=c++17', '-O2', PosixPath('/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/metric_stratified.cpp'), '-I/mnt/e/codexproject/gemwhu-final23/source/include', '-I/mnt/e/codexproject/gemwhu-final23/source/ggml/include', '-L/mnt/e/codexproject/gemwhu-final23/build/bin', '-Wl,-rpath,/mnt/e/codexproject/gemwhu-final23/build/bin', '-llama', '-o', PosixPath('/mnt/e/codexproject/gemwhu-final17/metric-tokens')]' returned non-zero exit status 1.

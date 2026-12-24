@@ -1,0 +1,3 @@
+2026-12-18T10:47:09+08:00
+{'method': 'rvvtile', 'case': 'story65', 'position': '124', 'token': '322', 'bits': '1099687636', 'groups': '10', 'nemu': '6537813', 'stack': '160', 'done': '0x80000024', 'bad': '0x80000028', 'bytes': '10665266', 'previous_binary_matches': '0', 'instructions': 6537819, 'cycles': 7081065, 'seconds': '33630.77', 'peak_kib': '181524', 'source': 'partition-rvvtile-124-xs.txt'}
+2026-12-18T20:07:40+08:00

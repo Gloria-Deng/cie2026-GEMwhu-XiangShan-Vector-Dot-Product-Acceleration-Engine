@@ -1,0 +1,15 @@
+2026-12-17T18:16:38+08:00
+{'unit': 'pairedgap', 'part': 'join', 'op': 'all', 'products': 0, 'patterns': 0, 'cycles': 0, 'seconds': 1.9654, 'yosys_seconds': '1.66', 'yosys_kib': '35752', 'python_kib': 13600}
+{'unit': 'mxpacked', 'part': 'join', 'op': 'all', 'products': 0, 'patterns': 0, 'cycles': 0, 'seconds': 2.4394, 'yosys_seconds': '2.02', 'yosys_kib': '38440', 'python_kib': 13844}
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/prove_modes.py", line 194, in <module>
+    if task=="reduce":back(unit)
+                      ^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/prove_modes.py", line 159, in back
+    cost=yosys(unit+"-reduce",src,"sat -verify -seq 4 -prove-skip 2 -prove ok 1")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/prove_modes.py", line 34, in yosys
+    subprocess.run(["/usr/bin/time","-f","%e %M","-o",use,"yosys","-p",script],cwd=folder,
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/time', '-f', '%e %M', '-o', PosixPath('/mnt/e/codexproject/gemwhu-final24/proof-pair/pairedgap-reduce.usage'), 'yosys', '-p', 'read_verilog -sv -D EIGHT_COLUMNS -D PACKED_OUTER -D DUAL_POS pairedgap-reduce.sv; prep -flatten -top Check; opt_clean -purge; sat -verify -seq 4 -prove-skip 2 -prove ok 1']' returned non-zero exit status 1.

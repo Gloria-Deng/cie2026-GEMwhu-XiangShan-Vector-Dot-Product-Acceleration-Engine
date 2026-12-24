@@ -1,0 +1,8 @@
+2026-12-17T18:05:42+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: reload384-pilot0.elf has a LOAD segment with RWX permissions
+simulate reload384-pilot0 4
+0 2977465 [(457, 1107192253, 260, 736, 3252, 400), (288, 1106621414, 4, 112, 668, 80), (30, 1106288748, 258, 544, 2880, 284), (1206, 1099669143, 3, 312, 1912, 156)]
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: reload384-pilot1.elf has a LOAD segment with RWX permissions
+simulate reload384-pilot1 4
+1 2961022 [(457, 1107192253, 260, 572, 3252, 312), (288, 1106621414, 4, 88, 668, 52), (30, 1106288748, 258, 512, 2880, 260), (1206, 1099669143, 3, 320, 1912, 152)]
+2026-12-17T18:05:48+08:00

@@ -1,0 +1,37 @@
+576 FP32 outputs agree; 62208 bytes of Q4_0 packed as 69120
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvv48.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: dot48.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 1
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair4.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 2
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair8.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair16.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 8
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: widevecpair32.elf has a LOAD segment with RWX permissions
+{'matrix': 'layer14odd', 'mode': 'dot48', 'fp32': 576, 'weights': 69120, 'instructions': 96818, 'done': '0x0000000080000020', 'seconds': 0.128, 'peak_kib': 28912}
+{'matrix': 'layer14odd', 'mode': 'widevecpair16', 'fp32': 576, 'weights': 69120, 'instructions': 39658, 'done': '0x0000000080000020', 'seconds': 0.122, 'peak_kib': 28912}
+{'matrix': 'layer14odd', 'mode': 'widevecpair32', 'fp32': 576, 'weights': 69120, 'instructions': 37966, 'done': '0x0000000080000020', 'seconds': 0.113, 'peak_kib': 28912}
+stage,values,same,max_abs,bytes
+custom_vs_row,38,38,0,152
+custom_vs_native,38,38,0,152
+stage,values,same,max_abs,bytes
+custom_vs_row,768,768,0,3072
+custom_vs_native,768,206,2.86102295e-06,3072
+rope_vs_row,768,768,0,3072
+rope_vs_native,768,197,2.86102295e-06,3072
+stage,values,same,max_abs,bytes
+custom_vs_row,576,576,0,2304
+custom_vs_native,576,160,1.1920929e-06,2304
+rope_vs_row,576,576,0,2304
+rope_vs_native,576,153,1.1920929e-06,2304

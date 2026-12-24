@@ -1,0 +1,11 @@
+2026-12-18T10:54:38+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: ref.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: cycle.elf has a LOAD segment with RWX permissions
+{'position': 1, 'token': 9038, 'bits': 1094977399, 'pivot': 2259, 'groups': 2, 'first': 2259, 'checked_bytes': 161208, 'ref_instructions': 4475933, 'stack': 64, 'done': '0x80000020'}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: ref.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: cycle.elf has a LOAD segment with RWX permissions
+{'position': 110, 'token': 25271, 'bits': 1101639467, 'pivot': 6317, 'groups': 5, 'first': 6317, 'checked_bytes': 161268, 'ref_instructions': 4478434, 'stack': 64, 'done': '0x80000020'}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: ref.elf has a LOAD segment with RWX permissions
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: cycle.elf has a LOAD segment with RWX permissions
+{'position': 124, 'token': 322, 'bits': 1099687636, 'pivot': 80, 'groups': 10, 'first': 80, 'checked_bytes': 161368, 'ref_instructions': 4481782, 'stack': 64, 'done': '0x80000020'}
+2026-12-18T10:54:48+08:00

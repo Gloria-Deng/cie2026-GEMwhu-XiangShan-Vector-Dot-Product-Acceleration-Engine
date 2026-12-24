@@ -1,0 +1,6 @@
+2026-12-17T18:08:01+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: reload384-all.elf has a LOAD segment with RWX permissions
+simulate reload384-all 1536
+{'scope': 'all', 'positions': 1536, 'shared': 768, 'instructions': 1424796525, 'previous': 1429451683, 'data': 10063031040, 'old_data': 10090712736, 'last': 2099232, 'old_last': 2231112, 'exact': 552184, 'old_exact': 587576, 'changed_last': 1441, 'changed_exact': 1397, 'seconds': 1100.346, 'peak_kib': 55536}
+reload all 1536 matched
+2026-12-17T18:26:23+08:00

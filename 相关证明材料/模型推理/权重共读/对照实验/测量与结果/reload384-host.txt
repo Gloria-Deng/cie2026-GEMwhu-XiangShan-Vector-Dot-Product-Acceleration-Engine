@@ -1,0 +1,35 @@
+2026-12-17T18:07:43+08:00
+pilot 4 0.69
+{'scope': 'pilot', 'positions': 4, 'logits': 196608, 'upper_bounds': 589824, 'slack384': 5.922731399536133, 'slack512': 3.5392909049987793, 'slack576': 2.9909000396728516, 'seconds': 0.699, 'peak_kib': 139724}
+train 16 1.35
+train 272 8.3
+train 528 15.61
+train 784 26.0
+train 1040 35.9
+train 1296 49.37
+{'scope': 'train', 'positions': 1536, 'logits': 75497472, 'upper_bounds': 226492416, 'slack384': 3.9139461517333984, 'slack512': 2.790712356567383, 'slack576': 2.1903696060180664, 'seconds': 58.595, 'peak_kib': 152676}
+all 16 1.29
+all 272 12.01
+all 528 22.55
+all 784 32.3
+all 1040 43.4
+all 1296 54.23
+{'scope': 'all', 'positions': 1536, 'logits': 75497472, 'upper_bounds': 226492416, 'slack384': 3.569232940673828, 'slack512': 2.598552703857422, 'slack576': 2.1534738540649414, 'seconds': 64.008, 'peak_kib': 152808}
+articles 16 1.31
+articles 272 13.91
+articles 528 24.98
+articles 784 37.03
+articles 1040 49.27
+articles 1296 59.85
+articles 1552 70.98
+articles 1808 82.34
+articles 2064 93.38
+articles 2320 104.39
+articles 2576 114.77
+articles 2832 125.01
+articles 3088 135.71
+articles 3344 145.93
+articles 3600 155.89
+articles 3856 166.84
+{'scope': 'articles', 'positions': 3917, 'logits': 192528384, 'upper_bounds': 577585152, 'slack384': 4.203729629516602, 'slack512': 2.8755998611450195, 'slack576': 2.1498451232910156, 'seconds': 169.314, 'peak_kib': 158712}
+2026-12-17T18:12:38+08:00

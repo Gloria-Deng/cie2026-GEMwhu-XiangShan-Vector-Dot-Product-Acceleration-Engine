@@ -1,0 +1,4 @@
+2026-12-17T18:17:08+08:00
+{'unit': 'pairedgap', 'part': 'reduce', 'op': 'all', 'products': 0, 'patterns': 0, 'cycles': 4, 'seconds': 5.3028, 'yosys_seconds': '5.26', 'yosys_kib': '107804', 'python_kib': 13856}
+{'unit': 'mxpacked', 'part': 'reduce', 'op': 'all', 'products': 0, 'patterns': 0, 'cycles': 4, 'seconds': 6.0033, 'yosys_seconds': '5.96', 'yosys_kib': '108676', 'python_kib': 13856}
+2026-12-17T18:17:20+08:00

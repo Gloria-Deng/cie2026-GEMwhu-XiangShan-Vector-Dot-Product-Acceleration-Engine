@@ -1,0 +1,3 @@
+name,values,instructions,ok_pc
+manual,509,3451,0x0000000080000020
+rmm,509,3275,0x0000000080000020

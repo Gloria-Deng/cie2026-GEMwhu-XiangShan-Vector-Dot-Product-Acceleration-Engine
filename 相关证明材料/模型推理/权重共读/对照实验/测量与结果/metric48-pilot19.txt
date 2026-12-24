@@ -1,0 +1,11 @@
+2026-12-17T18:02:09+08:00
+max reconstruction residual 1.4002122354547882e-13
+max reconstruction residual 1.4002122354547882e-13
+fit 25.523869993000062 185016
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/metric48.py", line 180, in <module>
+    if __name__=="__main__":pilot(int(sys.argv[1]) if len(sys.argv)>1 else 96)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/17/metric48.py", line 158, in pilot
+    raise ValueError((pos,old,counts[i]))
+ValueError: (24, {'position': '24', 'text': '3', 'width': '2', 'shared': '1', 'token': '457', 'bits': '1107192253', 'seeds': '4', 'second': '736', 'third': '3252', 'exact': '400', 'instructions': '1462323', 'data': '895680'}, array([   4, 3252,  572,  312]))

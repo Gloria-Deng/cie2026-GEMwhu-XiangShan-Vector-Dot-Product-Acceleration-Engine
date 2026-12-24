@@ -1,0 +1,10 @@
+2026-12-18T11:50:14+08:00
+build-chat 6.23 302388
+	libllama.so.1 => /mnt/e/codexproject/gemwhu-final27/transfer/qwen25/hidden/libllama.so.1 (0x00007e661737b000)
+input=17 outputs=16 first_us=1576685.168 decode_us=1151850.509 logits=1
+rss_kib=725624
+input=17 outputs=16 first_us=1076422.837 decode_us=1501943.956 logits=0
+rss_kib=795556
+用一句话说明向量点积是什么。向量点积是两个向量的内积，计算公式为：
+69041 32757 27442 99263 20412 100369 69041 32757 9370 31843 99263 3837 100768 110322 17714 5122 
+2026-12-18T11:50:28+08:00

@@ -1,0 +1,20 @@
+2026-12-18T19:37:06+08:00
+f32_dot: 1,410,809 NEMU instructions
+NEMU: 1 generated IDs, 0 score checks across 1 programs
+f32_dot: 4,282,557 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 3,859,923 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+{'name': 'first', 'tokens': '9038', 'drafted': '0', 'accepted': '0', 'instructions': '1410809', 'original': '2708417', 'ram': '13113424', 'original_ram': '17256400', 'stack': '832', 'rows': 15072, 'kv_bytes': 13824, 'ok_pc': '0x80000038', 'bad_pc': '0x80001754'}
+{'name': 'serial', 'tokens': '9038,2501,263', 'drafted': '0', 'accepted': '0', 'instructions': '4282557', 'original': '8166475', 'ram': '13142096', 'original_ram': '17287184', 'stack': '880', 'rows': 15072, 'kv_bytes': 41472, 'ok_pc': '0x800000cc', 'bad_pc': '0x80001854'}
+{'name': 'paired', 'tokens': '9038,2501,263', 'drafted': '1', 'accepted': '1', 'instructions': '3859923', 'original': '7439790', 'ram': '13171280', 'original_ram': '17321040', 'stack': '960', 'rows': 15072, 'kv_bytes': 41472, 'ok_pc': '0x800000cc', 'bad_pc': '0x80001d40'}
+f32_dot: 1,395,446 NEMU instructions
+NEMU: 1 generated IDs, 0 score checks across 1 programs
+f32_dot: 4,236,436 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+f32_dot: 3,813,802 NEMU instructions
+NEMU: 3 generated IDs, 0 score checks across 1 programs
+{'name': 'first', 'tokens': '9038', 'drafted': '0', 'accepted': '0', 'instructions': '1395446', 'original': '2708417', 'ram': '13113488', 'original_ram': '17256400', 'stack': '832', 'rows': 15072, 'kv_bytes': 13824, 'ok_pc': '0x80000038', 'bad_pc': '0x80001754'}
+{'name': 'serial', 'tokens': '9038,2501,263', 'drafted': '0', 'accepted': '0', 'instructions': '4236436', 'original': '8166475', 'ram': '13142160', 'original_ram': '17287184', 'stack': '880', 'rows': 15072, 'kv_bytes': 41472, 'ok_pc': '0x800000cc', 'bad_pc': '0x80001854'}
+{'name': 'paired', 'tokens': '9038,2501,263', 'drafted': '1', 'accepted': '1', 'instructions': '3813802', 'original': '7439790', 'ram': '13171344', 'original_ram': '17321040', 'stack': '960', 'rows': 15072, 'kv_bytes': 41472, 'ok_pc': '0x800000cc', 'bad_pc': '0x80001d40'}
+2026-12-18T19:39:26+08:00

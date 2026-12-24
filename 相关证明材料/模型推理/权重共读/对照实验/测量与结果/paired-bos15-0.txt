@@ -1,0 +1,10 @@
+ellipsoid 0 ----
+Total                8.57107749e-04 5.78459760e-04 5.10694401e-04 1.94626185e-03 100.0%
+                              44.0%          29.7%          26.2%
+sta 5.04 163288
+unit,phases,clocks,issued,valid,checked,first_phase,last_phase,consecutive,w,x,prior,out
+0,3235348,853679,250228,250228,2001824,22764,3234460,29135,24104747,22113648,21820440,13367024
+sim 601.87 31560
+duration 16176735
+elapsed 607.143
+

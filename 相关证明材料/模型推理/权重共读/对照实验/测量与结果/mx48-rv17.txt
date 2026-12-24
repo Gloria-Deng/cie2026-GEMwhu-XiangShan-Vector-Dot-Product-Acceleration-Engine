@@ -1,0 +1,19 @@
+2026-12-17T10:56:35+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice.elf has a LOAD segment with RWX permissions
+q4twice 256608 47153
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice-biased.elf has a LOAD segment with RWX permissions
+q4twice-biased 256608 45209
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice-ahead.elf has a LOAD segment with RWX permissions
+q4twice-ahead 256608 51041
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q4twice-ahead-biased.elf has a LOAD segment with RWX permissions
+q4twice-ahead-biased 256608 49097
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48.elf has a LOAD segment with RWX permissions
+mx48 132192 39377
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48-biased.elf has a LOAD segment with RWX permissions
+mx48-biased 132192 37433
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48-ahead.elf has a LOAD segment with RWX permissions
+mx48-ahead 132192 41321
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: mx48-ahead-biased.elf has a LOAD segment with RWX permissions
+mx48-ahead-biased 132192 39377
+seconds 4.023701510000137 peak 33308
+2026-12-17T10:56:39+08:00

@@ -1,0 +1,6 @@
+2026-12-17T18:08:02+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: reload384-articles.elf has a LOAD segment with RWX permissions
+simulate reload384-articles 3917
+{'scope': 'articles', 'positions': 3917, 'shared': 1958, 'instructions': 4931512376, 'previous': 4950585007, 'data': 32514346512, 'old_data': 32626424160, 'last': 21984884, 'old_last': 22620632, 'exact': 4098884, 'old_exact': 4236524, 'changed_last': 3763, 'changed_exact': 3640, 'seconds': 3508.883, 'peak_kib': 59488}
+reload articles 3917 matched
+2026-12-17T19:06:32+08:00

@@ -1,0 +1,5 @@
+2026-12-18T18:47:45+08:00
+rss_kib=812132
+Matched 144 requests, 2696 tokens
+{'k': 'all', 'metric': 'request_wall_us', 'questions': 6, 'pairs': 72, 'plain_us': 76241713.421, 'dual_us': 72308899.791, 'saved_pct': 5.15835, 'low_pct': 4.67914, 'high_pct': 5.64016, 'pairs_faster': 47, 'questions_faster': 6}
+2026-12-18T18:50:35+08:00

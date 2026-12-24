@@ -1,0 +1,4 @@
+folder,positions,matching_bytes
+stream-bos5-dense-four,5,69120
+stripe-bos5,5,69120
+allstripe-bos5,5,69120

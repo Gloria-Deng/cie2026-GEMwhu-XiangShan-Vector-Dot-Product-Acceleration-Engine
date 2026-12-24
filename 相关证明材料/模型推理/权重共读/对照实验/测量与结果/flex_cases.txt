@@ -1,0 +1,18 @@
+f32_dot: 13,454,414 NEMU instructions
+NEMU: 5 generated IDs, 0 score checks across 1 programs
+Cacheable calls:    329 / 378 (87.04%)
+  Hits:             322 / 329 (97.87%)
+    Direct:         322 / 322 (100.0%)
+    Preprocessed:     0 / 322 ( 0.00%)
+  Misses:             7 / 329 ( 2.13%)
+Uncacheable calls:   49 / 378 (12.96%)
+Local storage:
+  Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+  Hits:             322 / 329 (97.87%)
+  Misses:             7 / 329 ( 2.13%)
+f32_dot: 131,013,289 NEMU instructions
+NEMU: 12 generated IDs, 0 score checks across 1 programs
+决赛研究/20/auxiliary.sh: line 32: unexpected EOF while looking for matching `"'
+f32_dot: 156,257,643 NEMU instructions
+NEMU: 7 generated IDs, 0 score checks across 1 programs
+决赛研究/20/auxiliary.sh: line 32: unexpected EOF while looking for matching `"'

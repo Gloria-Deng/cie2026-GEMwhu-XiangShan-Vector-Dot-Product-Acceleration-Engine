@@ -1,0 +1,8 @@
+2026-12-17T18:50:56+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route20-few.elf has a LOAD segment with RWX permissions
+simulate route20-few 10
+{'scope': 'few', 'positions': 10, 'pairs': 5, 'long_pairs': 3, 'shared': 5, 'instructions': 9811844, 'predicted': 9682248, 'switch_cost': 129596, 'i384': 12875793, 'i512': 10245392, 'vs384': 23.7962, 'vs512': 4.23164, 'data': 72024016, 'image': 47982664, 'added_bytes': None, 'seconds': 12.921, 'peak_kib': 59580}
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: route20-sample.elf has a LOAD segment with RWX permissions
+simulate route20-sample 96
+{'scope': 'sample', 'positions': 96, 'pairs': 48, 'long_pairs': 27, 'shared': 48, 'instructions': 83139915, 'predicted': 82118113, 'switch_cost': 1021802, 'i384': 87145729, 'i512': 85164492, 'vs384': 4.59668, 'vs512': 2.37725, 'data': 635322640, 'image': 48039496, 'added_bytes': None, 'seconds': 80.918, 'peak_kib': 60792}
+2026-12-17T18:52:31+08:00

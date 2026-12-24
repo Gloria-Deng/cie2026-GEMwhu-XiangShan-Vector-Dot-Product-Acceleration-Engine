@@ -1,0 +1,26 @@
+2026-12-17T11:08:11+08:00
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/../lib/gcc/riscv-none-elf/14.2.0/../../../../riscv-none-elf/bin/ld: warning: greedy.elf has a LOAD segment with RWX permissions
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/../lib/gcc/riscv-none-elf/14.2.0/../../../../riscv-none-elf/bin/ld: warning: equal.elf has a LOAD segment with RWX permissions
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/../lib/gcc/riscv-none-elf/14.2.0/../../../../riscv-none-elf/bin/ld: warning: greedy.elf has a LOAD segment with RWX permissions
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-mixed-14/long-decode/xpack-riscv-none-elf-gcc-14.2.0-3/bin/../lib/gcc/riscv-none-elf/14.2.0/../../../../riscv-none-elf/bin/ld: warning: equal.elf has a LOAD segment with RWX permissions
+equal 128 4 44255 -3.62712
+equal 256 8 84995 -3.69543
+equal 512 16 166488 -3.74118
+equal 1024 17 287908 9.32603
+equal 2048 27 552864 12.46279
+greedy 128 4 44239 -3.58966
+greedy 256 8 84979 -3.67591
+greedy 512 16 166472 -3.73121
+greedy 1024 12 274122 13.6678
+greedy 2048 11 508740 19.44912
+equal 121 4 42539 -3.48359
+equal 249 8 83295 -3.60719
+equal 505 16 164804 -3.67118
+equal 1017 17 286349 9.41648
+equal 2041 32 565387 10.3134
+greedy 121 4 42523 -3.44467
+greedy 249 8 83279 -3.58729
+greedy 505 16 164788 -3.66111
+greedy 1017 12 272588 13.76963
+greedy 2041 20 532361 15.55227
+2026-12-17T11:08:30+08:00

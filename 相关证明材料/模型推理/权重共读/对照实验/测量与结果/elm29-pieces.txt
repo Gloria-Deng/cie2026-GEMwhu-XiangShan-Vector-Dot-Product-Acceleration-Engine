@@ -1,0 +1,26 @@
+2026-12-19T00:30:50+08:00
+-- llama.cpp version: 1.0.0-dev
+CMAKE_BUILD_TYPE=Release
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+-- ccache found, compilation results will be cached. Disable with GGML_CCACHE=OFF.
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- GGML_SYSTEM_ARCH: x86
+-- Including CPU backend
+-- x86 detected
+-- Adding CPU backend variant ggml-cpu: -march=native 
+-- ggml version: 1.0.0
+-- ggml commit:  unknown
+-- Generating embedded license file for target: llama-app
+-- Configuring done (2.5s)
+-- Generating done (1.4s)
+-- Build files have been written to: /mnt/e/codexproject/gemwhu-final27/openelm-app/out/build
+ninja: no work to do.
+K=1  Once upon a time, there was a man named John.
+K=5  Once upon a time there was a man named J.D
+K=20  Once upon a time there was a man named William Foster
+matched request pairs 3 output tokens per method 24
+rss_kib=341776
+2026-12-19T00:31:26+08:00

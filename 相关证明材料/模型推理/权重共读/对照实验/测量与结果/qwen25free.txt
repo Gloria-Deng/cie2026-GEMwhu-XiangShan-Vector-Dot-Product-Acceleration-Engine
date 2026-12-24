@@ -1,0 +1,21 @@
+2026-12-18T11:52:27+08:00
+0 1 46
+0 5 12
+0 20 28
+1 1 17
+1 5 48
+1 20 43
+2 1 3
+2 5 3
+2 20 3
+3 1 11
+3 5 13
+3 20 12
+4 1 16
+4 5 18
+4 20 31
+5 1 11
+5 5 11
+5 20 11
+{'k': 'all', 'traces': 18, 'generated': 337, 'repeats': 2, 'plain_first_us': 13476172.52, 'dual_first_us': 13715226.25, 'first_saved': -1.7739, 'plain_decode_us': 54045159.54, 'dual_decode_us': 56189576.05, 'decode_saved': -3.96782, 'plain_elapsed': 201.277, 'dual_elapsed': 233.3061, 'elapsed_saved': -15.91297, 'faster_first': 15, 'faster_decode': 13, 'peak_plain': 727312, 'peak_dual': 797960}
+2026-12-18T12:00:05+08:00

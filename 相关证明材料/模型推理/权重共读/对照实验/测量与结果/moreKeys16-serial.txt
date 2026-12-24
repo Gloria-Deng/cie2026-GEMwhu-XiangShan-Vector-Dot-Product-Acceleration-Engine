@@ -1,0 +1,4 @@
+v15-81-serial 116624448 107136 107136 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+{'name': 'v15-81-serial', 'doc': 81, 'prompt': 16, 'output': 24, 'rv64': 293441181, 'first': 90199210, 'custom': 116624448, 'k_ops': 107136, 'serial': 23, 'pair': 0, 'accepted': 0, 'kv': 1797120, 'seconds': 159.371, 'peak_kib': 117708}
+v15-59-serial 145686072 134784 134784 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+{'name': 'v15-59-serial', 'doc': 59, 'prompt': 32, 'output': 24, 'rv64': 404401762, 'first': 184889065, 'custom': 145686072, 'k_ops': 134784, 'serial': 23, 'pair': 0, 'accepted': 0, 'kv': 2534400, 'seconds': 191.05, 'peak_kib': 119244}

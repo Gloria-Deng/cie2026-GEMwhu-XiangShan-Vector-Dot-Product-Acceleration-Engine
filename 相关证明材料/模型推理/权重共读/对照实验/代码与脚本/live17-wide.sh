@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/live17-wide.pid"; exec >"$root/live17-wide.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/live17-wide.usage" bash -eu -o pipefail -c 'for n in 32 256 512 1024 2048; do cache=fp32; tag=; if test "$n" -gt 512;then cache=q8;tag=-kv8;fi; if ! test -s "决赛研究/18/live/live-pair48-indexed-$n$tag-v17f384cache-default-serial.csv"; then python3 -B 决赛研究/18/live_model.py build --wide pair48 --remember --tail64 --paired-head --columns 384 --masked --serial --context "$n" --cache "$cache";fi;done'; date -Is

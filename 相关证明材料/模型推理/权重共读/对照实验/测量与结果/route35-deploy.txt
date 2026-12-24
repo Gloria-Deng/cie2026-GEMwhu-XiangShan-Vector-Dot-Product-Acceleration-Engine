@@ -1,0 +1,92 @@
+2026-12-19T03:53:31+08:00
+f32_dot: 6,353,085 NEMU instructions
+NEMU: 5 generated IDs, 0 score checks across 1 programs
+bos5 route224 first 1251999 total 6353085 bytes 13683344 history 69120 seconds 24.61
+f32_dot: 6,353,109 NEMU instructions
+NEMU: 5 generated IDs, 0 score checks across 1 programs
+bos5 route_rvv first 1252011 total 6353109 bytes 13683344 history 69120 seconds 24.273
+f32_dot: 32,954,617 NEMU instructions
+NEMU: 16 generated IDs, 0 score checks across 1 programs
+opening14 route224 first 12871916 total 32954617 bytes 14020112 history 400896 seconds 56.206
+f32_dot: 32,955,757 NEMU instructions
+NEMU: 16 generated IDs, 0 score checks across 1 programs
+opening14 route_rvv first 12871922 total 32955757 bytes 14020112 history 400896 seconds 52.543
+f32_dot: 89,726,125 NEMU instructions
+NEMU: 12 generated IDs, 0 score checks across 1 programs
+dialogue78 route224 first 73486636 total 89726125 bytes 14861712 history 1230336 seconds 136.588
+f32_dot: 89,726,938 NEMU instructions
+NEMU: 12 generated IDs, 0 score checks across 1 programs
+dialogue78 route_rvv first 73486657 total 89726938 bytes 14861712 history 1230336 seconds 140.019
+f32_dot: 111,475,422 NEMU instructions
+NEMU: 7 generated IDs, 0 score checks across 1 programs
+ending106 route224 first 102390047 total 111475422 bytes 15198480 history 1548288 seconds 177.037
+f32_dot: 111,476,349 NEMU instructions
+NEMU: 7 generated IDs, 0 score checks across 1 programs
+ending106 route_rvv first 102390119 total 111476349 bytes 15198480 history 1548288 seconds 175.123
+f32_dot: 128,859,805 NEMU instructions
+NEMU: 8 generated IDs, 0 score checks across 1 programs
+near_limit121 route224 first 118023094 total 128859805 bytes 15408848 history 1769472 seconds 200.593
+f32_dot: 128,861,086 NEMU instructions
+NEMU: 8 generated IDs, 0 score checks across 1 programs
+near_limit121 route_rvv first 118023181 total 128861086 bytes 15408848 history 1769472 seconds 204.426
+f32_dot: 153,062,556 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc0 route224 first 59111680 total 153062556 bytes 15394384 history 1755648 seconds 208.635
+f32_dot: 153,069,336 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc0 route_rvv first 59111818 total 153069336 bytes 15394384 history 1755648 seconds 206.641
+f32_dot: 153,317,177 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc2748 route224 first 59083106 total 153317177 bytes 15394384 history 1755648 seconds 208.81
+f32_dot: 153,326,705 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc2748 route_rvv first 59083112 total 153326705 bytes 15394384 history 1755648 seconds 207.305
+f32_dot: 153,907,795 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc5497 route224 first 59111024 total 153907795 bytes 15394384 history 1755648 seconds 206.586
+f32_dot: 153,917,398 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc5497 route_rvv first 59111294 total 153917398 bytes 15394384 history 1755648 seconds 206.586
+f32_dot: 153,112,535 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc8246 route224 first 59115654 total 153112535 bytes 15394384 history 1755648 seconds 202.775
+f32_dot: 153,125,627 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc8246 route_rvv first 59115696 total 153125627 bytes 15394384 history 1755648 seconds 204.234
+f32_dot: 154,040,408 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc10995 route224 first 59121611 total 154040408 bytes 15394384 history 1755648 seconds 197.368
+f32_dot: 154,054,148 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc10995 route_rvv first 59121746 total 154054148 bytes 15394384 history 1755648 seconds 187.298
+f32_dot: 154,812,912 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc13743 route224 first 59155855 total 154812912 bytes 15394384 history 1755648 seconds 181.619
+f32_dot: 154,832,535 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc13743 route_rvv first 59156122 total 154832535 bytes 15394384 history 1755648 seconds 182.28
+f32_dot: 154,020,971 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc16492 route224 first 59149561 total 154020971 bytes 15394384 history 1755648 seconds 179.288
+f32_dot: 154,031,660 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc16492 route_rvv first 59149864 total 154031660 bytes 15394384 history 1755648 seconds 174.66
+f32_dot: 152,615,299 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc19241 route224 first 59141682 total 152615299 bytes 15394384 history 1755648 seconds 173.396
+f32_dot: 152,622,943 NEMU instructions
+NEMU: 64 generated IDs, 0 score checks across 1 programs
+doc19241 route_rvv first 59142024 total 152622943 bytes 15394384 history 1755648 seconds 173.811
+cases packet160 308318763 371400074 48 5018112 0.0 1.309562
+cases spectral160 308195208 370432098 48 5018112 0.260629 1.566778
+cases sections224 308125545 369838928 48 5018112 0.420341 1.724398
+cases vector224 308126913 369849878 48 5018112 0.417392 1.721488
+cases route224 308023692 369369054 48 5018112 0.546855 1.849255
+cases route_rvv 308023890 369373239 48 5018112 0.545728 1.848143
+long packet160 473755033 1260359486 512 14045184 0.0 2.808319
+long spectral160 473435311 1246116342 512 14045184 1.130086 3.906669
+long sections224 473326564 1239289796 512 14045184 1.671721 4.433093
+long vector224 473334532 1239605174 512 14045184 1.646698 4.408772
+long route224 472990173 1228889653 512 14045184 2.496893 5.235092
+long route_rvv 472991676 1228980352 512 14045184 2.489697 5.228098
+2026-12-19T05:21:14+08:00

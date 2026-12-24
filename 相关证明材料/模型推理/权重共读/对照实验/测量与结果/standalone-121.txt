@@ -1,0 +1,20 @@
+本次输入 How to say effectively to a manager that you missed the 'deadline' > **Possible Duplicate:** > I 词号 0 2020 288 1643 4025 288 253 8864 338 346 13228 260 637 23496 1311 23 2986 1903 39697 13300 10755 3967 2986 339
+主机逐行计算 1.77 秒 How to say effectively to a manager that you missed the 'deadline' > **Possible Duplicate:** > I'm not sure how to say effectively to a manager that you missed the deadline.
+
+I'm not sure how to
+选用 live-pair48-indexed-96-v15cache.bin  内存 113,048,960 B  文件 107,939,968 B  缓存 96 位置 fp32  实测 58,164,020 条指令
+表中指令数来自统一的 6 输入、4 输出示例。本次请求正在执行。
+试猜 4 个，采用 3 个，余下 1 个。双位置 4 次，四位置 0 次
+RV64 How to say effectively to a manager that you missed the 'deadline' > **Possible Duplicate:** > I'm not sure how to say effectively to a manager that you missed the deadline.
+
+I'm not sure how to
+输出词号 5248 441 2090 638 288 1643 4025 288 253 8864 338 346 13228 260 19652 30 198 198 57 5248 441 2090 638 288
+含提示的首词 136,419,729 条，后续 202,894,924 条，共 339,314,653 条，指令模拟用时 158.29 秒
+全部词号及最高分逐位相同
+RV64 已载入 live-pair48-indexed-2048-kv8-v15cache 目标内存 134216448 B 可用位置 2048
+Once you have a good understanding of the basic
+输出词号 346 457 253 1123 1725 282 260 2987 首词精算行 252
+输入位置 2 复用 0 首词指令 13013345 总指令 74232986
+Once you have a good understanding of the basic
+输出词号 346 457 253 1123 1725 282 260 2987 首词精算行 252
+输入位置 2 复用 2 首词指令 1765175 总指令 62984816

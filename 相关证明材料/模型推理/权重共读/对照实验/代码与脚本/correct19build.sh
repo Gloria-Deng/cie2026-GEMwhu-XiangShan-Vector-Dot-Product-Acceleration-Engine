@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "$(wslpath -u "$1")"
+set -eu -o pipefail; root=/mnt/e/codexproject/gemwhu-final20; export OPENBLAS_NUM_THREADS=1 GEMWHU_OBSERVE=1; echo $$ >"$root/correct19build.pid"; exec >"$root/correct19build.txt" 2>&1; renice -n 6 -p $$ >/dev/null; date -Is; /usr/bin/time -f "elapsed %e peak %M" -o "$root/correct19build.usage" bash -eu -o pipefail -c 'python3 -B 决赛研究/18/live_model.py build --wide pair48 --remember --tail64 --paired-head --columns 384 --masked --context 96 --doc 121 --count 3 --name pilot ; python3 -B 决赛研究/18/live_model.py build --wide pair48 --remember --tail64 --paired-head --columns 384 --masked --serial --context 2048 --cache q8 --compile-only'; date -Is

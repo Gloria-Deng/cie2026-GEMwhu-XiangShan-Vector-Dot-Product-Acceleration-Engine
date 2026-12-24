@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/25/key_request.py", line 89, in <module>
+    if __name__=="__main__":run(sys.argv[1],sys.argv[2] if len(sys.argv)>2 else "pairedgap")
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/25/key_request.py", line 81, in run
+    single,paired=check(name)
+                  ^^^^^^^^^^^
+  File "/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/25/key_request.py", line 42, in check
+    if x!=y:raise ValueError((r,i,next((x[w],y[w]) for w in x if x[w]!=y[w])))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ({'pos': '31', 'phase': 'accepted', 'width': '2', 'kept': '2', 'begin': '65664', 'operations': '3456'}, 0, ((b'\x08\xe7\x08\x08\x0c\x00\xde\x07', (-16, 54, -30, 54)), (b'\x08\xe7\x08\x08\x0c\x00\xde\x07', (-16, -30, -58, 211))))

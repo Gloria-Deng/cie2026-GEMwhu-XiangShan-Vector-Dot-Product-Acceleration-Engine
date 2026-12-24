@@ -1,0 +1,169 @@
+2026-12-19T00:42:14+08:00
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- llama.cpp version: 1.0.0-dev
+CMAKE_BUILD_TYPE=Release
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /mnt)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/cc
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- ccache found, compilation results will be cached. Disable with GGML_CCACHE=OFF.
+-- CMAKE_SYSTEM_PROCESSOR: x86_64
+-- GGML_SYSTEM_ARCH: x86
+-- Including CPU backend
+-- x86 detected
+-- Adding CPU backend variant ggml-cpu: -march=native 
+-- ggml version: 1.0.0
+-- ggml commit:  unknown
+-- Generating embedded license file for target: llama-app
+-- Configuring done (12.9s)
+-- Generating done (2.0s)
+-- Build files have been written to: /mnt/e/codexproject/gemwhu-final23/selected/unpacked/out/build
+[1/116] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[2/116] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[3/116] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[4/116] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[5/116] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[6/116] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[7/116] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[8/116] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[9/116] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[10/116] Linking CXX shared library bin/libggml-base.so.1.0.0
+[11/116] Creating library symlink bin/libggml-base.so.1 bin/libggml-base.so
+[12/116] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[13/116] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[14/116] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[15/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[16/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[17/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[18/116] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[19/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[20/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[21/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[22/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[23/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[24/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[25/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[26/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[27/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[28/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o
+[29/116] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/quants.c.o
+[30/116] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/repack.cpp.o
+[31/116] Linking CXX shared library bin/libggml-cpu.so.1.0.0
+[32/116] Creating library symlink bin/libggml-cpu.so.1 bin/libggml-cpu.so
+[33/116] Linking CXX shared library bin/libggml.so.1.0.0
+[34/116] Creating library symlink bin/libggml.so.1 bin/libggml.so
+[35/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_46_cxx.cxx.o
+[36/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_45_cxx.cxx.o
+[37/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_44_cxx.cxx.o
+[38/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_43_cxx.cxx.o
+[39/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_42_cxx.cxx.o
+[40/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_41_cxx.cxx.o
+[41/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_40_cxx.cxx.o
+[42/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_39_cxx.cxx.o
+[43/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_38_cxx.cxx.o
+[44/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_37_cxx.cxx.o
+[45/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_36_cxx.cxx.o
+[46/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_35_cxx.cxx.o
+[47/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_34_cxx.cxx.o
+[48/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_33_cxx.cxx.o
+[49/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_32_cxx.cxx.o
+[50/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_31_cxx.cxx.o
+[51/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_30_cxx.cxx.o
+[52/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_29_cxx.cxx.o
+[53/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_28_cxx.cxx.o
+[54/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_27_cxx.cxx.o
+[55/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_26_cxx.cxx.o
+[56/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_25_cxx.cxx.o
+[57/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_24_cxx.cxx.o
+[58/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_23_cxx.cxx.o
+[59/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_22_cxx.cxx.o
+[60/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_21_cxx.cxx.o
+[61/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_20_cxx.cxx.o
+[62/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_19_cxx.cxx.o
+[63/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_18_cxx.cxx.o
+[64/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_17_cxx.cxx.o
+[65/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_16_cxx.cxx.o
+[66/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_15_cxx.cxx.o
+[67/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_14_cxx.cxx.o
+[68/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_13_cxx.cxx.o
+[69/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_12_cxx.cxx.o
+[70/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_11_cxx.cxx.o
+[71/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o
+[72/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o
+[73/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o
+[74/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o
+[75/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o
+[76/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o
+[77/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o
+[78/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o
+[79/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o
+[80/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o
+[81/116] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o
+[82/116] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o
+[83/116] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[84/116] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[85/116] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[86/116] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[87/116] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o
+[88/116] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[89/116] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[90/116] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[91/116] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[92/116] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[93/116] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o
+[94/116] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[95/116] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[96/116] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[97/116] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o
+[98/116] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[99/116] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[100/116] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[101/116] Building CXX object src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o
+[102/116] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[103/116] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[104/116] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o
+[105/116] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[106/116] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[107/116] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[108/116] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[109/116] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o
+[110/116] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[111/116] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[112/116] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[113/116] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[114/116] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o
+[115/116] Linking CXX shared library bin/libllama.so.1.0.0
+[116/116] Creating library symlink bin/libllama.so.1 bin/libllama.so
+Building a centered four-bit index
+Matched 8 output tokens
+Once upon a time, there was a man named John.
+29892 727 471 263 767 4257 2259 29889
+Building a centered four-bit index
+Matched 3 output tokens
+42
+19 17 151645
+Matched 16 output tokens
+A small boat drifted toward the shore. The first person to see it was the young man who had seen the boat drifting in the first place.
+
+278 4123 767 1058 750 3595 278 13006 4192 24377 297 278 937 2058 29889 13
+Matched 32 output tokens
+向量点积是一种向量运算，通常用于计算两个向量的内积。内积是一种向量空间中两个向量之间的内积
+69041 32757 27442 99263 101158 69041 32757 118274 3837 102119 100751 100768 100369 69041 32757 9370 31843 99263 1773 31843 99263 101158 69041 32757 101054 15946 100369 69041 32757 104186 31843 99263
+2026-12-19T00:57:27+08:00

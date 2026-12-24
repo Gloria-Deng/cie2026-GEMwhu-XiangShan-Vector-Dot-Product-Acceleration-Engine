@@ -1,0 +1,2 @@
+{'limit': 4, 'outputs': 43, 'instructions': 399785482, 'head': 52337378, 'first_batch': 309887035, 'ram': '21948560', 'stack': '1264', 'seconds': 191.88}
+{'limit': 1, 'outputs': 43, 'instructions': 405251663, 'head': 57803449, 'first_batch': 310519286, 'ram': '21948496', 'stack': '1264', 'seconds': 195.99}

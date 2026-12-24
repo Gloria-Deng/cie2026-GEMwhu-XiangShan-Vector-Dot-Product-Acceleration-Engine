@@ -1,0 +1,23 @@
+2026-12-17T17:44:27+08:00
+[INFO DRT-0267] cpu time = 00:01:38, elapsed time = 00:00:52, memory = 1337.06 (MB), peak = 1359.99 (MB)
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:01, memory = 1337.07 (MB), peak = 1363.67 (MB)
+[INFO DRT-0267] cpu time = 00:10:22, elapsed time = 00:05:20, memory = 1337.19 (MB), peak = 1363.67 (MB)
+Design area 22914 um^2 26% utilization.
+worst slack max 7.42
+worst slack min 0.07
+tns max 0.00
+tns min 0.00
+Startpoint: _33814_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _34156_ (rising edge-triggered flip-flop clocked by clk)
+               7.790795   slack (MET)
+Startpoint: op[5] (input port clocked by clk)
+Endpoint: _33896_ (rising edge-triggered flip-flop clocked by clk)
+               7.423759   slack (MET)
+Startpoint: _33746_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: result[100] (output port clocked by clk)
+               9.226789   slack (MET)
+Startpoint: weight[64] (input port clocked by clk)
+Endpoint: _34071_ (rising edge-triggered flip-flop clocked by clk)
+               0.074598   slack (MET)
+2026-12-17T17:51:43+08:00

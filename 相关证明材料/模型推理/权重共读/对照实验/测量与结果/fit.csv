@@ -1,0 +1,4 @@
+kind,shrink,passes,matrices,blocks,changed,seconds,peak_kib
+weighted,1.0,0,210,3317760,0,22.991,260232
+diagonal,1.0,3,210,3317760,3138187,21.588,260232
+block32,0.1,3,210,3317760,3289578,22.929,260232

@@ -1,0 +1,4 @@
+2026-12-17T11:01:25+08:00
+QKV trace 1057536
+FATAL: /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/24/mix48.sv:49: issue           9 op 068 got 000000000000000000000000428ddc28 expected 0000000000000000000000004251dc28
+       Time: 126  Scope: WideMixed.cycle

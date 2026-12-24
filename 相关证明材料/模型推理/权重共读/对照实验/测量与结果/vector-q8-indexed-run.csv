@@ -1,0 +1,2 @@
+label,weights,head,steps,instructions,cache_floats,activation_bytes,ram,bytes,stack,ok_pc,bad_pc,peak_kib,seconds
+vector-q8-indexed,block32,indexed,32,883454306,368640,19584,130653568,118558720,512,0x0000000080000020,0x0000000080000024,235004,481.527

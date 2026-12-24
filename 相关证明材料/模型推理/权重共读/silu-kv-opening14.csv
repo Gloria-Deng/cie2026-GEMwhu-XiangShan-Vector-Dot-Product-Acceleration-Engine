@@ -1,0 +1,5 @@
+case,mode,positions,key_bytes,value_bytes,restored_order
+opening14,tile,29,200448,200448,1
+opening14,silu,29,200448,200448,1
+opening14,tilehalf,29,200448,200448,1
+opening14,tileslim,29,200448,200448,1

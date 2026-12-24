@@ -1,0 +1,65 @@
+2026-12-18T10:46:15+08:00
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: wide.elf has a LOAD segment with RWX permissions
+wide bos16 1 9038 1094977399 2 IMAGE STACK top=0x80a2ca40 low=0x80a2c9a0 bytes=160
+IMAGE PASS pc=0x80000024 instructions=3846702
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: fullwide.elf has a LOAD segment with RWX permissions
+fullwide bos16 1 9038 1094977399 8000 IMAGE STACK top=0x80a24740 low=0x80a24730 bytes=16
+IMAGE PASS pc=0x80000024 instructions=3696073
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvvwide.elf has a LOAD segment with RWX permissions
+rvvwide bos16 1 9038 1094977399 8000 IMAGE STACK top=0x80a24780 low=0x80a24770 bytes=16
+IMAGE PASS pc=0x80000024 instructions=4080073
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvvtile.elf has a LOAD segment with RWX permissions
+rvvtile bos16 1 9038 1094977399 2 IMAGE STACK top=0x80a2cd40 low=0x80a2cca0 bytes=160
+IMAGE PASS pc=0x80000024 instructions=6527876
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: splitall.elf has a LOAD segment with RWX permissions
+splitall bos16 1 9038 1094977399 8000 IMAGE STACK top=0x80a2c680 low=0x80a2c620 bytes=96
+IMAGE PASS pc=0x80000024 instructions=6201731
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q8.elf has a LOAD segment with RWX permissions
+q8 bos16 1 9038 1094977399 8000 IMAGE STACK top=0x80998000 low=0x80997fa0 bytes=96
+IMAGE PASS pc=0x80000024 instructions=5888161
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q8four.elf has a LOAD segment with RWX permissions
+q8four bos16 1 9038 1094977399 8000 IMAGE STACK top=0x80997dc0 low=0x80997d70 bytes=80
+IMAGE PASS pc=0x80000024 instructions=5152081
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: wide.elf has a LOAD segment with RWX permissions
+wide story65 110 25271 1101639467 5 IMAGE STACK top=0x80a2ca40 low=0x80a2c9a0 bytes=160
+IMAGE PASS pc=0x80000024 instructions=3848859
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: fullwide.elf has a LOAD segment with RWX permissions
+fullwide story65 110 25271 1101639467 8000 IMAGE STACK top=0x80a24740 low=0x80a24730 bytes=16
+IMAGE PASS pc=0x80000024 instructions=3696083
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvvwide.elf has a LOAD segment with RWX permissions
+rvvwide story65 110 25271 1101639467 8000 IMAGE STACK top=0x80a24780 low=0x80a24770 bytes=16
+IMAGE PASS pc=0x80000024 instructions=4080083
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvvtile.elf has a LOAD segment with RWX permissions
+rvvtile story65 110 25271 1101639467 5 IMAGE STACK top=0x80a2cd40 low=0x80a2cca0 bytes=160
+IMAGE PASS pc=0x80000024 instructions=6531906
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: splitall.elf has a LOAD segment with RWX permissions
+splitall story65 110 25271 1101639467 8000 IMAGE STACK top=0x80a2c680 low=0x80a2c620 bytes=96
+IMAGE PASS pc=0x80000024 instructions=6201711
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q8.elf has a LOAD segment with RWX permissions
+q8 story65 110 25271 1101639467 8000 IMAGE STACK top=0x80998000 low=0x80997fa0 bytes=96
+IMAGE PASS pc=0x80000024 instructions=5888171
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q8four.elf has a LOAD segment with RWX permissions
+q8four story65 110 25271 1101639467 8000 IMAGE STACK top=0x80997dc0 low=0x80997d70 bytes=80
+IMAGE PASS pc=0x80000024 instructions=5152091
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: wide.elf has a LOAD segment with RWX permissions
+wide story65 124 322 1099687636 10 IMAGE STACK top=0x80a2ca40 low=0x80a2c9a0 bytes=160
+IMAGE PASS pc=0x80000024 instructions=3851655
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: fullwide.elf has a LOAD segment with RWX permissions
+fullwide story65 124 322 1099687636 8000 IMAGE STACK top=0x80a24740 low=0x80a24730 bytes=16
+IMAGE PASS pc=0x80000024 instructions=3696068
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvvwide.elf has a LOAD segment with RWX permissions
+rvvwide story65 124 322 1099687636 8000 IMAGE STACK top=0x80a24780 low=0x80a24770 bytes=16
+IMAGE PASS pc=0x80000024 instructions=4080068
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: rvvtile.elf has a LOAD segment with RWX permissions
+rvvtile story65 124 322 1099687636 10 IMAGE STACK top=0x80a2cd40 low=0x80a2cca0 bytes=160
+IMAGE PASS pc=0x80000024 instructions=6537813
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: splitall.elf has a LOAD segment with RWX permissions
+splitall story65 124 322 1099687636 8000 IMAGE STACK top=0x80a2c680 low=0x80a2c620 bytes=96
+IMAGE PASS pc=0x80000024 instructions=6201738
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q8.elf has a LOAD segment with RWX permissions
+q8 story65 124 322 1099687636 8000 IMAGE STACK top=0x80998000 low=0x80997fa0 bytes=96
+IMAGE PASS pc=0x80000024 instructions=5888156
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: q8four.elf has a LOAD segment with RWX permissions
+q8four story65 124 322 1099687636 8000 IMAGE STACK top=0x80997dc0 low=0x80997d70 bytes=80
+IMAGE PASS pc=0x80000024 instructions=5152076
+2026-12-18T10:46:58+08:00

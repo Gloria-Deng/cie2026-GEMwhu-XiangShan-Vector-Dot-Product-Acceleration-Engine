@@ -1,0 +1,40 @@
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 1
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair4.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 2
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair8.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair16.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 8
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair32.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 1
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair4.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 2
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair8.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 4
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair16.elf has a LOAD segment with RWX permissions
+gemwhu-dot48 project48 signed blocks 1
+gemwhu-dot48 reuse48 signed blocks 4
+gemwhu-pair48 pair48 paired blocks 8
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: vecpair32.elf has a LOAD segment with RWX permissions
+{'matrix': 'demo', 'mode': 'vecpair4', 'fp32': 38, 'weights': 1200, 'instructions': 1397, 'done': '0x0000000080000020', 'seconds': 0.098, 'peak_kib': 82768}
+{'matrix': 'demo', 'mode': 'vecpair8', 'fp32': 38, 'weights': 1200, 'instructions': 1308, 'done': '0x0000000080000020', 'seconds': 0.1, 'peak_kib': 82768}
+{'matrix': 'demo', 'mode': 'vecpair16', 'fp32': 38, 'weights': 1200, 'instructions': 1252, 'done': '0x0000000080000020', 'seconds': 0.088, 'peak_kib': 82768}
+{'matrix': 'demo', 'mode': 'vecpair32', 'fp32': 38, 'weights': 1200, 'instructions': 1859, 'done': '0x0000000080000020', 'seconds': 0.092, 'peak_kib': 82768}
+{'matrix': 'layer14', 'mode': 'vecpair4', 'fp32': 768, 'weights': 69120, 'instructions': 72584, 'done': '0x0000000080000020', 'seconds': 0.12, 'peak_kib': 82768}
+{'matrix': 'layer14', 'mode': 'vecpair8', 'fp32': 768, 'weights': 69120, 'instructions': 61110, 'done': '0x0000000080000020', 'seconds': 0.116, 'peak_kib': 82768}
+{'matrix': 'layer14', 'mode': 'vecpair16', 'fp32': 768, 'weights': 69120, 'instructions': 54682, 'done': '0x0000000080000020', 'seconds': 0.109, 'peak_kib': 82768}
+{'matrix': 'layer14', 'mode': 'vecpair32', 'fp32': 768, 'weights': 69120, 'instructions': 51970, 'done': '0x0000000080000020', 'seconds': 0.1, 'peak_kib': 82768}
