@@ -1,0 +1,2 @@
+arch,variant,article_share,ridge,original,articles,train_queries,drawn_articles,bytes,extra_bytes,seconds,peak_kib
+gpt2-u4,weighted,0.125,0.01,1845,1024,2869,1024,17312588,17714620,741.53,160052

@@ -1,0 +1,21 @@
+prompt,k,temperature,seed,generated,ids,response,escaped_bytes,plain_s,dual_s,peak_kib
+story,5,0.8,4180,24,4642 2025 30 198 198 1585 16912 957 1839 28 339 417 93 588 18439 1447 1041 1137 30 619 57 417 93 588,"The cat looked at the open window, then turned away.
+
+“Oh my God, I’m so scared,” she said. “I’m so",0,14.375,14.055,205432
+story,20,0.8,4195,24,9318 665 327 253 3847 1092 6939 284 6139 1056 30 1550 384 2422 578 1163 384 7062 338 384 761 1830 335 650,"The cat looked at the open window, then stood there for a moment before turning and walking back. When he came out again he noticed that he had put on his",0,27.195,5.35,205432
+code,5,0.8,4200,24,472 304 446 304 731 216 33 472 1003 304 1672 365 94 731 216 33 25 13241 216 34 1116 198 1604 3987,"def fibonacci(n):
+    n = n - 1
+    return n * (n - 1) // 2
+
+
+def fib",0,8.629,6.399,205432
+code,20,0.8,4215,24,472 1003 216 33 585 304 1758 216 33 1745 3987 46477 24 94 731 216 33 25 1232 3987 46477 24 94 731,"def fibonacci(n):
+    return 1 if n == 1 else fibonacci(n - 1) + fibonacci(n -",0,9.018,9.968,205432
+question,5,0.8,4220,24,198 198 504 3711 335 28305 3417 1363 2380 347 260 12064 1363 30 533 260 4921 28 260 3711 359 2654 284 2332,"Why do leaves change color in autumn?
+
+The leaves on deciduous trees change color as the seasons change. In the spring, the leaves are green and fall",0,7.609,6.56,205488
+question,20,0.8,4235,24,198 198 504 3711 1363 4683 281 15339 347 260 4764 5768 284 260 3947 1971 30 378 3711 1120 288 1363 2380 347,"Why do leaves change color in autumn?
+
+The leaves change colors in autumn as the temperatures drop and the weather changes. The leaves start to change color as",0,4.138,7.766,205488
+zh,5,0.8,4240,24,12831 179 132 249 178 247 218 179 132 124 18276 225 11567 178 139 232 48392 128 12831 177 221 128 179 126,夜幕降临，江面上，跟着路过的美女，想\xe8\xb1,1,7.295,6.812,205488
+zh,20,0.8,4255,24,177 127 111 30746 40249 178 246 229 39964 12831 178 246 229 39964 11567 27830 180 242 140 178 140 238 11567 17086,夜幕降临，江面上没有人看到，看到的是阿翔的\xe5\x85,1,10.517,14.11,205488

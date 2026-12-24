@@ -1,0 +1,3 @@
+model,method,seed,target,iterations,clusters,singleton,largest,positions,vocab,mean_rows,row_pct,mean_opened,read_pct,centroids_bytes,singleton_or_rounding,seconds,peak_kib,detail
+gpt2,euclidean,17,754,32,754,164,1561,1536,50257,50093.0,99.67368,590.0,105.34389,2325336,0,164.195,265988,gpt2-cluster-euclidean-754-17.csv
+gpt2,cosine,17,754,32,754,9,1082,1536,50257,50248.0,99.98209,745.0,105.6523,2325336,0,147.938,267608,gpt2-cluster-cosine-754-17.csv

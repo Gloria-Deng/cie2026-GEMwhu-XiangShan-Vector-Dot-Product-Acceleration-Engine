@@ -1,0 +1,4 @@
+model,index,texts,steps,queries,positions,scores,generate_s,compare_s,peak_kib
+pythia,pythia-u5-128-256-384-a1,5,160,160,480,8048640,47.68,52.27,128288
+smol,smol-u5-256-384-512,5,160,160,480,7864320,177.63,81.95,208396
+gpt2,gpt2-u5-256-384-640,5,160,160,480,8041120,169.92,90.93,257448

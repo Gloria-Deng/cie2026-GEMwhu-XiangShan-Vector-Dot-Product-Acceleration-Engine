@@ -1,0 +1,2 @@
+model,url,bytes,seconds
+pythia,https://huggingface.co/mradermacher/pythia-70m-GGUF/resolve/52d6f045404c9f93418df2a0144d20c9de34316b/pythia-70m.Q8_0.gguf,76722336,10.396

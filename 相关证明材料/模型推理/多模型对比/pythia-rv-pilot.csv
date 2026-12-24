@@ -1,0 +1,3 @@
+program,mode,count,instructions,weight_bytes,stack,ram,ok_pc,elapsed,peak_kib
+p70-pilot-centered,centered,64,118792429,888965280,384,50100992,0x0000000080000020,145.506,56316
+p70-pilot-dense,dense,64,276088664,1854406656,144,29019968,0x0000000080000020,339.513,56316

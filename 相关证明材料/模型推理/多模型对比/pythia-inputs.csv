@@ -1,0 +1,2 @@
+model,prompts,generated,samples,bytes,seconds,peak_kib
+pythia,40,160,1695,922080,162.988,112840

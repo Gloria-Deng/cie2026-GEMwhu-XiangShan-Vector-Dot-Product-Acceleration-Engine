@@ -1,0 +1,2 @@
+model,layout,hidden,vocab,calibration,bytes,work_bytes,extra_bytes,seconds,peak_kib
+gpt2,256-384-640,768,50257,1845,25353548,402048,25755580,22.672,150524

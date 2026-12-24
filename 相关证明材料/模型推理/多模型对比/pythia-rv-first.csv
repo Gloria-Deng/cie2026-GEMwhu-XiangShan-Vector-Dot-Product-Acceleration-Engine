@@ -1,0 +1,3 @@
+program,mode,count,instructions,weight_bytes,stack,ram,ok_pc,elapsed,peak_kib
+p70-first-centered,centered,1,2288030,17377536,272,50064784,0x0000000080000020,13.902,56316
+p70-first-dense,dense,1,4313923,28975104,48,28983760,0x0000000080000020,17.84,56316

@@ -1,0 +1,20 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-257-64-index-16.elf has a LOAD segment with RWX permissions
+lsa-heap-257-64-index-16 49639 3674 42767
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-257-64-index-8.elf has a LOAD segment with RWX permissions
+lsa-heap-257-64-index-8 53374 7403 42767
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-257-64-index-0.elf has a LOAD segment with RWX permissions
+lsa-heap-257-64-index-0 48674 2709 42767
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-257-64-copy-16.elf has a LOAD segment with RWX permissions
+lsa-heap-257-64-copy-16 50351 3473 42767
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-257-64-packed-16.elf has a LOAD segment with RWX permissions
+lsa-heap-257-64-packed-16 49448 3478 42767
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-492-64-index-16.elf has a LOAD segment with RWX permissions
+lsa-heap-492-64-index-16 48060 3674 201529
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-492-64-index-8.elf has a LOAD segment with RWX permissions
+lsa-heap-492-64-index-8 51795 7403 201529
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-492-64-index-0.elf has a LOAD segment with RWX permissions
+lsa-heap-492-64-index-0 47095 2709 201529
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-492-64-copy-16.elf has a LOAD segment with RWX permissions
+lsa-heap-492-64-copy-16 48772 3473 201529
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: lsa-heap-492-64-packed-16.elf has a LOAD segment with RWX permissions
+lsa-heap-492-64-packed-16 47869 3478 201529

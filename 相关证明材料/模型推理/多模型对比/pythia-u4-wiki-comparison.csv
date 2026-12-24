@@ -1,0 +1,4 @@
+model,k,documents,better,read_drop_pp,low,high
+pythia,1,62,62,6.72011,6.29318,7.16359
+pythia,5,62,62,13.66444,13.12852,14.18912
+pythia,20,62,62,17.49029,17.02236,17.93178

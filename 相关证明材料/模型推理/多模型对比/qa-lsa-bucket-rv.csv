@@ -1,0 +1,3 @@
+name,query,model,width,pool,terms,visited,layout,dot,instructions,tokens,encoded,inverted,candidates,gathered,dots,ranked,assembled,other,answer,checked,text_B,image,ram,deploy_ram,stack,ok_pc,seconds
+lsa-bucket-257-64-index-16,257,lsa-bucket,128,64,3,384,1,16,37204,8319,4469,5478,10755,0,3673,3350,948,212,42767,20,130,8617088,8621184,8621184,208,0x000000008000001c,1.043
+lsa-bucket-492-64-index-16,492,lsa-bucket,128,64,4,442,1,16,41143,5772,5372,6312,12471,0,3673,6110,1221,212,201529,20,169,8617088,8621184,8621184,208,0x000000008000001c,1.001

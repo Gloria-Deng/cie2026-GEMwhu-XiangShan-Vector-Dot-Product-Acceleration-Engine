@@ -1,0 +1,2 @@
+observed,program,expected_pc,diff,verified,state,nemu,instructions,cycles,seconds,peak_kib
+2026-12-15T13:26:06+08:00,bge-bucket-1180-64-index-16,0x000000008000001c,1,1,verified,96224,96230,55421,319.78,195752

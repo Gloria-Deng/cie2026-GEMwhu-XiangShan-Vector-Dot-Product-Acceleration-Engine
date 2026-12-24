@@ -1,0 +1,5 @@
+name,reference,matched,weight_bytes,pc,nemu,instructions,cycles,seconds,peak_kib,compare,delta_cycles_pct
+original,original,288,235008,0x8000001c,204215,204221,124773,1006.50,151536,original,0.0
+zero,pruned,288,235008,0x8000001c,204215,204221,124732,688.61,151088,original,-0.03286
+indexed,pruned,288,152064,0x8000001c,1046073,1046079,216031,1163.57,151592,original,73.13922
+gather,pruned,288,152064,0x8000001c,246852,246858,144948,806.08,151120,original,16.16936

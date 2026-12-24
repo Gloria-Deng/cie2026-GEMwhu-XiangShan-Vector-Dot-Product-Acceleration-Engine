@@ -1,0 +1,2 @@
+program,mode,count,instructions,weight_bytes,stack,ram,ok_pc,elapsed,peak_kib,exact_rows,article_count,delta_to_prediction
+p70-article-eight-u4a4,u4a4,64,172603815,1011475168,384,41247616,0x0000000080000020,122.43,47964,525232,16,0

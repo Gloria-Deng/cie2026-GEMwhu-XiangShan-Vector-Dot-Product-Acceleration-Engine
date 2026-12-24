@@ -1,0 +1,2 @@
+arch,variant,article_share,ridge,original,articles,train_queries,drawn_articles,bytes,extra_bytes,seconds,peak_kib,iterations
+pythia-axis-u4,linear,0.125,0.01,1695,1024,2719,1024,10943636,11346052,450.388,148084,3

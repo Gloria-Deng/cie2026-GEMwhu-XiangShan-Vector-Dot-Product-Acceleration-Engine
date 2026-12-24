@@ -1,0 +1,5 @@
+arch,task,option,requests,positions,ranked,mask,valid_min,valid_max,valid_mean,checked,missed,mean_exact,read_pct,more,cpu_ms,ref_ms
+smol-u5,answer,auto,6,14,38,14,3,5,4.0,147648,10,4.0,0.0081,0,2.7889,62.4517
+smol-u5,number,auto,6,24,114,24,1,13,9.25,147648,9,9.25,0.0188,0,0.8571,54.5905
+smol-u5,line,auto,6,24,208,0,48945,48946,48945.75,1115,12,1131.25,43.9954,0,15.4172,84.1324
+smol-u5,record,auto,6,24,107,18,1,48946,12242.88,246460,19,1793.17,15.4999,0,6.3458,52.4747

@@ -1,0 +1,2 @@
+model,hidden,vocab,tied,embedding,output,output_bias,layer_count,widths,tail_rows,dense_bytes,index_bytes,work_bytes,seconds,peak_kib
+pythia,512,50304,0,Q8_0,Q8_0,0,6,256 384 448,0,27365376,24625744,251520,15.286,110668

@@ -1,0 +1,2 @@
+program,mode,count,instructions,weight_bytes,stack,ram,ok_pc,elapsed,peak_kib,exact_rows,article_count
+p70-first-eight-u4a4,u4a4,1,2377530,13802624,288,41211408,0x0000000080000020,13.686,47964,4288,1

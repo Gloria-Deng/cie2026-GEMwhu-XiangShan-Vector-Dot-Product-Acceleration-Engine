@@ -1,0 +1,2 @@
+sampled_rows,queries,weight_error,input_error,missing_columns,rounding,seconds,peak_kib
+4748,64,6.089092440033114,0.6346885901682828,8.94960370480996,0.04579637840041223,12.8231,552740

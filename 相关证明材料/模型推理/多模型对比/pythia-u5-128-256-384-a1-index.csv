@@ -1,0 +1,2 @@
+model,layout,hidden,vocab,calibration,bytes,work_bytes,extra_bytes,seconds,peak_kib
+pythia,128-256-384,512,50304,1695,13056404,402432,13458820,12.849,110936

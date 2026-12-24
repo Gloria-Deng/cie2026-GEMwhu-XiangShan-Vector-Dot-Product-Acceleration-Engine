@@ -1,0 +1,2 @@
+arch,variant,article_share,ridge,original,articles,train_queries,drawn_articles,bytes,extra_bytes,seconds,peak_kib
+smol-u6,weighted,0.125,0.01,9189,1024,10213,1024,15098816,15492016,420.566,137264

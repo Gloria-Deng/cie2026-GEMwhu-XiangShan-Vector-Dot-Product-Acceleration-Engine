@@ -1,0 +1,2 @@
+model,hidden,vocab,tied,embedding,output,output_bias,layer_count,widths,tail_rows,dense_bytes,index_bytes,work_bytes,seconds,peak_kib
+gpt2,768,50257,1,Q8_0,Q8_0,0,12,256 512 640,1,41009712,34599824,251280,28.107,147104

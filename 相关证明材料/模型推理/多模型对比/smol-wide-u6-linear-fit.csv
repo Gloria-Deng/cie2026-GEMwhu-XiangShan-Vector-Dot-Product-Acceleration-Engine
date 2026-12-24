@@ -1,0 +1,2 @@
+arch,variant,article_share,ridge,original,articles,train_queries,drawn_articles,bytes,extra_bytes,seconds,peak_kib,iterations
+smol-wide-u6,linear,0.125,0.01,9189,1024,10213,1024,19817408,20210608,152.377,167044,3

@@ -1,0 +1,849 @@
+
+-- Running command `
+        read_verilog -sv /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/27/DotRepeat.sv
+        synth -top DotRepeat -flatten -noabc
+        read_liberty -lib /mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib
+        dfflibmap -liberty /mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib
+        abc -liberty /mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib -D 10000
+        hilomap -singleton -hicell LOGIC1_X1 Z -locell LOGIC0_X1 Z
+        clean
+        check -assert
+        stat -liberty /mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib
+        write_verilog -noattr -noexpr mapped.v
+    ' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/27/DotRepeat.sv
+Parsing SystemVerilog input from `/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/27/DotRepeat.sv' to AST representation.
+Generating RTLIL representation for module `\DotRepeat'.
+Warning: Replacing memory \products with list of registers. See /mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15
+Successfully finished Verilog frontend.
+
+2. Executing SYNTH pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \DotRepeat
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \DotRepeat
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1 in module DotRepeat.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~11 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$31'.
+     1/1: $0\products[7][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$29'.
+     1/1: $0\products[6][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$27'.
+     1/1: $0\products[5][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$25'.
+     1/1: $0\products[4][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$23'.
+     1/1: $0\products[3][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$21'.
+     1/1: $0\products[2][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$19'.
+     1/1: $0\products[1][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$17'.
+     1/1: $0\products[0][15:0]
+Creating decoders for process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+     1/4: $0\valid2[0:0]
+     2/4: $0\valid1[0:0]
+     3/4: $0\expected2[31:0]
+     4/4: $0\start1[31:0]
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\DotRepeat.\products[7]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$31'.
+  created $dff cell `$procdff$59' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[6]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$29'.
+  created $dff cell `$procdff$60' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[5]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$27'.
+  created $dff cell `$procdff$61' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[4]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$25'.
+  created $dff cell `$procdff$62' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[3]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$23'.
+  created $dff cell `$procdff$63' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[2]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$21'.
+  created $dff cell `$procdff$64' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[1]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$19'.
+  created $dff cell `$procdff$65' with positive edge clock.
+Creating register for signal `\DotRepeat.\products[0]' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$17'.
+  created $dff cell `$procdff$66' with positive edge clock.
+Creating register for signal `\DotRepeat.\valid1' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+  created $dff cell `$procdff$67' with positive edge clock.
+Creating register for signal `\DotRepeat.\valid2' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+  created $dff cell `$procdff$68' with positive edge clock.
+Creating register for signal `\DotRepeat.\start1' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+  created $dff cell `$procdff$69' with positive edge clock.
+Creating register for signal `\DotRepeat.\expected2' using process `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+  created $dff cell `$procdff$70' with positive edge clock.
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$31'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$31'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$29'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$29'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$27'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$27'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$25'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$25'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$23'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$23'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$21'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$21'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$19'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$19'.
+Found and cleaned up 1 empty switch in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$17'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:14$17'.
+Found and cleaned up 3 empty switches in `\DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+Removing empty process `DotRepeat.$proc$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:17$1'.
+Cleaned up 11 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.3. Executing FLATTEN pass (flatten design).
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+Removed 0 unused cells and 26 unused wires.
+<suppressed ~1 debug messages>
+
+2.6. Executing CHECK pass (checking for obvious problems).
+Checking module DotRepeat...
+Found and reported 0 problems.
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DotRepeat..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DotRepeat.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.7.9. Finished OPT passes. (There is nothing left to do.)
+
+2.8. Executing FSM pass (extract and optimize FSM).
+
+2.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.9. Executing OPT pass (performing simple optimizations).
+
+2.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DotRepeat..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DotRepeat.
+Performed a total of 0 changes.
+
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$70 ($dff) from module DotRepeat (D = $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$10_Y, Q = \expected2).
+Adding EN signal on $procdff$69 ($dff) from module DotRepeat (D = $ternary$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:20$2_Y, Q = \start1).
+Adding SRST signal on $auto$ff.cc:266:slice$72 ($dffe) from module DotRepeat (D = \previous, Q = \start1, rval = 0).
+Adding SRST signal on $procdff$68 ($dff) from module DotRepeat (D = \valid1, Q = \valid2, rval = 1'0).
+Adding SRST signal on $procdff$67 ($dff) from module DotRepeat (D = \fire, Q = \valid1, rval = 1'0).
+Adding EN signal on $procdff$66 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$18_Y, Q = \products[0]).
+Adding EN signal on $procdff$65 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$20_Y, Q = \products[1]).
+Adding EN signal on $procdff$64 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$22_Y, Q = \products[2]).
+Adding EN signal on $procdff$63 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$24_Y, Q = \products[3]).
+Adding EN signal on $procdff$62 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$26_Y, Q = \products[4]).
+Adding EN signal on $procdff$61 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$28_Y, Q = \products[5]).
+Adding EN signal on $procdff$60 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$30_Y, Q = \products[6]).
+Adding EN signal on $procdff$59 ($dff) from module DotRepeat (D = $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$32_Y, Q = \products[7]).
+
+2.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+Removed 13 unused cells and 13 unused wires.
+<suppressed ~14 debug messages>
+
+2.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DotRepeat..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DotRepeat.
+Performed a total of 0 changes.
+
+2.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.9.16. Finished OPT passes. (There is nothing left to do.)
+
+2.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 96 bits (of 128) from port B of cell DotRepeat.$ne$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:25$15 ($ne).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$18 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$18 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$20 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$20 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$22 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$22 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$24 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$24 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$26 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$26 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$28 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$28 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$30 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$30 ($mul).
+Removed top 8 bits (of 16) from port A of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$32 ($mul).
+Removed top 8 bits (of 16) from port B of cell DotRepeat.$mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$32 ($mul).
+
+2.11. Executing PEEPOPT pass (run peephole optimizers).
+
+2.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module DotRepeat:
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$10 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$3 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$4 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$5 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$6 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$7 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$8 ($add).
+  creating $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9 ($add).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$18 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$20 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$22 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$24 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$26 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$28 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$30 ($mul).
+  creating $macc model for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$32 ($mul).
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$8 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9.
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$7 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9.
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$6 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9.
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$5 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9.
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$4 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9.
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$3 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9.
+  merging $macc model for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$9 into $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$10.
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$18: $auto$alumacc.cc:365:replace_macc$84
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$32: $auto$alumacc.cc:365:replace_macc$85
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$20: $auto$alumacc.cc:365:replace_macc$86
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$22: $auto$alumacc.cc:365:replace_macc$87
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$24: $auto$alumacc.cc:365:replace_macc$88
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$26: $auto$alumacc.cc:365:replace_macc$89
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$28: $auto$alumacc.cc:365:replace_macc$90
+  creating $macc cell for $mul$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:15$30: $auto$alumacc.cc:365:replace_macc$91
+  creating $macc cell for $add$/mnt/d/Desktop/$e5$85$a8$e5$9b$bdRISC-V$e9$ab$98$e6$b0$b4$e5$b9$b3$e5$88$9b$e6$96$b0$e5$8f$8a$e5$ba$94$e7$94$a8$e5$a4$a7$e8$b5$9b-CIE-$e9$a6$99$e5$b1$b1$e7$a4$be$e5$8c$ba-RISC-V$e5$ba$94$e7$94$a8$e5$88$9b$e6$96$b0$e8$b5$9b$e9$81$93/$e5$86$b3$e8$b5$9b$e7$a0$94$e7$a9$b6/27/DotRepeat.sv:21$10: $auto$alumacc.cc:365:replace_macc$92
+  created 0 $alu and 9 $macc cells.
+
+2.14. Executing SHARE pass (SAT-based resource sharing).
+
+2.15. Executing OPT pass (performing simple optimizations).
+
+2.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DotRepeat..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DotRepeat.
+Performed a total of 0 changes.
+
+2.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+Removed 7 unused cells and 7 unused wires.
+<suppressed ~8 debug messages>
+
+2.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DotRepeat..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DotRepeat.
+Performed a total of 0 changes.
+
+2.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.15.16. Finished OPT passes. (There is nothing left to do.)
+
+2.16. Executing MEMORY pass.
+
+2.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+2.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.18. Executing OPT pass (performing simple optimizations).
+
+2.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.18.5. Finished fast OPT passes.
+
+2.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+2.20. Executing OPT pass (performing simple optimizations).
+
+2.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DotRepeat..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DotRepeat.
+Performed a total of 0 changes.
+
+2.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+Removed a total of 0 cells.
+
+2.20.6. Executing OPT_SHARE pass.
+
+2.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+
+2.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+
+2.20.10. Finished OPT passes. (There is nothing left to do.)
+
+2.21. Executing TECHMAP pass (map to technology primitives).
+
+2.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+2.21.2. Continuing TECHMAP pass.
+Using extmapper maccmap for cells of type $macc.
+  add \left [7:0] * \right [7:0] (8x8 bits, signed)
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $ne.
+  add \left [63:56] * \right [63:56] (8x8 bits, signed)
+  add \left [23:16] * \right [23:16] (8x8 bits, signed)
+  add \left [31:24] * \right [31:24] (8x8 bits, signed)
+  add \left [39:32] * \right [39:32] (8x8 bits, signed)
+  add \left [47:40] * \right [47:40] (8x8 bits, signed)
+  add \left [55:48] * \right [55:48] (8x8 bits, signed)
+  add \start1 (32 bits, signed)
+  add \products[7] (16 bits, signed)
+  add \products[6] (16 bits, signed)
+  add \products[5] (16 bits, signed)
+  add \products[4] (16 bits, signed)
+  add \products[3] (16 bits, signed)
+  add \products[2] (16 bits, signed)
+  add \products[1] (16 bits, signed)
+  add \products[0] (16 bits, signed)
+  add \left [15:8] * \right [15:8] (8x8 bits, signed)
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1611 debug messages>
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DotRepeat.
+<suppressed ~2349 debug messages>
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DotRepeat'.
+<suppressed ~3417 debug messages>
+Removed a total of 1139 cells.
+
+2.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DotRepeat..
+Removed 322 unused cells and 1067 unused wires.
+<suppressed ~323 debug messages>
+
+2.22.5. Finished fast OPT passes.
+
+2.23. Executing HIERARCHY pass (managing design hierarchy).
+
+2.23.1. Analyzing design hierarchy..
+Top module:  \DotRepeat
+
+2.23.2. Analyzing design hierarchy..
+Top module:  \DotRepeat
+Removed 0 unused modules.
+
+2.24. Printing statistics.
+
+=== DotRepeat ===
+
+   Number of wires:                748
+   Number of wire bits:           8494
+   Number of public wires:          23
+   Number of public wire bits:     489
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4811
+     $_AND_                       2113
+     $_DFFE_PP_                    160
+     $_NOT_                         66
+     $_OR_                         872
+     $_SDFFCE_PN0P_                 32
+     $_SDFF_PP0_                     2
+     $_XOR_                       1566
+
+2.25. Executing CHECK pass (checking for obvious problems).
+Checking module DotRepeat...
+Found and reported 0 problems.
+
+3. Executing Liberty frontend: /mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib
+Imported 135 cell types from liberty file.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\DotRepeat':
+  mapped 194 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\DotRepeat' to `<abc-temp-dir>/input.blif'..
+Extracted 4843 gates and 5330 wires to a netlist network with 486 inputs and 196 outputs.
+
+5.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/mnt/e/codexproject/gemwhu-final24/platform/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.12 sec
+ABC: Memory =   11.51 MB. Time =     0.12 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 10000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 10000 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:            OR4_X1 cells:        8
+ABC RESULTS:           MUX2_X1 cells:       12
+ABC RESULTS:           AND4_X1 cells:      120
+ABC RESULTS:          AOI22_X1 cells:      120
+ABC RESULTS:            OR3_X1 cells:       70
+ABC RESULTS:            OR2_X1 cells:       94
+ABC RESULTS:            INV_X1 cells:      313
+ABC RESULTS:           AND3_X1 cells:       67
+ABC RESULTS:          NAND2_X1 cells:      637
+ABC RESULTS:          AOI21_X1 cells:      343
+ABC RESULTS:           XOR2_X1 cells:      392
+ABC RESULTS:          OAI22_X1 cells:       25
+ABC RESULTS:          NAND3_X1 cells:      104
+ABC RESULTS:          OAI21_X1 cells:      523
+ABC RESULTS:           NOR3_X1 cells:      125
+ABC RESULTS:           NOR2_X1 cells:      556
+ABC RESULTS:          XNOR2_X1 cells:      655
+ABC RESULTS:           NOR4_X1 cells:       35
+ABC RESULTS:          NAND4_X1 cells:       31
+ABC RESULTS:           AND2_X1 cells:      275
+ABC RESULTS:        internal signals:     4648
+ABC RESULTS:           input signals:      486
+ABC RESULTS:          output signals:      196
+Removing temp directory.
+
+6. Executing HILOMAP pass (mapping to constant drivers).
+Removed 1 unused cells and 1440 unused wires.
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module DotRepeat...
+Found and reported 0 problems.
+
+8. Printing statistics.
+
+=== DotRepeat ===
+
+   Number of wires:               4720
+   Number of wire bits:           5186
+   Number of public wires:          23
+   Number of public wire bits:     489
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4699
+     AND2_X1                       275
+     AND3_X1                        67
+     AND4_X1                       120
+     AOI21_X1                      343
+     AOI22_X1                      120
+     DFF_X1                        194
+     INV_X1                        313
+     MUX2_X1                        12
+     NAND2_X1                      637
+     NAND3_X1                      104
+     NAND4_X1                       31
+     NOR2_X1                       556
+     NOR3_X1                       125
+     NOR4_X1                        35
+     OAI21_X1                      523
+     OAI22_X1                       25
+     OR2_X1                         94
+     OR3_X1                         70
+     OR4_X1                          8
+     XNOR2_X1                      655
+     XOR2_X1                       392
+
+   Chip area for module '\DotRepeat': 5913.978000
+
+9. Executing Verilog backend.
+Dumping module `\DotRepeat'.

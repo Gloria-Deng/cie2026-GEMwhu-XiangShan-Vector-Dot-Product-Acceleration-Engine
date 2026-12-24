@@ -1,0 +1,7 @@
+layout,reference,measure,articles,positions,fewer_articles,fewer_positions,delta_pct,lower_pct,upper_pct,median_pct,min_pct,max_pct,resamples
+four,eight,instructions,62,248,15,115,8.1717,6.0498,10.1368,2.2306,-21.1513,44.0768,5000
+four,eight,weight_bytes,62,248,62,216,-14.4931,-16.3592,-12.7412,-20.3576,-40.0362,18.4813,5000
+four,dense,instructions,62,248,62,236,-41.9228,-44.5229,-39.4134,-45.9423,-78.1419,35.0853,5000
+four,dense,weight_bytes,62,248,62,245,-49.5082,-51.9321,-47.1699,-53.2797,-83.2559,22.5059,5000
+eight,dense,instructions,62,248,62,248,-46.3102,-47.7968,-44.9218,-46.8534,-72.2784,-1.1814,5000
+eight,dense,weight_bytes,62,248,62,247,-40.9501,-42.6725,-39.3526,-41.2063,-72.0763,6.1159,5000

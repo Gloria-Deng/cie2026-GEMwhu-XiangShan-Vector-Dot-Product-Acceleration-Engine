@@ -1,0 +1,20 @@
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-257-64-index-16.elf has a LOAD segment with RWX permissions
+bge-heap-257-64-index-16 54009 11495 144926
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-257-64-index-8.elf has a LOAD segment with RWX permissions
+bge-heap-257-64-index-8 67097 24589 144926
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-257-64-index-0.elf has a LOAD segment with RWX permissions
+bge-heap-257-64-index-0 50474 7964 144926
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-257-64-copy-16.elf has a LOAD segment with RWX permissions
+bge-heap-257-64-copy-16 55754 10913 144926
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-257-64-packed-16.elf has a LOAD segment with RWX permissions
+bge-heap-257-64-packed-16 53406 10795 144926
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-492-64-index-16.elf has a LOAD segment with RWX permissions
+bge-heap-492-64-index-16 51264 11495 169873
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-492-64-index-8.elf has a LOAD segment with RWX permissions
+bge-heap-492-64-index-8 64352 24589 169873
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-492-64-index-0.elf has a LOAD segment with RWX permissions
+bge-heap-492-64-index-0 47729 7964 169873
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-492-64-copy-16.elf has a LOAD segment with RWX permissions
+bge-heap-492-64-copy-16 53009 10913 169873
+/usr/lib/gcc/riscv64-unknown-elf/13.2.0/../../../riscv64-unknown-elf/bin/ld: warning: bge-heap-492-64-packed-16.elf has a LOAD segment with RWX permissions
+bge-heap-492-64-packed-16 50661 10795 169873

@@ -1,0 +1,3 @@
+model,method,seed,target,iterations,clusters,singleton,largest,positions,vocab,mean_rows,row_pct,mean_opened,read_pct,centroids_bytes,singleton_or_rounding,seconds,peak_kib,detail
+smol,euclidean,17,737,32,737,65,777,1536,49152,49086.9043,99.86756,671.9551,105.54188,1706892,3,121.333,213888,smol-cluster-euclidean-737-17.csv
+smol,cosine,17,737,32,737,13,974,1536,49152,49139.0033,99.97356,724.0033,105.64787,1706892,2,122.693,215740,smol-cluster-cosine-737-17.csv

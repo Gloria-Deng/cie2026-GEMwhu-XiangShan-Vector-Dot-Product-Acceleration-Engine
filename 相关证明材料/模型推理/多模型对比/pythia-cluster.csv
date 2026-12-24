@@ -1,0 +1,3 @@
+model,method,seed,target,iterations,clusters,singleton,largest,positions,vocab,mean_rows,row_pct,mean_opened,read_pct,centroids_bytes,singleton_or_rounding,seconds,peak_kib,detail
+pythia,euclidean,17,755,32,755,57,485,1536,50304,49156.9466,97.71976,681.6315,103.40322,1555300,0,115.518,194280,pythia-cluster-euclidean-755-17.csv
+pythia,cosine,17,755,32,755,42,458,1536,50304,49177.401,97.76042,691.5918,103.44388,1555300,0,113.347,196012,pythia-cluster-cosine-755-17.csv

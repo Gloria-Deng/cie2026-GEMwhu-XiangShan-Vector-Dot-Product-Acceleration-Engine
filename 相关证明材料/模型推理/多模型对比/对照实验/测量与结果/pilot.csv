@@ -1,0 +1,2 @@
+label,repeat,first,k,inputs,outputs,plain_logits,dual_logits,tokens,plain_first_us,plain_decode_us,plain_first_wall_us,plain_decode_wall_us,plain_request_wall_us,dual_first_us,dual_decode_us,dual_first_wall_us,dual_decode_wall_us,dual_request_wall_us
+input,0,plain,1,5,8,1,0,29892 727 471 263 767 4257 2259 29889,70219.918,223604.130,77743.330,222604.998,301516.443,63987.016,207363.279,63705.773,206449.448,270223.209

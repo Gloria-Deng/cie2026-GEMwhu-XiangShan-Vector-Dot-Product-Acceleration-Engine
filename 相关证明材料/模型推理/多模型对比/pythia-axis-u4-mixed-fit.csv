@@ -1,0 +1,2 @@
+arch,variant,article_share,ridge,original,articles,train_queries,drawn_articles,bytes,extra_bytes,seconds,peak_kib
+pythia-axis-u4,mixed,0.125,0.01,1695,1024,1695,212,10943636,11346052,289.627,118524

@@ -1,0 +1,27 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+Annotated 46561 pin activities.
+vcd         46561
+unannotated     0
+Group                      Internal      Switching        Leakage          Total
+                              Power          Power          Power          Power (Watts)
+--------------------------------------------------------------------------------
+Sequential           1.49498432e-04 2.14305328e-05 3.60946688e-05 2.07023637e-04  13.3%
+Combinational        5.03661984e-04 5.01192175e-04 3.45784531e-04 1.35063869e-03  86.7%
+Clock                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Macro                0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+Pad                  0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00   0.0%
+--------------------------------------------------------------------------------
+Total                6.53160037e-04 5.22622955e-04 3.81877966e-04 1.55766099e-03 100.0%
+                              41.9%          33.6%          24.5%
+sta 11.62 88172
+VCD info: dumpfile activity.vcd opened for output.
+matched=64
+/mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道/决赛研究/27/check_gate.sv:45: $finish called at 670000 (1ps)
+logic 7.73 56788
+elapsed 12.756

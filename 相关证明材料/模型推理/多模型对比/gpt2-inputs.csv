@@ -1,0 +1,2 @@
+model,prompts,generated,samples,bytes,seconds,peak_kib
+gpt2,40,160,1845,1505520,223.733,236480

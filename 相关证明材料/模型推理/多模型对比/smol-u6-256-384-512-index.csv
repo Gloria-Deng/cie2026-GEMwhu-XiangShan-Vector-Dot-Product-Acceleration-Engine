@@ -1,0 +1,2 @@
+model,layout,hidden,vocab,calibration,bytes,work_bytes,extra_bytes,seconds,peak_kib
+smol,256-384-512,576,49152,9189,19817408,393216,20210608,19.036,125972

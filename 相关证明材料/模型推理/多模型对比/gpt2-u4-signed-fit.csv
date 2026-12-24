@@ -1,0 +1,2 @@
+arch,bytes,extra_bytes,train_queries,seconds,peak_kib
+gpt2-u4,17312588,17714620,1845,1287.711,158480

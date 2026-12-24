@@ -1,0 +1,2 @@
+model,url,bytes,seconds
+gpt2,https://huggingface.co/QuantFactory/gpt2-GGUF/resolve/7eae6f079f0164bff66b86eea5159f7a368f9381/gpt2.Q8_0.gguf,177668704,13.699

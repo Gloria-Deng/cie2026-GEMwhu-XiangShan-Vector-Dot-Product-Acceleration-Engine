@@ -1,0 +1,2 @@
+arch,bytes,extra_bytes,train_queries,seconds,peak_kib
+pythia-axis-u4,10943636,11346052,1695,457.094,117520

@@ -1,0 +1,86 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Failed to load tclreadline.tcl
+worst slack max 8.40722
+worst slack min 0.01688
+Startpoint: result[23] (input port clocked by clk)
+Endpoint: mismatch (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout        Cap       Slew      Delay       Time   Description
+-----------------------------------------------------------------------------------------
+                     0.00000    0.00000    0.00000   clock clk (rise edge)
+                                0.00000    0.00000   clock network delay (ideal)
+                                0.20000    0.20000 v input external delay
+     2    3.30557    0.05000    0.00000    0.20000 v result[23] (in)
+     2    3.81499    0.01920    0.07449    0.27449 v _2505_/Z (XOR2_X1)
+     2    3.30690    0.01857    0.04709    0.32158 v _2545_/ZN (XNOR2_X1)
+     2    2.41441    0.01309    0.06036    0.38194 v _2547_/Z (XOR2_X1)
+     1    0.89412    0.01215    0.07907    0.46101 v _2549_/ZN (OR3_X1)
+     2    3.62806    0.00807    0.03623    0.49723 v _2550_/ZN (AND2_X1)
+     2    3.87044    0.01366    0.05359    0.55083 v _2584_/Z (XOR2_X1)
+     2    3.96978    0.01704    0.04574    0.59657 v _2587_/ZN (XNOR2_X1)
+     2    3.87044    0.01375    0.06246    0.65903 v _2608_/Z (XOR2_X1)
+     2    3.82800    0.01683    0.04548    0.70451 v _2610_/ZN (XNOR2_X1)
+     5    5.63184    0.01881    0.05100    0.75551 v _2620_/ZN (XNOR2_X1)
+     2    3.04950    0.01912    0.10909    0.86460 v _2629_/ZN (OR4_X1)
+     1    1.66205    0.02449    0.04998    0.91458 ^ _2630_/ZN (AOI22_X1)
+     3    3.83810    0.01341    0.02317    0.93775 v _2635_/ZN (OAI21_X1)
+     1    0.79238    0.00570    0.03075    0.96850 v _2643_/ZN (AND3_X1)
+     1    2.36817    0.00989    0.04494    1.01343 v _2656_/ZN (OR2_X1)
+     3    3.96713    0.01546    0.04381    1.05724 v _2672_/ZN (XNOR2_X1)
+     5    6.83276    0.01917    0.09603    1.15328 v _2674_/ZN (OR3_X1)
+     1    1.41309    0.00643    0.03752    1.19080 v _2687_/ZN (AND3_X1)
+     1    2.57361    0.02061    0.02661    1.21741 ^ _2690_/ZN (NOR2_X1)
+     2    4.23352    0.03040    0.04788    1.26529 ^ _2691_/ZN (XNOR2_X1)
+     1    1.67104    0.01851    0.04358    1.30887 ^ _2692_/ZN (XNOR2_X1)
+     1    1.40282    0.01270    0.01886    1.32772 v _2700_/ZN (OAI22_X1)
+     1    5.00000    0.06058    0.06506    1.39278 ^ _2745_/ZN (AOI211_X1)
+                     0.06058    0.00000    1.39278 ^ mismatch (out)
+                                           1.39278   data arrival time
+
+                     0.00000   10.00000   10.00000   clock clk (rise edge)
+                                0.00000   10.00000   clock network delay (ideal)
+                                0.00000   10.00000   clock reconvergence pessimism
+                               -0.20000    9.80000   output external delay
+                                           9.80000   data required time
+-----------------------------------------------------------------------------------------
+                                           9.80000   data required time
+                                          -1.39278   data arrival time
+-----------------------------------------------------------------------------------------
+                                           8.40722   slack (MET)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: checked (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout        Cap       Slew      Delay       Time   Description
+-----------------------------------------------------------------------------------------
+                     0.00000    0.00000    0.00000   clock clk (rise edge)
+                                0.00000    0.00000   clock network delay (ideal)
+                                1.00000    1.00000 v input external delay
+     3    3.92008    0.05000    0.00000    1.00000 v reset (in)
+     2    3.03440    0.01121    0.06705    1.06705 v _2500_/ZN (OR2_X1)
+     1    5.00000    0.03080    0.04593    1.11297 ^ _2501_/ZN (NOR2_X1)
+                     0.03080    0.00000    1.11297 ^ checked (out)
+                                           1.11297   data arrival time
+
+                     0.00000   10.00000   10.00000   clock clk (rise edge)
+                                0.00000   10.00000   clock network delay (ideal)
+                                0.00000   10.00000   clock reconvergence pessimism
+                               -0.20000    9.80000   output external delay
+                                           9.80000   data required time
+-----------------------------------------------------------------------------------------
+                                           9.80000   data required time
+                                          -1.11297   data arrival time
+-----------------------------------------------------------------------------------------
+                                           8.68703   slack (MET)
+
+

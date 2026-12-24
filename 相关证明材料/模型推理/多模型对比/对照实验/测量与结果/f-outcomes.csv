@@ -1,0 +1,16 @@
+panel,item,unit,reference,measured,saved,low,high,source
+A,Exhaustive Q8,cycles,2886507,2886507,0.0,,,27/figures/d-core.csv
+A,Unique rows,cycles,2886507,2021467,29.968401,,,27/figures/d-core.csv
+A,Shared directions,cycles,2886507,1721198,40.370905,,,27/figures/d-core.csv
+A,32-axis ellipsoid,cycles,2886507,1617618,43.959325,,,27/figures/d-core.csv
+B,Story input,cycles,4414125,3343749,24.248883,,,17/transfer-cycles.csv
+B,Math input,cycles,4414125,8070038,-82.823051,,,17/transfer-cycles.csv
+C,Accepted,cycles,4758743,4303956,9.556872,,,17/ellipsoid-core.csv
+C,Rejected,cycles,7344282,8264866,-12.534704,,,18/rejection-core.csv
+D,All documents  (64),instructions,46761097680,44603390982,4.61432,3.68362,5.56957,18/twin17-v21f384-total.csv
+D,No repeated runs  (45),instructions,33035617704,32196427468,2.540259,1.89449,3.24137,18/twin17-v21f384-total.csv
+D,Repeated runs  (19),instructions,13725479976,12406963514,9.606341,8.40753,10.79952,18/twin17-v21f384-total.csv
+D,Only accepted  (18),instructions,13137403509,12250816884,6.748568,4.94535,8.72738,18/twin17-v21f384-total.csv
+D,Mixed  (32),instructions,23502866511,22191819738,5.578242,4.46514,6.72551,18/twin17-v21f384-total.csv
+D,Only rejected  (5),instructions,3627934317,3667692318,-1.095885,-1.48964,-0.73477,18/twin17-v21f384-total.csv
+D,No proposals  (9),instructions,6492893343,6493062042,-0.002598,-0.00267,-0.00252,18/twin17-v21f384-total.csv

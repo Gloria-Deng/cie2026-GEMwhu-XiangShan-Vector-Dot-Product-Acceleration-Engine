@@ -1,0 +1,9 @@
+job,seconds,peak_kib
+prepare,0.23,19484
+build-graph,8.34,273080
+build-order,10.77,302568
+pilot,8.95,725400
+english,107.65,725308
+fit,244.52,287388
+chinese,251.58,725296
+check,250.30,786628
