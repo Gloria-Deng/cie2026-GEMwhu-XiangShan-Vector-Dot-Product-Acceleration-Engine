@@ -1,0 +1,12 @@
+现场复现完成
+首选 distinct_rvv 11442704 B 整核待测，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+已重现 distinct-rvv 9038 KV 13824
+首选 select_rvv 13415888 B 4693224 整核周期，NEMU 3564105 条，运行 python3 -B fixed8_select.py rvv
+已重现 select-rvv 9038 KV 13824
+首选 select_vdot8 13416784 B 3564569 整核周期，NEMU 5110238 条，运行 python3 -B fixed8_select.py vdot8
+已重现 select-vdot8 9038 KV 13824
+首选 tile_rvv 14527376 B 首词 39879555 条，整段 94950264 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind tile --isa rvv
+已重现 tile-rvv 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183 KV 400896
+首选 affine_rvv 14529232 B 首词 39879580 条，整段 94697692 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind affine --isa rvv
+已重现 affine-rvv 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183 KV 400896
+全部完成

@@ -1,0 +1,3 @@
+method,inputs,generated,drafted,accepted,recomputed,kv_bytes,instructions,ram,ok_pc,bad_pc,seconds,peak_kib
+serial,1 2259 471 385,"17623,332,681",0,0,,82944,7130514,11816208,0x800000cc,0x8000147c,2.508,27136
+paired,1 2259 471 385,"17623,332,681",1,0,5,82944,8232795,11846416,0x800000cc,0x80001d6c,5.545,27136

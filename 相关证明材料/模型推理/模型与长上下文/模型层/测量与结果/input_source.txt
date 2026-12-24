@@ -1,0 +1,9 @@
+model=stories15M-q8_0.gguf
+bos_token=1
+position=0
+dim=288
+hidden=768
+heads=6
+qkv_weights_and_input_match_prior_experiment=yes
+expected_qkv=864
+expected_layer=288

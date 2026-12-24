@@ -1,0 +1,2 @@
+label,source,doc,history,computed,capacity,head,softmax,input,generated,instructions,ram,image_bytes,stack,checked_cache,updated_cache,checked_activation,ok_pc,host_s,build_s,sim_s,peak_kib
+stream1024-fast,992,0,1022,2,1024,indexed,vector,1978,392 685,85485429,131582528,131291264,592,12533760,24480,1224,0x0000000080000020,1.153,3.503,71.126,259880

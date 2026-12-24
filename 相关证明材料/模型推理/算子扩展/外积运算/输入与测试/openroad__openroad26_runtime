@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+export TCL_LIBRARY="$here/tcl8.6"
+export TCLLIBPATH="$here/tclreadline2.3.8"
+exec "$here/lib/ld-linux-x86-64.so.2" --library-path "$here/lib" "$here/openroad.bin" "$@"

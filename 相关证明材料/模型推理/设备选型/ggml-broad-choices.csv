@@ -1,0 +1,4 @@
+calibration,k,examples,positions,method,limit,extra_bytes,index_pct,cv_gain_pp,cv_se_pp,test_prompts,test_positions,test_fallback,test_index_pct,test_static_pct,test_auto_pct,test_gain_pp,test_over,seconds,peak_kib
+broad,1,24,768,dual,-1.0,27533632,62.6915,-0.0357,0.0357,24,768,0,62.0214,62.0214,62.0214,0.0,2,259.396,190880
+broad,5,24,768,dual,-1.0,27533632,71.8907,-0.0146,0.0146,24,768,0,71.9696,71.9696,71.9696,0.0,14,259.4,190880
+broad,20,24,768,dual,-1.0,27533632,81.4638,-0.0544,0.0237,24,768,0,81.8234,81.8234,81.8234,0.0,60,259.406,190880

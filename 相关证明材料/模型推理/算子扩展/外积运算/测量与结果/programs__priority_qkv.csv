@@ -1,0 +1,7 @@
+name,method,tokens,image,ok_pc,bad_pc,rows,columns,repeat
+outer4_ready_08,outer4_ready,8,outer4_ready_08.bin,0x80000114,0x800000d4,864,288,1
+dot16_08,dot16,8,dot16_08.bin,0x80000114,0x800000d4,864,288,1
+rvv_ready_08,rvv_ready,8,rvv_ready_08.bin,0x80000114,0x800000d4,864,288,1
+outer4_ready_16,outer4_ready,16,outer4_ready_16.bin,0x80000114,0x800000d4,864,288,1
+dot16_16,dot16,16,dot16_16.bin,0x80000114,0x800000d4,864,288,1
+rvv_ready_16,rvv_ready,16,rvv_ready_16.bin,0x80000114,0x800000d4,864,288,1

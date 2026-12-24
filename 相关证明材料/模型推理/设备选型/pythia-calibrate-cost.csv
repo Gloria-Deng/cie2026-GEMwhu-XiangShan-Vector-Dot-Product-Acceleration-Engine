@@ -1,0 +1,6 @@
+arch,split,articles,positions,ranked,min_slack,seconds,peak_kib
+pythia-u6,calibrate,16,1024,26624,3.52111816,346.915,112992
+pythia-u5,calibrate,16,1024,26624,3.28027344,318.247,112992
+pythia-axis-u6,calibrate,16,1024,26624,2.5513916,272.544,113472
+pythia-u4,calibrate,16,1024,26624,4.17221069,423.257,113472
+pythia-axis-u4,calibrate,16,1024,26624,1.75387573,259.505,113472

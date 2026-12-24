@@ -1,0 +1,2 @@
+name,doc,mode,min2,min4,delay,prefix,generated,batches,proposed,accepted,failed,checked_kv_bytes,checked_activation_bytes,instructions,prefill,decode,ram,stack,ok_pc,seconds,peak_kib
+smol-story6-serial,6,serial,3,4,0,16,32,31,0,0,0,2165760,19584,1159659623,284881210,874778413,130793344,672,0x0000000080000020,1165.2,235560

@@ -1,0 +1,11 @@
+13332624 首选 四行向量缩放 · 八项与 Zvfhmin　2,874,403 周期　备选 四行向量缩放 · RVV、Zvfhmin 与提前读取 ['python', '-B', '-X', 'utf8', '19/planner.py', 'word1', '--isa', 'dot8-zvfhmin', '--ram', '13332624', '--objective', 'cycles', '--context', '1', '--run']
+13332687 首选 四行向量缩放 · 八项与 Zvfhmin　2,874,403 周期　备选 四行向量缩放 · RVV、Zvfhmin 与提前读取 ['python', '-B', '-X', 'utf8', '19/planner.py', 'word1', '--isa', 'dot8-zvfhmin', '--ram', '13332687', '--objective', 'cycles', '--context', '1', '--run']
+13332688 首选 四行向量缩放 · 八项、Zvfhmin 与提前读取　2,770,920 周期　备选 赛题八项 · 整数恢复缩放与提前读取 ['python', '-B', '-X', 'utf8', '19/planner.py', 'word1', '--isa', 'dot8-zvfhmin', '--ram', '13332688', '--objective', 'cycles', '--context', '1', '--run']
+22000000 首选 四行向量缩放 · 八项、Zvfhmin 与提前读取　2,770,920 周期　备选 赛题八项 · 整数恢复缩放与提前读取 ['python', '-B', '-X', 'utf8', '19/planner.py', 'word1', '--isa', 'dot8-zvfhmin', '--ram', '22000000', '--objective', 'cycles', '--context', '1', '--run']
+page {'x': 140, 'y': 918.84375, 'width': 1160, 'height': 770.4375} errors []
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_overlap512_vdot8 已测整核周期 2770920 本次执行 NEMU
+compact-overlap512-vdot8  bos  输出 9038，13,824 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 16，NEMU 2,940,908 条
+执行通过　compact_overlap512_vdot8　词号 9038　NEMU 2,940,908 条　连续内存 13,332,688 B　有效 KV 13,824 B
+
+完成 9.875 秒

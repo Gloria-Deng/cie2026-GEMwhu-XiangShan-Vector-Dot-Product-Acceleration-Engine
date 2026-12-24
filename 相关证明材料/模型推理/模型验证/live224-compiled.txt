@@ -1,0 +1,15 @@
+riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 14.2.0
+ellipsoid  12,838,916 B，机器码、权重与运行地址一致
+four-packet  14,206,724 B，机器码、权重与运行地址一致
+sections-packet  14,171,844 B，机器码、权重与运行地址一致
+sections-rvv  14,171,844 B，机器码、权重与运行地址一致
+route-packet  14,721,156 B，机器码、权重与运行地址一致
+route-rvv  14,721,220 B，机器码、权重与运行地址一致
+full-q8  18,351,748 B，机器码、权重与运行地址一致
+route-pairs  14,747,972 B，机器码、权重与运行地址一致
+full  17,252,292 B，机器码、权重与运行地址一致
+first  13,623,876 B，机器码、权重与运行地址一致
+serial  13,652,548 B，机器码、权重与运行地址一致
+paired  13,681,732 B，机器码、权重与运行地址一致
+reject-serial  13,694,404 B，机器码、权重与运行地址一致
+reject-paired  13,723,716 B，机器码、权重与运行地址一致

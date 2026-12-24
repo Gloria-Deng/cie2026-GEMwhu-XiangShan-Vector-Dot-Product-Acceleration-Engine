@@ -1,0 +1,2 @@
+label,isa,head,context,ram,bytes,ok,bad,address,request,marker,sp,build_s,cache,kv_address,pairing,prompt,generated,token_ids,instructions,first,continuation,stack,seconds,peak_kib,proposed,accepted,pairs,quads,widths,cache_checked,case,inputs
+live-outer4-indexed-32-v3,outer4,indexed,32,120670352,118760192,0x0000000080000020,0x0000000080000024,0x0000000087143308,68288,0x00000000800000ce,0x0000000087314890,8.294,fp32,0x8716ef40,auto,6,4,665 436 253 1528,126549807,75822653,50727154,544,281.24,236076,0,0,0,0,1 1 1,414720,default,0 6403 1980 253 655 28

@@ -1,0 +1,16 @@
+model,split,documents,positions,budget,k,old_arch,old_method,old_limit,old_extra_bytes,old_switches,old_pct,old_over,new_arch,new_method,new_limit,new_extra_bytes,new_switches,new_pct,new_over,saved_pp
+pythia,test,62,3916,11044228,1,pythia-u4,dual,-1.0,11044228,0,48.51692,74,pythia-u4,dual,-1.0,11044228,0,48.51692,74,0.0
+pythia,test,62,3916,11044228,5,pythia-u4,dual,-1.0,11044228,0,68.03933,441,pythia-u4,dual,-1.0,11044228,0,68.03933,441,0.0
+pythia,test,62,3916,11044228,20,pythia-u4,switch,0.31847536567470003,11044228,1097,82.41325,1310,pythia-u4,switch,0.31847536567470003,11044228,1097,82.41325,1310,0.0
+pythia,test,62,3916,11346052,1,pythia-axis-u4,dual,-1.0,11346052,0,42.65072,10,pythia-axis-u4,dual,-1.0,11346052,0,37.87717,4,4.77355
+pythia,test,62,3916,11346052,5,pythia-axis-u4,dual,-1.0,11346052,0,58.33244,163,pythia-axis-u4,dual,-1.0,11346052,0,51.6525,94,6.67994
+pythia,test,62,3916,11346052,20,pythia-axis-u4,dual,-1.0,11346052,0,73.60081,514,pythia-axis-u4,dual,-1.0,11346052,0,65.57816,297,8.02265
+pythia,test,62,3916,13458820,1,pythia-u5,dual,-1.0,13458820,0,41.79681,2,pythia-axis-u4,dual,-1.0,11346052,0,37.87717,4,3.91964
+pythia,test,62,3916,13458820,5,pythia-u5,dual,-1.0,13458820,0,54.37489,56,pythia-axis-u4,dual,-1.0,11346052,0,51.6525,94,2.72239
+pythia,test,62,3916,13458820,20,pythia-u5,dual,-1.0,13458820,0,67.28999,252,pythia-axis-u4,dual,-1.0,11346052,0,65.57816,297,1.71183
+pythia,test,62,3916,15772780,1,pythia-u5,dual,-1.0,13458820,0,41.79681,2,pythia-axis-u4,dual,-1.0,11346052,0,37.87717,4,3.91964
+pythia,test,62,3916,15772780,5,pythia-u5,dual,-1.0,13458820,0,54.37489,56,pythia-axis-u4,dual,-1.0,11346052,0,51.6525,94,2.72239
+pythia,test,62,3916,15772780,20,pythia-u5,dual,-1.0,13458820,0,67.28999,252,pythia-axis-u4,dual,-1.0,11346052,0,65.57816,297,1.71183
+pythia,test,62,3916,15873412,1,pythia-u5,dual,-1.0,13458820,0,41.79681,2,pythia-axis-u4,dual,-1.0,11346052,0,37.87717,4,3.91964
+pythia,test,62,3916,15873412,5,pythia-axis-u6,dual,-1.0,15873412,0,53.8292,15,pythia-axis-u4,dual,-1.0,11346052,0,51.6525,94,2.1767
+pythia,test,62,3916,15873412,20,pythia-axis-u6,dual,-1.0,15873412,0,64.09631,108,pythia-axis-u6,dual,-1.0,15873412,0,64.09631,108,0.0

@@ -1,0 +1,3 @@
+name,tokens,drafted,accepted,instructions,ram,stack,kv_bytes,ok_pc,bad_pc
+serial,"9038,2501,263",0,0,8166475,17287184,736,41472,0x800000c0,0x80001460
+paired,"9038,2501,263",1,1,7439790,17321040,816,41472,0x800000c0,0x80001990

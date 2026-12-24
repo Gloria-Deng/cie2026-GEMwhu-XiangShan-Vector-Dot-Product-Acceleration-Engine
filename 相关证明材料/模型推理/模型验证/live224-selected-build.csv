@@ -1,0 +1,10 @@
+program,code_bytes,requests,outputs,kv_bytes
+rvv,236096,1,1,13824
+vdot8,236096,1,1,13824
+reuse4-rvv,237504,1,1,13824
+reuse4-vdot8,238144,1,1,13824
+select-rvv,120448,1,1,13824
+select-vdot8,121344,1,1,13824
+stories-rvv,1200512,4,26,1451520
+stories-vdot8,1201408,4,26,1451520
+stories-rvv-linux,13576,4,26,1451520

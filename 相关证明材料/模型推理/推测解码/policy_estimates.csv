@@ -1,0 +1,15 @@
+case,policy,thousands,change_pct,attempts,discard,width1,width2,width3,width4
+bos16,greedy,240600,0.0,0,0,15,0,0,0
+bos16,fixed,188042,-21.84,12,2,1,0,0,4
+bos16,adaptive,169790,-29.43,12,0,0,2,1,2
+bos16,short,169790,-29.43,12,0,0,2,1,2
+bos16,cost,169790,-29.43,12,0,0,2,1,2
+bos16,strict,169790,-29.43,12,0,0,2,1,2
+bos16,only_margin,169790,-29.43,12,0,0,2,1,2
+story65,greedy,1194560,0.0,0,0,64,0,0,0
+story65,fixed,1414632,18.42,79,42,0,1,0,26
+story65,adaptive,1275874,6.81,75,26,6,5,6,14
+story65,short,1063380,-10.98,48,5,14,18,5,1
+story65,cost,1066148,-10.75,50,3,18,18,3,1
+story65,strict,1096844,-8.18,59,1,26,13,3,1
+story65,only_margin,1061746,-11.12,52,3,17,17,4,1

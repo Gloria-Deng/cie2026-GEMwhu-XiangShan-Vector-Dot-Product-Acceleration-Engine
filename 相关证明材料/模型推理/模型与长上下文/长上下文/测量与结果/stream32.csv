@@ -1,0 +1,2 @@
+label,source,doc,history,computed,capacity,head,softmax,input,generated,instructions,ram,image_bytes,stack,checked_cache,updated_cache,checked_activation,ok_pc,host_s,build_s,sim_s,peak_kib
+stream32,128,0,15,3,32,indexed,scalar,4161,281 253 2066,84425104,119175616,118895552,592,391680,36720,1836,0x0000000080000020,5.866,5.551,92.291,235772

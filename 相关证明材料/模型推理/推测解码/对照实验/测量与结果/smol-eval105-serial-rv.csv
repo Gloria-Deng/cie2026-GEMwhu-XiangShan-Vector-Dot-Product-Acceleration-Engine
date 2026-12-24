@@ -1,0 +1,2 @@
+name,doc,mode,min2,min4,delay,prefix,generated,batches,proposed,accepted,failed,checked_kv_bytes,checked_activation_bytes,instructions,prefill,decode,ram,stack,ok_pc,seconds,peak_kib
+smol-eval105-serial,105,serial,4,6,0,16,64,63,0,0,0,3640320,39168,2090590641,284475180,1806115461,130815104,672,0x0000000080000020,1282.468,130832

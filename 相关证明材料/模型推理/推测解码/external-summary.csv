@@ -1,0 +1,3 @@
+budget,percent,external_steps,external_lookups,external_correct,external_wrong,external_cycle_saving,external_instruction_saving
+1024,50,2002,1800,172,17,4676923,7414481.0
+4096,50,2002,1765,209,19,5800301,10971464.5

@@ -1,0 +1,9 @@
+name,method,tokens,image,ok_pc,bad_pc,rows,columns,repeat
+rvv_pack_00,rvv_pack,0,rvv_pack_00.bin,0x80000040,0x80000034,19,65,0
+rvv_ready_05,rvv_ready,5,rvv_ready_05.bin,0x800000e0,0x800000d4,19,65,0
+dot16_05,dot16,5,dot16_05.bin,0x800000e0,0x800000d4,19,65,0
+outer4_ready_05,outer4_ready,5,outer4_ready_05.bin,0x800000e0,0x800000d4,19,65,0
+outer4_pack_00,outer4_pack,0,outer4_pack_00.bin,0x80000040,0x80000034,19,65,0
+rvv_first_05,rvv_first,5,rvv_first_05.bin,0x800000e0,0x800000d4,19,65,0
+outer4_first_05,outer4_first,5,outer4_first_05.bin,0x800000e0,0x800000d4,19,65,0
+outer4_ggml_05,outer4_ggml,5,outer4_ggml_05.bin,0x800000e0,0x800000d4,19,65,0

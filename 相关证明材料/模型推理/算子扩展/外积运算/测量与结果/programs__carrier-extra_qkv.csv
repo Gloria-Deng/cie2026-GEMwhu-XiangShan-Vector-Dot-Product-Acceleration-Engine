@@ -1,0 +1,6 @@
+name,method,tokens,image,ok_pc,bad_pc,rows,columns,repeat
+dot16_09,dot16,9,dot16_09.bin,0x80000114,0x800000d4,864,288,1
+dot16_10,dot16,10,dot16_10.bin,0x80000114,0x800000d4,864,288,1
+dot16_11,dot16,11,dot16_11.bin,0x80000114,0x800000d4,864,288,1
+dot16_12,dot16,12,dot16_12.bin,0x80000114,0x800000d4,864,288,1
+rvv_ready_12,rvv_ready,12,rvv_ready_12.bin,0x80000114,0x800000d4,864,288,1

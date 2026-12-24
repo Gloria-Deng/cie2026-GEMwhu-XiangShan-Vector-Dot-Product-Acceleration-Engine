@@ -1,0 +1,3 @@
+kind,extensions,ram,gguf,quality,context,cycles,first_id,case
+rvv-legal,,17110656,16879296,0.002906,21,4950568,6182,legal293
+custom-legal,dot16,17110592,16879296,0.002906,21,2385828,6182,legal293

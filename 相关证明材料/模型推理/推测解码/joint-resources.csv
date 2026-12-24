@@ -1,0 +1,5 @@
+stage,program,stories,ram_max,stack_max,sum_seconds,actual_instructions
+joint,p4serial,32,14880464,912,2312.334,4974556851
+joint,p4pairs,32,14909648,960,2250.207,4917751492
+joint,j4serial,32,14880464,912,2291.102,4948957724
+joint,j4pairs,32,14909648,960,2254.506,4892152365

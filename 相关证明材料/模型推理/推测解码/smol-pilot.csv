@@ -1,0 +1,2 @@
+doc,corpus,prefix,generated,before_repeat,proposed,accepted,rejected,serial,adaptive,delta_pct,serial_decode,adaptive_decode,decode_pct,layer_prediction_pct,delta_prefill,delta_single,delta_full_accept,delta_reject,ram,peak_kib,seconds
+6,story,16,32,32,7,6,1,1159659623,1119798487,3.43731,874778413,834915335,4.55693,,-1942,-3586,57055594,-17188930,130859728,235560,2121.948

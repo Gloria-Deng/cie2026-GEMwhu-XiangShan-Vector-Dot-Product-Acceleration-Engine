@@ -1,0 +1,3 @@
+job|state|elapsed|cpus|partition|node
+1147514|COMPLETED|00:02:34|4|dg83|c6n018
+1147515|COMPLETED|00:04:35|4|dg97|c8n015

@@ -1,0 +1,46 @@
+# Constants in a2. expneg consumes v4 and writes v8, using v0, v12, v20.
+.macro load_exp21
+    flw ft0,0(a2)
+    flw ft1,4(a2)
+    flw ft2,8(a2)
+    flw ft3,12(a2)
+    flw ft4,16(a2)
+    flw ft5,20(a2)
+    flw ft6,24(a2)
+    flw ft7,28(a2)
+    flw ft8,32(a2)
+    flw ft9,36(a2)
+    flw ft10,40(a2)
+    flw ft11,44(a2)
+    flw fa1,48(a2)
+    li t3,127
+.endm
+.macro expneg21
+    vmflt.vf v0,v4,ft2
+    vmerge.vim v4,v4,0,v0
+    vfmul.vf v8,v4,ft3
+    vfcvt.x.f.v v12,v8
+    vadd.vx v20,v12,t3
+    vsll.vi v20,v20,23
+    vfcvt.f.x.v v8,v12
+    vfmul.vf v12,v8,ft4
+    vfsub.vv v4,v4,v12
+    vfmul.vf v12,v8,ft5
+    vfsub.vv v4,v4,v12
+    vfmul.vf v8,v4,ft6
+    vfadd.vf v8,v8,ft7
+    vfmul.vv v8,v8,v4
+    vfadd.vf v8,v8,ft8
+    vfmul.vv v8,v8,v4
+    vfadd.vf v8,v8,ft9
+    vfmul.vv v8,v8,v4
+    vfadd.vf v8,v8,ft10
+    vfmul.vv v8,v8,v4
+    vfadd.vf v8,v8,ft11
+    vfmul.vv v8,v8,v4
+    vfadd.vf v8,v8,fa1
+    vfmul.vv v8,v8,v4
+    vfadd.vf v8,v8,fa1
+    vfmul.vv v8,v8,v20
+    vmerge.vim v8,v8,0,v0
+.endm

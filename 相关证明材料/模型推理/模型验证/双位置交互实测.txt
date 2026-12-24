@@ -1,0 +1,27 @@
+本次输入 Once upon a time, 词号 0 6403 1980 253 655 28
+主机逐行计算 2.08 秒 Once upon a time, there was a group
+选用 live-pair48-indexed-32-v12cache.bin  内存 109,848,752 B  文件 107,937,280 B  缓存 32 位置 fp32  实测 58,163,691 条指令
+表中指令数来自统一的 6 输入、4 输出示例。本次请求正在执行。
+试猜 0 个，采用 0 个，余下 0 个。双位置 0 次，四位置 0 次
+RV64 Once upon a time, there was a group
+输出词号 665 436 253 1528
+含提示的首词 33,855,707 条，后续 24,307,984 条，共 58,163,691 条，指令模拟用时 44.51 秒
+全部词号及最高分逐位相同
+本次输入 A red ball, a blue ball, a red ball, a blue ball, 词号 0 49 2382 4405 28 253 4461 4405 28 253 2382 4405 28 253 4461 4405 28
+主机逐行计算 2.35 秒 A red ball, a blue ball, a red ball, a blue ball, a red ball, a blue ball, a red
+选用 live-pair48-indexed-32-v12cache.bin  内存 109,848,752 B  文件 107,937,280 B  缓存 32 位置 fp32  实测 58,163,691 条指令
+表中指令数来自统一的 6 输入、4 输出示例。本次请求正在执行。
+试猜 4 个，采用 4 个，余下 0 个。双位置 4 次，四位置 0 次
+RV64 A red ball, a blue ball, a red ball, a blue ball, a red ball, a blue ball, a red
+输出词号 253 2382 4405 28 253 4461 4405 28 253 2382
+含提示的首词 96,695,820 条，后续 63,353,564 条，共 160,049,384 条，指令模拟用时 115.22 秒
+全部词号及最高分逐位相同
+本次输入 A red ball, a blue ball, a red ball, a blue ball, 词号 0 49 2382 4405 28 253 4461 4405 28 253 2382 4405 28 253 4461 4405 28
+主机逐行计算 2.48 秒 A red ball, a blue ball, a red ball, a blue ball, a red ball, a blue ball, a red
+选用 live-pair48-indexed-32-v12cache.bin  内存 109,848,752 B  文件 107,937,280 B  缓存 32 位置 fp32  实测 58,163,691 条指令
+表中指令数来自统一的 6 输入、4 输出示例。本次请求正在执行。
+试猜 0 个，采用 0 个，余下 0 个。双位置 0 次，四位置 0 次
+RV64 A red ball, a blue ball, a red ball, a blue ball, a red ball, a blue ball, a red
+输出词号 253 2382 4405 28 253 4461 4405 28 253 2382
+含提示的首词 96,695,820 条，后续 75,281,055 条，共 171,976,875 条，指令模拟用时 118.07 秒
+全部词号及最高分逐位相同

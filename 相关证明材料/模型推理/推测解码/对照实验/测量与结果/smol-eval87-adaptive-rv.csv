@@ -1,0 +1,2 @@
+name,doc,mode,min2,min4,delay,prefix,generated,batches,proposed,accepted,failed,checked_kv_bytes,checked_activation_bytes,instructions,prefill,decode,ram,stack,ok_pc,seconds,peak_kib
+smol-eval87-adaptive,87,adaptive,4,6,0,16,64,45,19,18,1,3640320,39168,1920147671,285975363,1634172308,130881488,848,0x0000000080000020,2621.962,235564

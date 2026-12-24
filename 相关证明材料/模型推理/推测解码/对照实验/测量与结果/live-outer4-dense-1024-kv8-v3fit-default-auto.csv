@@ -1,0 +1,2 @@
+label,isa,head,context,ram,bytes,ok,bad,address,request,marker,sp,build_s,cache,kv_address,pairing,prompt,generated,token_ids,instructions,first,continuation,stack,seconds,peak_kib,proposed,accepted,pairs,quads,widths,cache_checked,case,inputs
+live-outer4-dense-1024-kv8-v3fit,outer4,dense,1024,104791152,92041088,0x0000000080000020,0x0000000080000024,0x00000000857c8140,64000,0x0000000080000028,0x00000000863efc70,7.511,q8,0x00000000857f5580,auto,6,4,665 436 253 1528,140658448,80096420,60562028,560,248.493,183340,0,0,0,0,1 1 1,12533760,default,0 6403 1980 253 655 28

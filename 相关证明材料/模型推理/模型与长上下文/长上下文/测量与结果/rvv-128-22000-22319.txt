@@ -1,0 +1,13 @@
+emu compiled at Nov 27 2026, 17:02:30
+Using simulated 1048576B flash
+dump wave to /mnt/e/codexproject/gemwhu-final21/target/shared/rvv-128-22000-22319.fst...
+Core  0's Commit SHA is: c6ef223443, dirty: 1
+Using simulated 128MB RAM
+The image is /mnt/e/codexproject/gemwhu-final21/target/shared/rvv-128.bin
+The reference model is /mnt/d/Desktop/全国RISC-V高水平创新及应用大赛-CIE-香山社区-RISC-V应用创新赛道 - 本机资料/本机归档/E/cie-task11/threaded/nemu.so
+The first instruction of core 0 has commited. Difftest enabled. 
+Core 0: [32mHIT GOOD TRAP at pc = 0x8000001c
+[0m[35mCore-0 instrCnt = 31702, cycleCnt = 59921, IPC = 0.529063
+[0m[34mSeed=0 Guest cycle spent: 59927 (this will be different from cycleCnt if emu loads a snapshot)
+[0m[34mHost time spent: 224684ms
+[0m

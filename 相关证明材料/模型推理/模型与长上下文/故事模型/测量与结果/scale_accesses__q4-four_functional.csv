@@ -1,0 +1,1 @@
+method,table_bytes,table_address,weight_table_loads,input_table_loads,table_entries,weight_table_lines,input_table_lines,total_table_lines,input_fp32_bytes,weight_fp16_lines,input_fp16_lines

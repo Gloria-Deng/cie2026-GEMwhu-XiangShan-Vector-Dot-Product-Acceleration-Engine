@@ -1,0 +1,7 @@
+task,seconds,peak_kib
+kit,15.938,151884
+export,1.36,102808
+compare-head,4.64,51608
+compare-john,18.85,76992
+build-head,18.63,139176
+compare-rollout,460.16,201620

@@ -1,0 +1,11 @@
+name,image,ok_pc,bad_pc,cache,method,context,batch,generate
+attention_01_f32,attention_01_f32.bin,0x800000fc,0x80000108,f32,dot,1,1,0
+attention_01_k8,attention_01_k8.bin,0x80000190,0x8000019c,k8,dot,1,1,0
+attention_01_kv8,attention_01_kv8.bin,0x80000190,0x80000224,kv8,dot,1,1,0
+attention_32_f32,attention_32_f32.bin,0x800000fc,0x80000108,f32,dot,32,1,0
+attention_32_k8,attention_32_k8.bin,0x80000190,0x8000019c,k8,dot,32,1,0
+attention_32_kv8,attention_32_kv8.bin,0x80000190,0x80000224,kv8,dot,32,1,0
+attention_64_f32,attention_64_f32.bin,0x800000fc,0x80000108,f32,dot,64,1,0
+attention_64_k8,attention_64_k8.bin,0x80000190,0x8000019c,k8,dot,64,1,0
+attention_64_kv8,attention_64_kv8.bin,0x80000190,0x80000224,kv8,dot,64,1,0
+decode_01_f32,decode_01_f32.bin,0x80000190,0x8000020c,f32,dot,1,1,0

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>完整词表选词 · GEMwhu</title>
+<style>
+:root{--ink:#15273f;--paper:#eff3f0;--mute:#526574;--sea:#087969;--leaf:#caf470;--clay:#bd632c;--rule:rgba(21,39,63,.14);--mono:"Cascadia Mono",Consolas,monospace;--display:Bahnschrift,"Microsoft YaHei UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,p,fieldset,legend{padding:0;margin:0;border:0}button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+button:focus-visible,input:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+header,main,footer{width:min(1320px,93%);margin:auto}
+header,header section,.line,.mark,.tabs,.tag,.caption{display:flex;align-items:center}header,.line,.caption{justify-content:space-between}
+header{padding:20px 0}header section{gap:24px}.mark{gap:9px;font:700 24px var(--display);letter-spacing:-.5px}h1{font-size:19px;font-weight:600;padding-left:23px;border-left:1px solid var(--rule)}
+.tag{gap:12px;color:var(--mute);font-size:14px}.tag b{font:14px var(--mono);border:1px solid var(--rule);padding:3px 8px;border-radius:4px}
+main{display:grid;grid-template-columns:310px 1fr;gap:18px;align-items:start}
+aside,.report,.chart,.comparison{border-radius:14px}aside,.report,.comparison{background:white;border:1px solid var(--rule)}
+aside{padding:23px;grid-row:span 2}fieldset{min-width:0;margin-bottom:20px}legend,.capLabel{font-weight:600;font-size:14px;padding-bottom:8px}
+.tabs{padding:3px;gap:3px;border-radius:8px;background:var(--paper)}
+.tabs button{border-radius:6px;flex:1;padding:7px 4px;white-space:nowrap;color:var(--mute);font-weight:600}
+.tabs button[aria-pressed=true],.models button[aria-pressed=true] i{color:white;background:var(--sea)}
+.tabs button:hover:not([aria-pressed=true]),.models button:hover,.stops button:hover{background:rgba(8,121,105,.07)}
+.models{display:grid;gap:5px}.models button{display:grid;grid-template-columns:15px 1fr auto;gap:10px;align-items:center;text-align:left;padding:9px 10px;border-radius:7px;border:1px solid var(--rule)}
+.models button[aria-pressed=true]{border-color:var(--sea);color:var(--sea);background:rgba(8,121,105,.045)}
+.models i{width:14px;height:14px;border-radius:50%;border:1px solid var(--mute);box-shadow:inset 0 0 0 3px white}.models button[aria-pressed=true] i{border-color:var(--sea)}
+.models b{font:600 17px var(--display)}.models span,.mono{font:14px var(--mono)}
+.capacity{border-top:1px solid var(--rule);padding-top:18px}.capLabel{display:block}
+.amount{display:flex;align-items:center;color:var(--sea);gap:8px}.amount input{font:600 25px var(--mono);width:164px;padding:3px 0;background:transparent;border:0;border-bottom:1px dashed var(--sea);border-radius:0;appearance:textfield}
+input::-webkit-inner-spin-button{appearance:none}.amount span{font-size:15px}.amount output{font:14px var(--mono);margin-left:auto}
+#budget{width:100%;margin:14px 0 7px;accent-color:var(--sea);cursor:pointer}
+.stops{display:flex;flex-wrap:wrap;gap:5px}.stops button{font:14px var(--mono);border-radius:5px;border:1px solid var(--rule);padding:5px 7px}
+.stops [aria-pressed=true]{color:white;background:var(--sea)}.stops [aria-pressed=true]:hover{background:var(--sea)}
+.asideNote{font-size:13px;line-height:1.7;margin-top:12px;color:var(--mute)}
+.report{min-width:0;overflow:hidden}.chart{background:var(--ink);color:white;border-radius:0;padding:22px 28px 23px}
+.eyebrow{letter-spacing:1.6px;font:14px var(--mono);color:var(--leaf)}#method{font:600 clamp(19px,1.62vw,25px)/1.4 var(--display);margin:8px 0 5px}
+.sub,.caption{color:rgba(255,255,255,.78);font-size:14px}.hero{display:flex;align-items:center;justify-content:space-between;gap:14px}.metric{flex-shrink:0;text-align:right}.metric strong{display:block;color:var(--leaf);font:600 clamp(52px,5.1vw,75px)/1.12 var(--display);letter-spacing:-2px}
+.track{position:relative;display:flex;height:28px;margin:21px 0 8px;border-radius:4px;overflow:hidden;background:repeating-linear-gradient(-50deg,transparent,transparent 5px,rgba(255,255,255,.09) 5px,rgba(255,255,255,.09) 7px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.track span+span{border-left:2px solid var(--ink)}.track b{position:absolute;width:2px;height:28px;background:white}
+.segments{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.segments div{border-left:1px solid rgba(255,255,255,.25);padding-left:15px}.segments div:first-child{border:0;padding:0}.segments span{font-size:14px}
+.swatch{display:inline-block;background:var(--c);width:10px;height:10px;border-radius:2px;margin-right:7px}.segments b{display:block;font:600 24px/1.2 var(--display);padding:6px 0 2px}.segments small{font:14px var(--mono);color:rgba(255,255,255,.78)}
+.stats{padding:18px 28px;display:grid;gap:8px;grid-template-columns:1fr 1fr 1fr 1fr}
+.stats label{font-size:14px;color:var(--mute)}.stats strong{display:block;font:600 22px/1.5 var(--display)}.explain{border-top:1px solid var(--rule);padding:12px 28px;font-size:14px;color:var(--mute)}
+.comparison{padding:16px 24px 12px;min-width:0}.comparison h2{font-size:16px;font-weight:600}.comparison p{font-size:13px;color:var(--mute)}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font:14px var(--mono);text-align:right;margin-top:6px;white-space:nowrap}th,td{padding:7px 9px;border-bottom:1px solid var(--rule)}th{font:400 13px "Microsoft YaHei UI",sans-serif;color:var(--mute)}
+th:first-child,td:first-child{text-align:left}td:first-child,td:last-child{font:14px "Microsoft YaHei UI",sans-serif}tr.picked{color:var(--sea);background:rgba(8,121,105,.07);font-weight:700}tr.lock{color:var(--mute)}tr:last-child td{border:none}
+footer{padding:15px 0 20px;font-size:13px;color:var(--mute)}
+@media(min-width:1500px){header{padding:28px 0}main{grid-template-columns:325px 1fr;gap:24px}.chart{padding:30px 32px}.stats{padding:22px 32px}.segments{margin-top:24px}aside{padding:26px}fieldset{margin-bottom:25px}}
+@media(max-width:1060px){main{grid-template-columns:268px minmax(0,1fr);gap:12px}aside{padding:17px}.amount input{width:130px;font-size:22px}.chart,.stats,.comparison{padding:16px 18px}.segments div{padding-left:8px}.segments{gap:6px}.segments b{font-size:20px}.segments small,.segments span,.stats label,.sub{font-size:13px}.explain{padding:12px 18px}.stats strong{font-size:20px}.tag{font-size:13px}.comparison .line{display:block}}
+@media(max-width:900px){main{display:flex;flex-direction:column}main>*{width:100%}header{padding:15px 0}header section{gap:12px}.tag{display:none}h1{padding-left:12px}aside{display:grid;grid-template-columns:1fr 1fr;gap:14px}fieldset{margin:0}.capacity{padding:0;border:none}.models button{padding:7px 10px}.asideNote{margin-top:4px}.models b{font-size:16px}.amount input{font-size:18px;width:110px}}
+@media(max-width:590px){.mark{font-size:20px}.mark svg{width:27px}h1{font-size:16px}aside{padding:14px;gap:11px}.models,.capacity{grid-column:span 2}.models{grid-template-columns:repeat(3,1fr)}.models button{display:block;text-align:center;padding:8px 0}.models span,.models i{display:none}.models b,.tabs button{font-size:14px}.models b{display:block}.stops button{font-size:13px}.amount input{font-size:21px;width:135px}#budget{margin:12px 0 6px}.hero{display:block}.metric{display:flex;align-items:center;margin-top:10px;gap:12px;text-align:left}.metric strong{font-size:44px}.track{margin-top:14px;height:22px}.caption{font-size:12px}.segments,.stats{grid-template-columns:repeat(2,1fr);gap:11px}.segments div:nth-child(3){border:0;padding:0}.chart,.stats,.comparison{padding:16px}.explain{padding:12px 16px}.asideNote{font-size:12px}.eyebrow{font-size:13px}.comparison p{margin-top:4px}table{font-size:13px}th,td{padding:6px}.segments b{padding:3px 0}footer{font-size:12px}}
+@media(max-width:590px){th:last-child,td:last-child{display:none}td:first-child{font-size:12px;white-space:normal;text-align:left;min-width:60px}th{font-size:0}th:nth-child(1):after,th:nth-child(2):after,th:nth-child(3):after,th:nth-child(4):after{font-size:12px}th:nth-child(1):after{content:"方案"}th:nth-child(2):after{content:"额外字节"}th:nth-child(3):after{content:"校准"}th:nth-child(4):after{content:"验证"}th,td{font-size:12px;padding:6px 3px}th{font-size:0}tr.lock{color:#737e85}tr.picked td:first-child:before{content:"✓ "}tr.lock td:nth-child(2){text-decoration:line-through}.comparison{padding:14px}.comparison .line p{font-size:12px}}
+</style></head>
+<body>
+<header><section><div class="mark"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#15273f"/><path d="M7 8h20M7 14h14M7 20h9M7 26h4" stroke="#caf470" stroke-width="3.5"/><path d="M27 19v8h-8" fill="none" stroke="white" stroke-width="3.5"/></svg>GEMwhu</div><h1>完整词表选词</h1></section>
+<div class="tag"><b>GGML · Q8_0</b>离线实验回放　/　24 篇选方案，另 24 篇看表现</div></header>
+<main>
+<aside aria-label="部署条件">
+<fieldset class="models" id="model"><legend>语言模型</legend>
+<button data-v="pythia"><i></i><b>Pythia</b><span>70M</span></button>
+<button data-v="smol"><i></i><b>SmolLM2</b><span>135M</span></button>
+<button data-v="gpt2"><i></i><b>GPT-2</b><span>124M</span></button>
+</fieldset>
+<fieldset><legend>保留候选词数</legend><div class="tabs" id="k"><button data-v="1">1</button><button data-v="5">5</button><button data-v="20">20</button></div></fieldset>
+<fieldset><legend>优先优化</legend><div class="tabs" id="goal"><button data-v="read">权重读取</button><button data-v="cpu">主机耗时</button></div></fieldset>
+<section class="capacity">
+<label class="capLabel" for="bytes">额外内存预算</label><div class="amount"><input id="bytes" type="number" inputmode="numeric" min="0" max="36000000" step="1" value="26000000"><span>B</span><output id="mb" for="bytes"></output></div>
+<input type="range" id="budget" aria-label="额外内存字节数" min="0" max="36000000" value="26000000" step="1">
+<div class="stops" id="stops"></div>
+<p class="asideNote">点选方案所需的字节数，或拖动滑块。预算只计新索引和工作区，原模型权重另计。1 MB 等于一百万字节。</p>
+</section></aside>
+<section class="report" aria-live="polite">
+<div class="chart"><div class="hero">
+<div><div class="eyebrow" id="shape"></div><h2 id="method"></h2><p class="sub" id="detail"></p></div>
+<div class="metric"><span class="sub" id="metricTitle"></span><strong id="result"></strong></div></div>
+<div class="track" id="track" role="img"></div>
+<div class="caption"><span id="volume"></span><span id="ref"></span></div>
+<div class="segments" id="segments"></div>
+</div>
+<div class="stats"><div><label>占用额外内存</label><strong id="extra"></strong></div>
+<div><label id="ratioName">平均读取占比</label><strong id="ratio"></strong></div>
+<div><label id="slower"></label><strong id="exceeded"></strong></div>
+<div><label>最差位置占比</label><strong id="peak"></strong></div></div>
+<p class="explain" id="explain"></p>
+</section>
+<section class="comparison">
+<div class="line"><h2>为什么选它</h2><p>在预算内取校准列最小值，验证列只展示效果。</p></div>
+<div class="scroll"><table><thead><tr><th>计算方式</th><th>额外字节</th><th>校准 · 24 篇</th><th>验证 · 24 篇</th><th>选择结果</th></tr></thead>
+<tbody id="options"></tbody></table></div>
+</section>
+</main>
+<footer>每篇 32 个选词位置。读取量由各段实际访问的行、变换表和分组参数计算。耗时为单线程主机筛选相对完整打分与局部排序的逐位置时间比中位数。100% 表示完整遍历。数值只覆盖输出层。</footer>
+<script>
+"use strict";
+const data=/*OPTIONS*/[];
+const byId=id=>document.getElementById(id),write=(id,v)=>byId(id).textContent=v;
+const f=n=>Math.round(n).toLocaleString("en-US"),pct=n=>n.toFixed(2)+"%",mb=n=>(n/1e6).toFixed(2)+" MB";
+const state={model:"pythia",k:"20",goal:"read",budget:26000000};
+const title=p=>p.kind==="plain"?"完整遍历":(p.bits?p.bits+" 位索引":p.a.endsWith("mean")?"扣除均值":"原始投影")+" · "+(p.kind==="switch"?"按输入切换":p.l===3?"逐行筛选":p.l===0?"整组筛选":p.l===1?"末段逐行":"后两段逐行");
+const name=p=>p.kind==="plain"?"完整遍历":(p.kind==="switch"?"按输入切换":p.bits?p.bits+" 位 · "+p.lengths[0]+" 维"+(p.lead?" + "+p.lead+" 方向":""):p.a.endsWith("mean")?"减均值 "+p.lengths[0]+" 维起算":(["整组","末段逐行","后两段逐行","全程逐行"][p.l]));
+function show(){
+ const group=data.filter(p=>p.m===state.model&&p.k==state.k&&p.goal===state.goal);
+ const eligible=group.filter(p=>p.bytes<=state.budget).sort((a,b)=>a.cal-b.cal||a.bytes-b.bytes||a.l-b.l);
+ const p=eligible[0],read=p.goal==="read",plain=p.kind==="plain",higher=p.test>100;
+ for(const key of ["model","k","goal"])byId(key).querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===state[key]));
+ byId("budget").value=state.budget;write("mb",mb(state.budget));
+ const stops=[...new Set(group.map(x=>x.bytes))].sort((a,b)=>a-b);
+ byId("stops").innerHTML=stops.map(n=>'<button data-cap="'+n+'" aria-pressed="'+(state.budget===n)+'">'+(n?f(n):"0 B")+'</button>').join("");
+ write("shape",f(p.n)+" 词 × "+p.dim+" 维　/　TOP "+p.k);
+ write("method",title(p));
+ write("detail",plain?"逐词计算原始点积，保留得分最高的 "+p.k+" 个词。":(p.lead?"前 "+p.lead+" 个方向单独保存。":"")+"累计使用 "+p.lengths.join(" → ")+" 维，再用原始权重确定名次。");
+ write("metricTitle",(read?"平均读取量":"主机耗时中位比")+(plain?"与完整遍历相同":higher?"增加":"减少"));
+ write("result",pct(Math.abs(100-p.test)));
+ const cost=p.cost.reduce((a,b)=>a+b,0),extent=Math.max(cost,p.full);
+ const colors=["#caf470","#64d8c4","#91adff","#ffb774"],titles=["变换与首段","第二段","第三段","原表精算"];
+ let bar=byId("track");
+ bar.innerHTML=p.cost.map((c,i)=>!c?"":'<span style="width:'+(100*c/extent)+'%;background:'+colors[i]+'"></span>').join("")+(p.full<cost?'<b style="left:'+(100*p.full/cost)+'%"></b>':"");
+ bar.setAttribute("aria-label","平均读取 "+mb(cost)+"，完整表 "+mb(p.full));
+ write("volume","平均读取 "+mb(cost));write("ref","完整表 "+mb(p.full));
+ byId("segments").innerHTML=titles.map((name,i)=>'<div><span><i class="swatch" style="--c:'+colors[i]+'"></i>'+name+'</span><b>'+mb(p.cost[i])+'</b><small>'+f(p.rows[i])+' 行</small></div>').join("");
+ write("extra",p.bytes?mb(p.bytes):"0 B");write("ratioName",read?"平均读取占比":"耗时比中位数");write("ratio",pct(p.test));
+ write("slower",read?"多读的位置":"更慢的位置");write("exceeded",p.over+" / "+p.count);write("peak",pct(p.worst));
+ const best=Math.min(...eligible.map(x=>x.test)),gap=p.test-best;
+ const explain=plain&&eligible.length===1?"最小索引需要 "+f(stops[1])+" B，还差 "+f(stops[1]-state.budget)+" B。":gap<.005?"验证集上，这个选择也达到预算内最低值。":"验证集上比事后最优方案高 "+gap.toFixed(2)+" 个百分点。";
+ write("explain",explain+" 图中各段均为每次选词的平均读取量和平均行数。");
+ byId("options").innerHTML=group.sort((a,b)=>(b===p)-(a===p)||(a.bytes>state.budget)-(b.bytes>state.budget)||a.cal-b.cal||a.bytes-b.bytes).map(r=>'<tr class="'+(r===p?"picked":r.bytes>state.budget?"lock":"")+'"><td>'+name(r)+'</td><td>'+f(r.bytes)+'</td><td>'+pct(r.cal)+'</td><td>'+pct(r.test)+'</td><td>'+(r===p?"✓ 已选":r.bytes>state.budget?"超预算":"可用")+'</td></tr>').join("");
+}
+for(const key of ["model","k","goal"])byId(key).onclick=e=>{const b=e.target.closest("button");if(b){state[key]=b.dataset.v;show()}};
+function set(value,editing=false){state.budget=Math.max(0,Math.min(36000000,Math.floor(value)));if(!editing)byId("bytes").value=state.budget;show()}
+byId("budget").oninput=e=>set(+e.target.value);byId("bytes").oninput=e=>set(+e.target.value,true);byId("bytes").onchange=e=>set(+e.target.value);
+byId("stops").onclick=e=>{const b=e.target.closest("button");if(b)set(+b.dataset.cap)};
+show();
+</script>
+</body></html>

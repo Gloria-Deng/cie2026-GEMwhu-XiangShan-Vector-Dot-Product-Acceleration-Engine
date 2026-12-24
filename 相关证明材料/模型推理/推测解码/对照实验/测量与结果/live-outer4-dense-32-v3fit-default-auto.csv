@@ -1,0 +1,2 @@
+label,isa,head,context,ram,bytes,ok,bad,address,request,marker,sp,build_s,cache,kv_address,pairing,prompt,generated,token_ids,instructions,first,continuation,stack,seconds,peak_kib,proposed,accepted,pairs,quads,widths,cache_checked,case,inputs
+live-outer4-dense-32-v3fit,outer4,dense,32,93501040,91839552,0x0000000080000020,0x0000000080000024,0x00000000857964e0,63040,0x0000000080000028,0x000000008592b670,10.699,fp32,0x857c2600,auto,6,4,665 436 253 1528,138569472,78575249,59994223,512,231.761,183084,0,0,0,0,1 1 1,414720,default,0 6403 1980 253 655 28

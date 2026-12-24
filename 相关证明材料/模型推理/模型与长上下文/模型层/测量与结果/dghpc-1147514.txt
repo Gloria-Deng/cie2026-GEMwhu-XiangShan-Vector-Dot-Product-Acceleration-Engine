@@ -1,0 +1,4 @@
+IMAGE PASS pc=0x80000168 instructions=30635304
+ggml_vdotacc DiffTest PASS pc=0x800034ec
+ggml_vdot8 DiffTest PASS pc=0x80003690
+ggml_rvv DiffTest PASS pc=0x80003844

@@ -1,0 +1,8 @@
+workload,M,N,K,start,winner,runner_up,cycles,gap,timing_uncertainty,within_timing_uncertainty
+slice,4,32,255,cold,outer4_first,outer4_ggml,8554,2014,132,False
+slice,4,32,255,ready,outer4_ready,outer4_ggml,7442,3126,132,False
+slice,4,32,255,hot,outer4_ready,outer4_ggml,4053,3055,132,False
+tail,1,19,65,cold,llvm_dot16,dot16,1421,21,5,False
+tail,1,19,65,ready,outer4_ready,llvm_dot16,1030,391,33,False
+tail,1,19,65,hot,outer4_ready,llvm_dot16,743,385,33,False
+tail,4,19,65,cold,outer4_ggml,outer4_first,3730,221,418,True

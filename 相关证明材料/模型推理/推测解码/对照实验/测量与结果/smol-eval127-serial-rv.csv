@@ -1,0 +1,2 @@
+name,doc,mode,min2,min4,delay,prefix,generated,batches,proposed,accepted,failed,checked_kv_bytes,checked_activation_bytes,instructions,prefill,decode,ram,stack,ok_pc,seconds,peak_kib
+smol-eval127-serial,127,serial,4,6,0,24,64,63,0,0,0,4008960,39168,2224150623,428378868,1795771755,130820544,656,0x0000000080000020,3689.875,129408

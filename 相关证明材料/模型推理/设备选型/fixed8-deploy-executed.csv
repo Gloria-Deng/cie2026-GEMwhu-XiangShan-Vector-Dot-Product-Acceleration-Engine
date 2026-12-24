@@ -1,0 +1,30 @@
+choice,command,ram,instructions,tokens,kv_bytes,seconds
+compact_story_rvvbias_opening,python3 -B fixed8_compact_model.py --case opening --kernel rvvbias,14427472,58699923,29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183,400896,31.063
+compact_story_portable_opening,python3 -B fixed8_compact_model.py --case opening --kernel portable,14427792,73204585,29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183,400896,33.64
+compact_story_rvv_opening,python3 -B fixed8_compact_model.py --case opening --kernel rvv,14427408,57344602,29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183,400896,28.0
+distinct_rvv,python3 -B fixed8_select.py --scan distinct rvv,11442704,5480276,9038,13824,2.516
+compact_bias512_vdot8,python3 -B fixed8_compact_model.py --kernel bias512,13332688,2987624,9038,13824,2.687
+route224,python3 -B live224_core.py --model first --nemu-out first-nemu.csv,13627984,1355510,9038,13824,1.563
+compact_rvvbias_rvv,python3 -B fixed8_compact_model.py --kernel rvvbias,13332176,2118950,9038,13824,2.485
+compact_portable_rvv,python3 -B fixed8_compact_model.py --kernel portable,13332432,2644094,9038,13824,2.265
+compact_rvv,python3 -B fixed8_compact_model.py --kernel rvv,13332112,2072234,9038,13824,2.359
+compact_rvv512_rvv,python3 -B fixed8_compact_model.py --kernel rvv512,13332112,2165546,9038,13824,2.25
+compact_overlap_vdot8,python3 -B fixed8_compact_model.py --kernel overlap,13332624,2847596,9038,13824,2.797
+compact_overlap512_vdot8,python3 -B fixed8_compact_model.py --kernel overlap512,13332688,2940908,9038,13824,2.468
+compact_rvvbias512_rvv,python3 -B fixed8_compact_model.py --kernel rvvbias512,13332176,2212262,9038,13824,2.235
+once_group_rvv,python3 -B fixed8_tile.py --case once --kind group --isa rvv,14511184,6602059,2501,27648,2.938
+once_compact_bias,python3 -B fixed8_compact_model.py --case once --kernel bias,14427984,5332862,2501,27648,3.218
+once_compact_rvvbias,python3 -B fixed8_compact_model.py --case once --kernel rvvbias,14427472,3862754,2501,27648,2.891
+once_compact_rvv,python3 -B fixed8_compact_model.py --case once --kernel rvv,14427408,3769287,2501,27648,2.938
+once_compact_vdot8,python3 -B fixed8_compact_model.py --case once --kernel overlap,14427920,5239395,2501,27648,3.265
+once_input_tile,python3 -B fixed8_proposal.py --compact --once tile,15145424,4614424,2501,27648,2.437
+once_input512_tile,python3 -B fixed8_proposal.py --compact512 --once tile,15145488,4707736,2501,27648,2.609
+once_compact_rvv512,python3 -B fixed8_compact_model.py --case once --kernel rvv512,14427472,3955911,2501,27648,2.638
+once_compact_overlap512,python3 -B fixed8_compact_model.py --case once --kernel overlap512,14427984,5426019,2501,27648,3.011
+once_compact_portable,python3 -B fixed8_compact_model.py --case once --kernel portable,14427792,4863078,2501,27648,3.234
+compact_story_portable_bos5,python3 -B fixed8_compact_model.py --case bos5 --kernel portable,14427792,13213507,9038 2501 263 931 29892,69120,7.563
+compact_story_rvvbias_bos5,python3 -B fixed8_compact_model.py --case bos5 --kernel rvvbias,14427472,10712717,9038 2501 263 931 29892,69120,7.5
+compact_story_rvv_bos5,python3 -B fixed8_compact_model.py --case bos5 --kernel rvv,14427408,10479022,9038 2501 263 931 29892,69120,8.046
+once_rvv512_tile,python3 -B fixed8_proposal.py --rvv512 --once tile,15144464,3370861,2501,27648,3.109
+once_rvvbias512_tile,python3 -B fixed8_proposal.py --rvvbias512 --once tile,15144592,3416977,2501,27648,3.031
+once_bias512_tile,python3 -B fixed8_proposal.py --bias512 --once tile,15145552,4753852,2501,27648,3.453

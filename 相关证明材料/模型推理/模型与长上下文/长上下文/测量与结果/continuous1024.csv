@@ -1,0 +1,2 @@
+label,isa,head,context,ram,bytes,ok,bad,address,request,marker,sp,cache,kv_address,prompt,generated,token_ids,instructions,first,continuation,stack,seconds,peak_kib,cache_checked,source,doc,restored_positions
+live-outer4-indexed-1024-kv8,outer4,indexed,1024,131723968,118781952,0x0000000080000020,0x0000000080000024,0x0000000087148ac0,40704,0x0000000080000028,0x0000000087d9f2c0,q8,0x0000000087168300,1023,2,392 685,25924696227,25882014791,42681436,928,23738.905,236072,12533760,992,0,0

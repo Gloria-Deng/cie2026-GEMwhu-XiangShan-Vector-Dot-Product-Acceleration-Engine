@@ -1,0 +1,6 @@
+reference,mode,lower_pct,upper_pct,gain_pct,faster,fewer_rejections,max_saving,max_penalty,omit_one_low,omit_one_high
+serial,softpairs,0.26816,1.26358,0.814,25,,6327153,11185019,0.75001,1.00044
+serial,teacher,0.73953,1.36182,1.05974,28,,6327163,2510912,1.00375,1.13014
+serial,compact,0.51224,1.05904,0.77836,26,,6328718,1843620,0.71318,0.83005
+softpairs,teacher,0.00747,0.56806,0.24574,13,5,8674107,981585,0.1297,0.26778
+compact,teacher,0.07955,0.47989,0.28139,24,0,3924422,2150392,0.23442,0.3213

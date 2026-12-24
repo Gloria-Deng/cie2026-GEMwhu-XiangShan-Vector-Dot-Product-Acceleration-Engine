@@ -1,0 +1,71 @@
+// See LICENSE for license details.
+package vdot
+
+import chisel3._
+import chisel3.util._
+
+class VDotAccUnit(earlyPairSum: Boolean = false, carrySaveReduction: Boolean = false) extends Module {
+  val io = IO(new Bundle {
+    val fire = Input(Bool())
+    val vs1 = Input(UInt(128.W))
+    val vs2 = Input(UInt(128.W))
+    val oldVd = Input(UInt(32.W))
+    val accumulate = Input(Bool())
+    val useUpper = Input(Bool())
+    val vd = Output(UInt(128.W))
+  })
+
+  private val a = io.vs1.asTypeOf(Vec(16, SInt(8.W)))
+  private val b = io.vs2.asTypeOf(Vec(16, SInt(8.W)))
+  private val products = VecInit(Seq.tabulate(16) { index =>
+    val enabledA = if (index < 8) a(index) else Mux(io.useUpper, a(index), 0.S(8.W))
+    enabledA * b(index)
+  })
+
+  private def sumPairs(values: Seq[SInt]): Vec[SInt] =
+    VecInit(values.grouped(2).map(pair => pair(0) +& pair(1)).toSeq)
+
+  private val pairs = if (earlyPairSum) {
+    RegEnable(sumPairs(products.toSeq), io.fire)
+  } else {
+    val productS1 = RegEnable(products, io.fire)
+    sumPairs(productS1.toSeq)
+  }
+  private val addend = Mux(io.accumulate, io.oldVd, 0.U)
+  
+  
+  private val initialAddend = if (carrySaveReduction) addend - (1 << 19).U else addend
+  private val addendS1 = RegEnable(initialAddend, io.fire)
+  private val validS1 = RegNext(io.fire, false.B)
+
+  
+  private def reduceBank(bank: Seq[SInt]): UInt = {
+    val low = bank(0) +& bank(1)
+    val high = bank(2) +& bank(3)
+    (low +& high).pad(32).asUInt
+  }
+
+  private def compress(a: UInt, b: UInt, c: UInt): Seq[UInt] = {
+    val carry = (a & b) | (a & c) | (b & c)
+    Seq(a ^ b ^ c, Cat(carry(carry.getWidth - 2, 0), 0.U(1.W)))
+  }
+
+  private def reduceCarries(values: Seq[UInt]): Seq[UInt] =
+    if (values.length <= 2) values
+    else reduceCarries(values.grouped(3).flatMap {
+      case Seq(a, b, c) => compress(a, b, c)
+      case rest => rest
+    }.toSeq)
+
+  private val sums = if (carrySaveReduction) {
+    val biasedPairs = pairs.toSeq.map(pair => (pair.asUInt ^ (1 << 16).U).pad(20))
+    reduceCarries(biasedPairs).map(_.pad(32))
+  } else {
+    Seq(reduceBank(pairs.toSeq.take(4)), reduceBank(pairs.toSeq.drop(4)))
+  }
+
+  
+  private val compressed = compress(sums(0), sums(1), addendS1)
+  private val result = RegEnable(compressed(0) + compressed(1), validS1)
+  io.vd := Cat(0.U(96.W), result)
+}

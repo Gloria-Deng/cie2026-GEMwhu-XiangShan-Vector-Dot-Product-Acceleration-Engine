@@ -1,0 +1,13 @@
+prompt,kind,method,request,first,total
+3,allstripe,triangle,6,6660522,22931026
+3,allstripe,batch,6,6660522,22931026
+33,allstripe,triangle,6,74711356,95469659
+33,allstripe,batch,6,74711356,95469659
+64,allstripe,triangle,6,173315244,198710939
+64,allstripe,batch,6,173315244,198710939
+3,short,triangle,6,6731497,23362641
+3,short,batch,6,6530827,23161971
+33,short,triangle,6,74779245,95898355
+33,short,batch,6,74915141,96034251
+64,short,triangle,6,173391751,199148425
+64,short,batch,6,173202031,198958705

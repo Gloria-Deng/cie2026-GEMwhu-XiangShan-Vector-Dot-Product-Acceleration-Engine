@@ -1,0 +1,5 @@
+arch,split,articles,positions,ranked,min_slack,seconds,peak_kib
+gpt2-u6,confirm,16,1024,26624,2.16955566,312.565,271476
+gpt2-u5,confirm,16,1024,26624,2.84584808,305.552,271476
+gpt2-axis-u5,confirm,16,1024,26624,2.43586731,339.204,271476
+gpt2-u4,confirm,16,1024,26624,4.11631012,356.032,271476

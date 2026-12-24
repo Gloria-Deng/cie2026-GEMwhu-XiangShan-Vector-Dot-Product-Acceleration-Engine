@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+portable=$(cd "$(dirname "$0")" && pwd)
+runtime="$HOME/gemwhu-qkv-batch-20261125/runtime"
+exec "$runtime/ld-linux-x86-64.so.2" --library-path "$runtime" "$portable/emu" "$@"

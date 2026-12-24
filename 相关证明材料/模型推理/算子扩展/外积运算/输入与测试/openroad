@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root=$(cd -- "$(dirname -- "$0")" && pwd)
+if [[ -s "$root/tcl8.6/init.tcl" ]]; then export TCL_LIBRARY="$root/tcl8.6"; fi
+exec "$root/runtime/ld-linux-x86-64.so.2" --library-path "$root/runtime" "$root/openroad.elf" "$@"

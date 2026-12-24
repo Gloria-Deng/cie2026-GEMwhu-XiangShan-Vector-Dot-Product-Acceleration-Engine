@@ -1,0 +1,9 @@
+task,seconds,peak_kib
+q8-source,85.10,201700
+fixed,16.00,60940
+qkv,16.67,176748
+model,37.49,201628
+recovered,1.19,52948
+scores,6.35,25548
+layers,0.08,15056
+head,137.66,64452

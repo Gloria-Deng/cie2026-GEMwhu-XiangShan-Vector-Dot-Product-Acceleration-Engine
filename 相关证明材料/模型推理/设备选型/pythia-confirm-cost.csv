@@ -1,0 +1,6 @@
+arch,split,articles,positions,ranked,min_slack,seconds,peak_kib
+pythia-u6,confirm,16,1024,26624,3.29626465,248.378,271476
+pythia-u5,confirm,16,1024,26624,2.89355469,319.773,271476
+pythia-axis-u6,confirm,16,1024,26624,2.4597168,260.095,271476
+pythia-u4,confirm,16,1024,26624,3.58700562,332.269,271476
+pythia-axis-u4,confirm,16,1024,26624,1.59579468,331.359,271476

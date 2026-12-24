@@ -1,0 +1,5 @@
+name,image,ok_pc,bad_pc,cache,method,context,batch,generate
+attention_32_k8_vector_aux,attention_32_k8_vector_aux.bin,0x80000190,0x800002bc,k8,dot,32,1,0
+attention_32_kv8_vector_aux,attention_32_kv8_vector_aux.bin,0x80000190,0x8000033c,kv8,dot,32,1,0
+attention_64_k8_vector_aux,attention_64_k8_vector_aux.bin,0x80000190,0x800002bc,k8,dot,64,1,0
+attention_64_kv8_vector_aux,attention_64_kv8_vector_aux.bin,0x80000190,0x8000033c,kv8,dot,64,1,0

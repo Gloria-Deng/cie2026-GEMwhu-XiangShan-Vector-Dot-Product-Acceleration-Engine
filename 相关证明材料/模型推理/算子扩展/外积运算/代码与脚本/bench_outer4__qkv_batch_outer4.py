@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Build matched Q8_0 bare-metal projections for NEMU and Kunminghu V2."""
+
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import csv
+import os
+from pathlib import Path
+import re
+import struct
+import sys
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parent))
+from bench import BAREMETAL, FLAGS, command, load_experiment, tool, write_scale_table
+
+METHODS = {
+    "rvv_pack": 0, "rvv_ready": 1, "dot16": 2, "outer4_ready": 3,
+    "outer4_pack": 4, "rvv_first": 5, "outer4_first": 6, "outer4_ggml": 7,
+}
+
+
+def workload(args):
+    import numpy as np
+
+    weights, inputs, _, original, metadata = load_experiment(args.model)
+    rows, columns = 864, 288
+    if args.workload == "ffn":
+        sys.modules.pop("bench")
+        sys.path.insert(0, str(ROOT.parent.parent / "transformer_layer" / "sequence"))
+        from reference import Model, Reference, Q8, quantize, rms_norm
+
+        model = Model(args.model)
+        layer = model.layers[0]
+        state = Reference(model, "f32", layers=1)
+        token_ids = [int(token) for token in re.search(r"(?m)^token_ids=(.*)$", metadata)[1].split(",")]
+        blocks = model.dim // 32
+        rows, columns = model.hidden, model.dim
+        weights = list(struct.iter_unpack("<H32b", layer["ffn_gate"].tobytes()))
+        inputs = []
+        for token in token_ids:
+            traced, _ = state.step(token)
+            attended = traced[model.dim * 3:model.dim * 4]
+            from reference import projection, dequantize
+            residual = dequantize(model.embedding[token], Q8) + projection(
+                layer["attn_output"], quantize(attended, Q8))
+            ffn_input = quantize(rms_norm(residual, layer["ffn_norm"], model.epsilon), Q8)
+            inputs.extend(struct.iter_unpack("<H32b", ffn_input.tobytes()))
+        assert len(inputs) == 16 * blocks
+        metadata = f"tensor=blk.0.ffn_gate.weight\ntoken_ids={','.join(map(str, token_ids))}\n"
+    else:
+        weights = [(scale, *values) for scale, values in weights]
+        inputs = [(scale, *values) for scale, values in inputs]
+        if args.workload == "tail":
+            rows, columns = 19, 65
+            blocks = (columns + 31) // 32
+
+            def crop(source, count):
+                output = []
+                for row in range(count):
+                    output.extend(source[row * 9:row * 9 + blocks - 1])
+                    last = source[row * 9 + blocks - 1]
+                    count_k = columns % 32
+                    output.append((*last[:count_k + 1], *([0] * (32 - count_k))))
+                return output
+
+            weights, inputs = crop(weights, rows), crop(inputs, 16)
+            metadata += "tail=take 19 QKV rows and 65 input columns; zero-fill the last Q8_0 block\n"
+
+    blocks = (columns + 31) // 32
+
+    def split(source, count):
+        values = np.asarray([entry[1:] for entry in source], dtype=np.int8).reshape(count, blocks, 32)
+        scales = np.asarray([entry[0] for entry in source], dtype="<u2").view("<f2")
+        return values, scales.astype(np.float32).reshape(count, blocks)
+
+    w, ws = split(weights, rows)
+    x, xs = split(inputs, 16)
+    dots = np.einsum("tbi,rbi->trb", x, w, dtype=np.int32)
+    result = np.zeros((16, rows), dtype=np.float32)
+    for block in range(blocks):
+        result += dots[:, :, block].astype(np.float32) * (xs[:, block, None] * ws[None, :, block])
+    expected = result.view(np.uint32).ravel()
+    if args.workload == "qkv" and not np.array_equal(expected, original):
+        raise ValueError("QKV results differ from the existing independent calculation")
+    return rows, columns, weights, inputs, expected, metadata
+
+
+def write_workload(path, rows, blocks, weights, inputs, expected):
+    with path.open("w", encoding="ascii") as out:
+        print('#include "qkv_scale_table.inc"', file=out)
+        for name, data in (("weights", weights), ("inputs", inputs)):
+            print(f"static const qkv_q8_block {name}[] __attribute__((aligned(64))) = {{", file=out)
+            for scale, *values in data:
+                print(f"  {{{scale:#06x}, {{{', '.join(map(str, values))}}}}},", file=out)
+            print("};", file=out)
+        print("static const uint32_t expected[] = {", file=out)
+        for i in range(0, len(expected), 8):
+            print("  " + ", ".join(f"0x{value:08x}u" for value in expected[i:i + 8]) + ",", file=out)
+        print("};", file=out)
+        for width, stride, typename, name, methods in (
+            (8, 1, "qkv_rvv_block", "rvv_weights", "METHOD == 0 || METHOD == 1"),
+            (4, 4, "q8_outer4_block", "outer4_weights", "METHOD == 3 || METHOD == 4"),
+        ):
+            print(f"#if {methods}\nstatic const {typename} {name}[] __attribute__((aligned(64))) = {{", file=out)
+            for start in range(0, rows, width):
+                for block in range(blocks):
+                    tile = [weights[row * blocks + block] if row < rows else (0,) * 33
+                            for row in range(start, start + width)]
+                    print("  {.weights = {", file=out)
+                    for k in range(0, 32, stride):
+                        chunks = [entry[k + 1:k + stride + 1] for entry in tile]
+                        if stride == 1:
+                            values = ", ".join(str(chunk[0]) for chunk in chunks)
+                        else:
+                            values = ", ".join("{" + ", ".join(map(str, chunk)) + "}" for chunk in chunks)
+                        print(f"    {{{values}}},", file=out)
+                    scales = [struct.unpack("<e", struct.pack("<H", entry[0]))[0] for entry in tile]
+                    print("  }, .scales = {" + ", ".join(f"{x.hex()}f" for x in scales) + "}},", file=out)
+            print("};\n#endif", file=out)
+
+
+def build(args):
+    args.out.mkdir(parents=True, exist_ok=True)
+    rows, columns, weights, inputs, expected, metadata = workload(args)
+    blocks = (columns + 31) // 32
+    (args.out / "inputs_source.txt").write_text(metadata + f"shape={rows}x{columns}\n", encoding="utf-8")
+    write_workload(args.out / "workload.h", rows, blocks, weights, inputs, expected)
+    write_scale_table(args.out / "qkv_scale_table.inc")
+    gcc, objcopy, nm = (tool(args.prefix, name) for name in ("gcc", "objcopy", "nm"))
+    flags = [*FLAGS, "-ffp-contract=off", "-ffunction-sections", "-fdata-sections",
+             f"-DQKV_CONFIG_ROWS={rows}", f"-DQKV_CONFIG_BLOCKS={blocks}"]
+    if args.functional:
+        flags += ["-DFUNCTIONAL_ONLY"]
+    if args.standard:
+        flags += ["-DQ8_OUTER4_STANDARD"]
+    if args.repeat:
+        flags += ["-DMEASURE_REPEAT"]
+
+    objects = []
+    for source in (ROOT.parent / "qkv.c", ROOT / "q8_outer4.c"):
+        obj = args.out / source.with_suffix(".o").name
+        command([gcc, *flags, "-Wall", "-Wextra", "-c", source, "-o", obj])
+        objects.append(obj)
+
+    def image(case):
+        method, batch = case
+        name = f"{method}_{batch:02}"
+        elf = args.out / f"{name}.elf"
+        binary = elf.with_suffix(".bin")
+        command([gcc, *flags, "-Wl,--gc-sections", "-DENABLE_FP", f"-DMETHOD={METHODS[method]}",
+                 f"-DBATCH={batch}", "-I", args.out, "-T", BAREMETAL / "link_landing.ld",
+                 "-o", elf, BAREMETAL / "start.S", ROOT / "measure_outer4.c", *objects, "-lgcc"])
+        command([objcopy, "-O", "binary", elf, binary])
+        symbols = command([nm, "-n", elf])
+        pcs = [hex(int(re.search(rf"^([0-9a-f]+) T {label}_TRAP$", symbols, re.M)[1], 16))
+               for label in ("OK", "BAD")]
+        return name, method, batch, binary.name, *pcs, rows, columns, int(args.repeat)
+
+    cases = [(method, batch) for method in args.methods
+             for batch in ((0,) if method.endswith("_pack") else args.sizes)]
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        records = list(pool.map(image, cases))
+    with (args.out / "programs.csv").open("w", encoding="ascii", newline="") as out:
+        writer = csv.writer(out, lineterminator="\n")
+        writer.writerow(("name", "method", "tokens", "image", "ok_pc", "bad_pc", "rows", "columns", "repeat"))
+        writer.writerows(records)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--model", type=Path, required=True)
+    parser.add_argument("--prefix", default="riscv-none-elf-")
+    parser.add_argument("--workload", choices=("qkv", "ffn", "tail"), default="qkv")
+    parser.add_argument("--methods", nargs="+", choices=METHODS, default=list(METHODS))
+    parser.add_argument("--sizes", nargs="+", type=int, choices=range(1, 17), default=list(range(1, 17)))
+    parser.add_argument("--jobs", type=int, default=int(os.environ.get("SLURM_CPUS_PER_TASK", 4)))
+    parser.add_argument("--functional", action="store_true")
+    parser.add_argument("--standard", action="store_true")
+    parser.add_argument("--repeat", action="store_true")
+    build(parser.parse_args())

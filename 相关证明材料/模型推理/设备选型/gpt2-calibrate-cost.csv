@@ -1,0 +1,5 @@
+arch,split,articles,positions,ranked,min_slack,seconds,peak_kib
+gpt2-u6,calibrate,16,1024,26624,2.43770599,338.862,220624
+gpt2-u5,calibrate,16,1024,26624,3.21215057,452.09,220624
+gpt2-axis-u5,calibrate,16,1024,26624,2.82022095,363.08,220624
+gpt2-u4,calibrate,16,1024,26624,4.6903801,383.167,220624

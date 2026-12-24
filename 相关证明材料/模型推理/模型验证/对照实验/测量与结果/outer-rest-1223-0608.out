@@ -1,0 +1,28 @@
+已通过并保留 17 项
+once79-competition 用时 7.343 秒
+once127-wide 用时 3.469 秒
+once127-competition 用时 3.657 秒
+deploy-story 用时 30.906 秒
+page 用时 3.719 秒
+images-original-input 用时 3.84 秒，峰值 76052 KiB
+images-original-proposal 用时 16.43 秒，峰值 75864 KiB
+images-block32-input 用时 4.06 秒，峰值 75948 KiB
+images-block32-proposal 用时 17.41 秒，峰值 76156 KiB
+images-compact-input 用时 3.72 秒，峰值 75800 KiB
+images-compact-proposal 用时 17.85 秒，峰值 75772 KiB
+images-compact512-input 用时 3.71 秒，峰值 75780 KiB
+images-compact512-proposal 用时 14.96 秒，峰值 75800 KiB
+images-rvv512-input 用时 2.93 秒，峰值 75884 KiB
+images-rvv512-proposal 用时 12.68 秒，峰值 75792 KiB
+images-bias512-input 用时 3.68 秒，峰值 75956 KiB
+images-bias512-proposal 用时 18.76 秒，峰值 75976 KiB
+images-rvvbias512-input 用时 3.68 秒，峰值 75824 KiB
+images-rvvbias512-proposal 用时 14.86 秒，峰值 75468 KiB
+images 用时 1.937 秒
+21 组带权重程序复核通过
+compare-once 用时 23.91 秒，峰值 77740 KiB
+retired-once 用时 2.90 秒，峰值 37680 KiB
+scale-instructions 用时 42.18 秒，峰值 75892 KiB
+chosen 用时 171.141 秒
+推荐命令 29 条，输出 86 个，有效 KV 1907712 B
+独立使用全部完成 660.878

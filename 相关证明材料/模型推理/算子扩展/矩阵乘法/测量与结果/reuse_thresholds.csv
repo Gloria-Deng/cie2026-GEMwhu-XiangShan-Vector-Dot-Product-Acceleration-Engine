@@ -1,0 +1,13 @@
+M,N,K,method,estimated_gain_per_call,gain_lower,estimated_first_win,conservative_first_win_estimate,first_tested_strict_win
+3,5,13,vdot_unroll4,160.0,153.0,5,6,
+3,5,13,vdotacc_1x4,304.0,297.0,2,2,2
+3,5,13,vdotacc_4x1,296.0,289.0,2,2,2
+16,16,16,vdot_unroll4,-724.0,-731.0,,,
+16,16,16,vdotacc_1x4,644.0,637.0,2,2,2
+16,16,16,vdotacc_4x1,648.0,641.0,2,2,2
+32,32,32,vdot_unroll4,-2012.0,-2019.0,,,
+32,32,32,vdotacc_1x4,8628.0,8621.0,1,1,1
+32,32,32,vdotacc_4x1,8624.0,8617.0,1,1,1
+7,23,37,vdot_unroll4,432.0,425.0,5,5,
+7,23,37,vdotacc_1x4,2784.0,2777.0,1,1,1
+7,23,37,vdotacc_4x1,2800.0,2793.0,1,1,1

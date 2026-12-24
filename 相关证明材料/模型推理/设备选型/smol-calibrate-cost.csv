@@ -1,0 +1,6 @@
+arch,split,articles,positions,ranked,min_slack,seconds,peak_kib
+smol-u6,calibrate,16,1024,26624,4.63882828,581.619,179388
+smol-u5,calibrate,16,1024,26624,2.63970947,271.473,179648
+smol-short-u5,calibrate,16,1024,26624,5.05519104,298.026,179648
+smol-wide-u6,calibrate,16,1024,26624,1.92087364,327.588,184168
+smol-u4,calibrate,16,1024,26624,4.12521935,341.834,184168

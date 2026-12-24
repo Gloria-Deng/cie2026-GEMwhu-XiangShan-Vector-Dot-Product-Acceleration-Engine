@@ -1,0 +1,3 @@
+kind,limit,folder,image,extensions,gguf,quality,context,slots,ram,image_bytes,naive
+serial4,1,requests-1-ellipsoid,f32_dot.bin,outer4,16879296,0.002906,128,347,16563664,16559556,16729552
+shared4,4,requests-4-ellipsoid,f32_dot.bin,outer4,16879296,0.002906,128,347,16564112,16560004,16730000

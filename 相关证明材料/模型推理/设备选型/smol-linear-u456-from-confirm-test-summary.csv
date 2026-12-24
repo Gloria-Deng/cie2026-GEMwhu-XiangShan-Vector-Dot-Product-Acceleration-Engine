@@ -1,0 +1,2 @@
+model,split,changed,cases,old,new,saved_pp,low_pp,high_pp,better,worse,seconds,fitted_on
+smol,test,smol-u6 smol-u5 smol-short-u5 smol-wide-u6 smol-u4,15,60.52095,60.04482,0.47613,0.44134,0.50906,15,0,6.512,confirm

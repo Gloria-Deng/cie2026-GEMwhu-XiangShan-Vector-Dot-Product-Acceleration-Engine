@@ -1,0 +1,75 @@
+#include "ggml_blocks.h"
+#include "inputs.h"
+
+static float output[Q4_ROWS];
+
+__attribute__((noinline, used, aligned(4))) void BAD(void)
+{
+    __asm__ volatile("li a0, 1\n\t.balign 4\n\t.global BAD_TRAP\nBAD_TRAP:\n\t.word 0x0000006b" ::: "a0");
+    __builtin_unreachable();
+}
+
+__attribute__((noinline, used, aligned(4))) static void OK(void)
+{
+    __asm__ volatile("li a0, 0\n\t.balign 4\n\t.global OK_TRAP\nOK_TRAP:\n\t.word 0x0000006b" ::: "a0");
+    __builtin_unreachable();
+}
+
+#ifndef FUNCTIONAL_ONLY
+static uint64_t cycles(void)
+{
+    uint64_t value;
+    __asm__ volatile("fence rw,rw\n\trdcycle %0\n\tfence rw,rw" : "=r"(value) :: "memory");
+    return value;
+}
+
+static void uart_byte(char value)
+{
+    volatile uint8_t *const uart = (volatile uint8_t *)0x40600000;
+    while (uart[8] & 8) {
+    }
+    uart[4] = value;
+}
+
+static void report(uint64_t elapsed)
+{
+    for (const char *p = "Q4_CYCLES="; *p; ++p) {
+        uart_byte(*p);
+    }
+    char digits[20];
+    size_t count = 0;
+    do {
+        digits[count++] = '0' + elapsed % 10;
+        elapsed /= 10;
+    } while (elapsed);
+    while (count) {
+        uart_byte(digits[--count]);
+    }
+    uart_byte('\n');
+    __asm__ volatile("fence iorw,iorw" ::: "memory");
+}
+#endif
+
+void run(void)
+{
+#ifndef FUNCTIONAL_ONLY
+    uint64_t start = cycles();
+#endif
+    for (size_t row = 0; row < Q4_ROWS; ++row) {
+        ggml_vec_dot_q4_0_q8_0(
+            Q4_COLUMNS, &output[row], 0, weights + row * (Q4_COLUMNS / 32), 0, input, 0, 1);
+    }
+#ifndef FUNCTIONAL_ONLY
+    uint64_t elapsed = cycles() - start;
+#endif
+    for (size_t row = 0; row < Q4_ROWS; ++row) {
+        union { float value; uint32_t bits; } actual = {.value = output[row]};
+        if (actual.bits != expected[row]) {
+            BAD();
+        }
+    }
+#ifndef FUNCTIONAL_ONLY
+    report(elapsed);
+#endif
+    OK();
+}

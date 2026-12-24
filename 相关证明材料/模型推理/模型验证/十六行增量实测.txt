@@ -1,0 +1,34 @@
+2026-12-18T18:33:33+08:00
+选用 live-pair48-indexed-256-v21f384cache.bin  内存 120,034,816 B  文件 107,548,544 B  缓存 256 位置 fp32  实测 57,869,876 条指令
+指令参考同一提示的 6 个输入和 4 个输出
+live-pair48-indexed-32-v21f384cache 缓存少 160 个位置
+live-pair48-indexed-512-v21f384cache 内存超出 11318720 B
+live-pair48-indexed-96-v21f384cache 缓存少 96 个位置
+
+选用 live-pair48-indexed-2048-kv8-v21f384cache.bin  内存 133,824,384 B  文件 108,015,360 B  缓存 2048 位置 q8  实测 59,962,755 条指令
+指令参考同一提示的 6 个输入和 4 个输出
+live-pair48-indexed-1024-kv8-v21f384cache 缓存少 1024 个位置
+
+RV64 已载入 live-pair48-indexed-96-v21f384cache 目标内存 112656832 B 可用位置 96
+Once the first two years of life are over
+输出词号 260 808 827 929 282 1029 359 690 首词精算行 244
+输入位置 2 复用 0 首词指令 12051516 总指令 72324460
+Once the first two years of life are over
+输出词号 260 808 827 929 282 1029 359 690 首词精算行 244
+输入位置 2 复用 2 首词指令 1378094 总指令 61651038
+Once upon a time, there was a group of friends who
+输出词号 28 665 436 253 1528 282 2428 617 首词精算行 84
+输入位置 5 复用 2 首词指令 18786086 总指令 76060902
+
+RV64 已载入 live-pair48-indexed-96-v19f384cache 目标内存 112656896 B 可用位置 96
+Once the first two years of life are over
+输出词号 260 808 827 929 282 1029 359 690 首词精算行 244
+输入位置 2 复用 0 首词指令 12116011 总指令 72840420
+Once the first two years of life are over
+输出词号 260 808 827 929 282 1029 359 690 首词精算行 244
+输入位置 2 复用 2 首词指令 1442589 总指令 62166998
+Once upon a time, there was a group of friends who
+输出词号 28 665 436 253 1528 282 2428 617 首词精算行 84
+输入位置 5 复用 2 首词指令 18850581 总指令 76576862
+
+2026-12-18T18:36:55+08:00

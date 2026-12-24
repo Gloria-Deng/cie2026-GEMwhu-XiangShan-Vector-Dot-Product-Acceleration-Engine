@@ -1,0 +1,48 @@
+175 份裸机程序 0 项指令类型有变化
+Counter()
+Linux RVV 需要的定制扩展 无
+
+故事 Once upon a time,
+stories-rvv  bos5  输出 9038 2501 263 931 29892，69,120 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 16 4 4 4 4，NEMU 17,662,027 条
+bos5 stories-rvv 首词写回 3514914 词号 9038 整段 17662027
+故事 Once upon a time,
+stories-vdot8  bos5  输出 9038 2501 263 931 29892，69,120 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 16 4 4 4 4，NEMU 25,401,803 条
+bos5 stories-vdot8 首词写回 5063481 词号 9038 整段 25401803
+故事 Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she
+stories-rvv  opening14  输出 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183，400,896 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 8 16 32 552 684 536 52 16 916 184 68 24 8 60 8 84，NEMU 98,796,055 条
+opening14 stories-rvv 首词写回 43745774 词号 29889 整段 98796055
+故事 Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she
+stories-vdot8  opening14  输出 29889 2296 18012 304 1708 5377 297 278 6575 845 457 29889 3118 2462 29892 1183，400,896 B 有效 KV 与完整遍历相同，末词分数与 32,000 行重算一致，精算行数 8 16 32 552 684 536 52 16 916 184 68 24 8 60 8 84，NEMU 142,399,944 条
+opening14 stories-vdot8 首词写回 62913695 词号 29889 整段 142399944
+
+python -B -X utf8 19/planner.py greedy --case opening14 --isa rvv --ram 14511120 --objective total --measured-heads
+首选 select_rvv 14511120 B 首词 43745774 条，整段 98796055 条 NEMU 指令 fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 rvv
+
+python -B -X utf8 19/planner.py greedy --case opening14 --isa dot8 --ram 14512016 --objective total --measured-heads
+首选 select_rvv 14511120 B 首词 43745774 条，整段 98796055 条 NEMU 指令 fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 rvv
+备选 select_vdot8 14512016 B 首词 62913695 条，整段 142399944 条 NEMU 指令 fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 vdot8
+
+python -B -X utf8 19/planner.py greedy --case opening14 --isa competition --ram 14020112 --objective total --measured-heads
+首选 route224 14020112 B 首词 12871916 条，整段 32954617 条 NEMU 指令 route224-opening14 f32_dot.bin
+备选 route_rvv 14020112 B 首词 12871922 条，整段 32955757 条 NEMU 指令 route_rvv-opening14 f32_dot.bin
+
+opening14 competition 22000000 total ['route224', 'route_rvv']
+opening14 competition 13471120 total ['sections224', 'ellipsoid']
+opening14 outer4 13471184 total ['vector224', 'ellipsoid']
+opening14 outer4 13471183 total ['ellipsoid', 'radius17']
+opening14 competition 11589264 total ['dict17slim']
+opening14 competition 11589263 total []
+opening14 dot16 22000000 total ['select_rvv', 'x16']
+opening14 rvv 22000000 total ['select_rvv']
+opening14 dot8 22000000 total ['select_rvv', 'select_vdot8']
+opening14 experimental 22000000 total ['route224', 'route_rvv']
+opening14 competition 22000000 first []
+opening14 competition 22000000 first ['route224', 'route_rvv']
+opening14 competition 22000000 total ['select_rvv', 'select_vdot8']
+opening14 competition 22000000 ram ['dict17slim', 'dict17half']
+legal293 rvv 22000000 first ['rvv-legal']
+doc0 competition 22000000 first ['sections224', 'route224']
+doc0 competition 22000000 total ['route224', 'route_rvv']
+doc16492 competition 22000000 first ['route224', 'route_rvv']
+doc16492 competition 22000000 total ['route224', 'route_rvv']
+19 项程序选择与命令行相同，完整分数和采样保留原有计算图。

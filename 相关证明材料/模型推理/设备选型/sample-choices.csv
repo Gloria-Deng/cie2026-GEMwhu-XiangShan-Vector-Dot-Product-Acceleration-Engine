@@ -1,0 +1,11 @@
+profile,scenario,position,capacity,candidates,timed,by_ins,by_cycles,ins_cycles,best_cycles,lost,extra_pct
+story,p95,249,31857632,1,1,dense,dense,4835825,4835825,0,0.0
+story,p95,249,48408160,2,2,single,dense,5983737,4835825,1147912,23.73767
+story,p95,249,52144032,3,3,two,dense,5083949,4835825,248124,5.13095
+story,p95,249,58831280,4,4,late,late,4660871,4660871,0,0.0
+story,typical,1022,52144032,3,1,two,two,3363672,3363672,0,0.0
+story,typical,1022,58831280,4,2,late,late,3272487,3272487,0,0.0
+story,worst,257,31857632,1,1,dense,dense,4835825,4835825,0,0.0
+story,worst,257,48408160,2,1,dense,dense,4835825,4835825,0,0.0
+story,worst,257,52144032,3,1,dense,dense,4835825,4835825,0,0.0
+story,worst,257,58831280,4,2,late,dense,5810717,4835825,974892,20.15979

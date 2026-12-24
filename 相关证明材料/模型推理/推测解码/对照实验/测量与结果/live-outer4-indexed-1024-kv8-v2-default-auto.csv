@@ -1,0 +1,2 @@
+label,isa,head,context,ram,bytes,ok,bad,address,request,marker,sp,build_s,cache,kv_address,pairing,prompt,generated,token_ids,instructions,first,continuation,stack,seconds,peak_kib,proposed,accepted,pairs,quads,widths,cache_checked,case,inputs
+live-outer4-indexed-1024-kv8-v2,outer4,indexed,1024,131941584,118942912,0x0000000080000020,0x0000000080000024,0x00000000871700c0,50432,0x00000000800000ce,0x0000000087dd44d0,14.562,q8,0x000000008719d500,auto,6,4,665 436 253 1528,161150464,94810538,66339926,592,555.692,236064,0,0,0,0,1 1 1,12533760,default,0 6403 1980 253 655 28

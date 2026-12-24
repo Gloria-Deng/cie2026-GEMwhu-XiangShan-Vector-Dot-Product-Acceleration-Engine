@@ -1,0 +1,1594 @@
+python -S -B -X utf8 19/export.py
+
+python -S -B -X utf8 19/check_deploy.py
+opening14 competition 22000000 total ['route224', 'route_rvv']
+opening14 competition 13471120 total ['sections224', 'ellipsoid']
+opening14 outer4 13471184 total ['vector224', 'ellipsoid']
+opening14 outer4 13471183 total ['ellipsoid', 'radius17']
+opening14 competition 11589264 total ['dict17slim']
+opening14 competition 11589263 total []
+opening14 dot16 22000000 total ['compact_story_rvvbias', 'compact_story_portable']
+opening14 rvv 22000000 total ['compact_story_portable', 'affine_rvv']
+opening14 dot8 22000000 total ['compact_story_rvvbias', 'compact_story_portable']
+opening14 experimental 22000000 total ['route224', 'route_rvv']
+opening14 rvv 14532000 first ['compact_story_portable', 'tile_rvv']
+opening14 rvv128 14532000 first ['compact_story_rvvbias', 'compact_story_portable']
+opening14 dot8-zvfhmin 14427920 first ['compact_story_rvv', 'compact_story_rvvbias']
+opening14 rvv 14532000 total ['compact_story_portable', 'affine_rvv']
+opening14 rvv128 14532000 total ['compact_story_rvvbias', 'compact_story_portable']
+opening14 dot8-zvfhmin 14427920 total ['compact_story_rvv', 'compact_story_rvvbias']
+opening14 competition 22000000 first []
+opening14 competition 22000000 first ['route224', 'route_rvv']
+opening14 competition 22000000 total ['compact_story_rvv', 'compact_story_rvvbias']
+opening14 competition 22000000 ram ['dict17slim', 'dict17half']
+legal293 rvv 22000000 first ['rvv-legal']
+word1 rvv 11442704 ram ['distinct_rvv']
+word1 dot8 13416784 first ['compact_bias512_vdot8', 'compact_bias_vdot8']
+word1 competition 13627984 first ['route224', 'compact_overlap512_vdot8']
+word1 dot8 13416784 total ['compact_rvvbias_rvv', 'compact_rvvbias512_rvv']
+word1 rvv 13332816 total ['compact_portable_rvv', 'separate_rvv']
+word1 dot8 13333456 first ['compact_bias512_vdot8', 'compact_bias_vdot8']
+word1 rvv-zvfhmin 13332112 total ['compact_rvv', 'compact_rvv512_rvv']
+word1 rvv-zvfhmin 13332112 first ['compact_rvv512_rvv', 'compact_rvv']
+word1 dot8-zvfhmin 13332624 first ['compact_overlap_vdot8', 'compact_rvv512_rvv']
+word1 rvv 13332112 total ['distinct_rvv']
+word1 rvv 13332432 total ['compact_portable_rvv', 'distinct_rvv']
+word1 rvv 13332431 total ['distinct_rvv']
+word1 rvv128 13332176 total ['compact_rvvbias_rvv', 'compact_rvvbias512_rvv']
+word1 rvv128 13332175 total ['distinct_rvv']
+word1 dot8 13332688 first ['compact_bias512_vdot8', 'compact_bias_vdot8']
+word1 dot8-zvfhmin 13332688 first ['compact_overlap512_vdot8', 'compact_bias512_vdot8']
+word1 rvv128 13332176 first ['compact_rvvbias512_rvv', 'compact_rvvbias_rvv']
+word1 rvv 13332432 first ['compact_portable_rvv', 'distinct_rvv']
+once rvv 14530000 first ['once_group_rvv', 'once_block32_rvv']
+once dot8 14540000 first ['once_compact_bias', 'once_block32_vdot8']
+once dot8 14540000 total ['once_compact_rvvbias', 'once_compact_portable']
+once dot8 14511696 first ['once_compact_bias', 'once_group_vdot8']
+once rvv-zvfhmin 14427408 total ['once_compact_rvv']
+once dot8-zvfhmin 14427920 first ['once_compact_vdot8', 'once_compact_rvv512']
+once dot8-zvfhmin 15145424 first ['once_input_tile', 'once_compact_overlap512']
+once rvv128 14427472 total ['once_compact_rvvbias']
+once dot8-zvfhmin 15145488 first ['once_input512_tile', 'once_input_tile']
+once rvv-zvfhmin 14427472 first ['once_compact_rvv512', 'once_compact_rvv']
+once dot8-zvfhmin 14427984 first ['once_compact_overlap512', 'once_compact_vdot8']
+once rvv 14540000 total ['once_compact_portable', 'once_tile_rvv']
+bos5 rvv 14427792 first ['compact_story_portable']
+bos5 rvv128 14532000 first ['compact_story_rvvbias', 'compact_story_portable']
+bos5 rvv-zvfhmin 14427408 first ['compact_story_rvv']
+once rvv-zvfhmin 15144463 total []
+once rvv-zvfhmin 15144463 first []
+once rvv-zvfhmin 15144464 total ['once_rvv512_tile', 'once_rvv512_group']
+once rvv-zvfhmin 15144464 first ['once_rvv512_tile', 'once_rvv512_group']
+once rvv128 15144591 total []
+once rvv128 15144591 first []
+once rvv128 15144592 total ['once_rvvbias512_tile', 'once_rvvbias512_group']
+once rvv128 15144592 first ['once_rvvbias512_tile', 'once_rvvbias512_group']
+once dot8 15145551 total ['once_rvvbias512_tile', 'once_rvvbias512_group']
+once dot8 15145551 first ['once_rvvbias512_tile', 'once_rvvbias512_group']
+once dot8 15145552 total ['once_rvvbias512_tile', 'once_rvvbias512_group']
+once dot8 15145552 first ['once_bias512_tile', 'once_bias512_group']
+once dot8-zvfhmin 15145423 total ['once_rvv512_tile', 'once_rvvbias512_tile']
+once dot8-zvfhmin 15145424 total ['once_rvv512_tile', 'once_rvvbias512_tile']
+once dot8 15231312 total ['once_rvvbias512_tile', 'once_rvvbias512_group']
+once dot8 15231312 first ['once_bias512_tile', 'once_bias512_group']
+doc0 competition 22000000 first ['sections224', 'route224']
+doc0 competition 22000000 total ['route224', 'route_rvv']
+doc16492 competition 22000000 first ['route224', 'route_rvv']
+doc16492 competition 22000000 total ['route224', 'route_rvv']
+74 项程序选择与命令行相同，完整分数和采样保留原有计算图。
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv-zvfhmin --ram 14427472 --context 79 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_compact_rvv512 14427472 B 8762375 整核周期，NEMU 3955911 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv512
+备选 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+排除 once_group_vdot8 ram 超出 84224 B，缺少 dot8
+排除 once_tile_vdot8 ram 超出 100736 B，缺少 dot8
+排除 once_group_rvv ram 超出 83712 B
+排除 once_tile_rvv ram 超出 99904 B
+排除 once_block32_vdot8 ram 超出 102976 B，缺少 dot8
+排除 once_block32_rvv ram 超出 101632 B
+排除 once_compact_vdot8 ram 超出 448 B，缺少 dot8
+排除 once_compact_portable ram 超出 320 B
+排除 once_compact_bias ram 超出 512 B，缺少 dot8
+排除 once_compact_overlap512 ram 超出 512 B，缺少 dot8
+排除 once_original_group ram 超出 801600 B，缺少 dot8
+排除 once_original_tile ram 超出 801600 B，缺少 dot8
+排除 once_block_group ram 超出 803840 B，缺少 dot8
+排除 once_block_tile ram 超出 803840 B，缺少 dot8
+排除 once_input_group ram 超出 717952 B，缺少 dot8
+排除 once_input_tile ram 超出 717952 B，缺少 dot8
+排除 once_input512_group ram 超出 718016 B，缺少 dot8
+排除 once_input512_tile ram 超出 718016 B，缺少 dot8
+排除 once_rvv512_group ram 超出 716992 B
+排除 once_rvv512_tile ram 超出 716992 B
+排除 once_bias512_group ram 超出 718080 B，缺少 dot8
+排除 once_bias512_tile ram 超出 718080 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 717120 B
+排除 once_rvvbias512_tile ram 超出 717120 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8-zvfhmin --ram 14427984 --context 79 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_compact_overlap512 14427984 B 5046233 整核周期，NEMU 5426019 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap512
+备选 once_compact_vdot8 14427920 B 5280611 整核周期，NEMU 5239395 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap
+可行 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+可行 once_compact_rvv512 14427472 B 8762375 整核周期，NEMU 3955911 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv512
+可行 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_group_vdot8 ram 超出 83712 B
+排除 once_tile_vdot8 ram 超出 100224 B
+排除 once_group_rvv ram 超出 83200 B
+排除 once_tile_rvv ram 超出 99392 B
+排除 once_block32_vdot8 ram 超出 102464 B
+排除 once_block32_rvv ram 超出 101120 B
+排除 once_original_group ram 超出 801088 B
+排除 once_original_tile ram 超出 801088 B
+排除 once_block_group ram 超出 803328 B
+排除 once_block_tile ram 超出 803328 B
+排除 once_input_group ram 超出 717440 B
+排除 once_input_tile ram 超出 717440 B
+排除 once_input512_group ram 超出 717504 B
+排除 once_input512_tile ram 超出 717504 B
+排除 once_rvv512_group ram 超出 716480 B
+排除 once_rvv512_tile ram 超出 716480 B
+排除 once_bias512_group ram 超出 717568 B
+排除 once_bias512_tile ram 超出 717568 B
+排除 once_rvvbias512_group ram 超出 716608 B
+排除 once_rvvbias512_tile ram 超出 716608 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv128 --ram 15144591 --context 127 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+排除 once_group_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_tile_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 dot8+zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置，缺少 dot8
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 dot8+zvfhmin
+排除 once_original_group ram 超出 84481 B，缺少 dot8
+排除 once_original_tile ram 超出 84481 B，缺少 dot8
+排除 once_block_group ram 超出 86721 B，缺少 dot8
+排除 once_block_tile ram 超出 86721 B，缺少 dot8
+排除 once_input_group ram 超出 833 B，缺少 dot8+zvfhmin
+排除 once_input_tile ram 超出 833 B，缺少 dot8+zvfhmin
+排除 once_input512_group ram 超出 897 B，缺少 dot8+zvfhmin
+排除 once_input512_tile ram 超出 897 B，缺少 dot8+zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+排除 once_bias512_group ram 超出 961 B，缺少 dot8
+排除 once_bias512_tile ram 超出 961 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 1 B
+排除 once_rvvbias512_tile ram 超出 1 B
+没有满足要求的实测程序
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv128 --ram 15144592 --context 127 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+备选 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+排除 once_group_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_tile_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 dot8+zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置，缺少 dot8
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 dot8+zvfhmin
+排除 once_original_group ram 超出 84480 B，缺少 dot8
+排除 once_original_tile ram 超出 84480 B，缺少 dot8
+排除 once_block_group ram 超出 86720 B，缺少 dot8
+排除 once_block_tile ram 超出 86720 B，缺少 dot8
+排除 once_input_group ram 超出 832 B，缺少 dot8+zvfhmin
+排除 once_input_tile ram 超出 832 B，缺少 dot8+zvfhmin
+排除 once_input512_group ram 超出 896 B，缺少 dot8+zvfhmin
+排除 once_input512_tile ram 超出 896 B，缺少 dot8+zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+排除 once_bias512_group ram 超出 960 B，缺少 dot8
+排除 once_bias512_tile ram 超出 960 B，缺少 dot8
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv128 --ram 15144592 --context 127 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+备选 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+排除 once_group_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_tile_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 dot8+zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置，缺少 dot8
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 dot8+zvfhmin
+排除 once_original_group ram 超出 84480 B，缺少 dot8
+排除 once_original_tile ram 超出 84480 B，缺少 dot8
+排除 once_block_group ram 超出 86720 B，缺少 dot8
+排除 once_block_tile ram 超出 86720 B，缺少 dot8
+排除 once_input_group ram 超出 832 B，缺少 dot8+zvfhmin
+排除 once_input_tile ram 超出 832 B，缺少 dot8+zvfhmin
+排除 once_input512_group ram 超出 896 B，缺少 dot8+zvfhmin
+排除 once_input512_tile ram 超出 896 B，缺少 dot8+zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+排除 once_bias512_group ram 超出 960 B，缺少 dot8
+排除 once_bias512_tile ram 超出 960 B，缺少 dot8
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 15145551 --context 127 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+备选 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+排除 once_group_vdot8 只预留 79 个位置
+排除 once_tile_vdot8 只预留 79 个位置
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 zvfhmin
+排除 once_original_group ram 超出 83521 B
+排除 once_original_tile ram 超出 83521 B
+排除 once_block_group ram 超出 85761 B
+排除 once_block_tile ram 超出 85761 B
+排除 once_input_group 缺少 zvfhmin
+排除 once_input_tile 缺少 zvfhmin
+排除 once_input512_group 缺少 zvfhmin
+排除 once_input512_tile 缺少 zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+排除 once_bias512_group ram 超出 1 B
+排除 once_bias512_tile ram 超出 1 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 15145552 --context 127 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_bias512_tile 15145552 B 4120065 整核周期，NEMU 4753852 条，运行 python3 -B fixed8_proposal.py --bias512 --once tile
+备选 once_bias512_group 15145552 B 5051911 整核周期，NEMU 5490719 条，运行 python3 -B fixed8_proposal.py --bias512 --once group
+可行 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+可行 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+排除 once_group_vdot8 只预留 79 个位置
+排除 once_tile_vdot8 只预留 79 个位置
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 zvfhmin
+排除 once_original_group ram 超出 83520 B
+排除 once_original_tile ram 超出 83520 B
+排除 once_block_group ram 超出 85760 B
+排除 once_block_tile ram 超出 85760 B
+排除 once_input_group 缺少 zvfhmin
+排除 once_input_tile 缺少 zvfhmin
+排除 once_input512_group 缺少 zvfhmin
+排除 once_input512_tile 缺少 zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv-zvfhmin --ram 15144464 --context 127 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_rvv512_tile 15144464 B 7767347 整核周期，NEMU 3370861 条，运行 python3 -B fixed8_proposal.py --rvv512 --once tile
+备选 once_rvv512_group 15144464 B 8770151 整核周期，NEMU 3929396 条，运行 python3 -B fixed8_proposal.py --rvv512 --once group
+排除 once_group_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_tile_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置
+排除 once_compact_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置，缺少 dot8
+排除 once_compact_rvv512 只预留 79 个位置
+排除 once_compact_overlap512 只预留 79 个位置，缺少 dot8
+排除 once_original_group ram 超出 84608 B，缺少 dot8
+排除 once_original_tile ram 超出 84608 B，缺少 dot8
+排除 once_block_group ram 超出 86848 B，缺少 dot8
+排除 once_block_tile ram 超出 86848 B，缺少 dot8
+排除 once_input_group ram 超出 960 B，缺少 dot8
+排除 once_input_tile ram 超出 960 B，缺少 dot8
+排除 once_input512_group ram 超出 1024 B，缺少 dot8
+排除 once_input512_tile ram 超出 1024 B，缺少 dot8
+排除 once_bias512_group ram 超出 1088 B，缺少 dot8
+排除 once_bias512_tile ram 超出 1088 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 128 B
+排除 once_rvvbias512_tile ram 超出 128 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv-zvfhmin --ram 15144463 --context 127 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+排除 once_group_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_tile_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置
+排除 once_compact_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置，缺少 dot8
+排除 once_compact_rvv512 只预留 79 个位置
+排除 once_compact_overlap512 只预留 79 个位置，缺少 dot8
+排除 once_original_group ram 超出 84609 B，缺少 dot8
+排除 once_original_tile ram 超出 84609 B，缺少 dot8
+排除 once_block_group ram 超出 86849 B，缺少 dot8
+排除 once_block_tile ram 超出 86849 B，缺少 dot8
+排除 once_input_group ram 超出 961 B，缺少 dot8
+排除 once_input_tile ram 超出 961 B，缺少 dot8
+排除 once_input512_group ram 超出 1025 B，缺少 dot8
+排除 once_input512_tile ram 超出 1025 B，缺少 dot8
+排除 once_rvv512_group ram 超出 1 B
+排除 once_rvv512_tile ram 超出 1 B
+排除 once_bias512_group ram 超出 1089 B，缺少 dot8
+排除 once_bias512_tile ram 超出 1089 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 129 B
+排除 once_rvvbias512_tile ram 超出 129 B
+没有满足要求的实测程序
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv-zvfhmin --ram 15144464 --context 127 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_rvv512_tile 15144464 B 7767347 整核周期，NEMU 3370861 条，运行 python3 -B fixed8_proposal.py --rvv512 --once tile
+备选 once_rvv512_group 15144464 B 8770151 整核周期，NEMU 3929396 条，运行 python3 -B fixed8_proposal.py --rvv512 --once group
+排除 once_group_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_tile_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置
+排除 once_compact_vdot8 只预留 79 个位置，缺少 dot8
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置，缺少 dot8
+排除 once_compact_rvv512 只预留 79 个位置
+排除 once_compact_overlap512 只预留 79 个位置，缺少 dot8
+排除 once_original_group ram 超出 84608 B，缺少 dot8
+排除 once_original_tile ram 超出 84608 B，缺少 dot8
+排除 once_block_group ram 超出 86848 B，缺少 dot8
+排除 once_block_tile ram 超出 86848 B，缺少 dot8
+排除 once_input_group ram 超出 960 B，缺少 dot8
+排除 once_input_tile ram 超出 960 B，缺少 dot8
+排除 once_input512_group ram 超出 1024 B，缺少 dot8
+排除 once_input512_tile ram 超出 1024 B，缺少 dot8
+排除 once_bias512_group ram 超出 1088 B，缺少 dot8
+排除 once_bias512_tile ram 超出 1088 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 128 B
+排除 once_rvvbias512_tile ram 超出 128 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 15231312 --context 127 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+备选 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+可行 once_bias512_tile 15145552 B 4120065 整核周期，NEMU 4753852 条，运行 python3 -B fixed8_proposal.py --bias512 --once tile
+可行 once_bias512_group 15145552 B 5051911 整核周期，NEMU 5490719 条，运行 python3 -B fixed8_proposal.py --bias512 --once group
+可行 once_original_tile 15229072 B 6715585 整核周期，NEMU 7957694 条，运行 python3 -B fixed8_proposal.py --once tile
+可行 once_original_group 15229072 B 6314032 整核周期，NEMU 8700135 条，运行 python3 -B fixed8_proposal.py --once group
+可行 once_block_group 15231312 B 6312626 整核周期，NEMU 8700137 条，运行 python3 -B fixed8_proposal.py --block32 --once group
+可行 once_block_tile 15231312 B 6008791 整核周期，NEMU 8706999 条，运行 python3 -B fixed8_proposal.py --block32 --once tile
+排除 once_group_vdot8 只预留 79 个位置
+排除 once_tile_vdot8 只预留 79 个位置
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 zvfhmin
+排除 once_input_group 缺少 zvfhmin
+排除 once_input_tile 缺少 zvfhmin
+排除 once_input512_group 缺少 zvfhmin
+排除 once_input512_tile 缺少 zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 15231312 --context 127 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_bias512_tile 15145552 B 4120065 整核周期，NEMU 4753852 条，运行 python3 -B fixed8_proposal.py --bias512 --once tile
+备选 once_bias512_group 15145552 B 5051911 整核周期，NEMU 5490719 条，运行 python3 -B fixed8_proposal.py --bias512 --once group
+可行 once_block_tile 15231312 B 6008791 整核周期，NEMU 8706999 条，运行 python3 -B fixed8_proposal.py --block32 --once tile
+可行 once_block_group 15231312 B 6312626 整核周期，NEMU 8700137 条，运行 python3 -B fixed8_proposal.py --block32 --once group
+可行 once_original_group 15229072 B 6314032 整核周期，NEMU 8700135 条，运行 python3 -B fixed8_proposal.py --once group
+可行 once_original_tile 15229072 B 6715585 整核周期，NEMU 7957694 条，运行 python3 -B fixed8_proposal.py --once tile
+可行 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+可行 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+排除 once_group_vdot8 只预留 79 个位置
+排除 once_tile_vdot8 只预留 79 个位置
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_vdot8 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置
+排除 once_compact_rvv512 只预留 79 个位置，缺少 zvfhmin
+排除 once_compact_overlap512 只预留 79 个位置，缺少 zvfhmin
+排除 once_input_group 缺少 zvfhmin
+排除 once_input_tile 缺少 zvfhmin
+排除 once_input512_group 缺少 zvfhmin
+排除 once_input512_tile 缺少 zvfhmin
+排除 once_rvv512_group 缺少 zvfhmin
+排除 once_rvv512_tile 缺少 zvfhmin
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv --ram 14540000 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+备选 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+排除 once_group_vdot8 缺少 dot8
+排除 once_tile_vdot8 缺少 dot8
+排除 once_block32_vdot8 缺少 dot8
+排除 once_compact_rvv 缺少 zvfhmin
+排除 once_compact_vdot8 缺少 dot8+zvfhmin
+排除 once_compact_rvvbias 缺少 vlen128
+排除 once_compact_bias 缺少 dot8+vlen128
+排除 once_compact_rvv512 缺少 zvfhmin
+排除 once_compact_overlap512 缺少 dot8+zvfhmin
+排除 once_original_group ram 超出 689072 B，缺少 dot8
+排除 once_original_tile ram 超出 689072 B，缺少 dot8
+排除 once_block_group ram 超出 691312 B，缺少 dot8
+排除 once_block_tile ram 超出 691312 B，缺少 dot8
+排除 once_input_group ram 超出 605424 B，缺少 dot8+zvfhmin
+排除 once_input_tile ram 超出 605424 B，缺少 dot8+zvfhmin
+排除 once_input512_group ram 超出 605488 B，缺少 dot8+zvfhmin
+排除 once_input512_tile ram 超出 605488 B，缺少 dot8+zvfhmin
+排除 once_rvv512_group ram 超出 604464 B，缺少 zvfhmin
+排除 once_rvv512_tile ram 超出 604464 B，缺少 zvfhmin
+排除 once_bias512_group ram 超出 605552 B，缺少 dot8+vlen128
+排除 once_bias512_tile ram 超出 605552 B，缺少 dot8+vlen128
+排除 once_rvvbias512_group ram 超出 604592 B，缺少 vlen128
+排除 once_rvvbias512_tile ram 超出 604592 B，缺少 vlen128
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv128 --ram 13332176 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+备选 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196288 B
+排除 vocab_vdot8 ram 超出 3196800 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83712 B
+排除 select_vdot8 ram 超出 84608 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84352 B，缺少 dot8
+排除 separate_rvv ram 超出 640 B
+排除 wide2_vdot8 ram 超出 1280 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1280 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 448 B，缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_portable_rvv ram 超出 256 B
+排除 compact_overlap512_vdot8 ram 超出 512 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 512 B，缺少 dot8
+排除 compact_bias512_vdot8 ram 超出 512 B，缺少 dot8
+排除 route224 ram 超出 295808 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv128 --ram 13332175 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196289 B
+排除 vocab_vdot8 ram 超出 3196801 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83713 B
+排除 select_vdot8 ram 超出 84609 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84353 B，缺少 dot8
+排除 separate_rvv ram 超出 641 B
+排除 wide2_vdot8 ram 超出 1281 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1281 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 449 B，缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_portable_rvv ram 超出 257 B
+排除 compact_overlap512_vdot8 ram 超出 513 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 513 B，缺少 dot8
+排除 compact_rvvbias_rvv ram 超出 1 B
+排除 compact_bias512_vdot8 ram 超出 513 B，缺少 dot8
+排除 compact_rvvbias512_rvv ram 超出 1 B
+排除 route224 ram 超出 295809 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv128 --ram 13332176 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+备选 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196288 B
+排除 vocab_vdot8 ram 超出 3196800 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83712 B
+排除 select_vdot8 ram 超出 84608 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84352 B，缺少 dot8
+排除 separate_rvv ram 超出 640 B
+排除 wide2_vdot8 ram 超出 1280 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1280 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 448 B，缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_portable_rvv ram 超出 256 B
+排除 compact_overlap512_vdot8 ram 超出 512 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 512 B，缺少 dot8
+排除 compact_bias512_vdot8 ram 超出 512 B，缺少 dot8
+排除 route224 ram 超出 295808 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv128 --ram 14427472 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+排除 once_group_vdot8 ram 超出 84224 B，缺少 dot8
+排除 once_tile_vdot8 ram 超出 100736 B，缺少 dot8
+排除 once_group_rvv ram 超出 83712 B
+排除 once_tile_rvv ram 超出 99904 B
+排除 once_block32_vdot8 ram 超出 102976 B，缺少 dot8
+排除 once_block32_rvv ram 超出 101632 B
+排除 once_compact_rvv 缺少 zvfhmin
+排除 once_compact_vdot8 ram 超出 448 B，缺少 dot8+zvfhmin
+排除 once_compact_portable ram 超出 320 B
+排除 once_compact_bias ram 超出 512 B，缺少 dot8
+排除 once_compact_rvv512 缺少 zvfhmin
+排除 once_compact_overlap512 ram 超出 512 B，缺少 dot8+zvfhmin
+排除 once_original_group ram 超出 801600 B，缺少 dot8
+排除 once_original_tile ram 超出 801600 B，缺少 dot8
+排除 once_block_group ram 超出 803840 B，缺少 dot8
+排除 once_block_tile ram 超出 803840 B，缺少 dot8
+排除 once_input_group ram 超出 717952 B，缺少 dot8+zvfhmin
+排除 once_input_tile ram 超出 717952 B，缺少 dot8+zvfhmin
+排除 once_input512_group ram 超出 718016 B，缺少 dot8+zvfhmin
+排除 once_input512_tile ram 超出 718016 B，缺少 dot8+zvfhmin
+排除 once_rvv512_group ram 超出 716992 B，缺少 zvfhmin
+排除 once_rvv512_tile ram 超出 716992 B，缺少 zvfhmin
+排除 once_bias512_group ram 超出 718080 B，缺少 dot8
+排除 once_bias512_tile ram 超出 718080 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 717120 B
+排除 once_rvvbias512_tile ram 超出 717120 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8-zvfhmin --ram 15145488 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_input512_tile 15145488 B 4084808 整核周期，NEMU 4707736 条，运行 python3 -B fixed8_proposal.py --compact512 --once tile
+备选 once_input_tile 15145424 B 4392512 整核周期，NEMU 4614424 条，运行 python3 -B fixed8_proposal.py --compact --once tile
+可行 once_input512_group 15145488 B 5033619 整核周期，NEMU 5397311 条，运行 python3 -B fixed8_proposal.py --compact512 --once group
+可行 once_compact_overlap512 14427984 B 5046233 整核周期，NEMU 5426019 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap512
+可行 once_input_group 15145424 B 5273458 整核周期，NEMU 5210687 条，运行 python3 -B fixed8_proposal.py --compact --once group
+可行 once_compact_vdot8 14427920 B 5280611 整核周期，NEMU 5239395 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap
+可行 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+可行 once_block32_vdot8 14530448 B 5996749 整核周期，NEMU 8710782 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa vdot8
+可行 once_group_vdot8 14511696 B 6305982 整核周期，NEMU 8703839 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa vdot8
+可行 once_tile_vdot8 14528208 B 6680515 整核周期，NEMU 7964970 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa vdot8
+可行 once_rvv512_tile 15144464 B 7767347 整核周期，NEMU 3370861 条，运行 python3 -B fixed8_proposal.py --rvv512 --once tile
+可行 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+可行 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_compact_rvv512 14427472 B 8762375 整核周期，NEMU 3955911 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv512
+可行 once_rvv512_group 15144464 B 8770151 整核周期，NEMU 3929396 条，运行 python3 -B fixed8_proposal.py --rvv512 --once group
+可行 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+可行 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_original_group ram 超出 83584 B
+排除 once_original_tile ram 超出 83584 B
+排除 once_block_group ram 超出 85824 B
+排除 once_block_tile ram 超出 85824 B
+排除 once_bias512_group ram 超出 64 B
+排除 once_bias512_tile ram 超出 64 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8-zvfhmin --ram 15145424 --objective total --context 127
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_rvv512_tile 15144464 B 7767347 整核周期，NEMU 3370861 条，运行 python3 -B fixed8_proposal.py --rvv512 --once tile
+备选 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+可行 once_rvv512_group 15144464 B 8770151 整核周期，NEMU 3929396 条，运行 python3 -B fixed8_proposal.py --rvv512 --once group
+可行 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+可行 once_input_tile 15145424 B 4392512 整核周期，NEMU 4614424 条，运行 python3 -B fixed8_proposal.py --compact --once tile
+可行 once_input_group 15145424 B 5273458 整核周期，NEMU 5210687 条，运行 python3 -B fixed8_proposal.py --compact --once group
+排除 once_group_vdot8 只预留 79 个位置
+排除 once_tile_vdot8 只预留 79 个位置
+排除 once_group_rvv 只预留 79 个位置
+排除 once_tile_rvv 只预留 79 个位置
+排除 once_block32_vdot8 只预留 79 个位置
+排除 once_block32_rvv 只预留 79 个位置
+排除 once_compact_rvv 只预留 79 个位置
+排除 once_compact_vdot8 只预留 79 个位置
+排除 once_compact_portable 只预留 79 个位置
+排除 once_compact_rvvbias 只预留 79 个位置
+排除 once_compact_bias 只预留 79 个位置
+排除 once_compact_rvv512 只预留 79 个位置
+排除 once_compact_overlap512 只预留 79 个位置
+排除 once_original_group ram 超出 83648 B
+排除 once_original_tile ram 超出 83648 B
+排除 once_block_group ram 超出 85888 B
+排除 once_block_tile ram 超出 85888 B
+排除 once_input512_group ram 超出 64 B
+排除 once_input512_tile ram 超出 64 B
+排除 once_bias512_group ram 超出 128 B
+排除 once_bias512_tile ram 超出 128 B
+
+python -S -B -X utf8 19/planner.py greedy --case opening14 --isa rvv128 --ram 14532000 --objective total
+opening14 输入 14 生成上限 16 共享 Q8，FP32 KV
+首选 compact_story_rvvbias 14427472 B 首词 24813778 条，整段 58699923 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case opening --kernel rvvbias
+备选 compact_story_portable 14427792 B 首词 31816070 条，整段 73204585 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case opening --kernel portable
+可行 affine_rvv 14529232 B 首词 39879580 条，整段 94697692 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind affine --isa rvv
+可行 tile_rvv 14527376 B 首词 39879555 条，整段 94950264 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind tile --isa rvv
+可行 select_rvv 14511120 B 首词 43745774 条，整段 98796055 条 NEMU 指令，运行 python3 -B fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 rvv
+排除 compact ram 超出 2516976 B，缺少 dot16
+排除 compact-spec ram 超出 3042672 B，缺少 dot16+outer4
+排除 x16 ram 超出 2965104 B，缺少 dot16
+排除 split ram 超出 3109616 B，缺少 dot16+outer4
+排除 split-spec ram 超出 3119984 B，缺少 dot16+outer4+q4
+排除 full ram 超出 3109168 B，缺少 dot16+outer4
+排除 screen ram 超出 3110768 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 3121136 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 3110704 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 3121136 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 3110960 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 3121328 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 3121264 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 3110960 B，缺少 dot16+outer4
+排除 allstripe ram 超出 3109744 B，缺少 outer4
+排除 short ram 超出 2390384 B，缺少 outer4
+排除 tiny ram 超出 2132976 B，缺少 outer4
+排除 reuse ram 超出 3115824 B，缺少 outer4
+排除 history ram 超出 3115696 B，缺少 outer4
+排除 combined ram 超出 3115312 B，缺少 outer4
+排除 half ram 超出 2395952 B，缺少 outer4
+排除 slim ram 超出 2138672 B，缺少 outer4
+排除 flex ram 超出 3116336 B，缺少 outer4
+排除 tile ram 超出 3118448 B，缺少 outer4
+排除 tilehalf ram 超出 2399088 B，缺少 outer4
+排除 tileslim ram 超出 2142064 B，缺少 outer4
+排除 silu ram 超出 3118960 B，缺少 outer4
+排除 soft ram 超出 3119280 B，缺少 outer4
+排除 softhalf ram 超出 2399920 B，缺少 outer4
+排除 softslim ram 超出 2142960 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_vdot8 缺少 dot8
+排除 tile_vdot8 缺少 dot8
+排除 affine_vdot8 缺少 dot8
+排除 compact_story_rvv 缺少 zvfhmin
+排除 compact_story_vdot8 缺少 dot8+zvfhmin
+排除 compact_story_bias 缺少 dot8
+
+python -S -B -X utf8 19/planner.py greedy --case bos5 --isa rvv128 --ram 14532000 --objective first
+bos5 输入 1 生成上限 5 共享 Q8，FP32 KV
+首选 compact_story_rvvbias 14427472 B 首词 2125052 条，整段 10712717 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case bos5 --kernel rvvbias
+备选 compact_story_portable 14427792 B 首词 2625210 条，整段 13213507 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case bos5 --kernel portable
+可行 select_rvv 14511120 B 首词 3514914 条，整段 17662027 条 NEMU 指令，运行 python3 -B fixed8_select.py --text "" -n 5 rvv
+排除 compact ram 超出 2180272 B，缺少 dot16
+排除 compact-spec ram 超出 2706032 B，缺少 dot16+outer4
+排除 x16 ram 超出 2628400 B，缺少 dot16
+排除 split ram 超出 2772912 B，缺少 dot16+outer4
+排除 split-spec ram 超出 2783344 B，缺少 dot16+outer4+q4
+排除 full ram 超出 2772464 B，缺少 dot16+outer4
+排除 screen ram 超出 2774064 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 2784496 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 2774000 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 2784432 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 2774256 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 2784688 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 2784560 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 2774256 B，缺少 dot16+outer4
+排除 allstripe ram 超出 2773040 B，缺少 outer4
+排除 short ram 超出 2053680 B，缺少 outer4
+排除 tiny ram 超出 1796272 B，缺少 outer4
+排除 reuse ram 超出 2779184 B，缺少 outer4
+排除 history ram 超出 2779056 B，缺少 outer4
+排除 combined ram 超出 2778672 B，缺少 outer4
+排除 half ram 超出 2059312 B，缺少 outer4
+排除 slim ram 超出 1801904 B，缺少 outer4
+排除 flex ram 超出 2779696 B，缺少 outer4
+排除 tile ram 超出 2781744 B，缺少 outer4
+排除 tilehalf ram 超出 2062384 B，缺少 outer4
+排除 tileslim ram 超出 1805360 B，缺少 outer4
+排除 silu ram 超出 2782320 B，缺少 outer4
+排除 soft ram 超出 2782640 B，缺少 outer4
+排除 softhalf ram 超出 2063280 B，缺少 outer4
+排除 softslim ram 超出 1806256 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_vdot8 缺少 dot8
+排除 compact_story_rvv 缺少 zvfhmin
+排除 compact_story_vdot8 缺少 dot8+zvfhmin
+排除 compact_story_bias 缺少 dot8
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8-zvfhmin --ram 15145424 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_input_tile 15145424 B 4392512 整核周期，NEMU 4614424 条，运行 python3 -B fixed8_proposal.py --compact --once tile
+备选 once_compact_overlap512 14427984 B 5046233 整核周期，NEMU 5426019 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap512
+可行 once_input_group 15145424 B 5273458 整核周期，NEMU 5210687 条，运行 python3 -B fixed8_proposal.py --compact --once group
+可行 once_compact_vdot8 14427920 B 5280611 整核周期，NEMU 5239395 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap
+可行 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+可行 once_block32_vdot8 14530448 B 5996749 整核周期，NEMU 8710782 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa vdot8
+可行 once_group_vdot8 14511696 B 6305982 整核周期，NEMU 8703839 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa vdot8
+可行 once_tile_vdot8 14528208 B 6680515 整核周期，NEMU 7964970 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa vdot8
+可行 once_rvv512_tile 15144464 B 7767347 整核周期，NEMU 3370861 条，运行 python3 -B fixed8_proposal.py --rvv512 --once tile
+可行 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+可行 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_compact_rvv512 14427472 B 8762375 整核周期，NEMU 3955911 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv512
+可行 once_rvv512_group 15144464 B 8770151 整核周期，NEMU 3929396 条，运行 python3 -B fixed8_proposal.py --rvv512 --once group
+可行 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+可行 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_original_group ram 超出 83648 B
+排除 once_original_tile ram 超出 83648 B
+排除 once_block_group ram 超出 85888 B
+排除 once_block_tile ram 超出 85888 B
+排除 once_input512_group ram 超出 64 B
+排除 once_input512_tile ram 超出 64 B
+排除 once_bias512_group ram 超出 128 B
+排除 once_bias512_tile ram 超出 128 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8-zvfhmin --ram 15145424 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_rvv512_tile 15144464 B 7767347 整核周期，NEMU 3370861 条，运行 python3 -B fixed8_proposal.py --rvv512 --once tile
+备选 once_rvvbias512_tile 15144592 B 7809117 整核周期，NEMU 3416977 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once tile
+可行 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_rvv512_group 15144464 B 8770151 整核周期，NEMU 3929396 条，运行 python3 -B fixed8_proposal.py --rvv512 --once group
+可行 once_compact_rvv512 14427472 B 8762375 整核周期，NEMU 3955911 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv512
+可行 once_rvvbias512_group 15144592 B 8860661 整核周期，NEMU 4022804 条，运行 python3 -B fixed8_proposal.py --rvvbias512 --once group
+可行 once_input_tile 15145424 B 4392512 整核周期，NEMU 4614424 条，运行 python3 -B fixed8_proposal.py --compact --once tile
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+可行 once_input_group 15145424 B 5273458 整核周期，NEMU 5210687 条，运行 python3 -B fixed8_proposal.py --compact --once group
+可行 once_compact_vdot8 14427920 B 5280611 整核周期，NEMU 5239395 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap
+可行 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+可行 once_compact_overlap512 14427984 B 5046233 整核周期，NEMU 5426019 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap512
+可行 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+可行 once_tile_vdot8 14528208 B 6680515 整核周期，NEMU 7964970 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa vdot8
+可行 once_group_vdot8 14511696 B 6305982 整核周期，NEMU 8703839 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa vdot8
+可行 once_block32_vdot8 14530448 B 5996749 整核周期，NEMU 8710782 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa vdot8
+排除 once_original_group ram 超出 83648 B
+排除 once_original_tile ram 超出 83648 B
+排除 once_block_group ram 超出 85888 B
+排除 once_block_tile ram 超出 85888 B
+排除 once_input512_group ram 超出 64 B
+排除 once_input512_tile ram 超出 64 B
+排除 once_bias512_group ram 超出 128 B
+排除 once_bias512_tile ram 超出 128 B
+
+python -S -B -X utf8 19/planner.py word1 --isa dot8-zvfhmin --ram 13332688 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_overlap512_vdot8 13332688 B 2770920 整核周期，NEMU 2940908 条，运行 python3 -B fixed8_compact_model.py --kernel overlap512
+备选 compact_bias512_vdot8 13332688 B 2784853 整核周期，NEMU 2987624 条，运行 python3 -B fixed8_compact_model.py --kernel bias512
+可行 compact_overlap_vdot8 13332624 B 2874403 整核周期，NEMU 2847596 条，运行 python3 -B fixed8_compact_model.py --kernel overlap
+可行 compact_bias_vdot8 13332688 B 2897172 整核周期，NEMU 2894312 条，运行 python3 -B fixed8_compact_model.py --kernel bias
+可行 compact_rvv512_rvv 13332112 B 4737209 整核周期，NEMU 2165546 条，运行 python3 -B fixed8_compact_model.py --kernel rvv512
+可行 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_rvv 13332112 B 4993340 整核周期，NEMU 2072234 条，运行 python3 -B fixed8_compact_model.py --kernel rvv
+可行 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3195776 B
+排除 vocab_vdot8 ram 超出 3196288 B
+排除 select_rvv ram 超出 83200 B
+排除 select_vdot8 ram 超出 84096 B
+排除 select2_vdot8 ram 超出 83840 B
+排除 separate_rvv ram 超出 128 B
+排除 wide2_vdot8 ram 超出 768 B
+排除 overlap2_vdot8 ram 超出 768 B
+排除 route224 ram 超出 295296 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv-zvfhmin --ram 13332112 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_rvv512_rvv 13332112 B 4737209 整核周期，NEMU 2165546 条，运行 python3 -B fixed8_compact_model.py --kernel rvv512
+备选 compact_rvv 13332112 B 4993340 整核周期，NEMU 2072234 条，运行 python3 -B fixed8_compact_model.py --kernel rvv
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196352 B
+排除 vocab_vdot8 ram 超出 3196864 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83776 B
+排除 select_vdot8 ram 超出 84672 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84416 B，缺少 dot8
+排除 separate_rvv ram 超出 704 B
+排除 wide2_vdot8 ram 超出 1344 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1344 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 512 B，缺少 dot8
+排除 compact_portable_rvv ram 超出 320 B
+排除 compact_overlap512_vdot8 ram 超出 576 B，缺少 dot8
+排除 compact_bias_vdot8 ram 超出 576 B，缺少 dot8
+排除 compact_rvvbias_rvv ram 超出 64 B
+排除 compact_bias512_vdot8 ram 超出 576 B，缺少 dot8
+排除 compact_rvvbias512_rvv ram 超出 64 B
+排除 route224 ram 超出 295872 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv --ram 13332432 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+备选 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196032 B
+排除 vocab_vdot8 ram 超出 3196544 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83456 B
+排除 select_vdot8 ram 超出 84352 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84096 B，缺少 dot8
+排除 separate_rvv ram 超出 384 B
+排除 wide2_vdot8 ram 超出 1024 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1024 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 192 B，缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 ram 超出 256 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 256 B，缺少 dot8+vlen128
+排除 compact_rvvbias_rvv 缺少 vlen128
+排除 compact_bias512_vdot8 ram 超出 256 B，缺少 dot8+vlen128
+排除 compact_rvvbias512_rvv 缺少 vlen128
+排除 route224 ram 超出 295552 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv --ram 13332816 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+备选 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3195648 B
+排除 vocab_vdot8 ram 超出 3196160 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83072 B
+排除 select_vdot8 ram 超出 83968 B，缺少 dot8
+排除 select2_vdot8 ram 超出 83712 B，缺少 dot8
+排除 wide2_vdot8 ram 超出 640 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 640 B，缺少 dot8
+排除 compact_overlap_vdot8 缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 缺少 dot8+vlen128
+排除 compact_rvvbias_rvv 缺少 vlen128
+排除 compact_bias512_vdot8 缺少 dot8+vlen128
+排除 compact_rvvbias512_rvv 缺少 vlen128
+排除 route224 ram 超出 295168 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py greedy --case opening14 --isa rvv --ram 14511120
+opening14 输入 14 生成上限 16 共享 Q8，FP32 KV
+首选 compact_story_portable 14427792 B 首词 31816070 条，整段 73204585 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case opening --kernel portable
+备选 select_rvv 14511120 B 首词 43745774 条，整段 98796055 条 NEMU 指令，运行 python3 -B fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 rvv
+排除 compact ram 超出 2537856 B，缺少 dot16
+排除 compact-spec ram 超出 3063552 B，缺少 dot16+outer4
+排除 x16 ram 超出 2985984 B，缺少 dot16
+排除 split ram 超出 3130496 B，缺少 dot16+outer4
+排除 split-spec ram 超出 3140864 B，缺少 dot16+outer4+q4
+排除 full ram 超出 3130048 B，缺少 dot16+outer4
+排除 screen ram 超出 3131648 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 3142016 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 3131584 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 3142016 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 3131840 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 3142208 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 3142144 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 3131840 B，缺少 dot16+outer4
+排除 allstripe ram 超出 3130624 B，缺少 outer4
+排除 short ram 超出 2411264 B，缺少 outer4
+排除 tiny ram 超出 2153856 B，缺少 outer4
+排除 reuse ram 超出 3136704 B，缺少 outer4
+排除 history ram 超出 3136576 B，缺少 outer4
+排除 combined ram 超出 3136192 B，缺少 outer4
+排除 half ram 超出 2416832 B，缺少 outer4
+排除 slim ram 超出 2159552 B，缺少 outer4
+排除 flex ram 超出 3137216 B，缺少 outer4
+排除 tile ram 超出 3139328 B，缺少 outer4
+排除 tilehalf ram 超出 2419968 B，缺少 outer4
+排除 tileslim ram 超出 2162944 B，缺少 outer4
+排除 silu ram 超出 3139840 B，缺少 outer4
+排除 soft ram 超出 3140160 B，缺少 outer4
+排除 softhalf ram 超出 2420800 B，缺少 outer4
+排除 softslim ram 超出 2163840 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_vdot8 ram 超出 896 B，缺少 dot8
+排除 tile_rvv ram 超出 16256 B
+排除 tile_vdot8 ram 超出 17088 B，缺少 dot8
+排除 affine_rvv ram 超出 18112 B
+排除 affine_vdot8 ram 超出 18944 B，缺少 dot8
+排除 compact_story_rvv 缺少 zvfhmin
+排除 compact_story_vdot8 缺少 dot8+zvfhmin
+排除 compact_story_rvvbias 缺少 vlen128
+排除 compact_story_bias 缺少 dot8+vlen128
+
+python -S -B -X utf8 19/planner.py greedy --case bos5 --isa rvv --ram 14427792 --objective total
+bos5 输入 1 生成上限 5 共享 Q8，FP32 KV
+首选 compact_story_portable 14427792 B 首词 2625210 条，整段 13213507 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case bos5 --kernel portable
+排除 compact ram 超出 2284480 B，缺少 dot16
+排除 compact-spec ram 超出 2810240 B，缺少 dot16+outer4
+排除 x16 ram 超出 2732608 B，缺少 dot16
+排除 split ram 超出 2877120 B，缺少 dot16+outer4
+排除 split-spec ram 超出 2887552 B，缺少 dot16+outer4+q4
+排除 full ram 超出 2876672 B，缺少 dot16+outer4
+排除 screen ram 超出 2878272 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 2888704 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 2878208 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 2888640 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 2878464 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 2888896 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 2888768 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 2878464 B，缺少 dot16+outer4
+排除 allstripe ram 超出 2877248 B，缺少 outer4
+排除 short ram 超出 2157888 B，缺少 outer4
+排除 tiny ram 超出 1900480 B，缺少 outer4
+排除 reuse ram 超出 2883392 B，缺少 outer4
+排除 history ram 超出 2883264 B，缺少 outer4
+排除 combined ram 超出 2882880 B，缺少 outer4
+排除 half ram 超出 2163520 B，缺少 outer4
+排除 slim ram 超出 1906112 B，缺少 outer4
+排除 flex ram 超出 2883904 B，缺少 outer4
+排除 tile ram 超出 2885952 B，缺少 outer4
+排除 tilehalf ram 超出 2166592 B，缺少 outer4
+排除 tileslim ram 超出 1909568 B，缺少 outer4
+排除 silu ram 超出 2886528 B，缺少 outer4
+排除 soft ram 超出 2886848 B，缺少 outer4
+排除 softhalf ram 超出 2167488 B，缺少 outer4
+排除 softslim ram 超出 1910464 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_rvv ram 超出 83328 B
+排除 select_vdot8 ram 超出 84224 B，缺少 dot8
+排除 compact_story_rvv 缺少 zvfhmin
+排除 compact_story_vdot8 ram 超出 128 B，缺少 dot8+zvfhmin
+排除 compact_story_rvvbias 缺少 vlen128
+排除 compact_story_bias ram 超出 192 B，缺少 dot8+vlen128
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv --ram 13332431 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196033 B
+排除 vocab_vdot8 ram 超出 3196545 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83457 B
+排除 select_vdot8 ram 超出 84353 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84097 B，缺少 dot8
+排除 separate_rvv ram 超出 385 B
+排除 wide2_vdot8 ram 超出 1025 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1025 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 193 B，缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_portable_rvv ram 超出 1 B
+排除 compact_overlap512_vdot8 ram 超出 257 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 257 B，缺少 dot8+vlen128
+排除 compact_rvvbias_rvv 缺少 vlen128
+排除 compact_bias512_vdot8 ram 超出 257 B，缺少 dot8+vlen128
+排除 compact_rvvbias512_rvv 缺少 vlen128
+排除 route224 ram 超出 295553 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv --ram 13332432 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+备选 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196032 B
+排除 vocab_vdot8 ram 超出 3196544 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83456 B
+排除 select_vdot8 ram 超出 84352 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84096 B，缺少 dot8
+排除 separate_rvv ram 超出 384 B
+排除 wide2_vdot8 ram 超出 1024 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1024 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 192 B，缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 ram 超出 256 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 256 B，缺少 dot8+vlen128
+排除 compact_rvvbias_rvv 缺少 vlen128
+排除 compact_bias512_vdot8 ram 超出 256 B，缺少 dot8+vlen128
+排除 compact_rvvbias512_rvv 缺少 vlen128
+排除 route224 ram 超出 295552 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py greedy --case opening14 --isa rvv --ram 14532000 --objective total
+opening14 输入 14 生成上限 16 共享 Q8，FP32 KV
+首选 compact_story_portable 14427792 B 首词 31816070 条，整段 73204585 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case opening --kernel portable
+备选 affine_rvv 14529232 B 首词 39879580 条，整段 94697692 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind affine --isa rvv
+可行 tile_rvv 14527376 B 首词 39879555 条，整段 94950264 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind tile --isa rvv
+可行 select_rvv 14511120 B 首词 43745774 条，整段 98796055 条 NEMU 指令，运行 python3 -B fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 rvv
+排除 compact ram 超出 2516976 B，缺少 dot16
+排除 compact-spec ram 超出 3042672 B，缺少 dot16+outer4
+排除 x16 ram 超出 2965104 B，缺少 dot16
+排除 split ram 超出 3109616 B，缺少 dot16+outer4
+排除 split-spec ram 超出 3119984 B，缺少 dot16+outer4+q4
+排除 full ram 超出 3109168 B，缺少 dot16+outer4
+排除 screen ram 超出 3110768 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 3121136 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 3110704 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 3121136 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 3110960 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 3121328 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 3121264 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 3110960 B，缺少 dot16+outer4
+排除 allstripe ram 超出 3109744 B，缺少 outer4
+排除 short ram 超出 2390384 B，缺少 outer4
+排除 tiny ram 超出 2132976 B，缺少 outer4
+排除 reuse ram 超出 3115824 B，缺少 outer4
+排除 history ram 超出 3115696 B，缺少 outer4
+排除 combined ram 超出 3115312 B，缺少 outer4
+排除 half ram 超出 2395952 B，缺少 outer4
+排除 slim ram 超出 2138672 B，缺少 outer4
+排除 flex ram 超出 3116336 B，缺少 outer4
+排除 tile ram 超出 3118448 B，缺少 outer4
+排除 tilehalf ram 超出 2399088 B，缺少 outer4
+排除 tileslim ram 超出 2142064 B，缺少 outer4
+排除 silu ram 超出 3118960 B，缺少 outer4
+排除 soft ram 超出 3119280 B，缺少 outer4
+排除 softhalf ram 超出 2399920 B，缺少 outer4
+排除 softslim ram 超出 2142960 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_vdot8 缺少 dot8
+排除 tile_vdot8 缺少 dot8
+排除 affine_vdot8 缺少 dot8
+排除 compact_story_rvv 缺少 zvfhmin
+排除 compact_story_vdot8 缺少 dot8+zvfhmin
+排除 compact_story_rvvbias 缺少 vlen128
+排除 compact_story_bias 缺少 dot8+vlen128
+
+python -S -B -X utf8 19/planner.py greedy --case opening14 --isa rvv --ram 14532000 --objective first
+opening14 输入 14 生成上限 16 共享 Q8，FP32 KV
+首选 compact_story_portable 14427792 B 首词 31816070 条，整段 73204585 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case opening --kernel portable
+备选 tile_rvv 14527376 B 首词 39879555 条，整段 94950264 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind tile --isa rvv
+可行 affine_rvv 14529232 B 首词 39879580 条，整段 94697692 条 NEMU 指令，运行 python3 -B fixed8_tile.py --case opening --kind affine --isa rvv
+可行 select_rvv 14511120 B 首词 43745774 条，整段 98796055 条 NEMU 指令，运行 python3 -B fixed8_select.py --text "Once upon a time, there was a little girl named Lily" -n 16 rvv
+排除 compact ram 超出 2516976 B，缺少 dot16
+排除 compact-spec ram 超出 3042672 B，缺少 dot16+outer4
+排除 x16 ram 超出 2965104 B，缺少 dot16
+排除 split ram 超出 3109616 B，缺少 dot16+outer4
+排除 split-spec ram 超出 3119984 B，缺少 dot16+outer4+q4
+排除 full ram 超出 3109168 B，缺少 dot16+outer4
+排除 screen ram 超出 3110768 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 3121136 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 3110704 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 3121136 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 3110960 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 3121328 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 3121264 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 3110960 B，缺少 dot16+outer4
+排除 allstripe ram 超出 3109744 B，缺少 outer4
+排除 short ram 超出 2390384 B，缺少 outer4
+排除 tiny ram 超出 2132976 B，缺少 outer4
+排除 reuse ram 超出 3115824 B，缺少 outer4
+排除 history ram 超出 3115696 B，缺少 outer4
+排除 combined ram 超出 3115312 B，缺少 outer4
+排除 half ram 超出 2395952 B，缺少 outer4
+排除 slim ram 超出 2138672 B，缺少 outer4
+排除 flex ram 超出 3116336 B，缺少 outer4
+排除 tile ram 超出 3118448 B，缺少 outer4
+排除 tilehalf ram 超出 2399088 B，缺少 outer4
+排除 tileslim ram 超出 2142064 B，缺少 outer4
+排除 silu ram 超出 3118960 B，缺少 outer4
+排除 soft ram 超出 3119280 B，缺少 outer4
+排除 softhalf ram 超出 2399920 B，缺少 outer4
+排除 softslim ram 超出 2142960 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_vdot8 缺少 dot8
+排除 tile_vdot8 缺少 dot8
+排除 affine_vdot8 缺少 dot8
+排除 compact_story_rvv 缺少 zvfhmin
+排除 compact_story_vdot8 缺少 dot8+zvfhmin
+排除 compact_story_rvvbias 缺少 vlen128
+排除 compact_story_bias 缺少 dot8+vlen128
+
+python -S -B -X utf8 19/planner.py word1 --isa dot8 --ram 13416784 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_bias512_vdot8 13332688 B 2784853 整核周期，NEMU 2987624 条，运行 python3 -B fixed8_compact_model.py --kernel bias512
+备选 compact_bias_vdot8 13332688 B 2897172 整核周期，NEMU 2894312 条，运行 python3 -B fixed8_compact_model.py --kernel bias
+可行 overlap2_vdot8 13333456 B 3437717 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel overlap --two-rows
+可行 select2_vdot8 13416528 B 3489719 整核周期，NEMU 4845753 条，运行 python3 -B fixed8_select.py --two-rows
+可行 select_vdot8 13416784 B 3564569 整核周期，NEMU 5110238 条，运行 python3 -B fixed8_select.py vdot8
+可行 wide2_vdot8 13333456 B 3674838 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel wide --two-rows
+可行 select_rvv 13415888 B 4693224 整核周期，NEMU 3564105 条，运行 python3 -B fixed8_select.py rvv
+可行 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+可行 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3111680 B
+排除 vocab_vdot8 ram 超出 3112192 B
+排除 compact_overlap_vdot8 缺少 zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 缺少 zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 route224 ram 超出 211200 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv --ram 11442704 --objective ram
+从起始词选出 9038，完整 32,000 词号，保留首选。按连续内存排序
+首选 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 5085760 B
+排除 vocab_vdot8 ram 超出 5086272 B，缺少 dot8
+排除 distinct_vdot8 ram 超出 512 B，缺少 dot8
+排除 select_rvv ram 超出 1973184 B
+排除 select_vdot8 ram 超出 1974080 B，缺少 dot8
+排除 select2_vdot8 ram 超出 1973824 B，缺少 dot8
+排除 separate_rvv ram 超出 1890112 B
+排除 wide2_vdot8 ram 超出 1890752 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1890752 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 1889920 B，缺少 dot8+zvfhmin
+排除 compact_rvv ram 超出 1889408 B，缺少 zvfhmin
+排除 compact_portable_rvv ram 超出 1889728 B
+排除 compact_overlap512_vdot8 ram 超出 1889984 B，缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv ram 超出 1889408 B，缺少 zvfhmin
+排除 compact_bias_vdot8 ram 超出 1889984 B，缺少 dot8+vlen128
+排除 compact_rvvbias_rvv ram 超出 1889472 B，缺少 vlen128
+排除 compact_bias512_vdot8 ram 超出 1889984 B，缺少 dot8+vlen128
+排除 compact_rvvbias512_rvv ram 超出 1889472 B，缺少 vlen128
+排除 route224 ram 超出 2185280 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa competition --ram 13627984 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 route224 13627984 B 1403013 整核周期，NEMU 1355510 条，运行 python3 -B live224_core.py --model first --nemu-out first-nemu.csv
+备选 compact_overlap512_vdot8 13332688 B 2770920 整核周期，NEMU 2940908 条，运行 python3 -B fixed8_compact_model.py --kernel overlap512
+可行 compact_bias512_vdot8 13332688 B 2784853 整核周期，NEMU 2987624 条，运行 python3 -B fixed8_compact_model.py --kernel bias512
+可行 compact_overlap_vdot8 13332624 B 2874403 整核周期，NEMU 2847596 条，运行 python3 -B fixed8_compact_model.py --kernel overlap
+可行 compact_bias_vdot8 13332688 B 2897172 整核周期，NEMU 2894312 条，运行 python3 -B fixed8_compact_model.py --kernel bias
+可行 overlap2_vdot8 13333456 B 3437717 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel overlap --two-rows
+可行 select2_vdot8 13416528 B 3489719 整核周期，NEMU 4845753 条，运行 python3 -B fixed8_select.py --two-rows
+可行 select_vdot8 13416784 B 3564569 整核周期，NEMU 5110238 条，运行 python3 -B fixed8_select.py vdot8
+可行 wide2_vdot8 13333456 B 3674838 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel wide --two-rows
+可行 select_rvv 13415888 B 4693224 整核周期，NEMU 3564105 条，运行 python3 -B fixed8_select.py rvv
+可行 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+可行 compact_rvv512_rvv 13332112 B 4737209 整核周期，NEMU 2165546 条，运行 python3 -B fixed8_compact_model.py --kernel rvv512
+可行 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_rvv 13332112 B 4993340 整核周期，NEMU 2072234 条，运行 python3 -B fixed8_compact_model.py --kernel rvv
+可行 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 2900480 B
+排除 vocab_vdot8 ram 超出 2900992 B
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv --ram 13332816 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+备选 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3195648 B
+排除 vocab_vdot8 ram 超出 3196160 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83072 B
+排除 select_vdot8 ram 超出 83968 B，缺少 dot8
+排除 select2_vdot8 ram 超出 83712 B，缺少 dot8
+排除 wide2_vdot8 ram 超出 640 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 640 B，缺少 dot8
+排除 compact_overlap_vdot8 缺少 dot8+zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 缺少 dot8+zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 compact_bias_vdot8 缺少 dot8+vlen128
+排除 compact_rvvbias_rvv 缺少 vlen128
+排除 compact_bias512_vdot8 缺少 dot8+vlen128
+排除 compact_rvvbias512_rvv 缺少 vlen128
+排除 route224 ram 超出 295168 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa dot8 --ram 13333456 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_bias512_vdot8 13332688 B 2784853 整核周期，NEMU 2987624 条，运行 python3 -B fixed8_compact_model.py --kernel bias512
+备选 compact_bias_vdot8 13332688 B 2897172 整核周期，NEMU 2894312 条，运行 python3 -B fixed8_compact_model.py --kernel bias
+可行 overlap2_vdot8 13333456 B 3437717 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel overlap --two-rows
+可行 wide2_vdot8 13333456 B 3674838 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel wide --two-rows
+可行 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+可行 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3195008 B
+排除 vocab_vdot8 ram 超出 3195520 B
+排除 select_rvv ram 超出 82432 B
+排除 select_vdot8 ram 超出 83328 B
+排除 select2_vdot8 ram 超出 83072 B
+排除 compact_overlap_vdot8 缺少 zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 缺少 zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 route224 ram 超出 294528 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa dot8 --ram 13416784 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+备选 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 compact_bias_vdot8 13332688 B 2897172 整核周期，NEMU 2894312 条，运行 python3 -B fixed8_compact_model.py --kernel bias
+可行 compact_bias512_vdot8 13332688 B 2784853 整核周期，NEMU 2987624 条，运行 python3 -B fixed8_compact_model.py --kernel bias512
+可行 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+可行 select_rvv 13415888 B 4693224 整核周期，NEMU 3564105 条，运行 python3 -B fixed8_select.py rvv
+可行 wide2_vdot8 13333456 B 3674838 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel wide --two-rows
+可行 overlap2_vdot8 13333456 B 3437717 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel overlap --two-rows
+可行 select2_vdot8 13416528 B 3489719 整核周期，NEMU 4845753 条，运行 python3 -B fixed8_select.py --two-rows
+可行 select_vdot8 13416784 B 3564569 整核周期，NEMU 5110238 条，运行 python3 -B fixed8_select.py vdot8
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+排除 vocab_rvv ram 超出 3111680 B
+排除 vocab_vdot8 ram 超出 3112192 B
+排除 compact_overlap_vdot8 缺少 zvfhmin
+排除 compact_rvv 缺少 zvfhmin
+排除 compact_overlap512_vdot8 缺少 zvfhmin
+排除 compact_rvv512_rvv 缺少 zvfhmin
+排除 route224 ram 超出 211200 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 14511696 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+备选 once_group_vdot8 14511696 B 6305982 整核周期，NEMU 8703839 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa vdot8
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_tile_vdot8 ram 超出 16512 B
+排除 once_tile_rvv ram 超出 15680 B
+排除 once_block32_vdot8 ram 超出 18752 B
+排除 once_block32_rvv ram 超出 17408 B
+排除 once_compact_rvv 缺少 zvfhmin
+排除 once_compact_vdot8 缺少 zvfhmin
+排除 once_compact_rvv512 缺少 zvfhmin
+排除 once_compact_overlap512 缺少 zvfhmin
+排除 once_original_group ram 超出 717376 B
+排除 once_original_tile ram 超出 717376 B
+排除 once_block_group ram 超出 719616 B
+排除 once_block_tile ram 超出 719616 B
+排除 once_input_group ram 超出 633728 B，缺少 zvfhmin
+排除 once_input_tile ram 超出 633728 B，缺少 zvfhmin
+排除 once_input512_group ram 超出 633792 B，缺少 zvfhmin
+排除 once_input512_tile ram 超出 633792 B，缺少 zvfhmin
+排除 once_rvv512_group ram 超出 632768 B，缺少 zvfhmin
+排除 once_rvv512_tile ram 超出 632768 B，缺少 zvfhmin
+排除 once_bias512_group ram 超出 633856 B
+排除 once_bias512_tile ram 超出 633856 B
+排除 once_rvvbias512_group ram 超出 632896 B
+排除 once_rvvbias512_tile ram 超出 632896 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 14540000 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+备选 once_block32_vdot8 14530448 B 5996749 整核周期，NEMU 8710782 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa vdot8
+可行 once_group_vdot8 14511696 B 6305982 整核周期，NEMU 8703839 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa vdot8
+可行 once_tile_vdot8 14528208 B 6680515 整核周期，NEMU 7964970 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa vdot8
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+可行 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_compact_rvv 缺少 zvfhmin
+排除 once_compact_vdot8 缺少 zvfhmin
+排除 once_compact_rvv512 缺少 zvfhmin
+排除 once_compact_overlap512 缺少 zvfhmin
+排除 once_original_group ram 超出 689072 B
+排除 once_original_tile ram 超出 689072 B
+排除 once_block_group ram 超出 691312 B
+排除 once_block_tile ram 超出 691312 B
+排除 once_input_group ram 超出 605424 B，缺少 zvfhmin
+排除 once_input_tile ram 超出 605424 B，缺少 zvfhmin
+排除 once_input512_group ram 超出 605488 B，缺少 zvfhmin
+排除 once_input512_tile ram 超出 605488 B，缺少 zvfhmin
+排除 once_rvv512_group ram 超出 604464 B，缺少 zvfhmin
+排除 once_rvv512_tile ram 超出 604464 B，缺少 zvfhmin
+排除 once_bias512_group ram 超出 605552 B
+排除 once_bias512_tile ram 超出 605552 B
+排除 once_rvvbias512_group ram 超出 604592 B
+排除 once_rvvbias512_tile ram 超出 604592 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv --ram 14540000 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+备选 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_group_vdot8 缺少 dot8
+排除 once_tile_vdot8 缺少 dot8
+排除 once_block32_vdot8 缺少 dot8
+排除 once_compact_rvv 缺少 zvfhmin
+排除 once_compact_vdot8 缺少 dot8+zvfhmin
+排除 once_compact_rvvbias 缺少 vlen128
+排除 once_compact_bias 缺少 dot8+vlen128
+排除 once_compact_rvv512 缺少 zvfhmin
+排除 once_compact_overlap512 缺少 dot8+zvfhmin
+排除 once_original_group ram 超出 689072 B，缺少 dot8
+排除 once_original_tile ram 超出 689072 B，缺少 dot8
+排除 once_block_group ram 超出 691312 B，缺少 dot8
+排除 once_block_tile ram 超出 691312 B，缺少 dot8
+排除 once_input_group ram 超出 605424 B，缺少 dot8+zvfhmin
+排除 once_input_tile ram 超出 605424 B，缺少 dot8+zvfhmin
+排除 once_input512_group ram 超出 605488 B，缺少 dot8+zvfhmin
+排除 once_input512_tile ram 超出 605488 B，缺少 dot8+zvfhmin
+排除 once_rvv512_group ram 超出 604464 B，缺少 zvfhmin
+排除 once_rvv512_tile ram 超出 604464 B，缺少 zvfhmin
+排除 once_bias512_group ram 超出 605552 B，缺少 dot8+vlen128
+排除 once_bias512_tile ram 超出 605552 B，缺少 dot8+vlen128
+排除 once_rvvbias512_group ram 超出 604592 B，缺少 vlen128
+排除 once_rvvbias512_tile ram 超出 604592 B，缺少 vlen128
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8 --ram 14540000 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+备选 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+可行 once_compact_bias 14427984 B 5341093 整核周期，NEMU 5332862 条，运行 python3 -B fixed8_compact_model.py --case once --kernel bias
+可行 once_tile_rvv 14527376 B 8948711 整核周期，NEMU 6049442 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa rvv
+可行 once_block32_rvv 14529104 B 8737000 整核周期，NEMU 6599224 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa rvv
+可行 once_group_rvv 14511184 B 8728351 整核周期，NEMU 6602059 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa rvv
+可行 once_tile_vdot8 14528208 B 6680515 整核周期，NEMU 7964970 条，运行 python3 -B fixed8_tile.py --case once --kind tile --isa vdot8
+可行 once_group_vdot8 14511696 B 6305982 整核周期，NEMU 8703839 条，运行 python3 -B fixed8_tile.py --case once --kind group --isa vdot8
+可行 once_block32_vdot8 14530448 B 5996749 整核周期，NEMU 8710782 条，运行 python3 -B fixed8_tile.py --case once --kind block32 --isa vdot8
+排除 once_compact_rvv 缺少 zvfhmin
+排除 once_compact_vdot8 缺少 zvfhmin
+排除 once_compact_rvv512 缺少 zvfhmin
+排除 once_compact_overlap512 缺少 zvfhmin
+排除 once_original_group ram 超出 689072 B
+排除 once_original_tile ram 超出 689072 B
+排除 once_block_group ram 超出 691312 B
+排除 once_block_tile ram 超出 691312 B
+排除 once_input_group ram 超出 605424 B，缺少 zvfhmin
+排除 once_input_tile ram 超出 605424 B，缺少 zvfhmin
+排除 once_input512_group ram 超出 605488 B，缺少 zvfhmin
+排除 once_input512_tile ram 超出 605488 B，缺少 zvfhmin
+排除 once_rvv512_group ram 超出 604464 B，缺少 zvfhmin
+排除 once_rvv512_tile ram 超出 604464 B，缺少 zvfhmin
+排除 once_bias512_group ram 超出 605552 B
+排除 once_bias512_tile ram 超出 605552 B
+排除 once_rvvbias512_group ram 超出 604592 B
+排除 once_rvvbias512_tile ram 超出 604592 B
+
+python -S -B -X utf8 19/planner.py word1 --isa rvv-zvfhmin --ram 13332112 --objective total
+从起始词选出 9038，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 compact_rvv 13332112 B 4993340 整核周期，NEMU 2072234 条，运行 python3 -B fixed8_compact_model.py --kernel rvv
+备选 compact_rvv512_rvv 13332112 B 4737209 整核周期，NEMU 2165546 条，运行 python3 -B fixed8_compact_model.py --kernel rvv512
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3196352 B
+排除 vocab_vdot8 ram 超出 3196864 B，缺少 dot8
+排除 distinct_vdot8 缺少 dot8
+排除 select_rvv ram 超出 83776 B
+排除 select_vdot8 ram 超出 84672 B，缺少 dot8
+排除 select2_vdot8 ram 超出 84416 B，缺少 dot8
+排除 separate_rvv ram 超出 704 B
+排除 wide2_vdot8 ram 超出 1344 B，缺少 dot8
+排除 overlap2_vdot8 ram 超出 1344 B，缺少 dot8
+排除 compact_overlap_vdot8 ram 超出 512 B，缺少 dot8
+排除 compact_portable_rvv ram 超出 320 B
+排除 compact_overlap512_vdot8 ram 超出 576 B，缺少 dot8
+排除 compact_bias_vdot8 ram 超出 576 B，缺少 dot8
+排除 compact_rvvbias_rvv ram 超出 64 B
+排除 compact_bias512_vdot8 ram 超出 576 B，缺少 dot8
+排除 compact_rvvbias512_rvv ram 超出 64 B
+排除 route224 ram 超出 295872 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa dot8-zvfhmin --ram 13332624 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_overlap_vdot8 13332624 B 2874403 整核周期，NEMU 2847596 条，运行 python3 -B fixed8_compact_model.py --kernel overlap
+备选 compact_rvv512_rvv 13332112 B 4737209 整核周期，NEMU 2165546 条，运行 python3 -B fixed8_compact_model.py --kernel rvv512
+可行 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_rvv 13332112 B 4993340 整核周期，NEMU 2072234 条，运行 python3 -B fixed8_compact_model.py --kernel rvv
+可行 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3195840 B
+排除 vocab_vdot8 ram 超出 3196352 B
+排除 select_rvv ram 超出 83264 B
+排除 select_vdot8 ram 超出 84160 B
+排除 select2_vdot8 ram 超出 83904 B
+排除 separate_rvv ram 超出 192 B
+排除 wide2_vdot8 ram 超出 832 B
+排除 overlap2_vdot8 ram 超出 832 B
+排除 compact_overlap512_vdot8 ram 超出 64 B
+排除 compact_bias_vdot8 ram 超出 64 B
+排除 compact_bias512_vdot8 ram 超出 64 B
+排除 route224 ram 超出 295360 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --isa dot8-zvfhmin --ram 13416784 --objective cycles
+从起始词选出 9038，完整 32,000 词号，保留首选。按整核周期排序
+首选 compact_overlap512_vdot8 13332688 B 2770920 整核周期，NEMU 2940908 条，运行 python3 -B fixed8_compact_model.py --kernel overlap512
+备选 compact_bias512_vdot8 13332688 B 2784853 整核周期，NEMU 2987624 条，运行 python3 -B fixed8_compact_model.py --kernel bias512
+可行 compact_overlap_vdot8 13332624 B 2874403 整核周期，NEMU 2847596 条，运行 python3 -B fixed8_compact_model.py --kernel overlap
+可行 compact_bias_vdot8 13332688 B 2897172 整核周期，NEMU 2894312 条，运行 python3 -B fixed8_compact_model.py --kernel bias
+可行 overlap2_vdot8 13333456 B 3437717 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel overlap --two-rows
+可行 select2_vdot8 13416528 B 3489719 整核周期，NEMU 4845753 条，运行 python3 -B fixed8_select.py --two-rows
+可行 select_vdot8 13416784 B 3564569 整核周期，NEMU 5110238 条，运行 python3 -B fixed8_select.py vdot8
+可行 wide2_vdot8 13333456 B 3674838 整核周期，NEMU 4723249 条，运行 python3 -B fixed8_short.py --first --isa vdot8 --kernel wide --two-rows
+可行 select_rvv 13415888 B 4693224 整核周期，NEMU 3564105 条，运行 python3 -B fixed8_select.py rvv
+可行 separate_rvv 13332816 B 4706703 整核周期，NEMU 3523629 条，运行 python3 -B fixed8_short.py --first --isa rvv --kernel separate
+可行 compact_rvv512_rvv 13332112 B 4737209 整核周期，NEMU 2165546 条，运行 python3 -B fixed8_compact_model.py --kernel rvv512
+可行 compact_rvvbias512_rvv 13332176 B 4776727 整核周期，NEMU 2212262 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias512
+可行 compact_rvv 13332112 B 4993340 整核周期，NEMU 2072234 条，运行 python3 -B fixed8_compact_model.py --kernel rvv
+可行 compact_rvvbias_rvv 13332176 B 5055280 整核周期，NEMU 2118950 条，运行 python3 -B fixed8_compact_model.py --kernel rvvbias
+可行 distinct_vdot8 11443216 B 5112416 整核周期，NEMU 7786477 条，运行 python3 -B fixed8_select.py --scan distinct vdot8
+可行 compact_portable_rvv 13332432 B 5306402 整核周期，NEMU 2644094 条，运行 python3 -B fixed8_compact_model.py --kernel portable
+可行 distinct_rvv 11442704 B 6894716 整核周期，NEMU 5480276 条，运行 python3 -B fixed8_select.py --scan distinct rvv
+排除 vocab_rvv ram 超出 3111680 B
+排除 vocab_vdot8 ram 超出 3112192 B
+排除 route224 ram 超出 211200 B，缺少 outer4+zbb
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa rvv-zvfhmin --ram 14427408 --objective total
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整段 NEMU 指令排序
+首选 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+排除 once_group_vdot8 ram 超出 84288 B，缺少 dot8
+排除 once_tile_vdot8 ram 超出 100800 B，缺少 dot8
+排除 once_group_rvv ram 超出 83776 B
+排除 once_tile_rvv ram 超出 99968 B
+排除 once_block32_vdot8 ram 超出 103040 B，缺少 dot8
+排除 once_block32_rvv ram 超出 101696 B
+排除 once_compact_vdot8 ram 超出 512 B，缺少 dot8
+排除 once_compact_portable ram 超出 384 B
+排除 once_compact_rvvbias ram 超出 64 B
+排除 once_compact_bias ram 超出 576 B，缺少 dot8
+排除 once_compact_rvv512 ram 超出 64 B
+排除 once_compact_overlap512 ram 超出 576 B，缺少 dot8
+排除 once_original_group ram 超出 801664 B，缺少 dot8
+排除 once_original_tile ram 超出 801664 B，缺少 dot8
+排除 once_block_group ram 超出 803904 B，缺少 dot8
+排除 once_block_tile ram 超出 803904 B，缺少 dot8
+排除 once_input_group ram 超出 718016 B，缺少 dot8
+排除 once_input_tile ram 超出 718016 B，缺少 dot8
+排除 once_input512_group ram 超出 718080 B，缺少 dot8
+排除 once_input512_tile ram 超出 718080 B，缺少 dot8
+排除 once_rvv512_group ram 超出 717056 B
+排除 once_rvv512_tile ram 超出 717056 B
+排除 once_bias512_group ram 超出 718144 B，缺少 dot8
+排除 once_bias512_tile ram 超出 718144 B，缺少 dot8
+排除 once_rvvbias512_group ram 超出 717184 B
+排除 once_rvvbias512_tile ram 超出 717184 B
+
+python -S -B -X utf8 19/planner.py word1 --case once --isa dot8-zvfhmin --ram 14427920 --objective cycles
+从起始词和 Once 选出 2501，完整 32,000 词号，保留首选。按整核周期排序
+首选 once_compact_vdot8 14427920 B 5280611 整核周期，NEMU 5239395 条，运行 python3 -B fixed8_compact_model.py --case once --kernel overlap
+备选 once_compact_rvv512 14427472 B 8762375 整核周期，NEMU 3955911 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv512
+可行 once_compact_rvv 14427408 B 9302403 整核周期，NEMU 3769287 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvv
+可行 once_compact_rvvbias 14427472 B 9381172 整核周期，NEMU 3862754 条，运行 python3 -B fixed8_compact_model.py --case once --kernel rvvbias
+可行 once_compact_portable 14427792 B 9895311 整核周期，NEMU 4863078 条，运行 python3 -B fixed8_compact_model.py --case once --kernel portable
+排除 once_group_vdot8 ram 超出 83776 B
+排除 once_tile_vdot8 ram 超出 100288 B
+排除 once_group_rvv ram 超出 83264 B
+排除 once_tile_rvv ram 超出 99456 B
+排除 once_block32_vdot8 ram 超出 102528 B
+排除 once_block32_rvv ram 超出 101184 B
+排除 once_compact_bias ram 超出 64 B
+排除 once_compact_overlap512 ram 超出 64 B
+排除 once_original_group ram 超出 801152 B
+排除 once_original_tile ram 超出 801152 B
+排除 once_block_group ram 超出 803392 B
+排除 once_block_tile ram 超出 803392 B
+排除 once_input_group ram 超出 717504 B
+排除 once_input_tile ram 超出 717504 B
+排除 once_input512_group ram 超出 717568 B
+排除 once_input512_tile ram 超出 717568 B
+排除 once_rvv512_group ram 超出 716544 B
+排除 once_rvv512_tile ram 超出 716544 B
+排除 once_bias512_group ram 超出 717632 B
+排除 once_bias512_tile ram 超出 717632 B
+排除 once_rvvbias512_group ram 超出 716672 B
+排除 once_rvvbias512_tile ram 超出 716672 B
+
+python -S -B -X utf8 19/planner.py greedy --case opening14 --isa rvv-zvfhmin --ram 14427408 --objective total
+opening14 输入 14 生成上限 16 共享 Q8，FP32 KV
+首选 compact_story_rvv 14427408 B 首词 24159542 条，整段 57344602 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case opening --kernel rvv
+排除 compact ram 超出 2621568 B，缺少 dot16
+排除 compact-spec ram 超出 3147264 B，缺少 dot16+outer4
+排除 x16 ram 超出 3069696 B，缺少 dot16
+排除 split ram 超出 3214208 B，缺少 dot16+outer4
+排除 split-spec ram 超出 3224576 B，缺少 dot16+outer4+q4
+排除 full ram 超出 3213760 B，缺少 dot16+outer4
+排除 screen ram 超出 3215360 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 3225728 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 3215296 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 3225728 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 3215552 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 3225920 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 3225856 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 3215552 B，缺少 dot16+outer4
+排除 allstripe ram 超出 3214336 B，缺少 outer4
+排除 short ram 超出 2494976 B，缺少 outer4
+排除 tiny ram 超出 2237568 B，缺少 outer4
+排除 reuse ram 超出 3220416 B，缺少 outer4
+排除 history ram 超出 3220288 B，缺少 outer4
+排除 combined ram 超出 3219904 B，缺少 outer4
+排除 half ram 超出 2500544 B，缺少 outer4
+排除 slim ram 超出 2243264 B，缺少 outer4
+排除 flex ram 超出 3220928 B，缺少 outer4
+排除 tile ram 超出 3223040 B，缺少 outer4
+排除 tilehalf ram 超出 2503680 B，缺少 outer4
+排除 tileslim ram 超出 2246656 B，缺少 outer4
+排除 silu ram 超出 3223552 B，缺少 outer4
+排除 soft ram 超出 3223872 B，缺少 outer4
+排除 softhalf ram 超出 2504512 B，缺少 outer4
+排除 softslim ram 超出 2247552 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_rvv ram 超出 83712 B
+排除 select_vdot8 ram 超出 84608 B，缺少 dot8
+排除 tile_rvv ram 超出 99968 B
+排除 tile_vdot8 ram 超出 100800 B，缺少 dot8
+排除 affine_rvv ram 超出 101824 B
+排除 affine_vdot8 ram 超出 102656 B，缺少 dot8
+排除 compact_story_vdot8 ram 超出 512 B，缺少 dot8
+排除 compact_story_portable ram 超出 384 B
+排除 compact_story_rvvbias ram 超出 64 B
+排除 compact_story_bias ram 超出 576 B，缺少 dot8
+
+python -S -B -X utf8 19/planner.py greedy --case bos5 --isa rvv-zvfhmin --ram 14427408 --objective first
+bos5 输入 1 生成上限 5 共享 Q8，FP32 KV
+首选 compact_story_rvv 14427408 B 首词 2078313 条，整段 10479022 条 NEMU 指令，运行 python3 -B fixed8_compact_model.py --case bos5 --kernel rvv
+排除 compact ram 超出 2284864 B，缺少 dot16
+排除 compact-spec ram 超出 2810624 B，缺少 dot16+outer4
+排除 x16 ram 超出 2732992 B，缺少 dot16
+排除 split ram 超出 2877504 B，缺少 dot16+outer4
+排除 split-spec ram 超出 2887936 B，缺少 dot16+outer4+q4
+排除 full ram 超出 2877056 B，缺少 dot16+outer4
+排除 screen ram 超出 2878656 B，缺少 dot16+outer4
+排除 screen-spec ram 超出 2889088 B，缺少 dot16+outer4+q4
+排除 paired ram 超出 2878592 B，缺少 dot16+outer4+paired
+排除 paired-spec ram 超出 2889024 B，缺少 dot16+outer4+paired+q4
+排除 scan ram 超出 2878848 B，缺少 dot16+outer4
+排除 scan-spec ram 超出 2889280 B，缺少 dot16+outer4+q4
+排除 early-spec ram 超出 2889152 B，缺少 dot16+outer4+q4
+排除 stripe ram 超出 2878848 B，缺少 dot16+outer4
+排除 allstripe ram 超出 2877632 B，缺少 outer4
+排除 short ram 超出 2158272 B，缺少 outer4
+排除 tiny ram 超出 1900864 B，缺少 outer4
+排除 reuse ram 超出 2883776 B，缺少 outer4
+排除 history ram 超出 2883648 B，缺少 outer4
+排除 combined ram 超出 2883264 B，缺少 outer4
+排除 half ram 超出 2163904 B，缺少 outer4
+排除 slim ram 超出 1906496 B，缺少 outer4
+排除 flex ram 超出 2884288 B，缺少 outer4
+排除 tile ram 超出 2886336 B，缺少 outer4
+排除 tilehalf ram 超出 2166976 B，缺少 outer4
+排除 tileslim ram 超出 1909952 B，缺少 outer4
+排除 silu ram 超出 2886912 B，缺少 outer4
+排除 soft ram 超出 2887232 B，缺少 outer4
+排除 softhalf ram 超出 2167872 B，缺少 outer4
+排除 softslim ram 超出 1910848 B，缺少 outer4
+排除 dict17 缺少 outer4
+排除 dict17half 缺少 outer4
+排除 dict17slim 缺少 outer4
+排除 radius17 缺少 outer4
+排除 ellipsoid 缺少 outer4
+排除 select_rvv ram 超出 83712 B
+排除 select_vdot8 ram 超出 84608 B，缺少 dot8
+排除 compact_story_vdot8 ram 超出 512 B，缺少 dot8
+排除 compact_story_portable ram 超出 384 B
+排除 compact_story_rvvbias ram 超出 64 B
+排除 compact_story_bias ram 超出 576 B，缺少 dot8

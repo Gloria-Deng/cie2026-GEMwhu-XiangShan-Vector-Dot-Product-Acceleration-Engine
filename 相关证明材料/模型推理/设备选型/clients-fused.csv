@@ -1,0 +1,3 @@
+kind,limit,folder,image,extensions,gguf,quality,context,slots,ram,image_bytes,naive
+serial4,1,requests-1-fused,f32_dot.bin,outer4,16879296,0.002906,128,347,21938640,21934532,22104528
+shared4,4,requests-4-fused,f32_dot.bin,outer4,16879296,0.002906,128,347,21938704,21934596,22104592

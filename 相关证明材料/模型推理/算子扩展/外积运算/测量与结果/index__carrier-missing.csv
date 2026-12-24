@@ -1,0 +1,14 @@
+qkv,0,outer4_ready_13
+qkv,1,dot16_13
+qkv,2,rvv_ready_13
+qkv,3,outer4_ready_14
+qkv,4,dot16_14
+qkv,5,rvv_ready_14
+qkv,6,outer4_ready_15
+qkv,7,dot16_15
+qkv,8,rvv_ready_15
+first,0,rvv_first_13
+first,1,rvv_first_14
+first,2,rvv_first_15
+first,3,rvv_first_16
+ffn,0,dot16_16

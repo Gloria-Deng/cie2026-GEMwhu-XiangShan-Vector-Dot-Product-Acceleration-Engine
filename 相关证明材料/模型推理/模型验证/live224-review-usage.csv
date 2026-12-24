@@ -1,0 +1,10 @@
+task,seconds,peak_kib
+demo,75.359,
+rvv-bos,4.52,40640
+rvv-select,4.17,41888
+vdot8-select,4.00,41884
+opening-first,47.88,74680
+opening-total,52.80,74868
+trace,0.24,14252
+qkv,15.52,139652
+model,15.50,139248

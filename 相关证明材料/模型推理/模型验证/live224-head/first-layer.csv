@@ -1,0 +1,5 @@
+method,qkv_different,vs_value,vs_f16_value,attention_different,offsets
+rv,0,0,288,0,
+rv16,0,288,0,6,34 136 157 207 216 272
+ggml,0,288,0,6,34 136 157 207 216 272
+plain32,0,0,288,0,

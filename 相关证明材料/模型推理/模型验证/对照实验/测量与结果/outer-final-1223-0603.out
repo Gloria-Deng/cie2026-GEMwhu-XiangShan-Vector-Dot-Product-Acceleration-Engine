@@ -1,0 +1,31 @@
+外包 971414930 8794 6.578
+内包 64141838 1.203
+demo 用时 40.375 秒，峰值  KiB
+现场复现完成
+text-ben 用时 21.01 秒，峰值 76076 KiB
+ben Ben and Lily were playing in 96768 B
+text-john 用时 16.57 秒，峰值 75904 KiB
+john John was an adventurous 82944 B
+new-text-ben 用时 23.47 秒，峰值 75508 KiB
+ben Ben and Lily were playing in 96768 B
+new-text-john 用时 18.75 秒，峰值 75520 KiB
+john John was an adventurous 82944 B
+rvv-text-ben 用时 16.09 秒，峰值 75648 KiB
+ben Ben and Lily were playing in 96768 B
+rvv-text-john 用时 14.91 秒，峰值 75984 KiB
+john John was an adventurous 82944 B
+example-bias512 用时 19.67 秒，峰值 75756 KiB
+bias512 Once upon a time, there was a 110592 B
+example-rvvbias512 用时 18.46 秒，峰值 75912 KiB
+rvvbias512 Once upon a time, there was a 110592 B
+compact 用时 2.26 秒，峰值 41744 KiB
+compact 6 组内存、选词和指令相同
+head 用时 9.71 秒，峰值 55960 KiB
+head 4 组内存、选词和指令相同
+block 用时 5.84 秒，峰值 77068 KiB
+block 2 组内存、选词和指令相同
+first-word 用时 4.89 秒
+once-word 用时 4.719 秒
+original-word 用时 5.39 秒
+competition-word 用时 3.641 秒
+once79-wide 用时 5.391 秒

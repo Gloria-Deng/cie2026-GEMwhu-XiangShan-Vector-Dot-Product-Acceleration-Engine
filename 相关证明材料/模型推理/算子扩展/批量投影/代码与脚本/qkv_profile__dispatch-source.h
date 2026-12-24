@@ -1,0 +1,4 @@
+// Generated from the measured per-batch cycles in cycles.csv.
+static const uint32_t qkv_rvv_min_calls[QKV_MAX_TOKENS + 1] = {
+    [4] = 10,
+};
