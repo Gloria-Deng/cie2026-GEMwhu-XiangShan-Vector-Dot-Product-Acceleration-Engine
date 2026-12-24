@@ -1,0 +1,40 @@
+--- a/include/llama.h
++++ b/include/llama.h
+@@ -416,6 +416,7 @@
+         void *              abort_callback_data;
+ 
+         // Keep the booleans together and at the end of the struct to avoid misalignment during copy-by-value.
++        bool llama_hidden_only; // Llama decoder with KV cache, no logits
+         bool embeddings;  // if true, extract embeddings (together with logits, except for a pooling type other than NONE)
+         bool offload_kqv; // offload the KQV ops (including the KV cache) to GPU
+         bool no_perf;     // measure performance timings
+--- a/src/llama-cparams.h
++++ b/src/llama-cparams.h
+@@ -33,6 +33,7 @@
+     float yarn_beta_fast;
+     float yarn_beta_slow;
+ 
++    bool llama_hidden_only; // Llama decoder with KV cache, no logits
+     bool embeddings;
+     bool embeddings_nextn;        // also extract the hidden state before the final output norm
+     bool embeddings_nextn_masked; // extract for only rows where batch.logits != 0
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -204,7 +204,8 @@
+     cparams.yarn_attn_factor        = params.yarn_attn_factor >= 0.0f ? params.yarn_attn_factor : hparams.yarn_attn_factor;
+     cparams.yarn_beta_fast          = params.yarn_beta_fast   >= 0.0f ? params.yarn_beta_fast   : hparams.yarn_beta_fast;
+     cparams.yarn_beta_slow          = params.yarn_beta_slow   >= 0.0f ? params.yarn_beta_slow   : hparams.yarn_beta_slow;
+-    cparams.embeddings              = params.embeddings;
++    cparams.llama_hidden_only       = params.llama_hidden_only;
++    cparams.embeddings              = params.embeddings || params.llama_hidden_only;
+     cparams.embeddings_nextn        = false;
+     cparams.embeddings_nextn_masked = false;
+     cparams.offload_kqv             = params.offload_kqv;
+@@ -4429,6 +4430,7 @@
+         /*.moe_cache_cpu_share         =*/ 0.0f,
+         /*.abort_callback              =*/ nullptr,
+         /*.abort_callback_data         =*/ nullptr,
++        /*.llama_hidden_only           =*/ false,
+         /*.embeddings                  =*/ false,
+         /*.offload_kqv                 =*/ true,
+         /*.no_perf                     =*/ true,

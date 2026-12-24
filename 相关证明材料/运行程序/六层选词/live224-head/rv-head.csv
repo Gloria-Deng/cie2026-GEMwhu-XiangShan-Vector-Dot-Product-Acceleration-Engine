@@ -1,0 +1,9 @@
+case,method,prompt,token,outputs,instructions,seconds
+bos,full-q8,1,9038,3,2707386,1.167
+bos,route-packet,1,9038,3,1357572,0.588
+john,full-q8,4,17623,3,5049053,1.516
+john,route-packet,4,17623,3,3796188,1.539
+opening,full-q8,14,29889,16,14333836,3.852
+opening,route-packet,14,29889,16,12991137,3.521
+long,full-q8,64,4123,4,61897522,16.376
+long,route-packet,64,4123,4,60670490,14.642

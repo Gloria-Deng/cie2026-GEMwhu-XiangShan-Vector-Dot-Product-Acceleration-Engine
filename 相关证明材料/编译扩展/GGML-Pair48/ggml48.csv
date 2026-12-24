@@ -1,0 +1,11 @@
+case,method,outputs,same,max_abs,max_ulp,same_avx,top_changed,top
+demo,generic,38,38,0.0,0,38,0,0 1
+demo,native,38,38,0.0,0,38,0,0 1
+demo,rvv48,38,38,0.0,0,38,0,0 1
+demo,dot48,38,38,0.0,0,38,0,0 1
+demo,tile32,38,38,0.0,0,38,0,0 1
+layer14,generic,768,768,0.0,0,206,0,46 175 46 46
+layer14,native,768,206,2.86102294921875e-06,576,768,0,46 175 46 46
+layer14,rvv48,768,768,0.0,0,206,0,46 175 46 46
+layer14,dot48,768,768,0.0,0,206,0,46 175 46 46
+layer14,tile32,768,768,0.0,0,206,0,46 175 46 46

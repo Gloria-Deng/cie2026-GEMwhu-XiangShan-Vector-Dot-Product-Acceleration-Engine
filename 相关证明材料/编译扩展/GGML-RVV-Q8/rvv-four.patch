@@ -1,0 +1,66 @@
+--- a/ggml/src/ggml-cpu/quants.h
++++ b/ggml/src/ggml-cpu/quants.h
+@@ -46,6 +46,10 @@
+ void ggml_vec_dot_q4_1_q8_1(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc);
+ void ggml_vec_dot_q5_0_q8_0(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc);
+ void ggml_vec_dot_q5_1_q8_1(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc);
++#if defined(__riscv_v)
++void ggml_vec_dot_q8_0_q8_0_4rows(int n, float * GGML_RESTRICT s, const void * GGML_RESTRICT vx,
++                                 size_t stride, const void * GGML_RESTRICT vy);
++#endif
+ void ggml_vec_dot_q8_0_q8_0(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc);
+ 
+ void ggml_vec_dot_mxfp4_q8_0(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc);
+--- a/ggml/src/ggml-cpu/arch/riscv/quants.c
++++ b/ggml/src/ggml-cpu/arch/riscv/quants.c
+@@ -431,6 +431,30 @@
+     ggml_vec_dot_q5_1_q8_1_generic(n, s, bs, vx, bx, vy, by, nrc);
+ #endif
+ }
++
++#if defined(__riscv_v)
++void ggml_vec_dot_q8_0_q8_0_4rows(int n, float * GGML_RESTRICT s, const void * GGML_RESTRICT vx,
++                                 size_t stride, const void * GGML_RESTRICT vy) {
++    const block_q8_0 * y = vy;
++    float sum[4] = {0};
++
++    for (int ib = 0; ib < n / QK8_0; ++ib) {
++        const vint8m2_t a = __riscv_vle8_v_i8m2(y[ib].qs, QK8_0);
++        const vint32m1_t zero = __riscv_vmv_v_x_i32m1(0, 1);
++        const float dy = GGML_CPU_FP16_TO_FP32(y[ib].d);
++
++        for (int j = 0; j < 4; ++j) {
++            const block_q8_0 * x = (const block_q8_0 *) ((const char *) vx + j * stride);
++            const vint8m2_t w = __riscv_vle8_v_i8m2(x[ib].qs, QK8_0);
++            const vint16m4_t p = __riscv_vwmul_vv_i16m4(a, w, QK8_0);
++            const vint32m1_t t = __riscv_vwredsum_vs_i16m4_i32m1(p, zero, QK8_0);
++            sum[j] += __riscv_vmv_x_s_i32m1_i32(t) * (GGML_CPU_FP16_TO_FP32(x[ib].d) * dy);
++        }
++    }
++
++    memcpy(s, sum, sizeof(sum));
++}
++#endif
+ 
+ void ggml_vec_dot_q8_0_q8_0(int n, float * GGML_RESTRICT s, size_t bs, const void * GGML_RESTRICT vx, size_t bx, const void * GGML_RESTRICT vy, size_t by, int nrc) {
+     const int qk = QK8_0;
+--- a/ggml/src/ggml-cpu/ggml-cpu.c
++++ b/ggml/src/ggml-cpu/ggml-cpu.c
+@@ -1275,7 +1275,16 @@
+                 //    vec_dot(ne00, &dst_col[ir0], src0_row + ir0*nb01, src1_col);
+                 //}
+ 
+-                for (int64_t ir0 = iir0; ir0 < iir0 + blck_0_split && ir0 < ir0_end_split; ++ir0) {
++                int64_t ir0 = iir0;
++#if defined(__riscv_v)
++                if (type == GGML_TYPE_Q8_0 && num_rows_per_vec_dot == 1) {
++                    const int64_t end = MIN(iir0 + blck_0_split, ir0_end_split);
++                    for (; ir0 + 4 <= end; ir0 += 4) {
++                        ggml_vec_dot_q8_0_q8_0_4rows(ne00, tmp + (ir0 - iir0), src0_row + ir0 * nb01, nb01, src1_col);
++                    }
++                }
++#endif
++                for (; ir0 < iir0 + blck_0_split && ir0 < ir0_end_split; ++ir0) {
+                     vec_dot(ne00, &tmp[(ir0 - iir0) * num_rows_per_vec_dot], (num_rows_per_vec_dot > 1 ? 16 : 0), src0_row + ir0 * nb01, (num_rows_per_vec_dot > 1 ? nb01 * nr0_split : 0), src1_col, (num_rows_per_vec_dot > 1 ? src1_col_stride : 0), num_rows_per_vec_dot);
+                 }
+ 

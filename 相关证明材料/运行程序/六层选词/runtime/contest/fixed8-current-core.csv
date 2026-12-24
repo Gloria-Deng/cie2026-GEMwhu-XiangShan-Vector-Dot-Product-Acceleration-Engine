@@ -1,0 +1,17 @@
+name,kind,cases,bytes,assembled_equal,pc,difftest,instructions,cycles,seconds,peak_kib,source
+illegal_mask,illegal,1,96,1,0x8000005c,1,25907,30200,150.92,151776,fixed8-illegal_mask-xs.txt
+corpus_vl8_ta1,functional,939,1093680,1,0x80000088,1,170887,217800,1129.27,151224,fixed8-corpus_vl8_ta1-xs.txt
+scope_vl0_ta0,functional,171,1056816,1,0x80000088,1,51834,64200,330.58,151720,fixed8-scope_vl0_ta0-xs.txt
+scope_vl1_ta1,functional,171,1056816,1,0x80000088,1,51834,64200,320.00,151520,fixed8-scope_vl1_ta1-xs.txt
+scope_vl4_ta0,functional,171,1056816,1,0x80000088,1,51834,64200,323.56,151520,fixed8-scope_vl4_ta0-xs.txt
+scope_vl8_ta0,functional,171,1056816,1,0x80000088,1,51834,64200,303.63,150700,fixed8-scope_vl8_ta0-xs.txt
+scope_vl16_ta1,functional,171,1056816,1,0x80000088,1,51834,64200,296.52,151740,fixed8-scope_vl16_ta1-xs.txt
+alias_v0,functional,171,1056816,1,0x80000088,1,51902,64200,294.07,151484,fixed8-alias_v0-xs.txt
+alias_v8,functional,171,1056816,1,0x80000088,1,51834,64200,281.99,150968,fixed8-alias_v8-xs.txt
+alias_v9,functional,171,1056816,1,0x80000088,1,51834,64200,266.01,151188,fixed8-alias_v9-xs.txt
+vadd_full_register,vadd,11,1049136,1,0x80000088,1,27304,32200,128.91,151184,fixed8-vadd_full_register-xs.txt
+illegal_sew,illegal,1,96,1,0x8000005c,1,25907,30200,121.64,151776,fixed8-illegal_sew-xs.txt
+illegal_lmul,illegal,1,96,1,0x8000005c,1,25907,30200,119.61,151736,fixed8-illegal_lmul-xs.txt
+illegal_fractional_lmul,illegal,1,96,1,0x8000005c,1,25907,30200,121.02,151736,fixed8-illegal_fractional_lmul-xs.txt
+illegal_restart,illegal,1,104,1,0x80000064,1,25877,30200,120.76,151776,fixed8-illegal_restart-xs.txt
+illegal_vill,illegal,1,96,1,0x8000005c,1,25907,30200,121.48,151740,fixed8-illegal_vill-xs.txt

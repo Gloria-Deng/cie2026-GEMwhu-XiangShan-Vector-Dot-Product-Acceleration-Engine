@@ -1,0 +1,9 @@
+#define OFF_matrix4 0
+#define OFF_index4 53084160
+#define OFF_scales4 59719680
+#define OFF_norms 59719744
+#define OFF_q8q 0
+#define OFF_q8d 28311552
+#define OFF_fp16pair 1
+#define OFF_dot48 1
+#define OFF_tile32 1

@@ -1,0 +1,4 @@
+mode,case,position,scores,static_dots,stack_accesses,vset,stack_bytes,instructions,seconds,peak_kib
+hoist,bos16,1,32000,72,0,18,0,1328095,4.466,347676
+hoist,story65,110,32000,72,0,18,0,1328095,2.653,347676
+hoist,story65,124,32000,72,0,18,0,1328095,5.698,347676

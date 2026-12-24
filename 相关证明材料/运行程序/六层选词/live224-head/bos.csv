@@ -1,0 +1,5 @@
+step,token,score,rows,violations,ms
+0,9038,0x1.883282p+3,32000,0,21.1063
+1,2501,0x1.9388cp+4,32000,0,4.5795
+2,263,0x1.4493c2p+4,32000,0,2.6448
+# screen=0 init_ms=289.779 rss_KiB=32376 prompt=1

@@ -1,0 +1,16 @@
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -2172,8 +2172,11 @@
+ 
+     const int64_t n_vocab = vocab.n_tokens();
+ 
+-    // when computing embeddings, all tokens are output
+-    const bool output_all   = cparams.embeddings;
++    // A single-output decoder consumes the same row as the original logits head.
++    // Keep the normal embedding and pooling paths unchanged.
++    const bool single_hidden = cparams.llama_hidden_only && cparams.n_outputs_max == 1 &&
++                               cparams.causal_attn && cparams.pooling_type == LLAMA_POOLING_TYPE_NONE;
++    const bool output_all   = cparams.embeddings && !single_hidden;
+     // non-causal attention needs the whole sequence in one ubatch
+     const bool embd_all     = output_all || !cparams.causal_attn;
+     const bool has_samplers = !sampling.samplers.empty();

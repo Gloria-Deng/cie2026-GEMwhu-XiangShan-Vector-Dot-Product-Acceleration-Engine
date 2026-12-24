@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,compact_result,keys,values,activation,logits
+reuse4-vdot8,96,0x80000038,0x80000234,0x80fe29d0,0x8003a240,0x80020de8,0x800384e8,0x800369e8,0x80020e10,0x800019e8

@@ -1,0 +1,17 @@
+--- a/ggml/src/ggml-cpu/ggml-cpu.c
++++ b/ggml/src/ggml-cpu/ggml-cpu.c
+@@ -1280,6 +1280,14 @@
+                 if (type == GGML_TYPE_Q8_0 && num_rows_per_vec_dot == 1) {
+                     const int64_t end = MIN(iir0 + blck_0_split, ir0_end_split);
+                     for (; ir0 + 4 <= end; ir0 += 4) {
++#if defined(__riscv_zicbop)
++                        if (ne00 == 288 && nb01 == 306 && ir0 + 8 <= end) {
++                            const char * next = src0_row + (ir0 + 4) * nb01;
++                            for (size_t i = 0; i < 4 * 306; i += 64) {
++                                __builtin_prefetch(next + i, 0, 1);
++                            }
++                        }
++#endif
+                         ggml_vec_dot_q8_0_q8_0_4rows(ne00, tmp + (ir0 - iir0), src0_row + ir0 * nb01, nb01, src1_col);
+                     }
+                 }

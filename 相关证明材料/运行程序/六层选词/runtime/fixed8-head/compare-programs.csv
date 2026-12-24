@@ -1,0 +1,3 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,query24,expected24,decision24,upper24,trial24
+compare-rvv,0,0x800010b8,0x80001078,0x80690c40,0x80003300,0x8068fb00,0x8068fc34,0x800016b8,0x800016d0,0x800016a8
+compare-vdot8,84,0x800011a8,0x80001168,0x80690d00,0x800033c0,0x8068fbc0,0x8068fcf4,0x800017a8,0x800017c0,0x80001798

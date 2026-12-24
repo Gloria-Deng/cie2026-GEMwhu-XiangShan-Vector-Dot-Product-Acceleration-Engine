@@ -1,0 +1,7 @@
+task,seconds,peak_kib
+layers,63.59,155180
+ggml,0.99,43528
+plain16,1.06,43336
+plain32,1.05,45464
+auto32,1.06,45316
+summary,7.28,38892

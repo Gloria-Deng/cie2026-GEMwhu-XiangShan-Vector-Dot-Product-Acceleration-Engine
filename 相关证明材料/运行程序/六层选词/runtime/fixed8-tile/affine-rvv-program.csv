@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,compact_result,keys,values,activation,decision24,upper24,prompt_tokens,live_request26
+affine-rvv,0,0x80000038,0x80001a04,0x80ddb2d0,0x80129840,0x80008d70,0x800a40e0,0x8001ebe0,0x80008ed0,0x80007028,0x80007170,0x80ba0000,0x80003858

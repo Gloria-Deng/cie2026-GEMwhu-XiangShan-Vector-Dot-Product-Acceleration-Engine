@@ -1,5 +1,0 @@
-case,generated,greedy_nemu_instructions,full_draft_nemu_instructions,shortlist_nemu_instructions,shortlist_change_pct,full_draft_accepted,full_draft_proposed,shortlist_accepted,shortlist_proposed,shortlist_verification_batches,shortlist_ram_bytes
-bos,16,227546787,239537189,190377546,-16.33,11,11,10,12,4,19532672
-prefix,8,171324934,176697151,144055136,-15.92,5,5,5,5,2,18716080
-bird,8,171325854,206355241,167188318,-2.42,4,6,4,6,2,18716080
-short,5,70165677,73567412,75189878,7.16,3,3,2,4,2,17371856

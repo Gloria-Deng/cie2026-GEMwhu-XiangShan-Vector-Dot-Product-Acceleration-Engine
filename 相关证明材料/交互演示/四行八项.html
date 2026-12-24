@@ -1,0 +1,257 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四行八项与结果写回 · GEMwhu</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f4ee;--ink:#102f41;--muted:#52696f;--line:#cdd6d4;--teal:#02685f;--light:#d6f0e6;--red:#9b3d24;--peach:#ffdebf;--navy:#0e2938}
+body{margin:0;background:var(--paper);font:14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1460px;padding:18px 32px;margin:auto}
+h1,h2,p,figure{margin:0}h1{font-size:26px;letter-spacing:.01em;line-height:1.3}h2{font-size:17px}
+header,.spread,.switch,.row,nav{display:flex;align-items:center;gap:10px}
+header,.spread{justify-content:space-between}header{margin-bottom:15px}
+.brand{font-size:13px;letter-spacing:.13em;color:var(--teal);padding-left:9px;border-left:3px solid}
+small,.small,footer{font-size:12px;color:var(--muted)}
+button{font:inherit;cursor:pointer;border:none;padding:6px 13px;border-radius:5px;background:transparent;color:inherit;white-space:nowrap}
+button:hover{background:#e0e9e6}
+button:focus-visible{outline:3px solid #ec9514;outline-offset:1px}
+button[aria-pressed=true]{background:var(--teal);color:white}
+button:disabled{cursor:default;opacity:.45}
+.switch,nav{background:#e6eae5;border-radius:7px;padding:3px;gap:2px}
+.switch button{font-size:13px;padding:5px 10px}
+#err[aria-pressed=true]{background:var(--red)}
+#stage{background:var(--navy);color:#f0f8f8;border-radius:9px;padding:15px 19px}
+#stage small{color:#bdcfd2}#stage .spread{margin-bottom:10px}
+#stage button{padding:5px 10px;color:#f1f9fa;border:1px solid #638692}
+#stage button:hover{background:#355563}
+#stage button.selected{background:#8ce3ca;color:#0e3032;border-color:#8ce3ca;font-weight:650}
+#stage button.current{border-color:#ffc087;color:#ffcf8d}
+#stage button.current.selected{background:#ffd3a0;color:#48270e}
+#stage .canvas{overflow-x:auto}
+#timeline{display:grid;grid-template-columns:112px repeat(9,minmax(0,1fr));gap:4px 6px;align-items:stretch;min-width:880px;font-variant-numeric:tabular-nums}
+#timeline span,#timeline b,#timeline em{display:flex;align-items:center;justify-content:center;text-align:center;border-radius:3px;font-style:normal;padding:3px 4px;font-size:13px;white-space:nowrap}
+#timeline b{justify-content:flex-start;color:#bcd1d6;font-weight:500}
+#timeline span{background:#183c4d;cursor:pointer}
+#timeline .mark{background:#275662;color:#fff}
+#timeline .written{background:#8ce3ca;color:#082f31}
+#timeline .altered{background:#ffd3a0;color:#5b2806}
+#timeline .dim{color:#a5bbc2;background:transparent}
+#timeline em{color:#acc5cf}
+#timeline .fault{box-shadow:inset 0 -2px #eead63}
+#controls{margin:12px 0;gap:8px}
+#controls .row{flex-wrap:wrap}
+#previous,#next{font-size:18px;border:1px solid var(--line);line-height:1.25;padding:4px 12px}
+#pc{font-family:Consolas,monospace;font-size:14px;font-weight:600}
+.layout{display:grid;gap:14px;grid-template-columns:minmax(0,1.65fr) minmax(360px,1fr)}
+.panel{border:1px solid var(--line);border-radius:9px;padding:14px 17px;background:#fffefa}
+table{width:100%;border-collapse:collapse;text-align:center;min-width:405px}
+th,td{padding:5px 3px;font-size:15px}th{font-size:12px;color:var(--muted);font-weight:550}
+tbody tr{border-top:1px solid #e6ebe6}td{font-family:Consolas,monospace}
+#calc{overflow:auto;margin:10px 0}
+#calc th:first-child{text-align:left;white-space:nowrap;font-weight:500}
+#calc tr:last-child td{font-weight:600;color:var(--teal)}
+#calc td:nth-child(odd){border-right:1px solid #e4e8e5}
+#calc thead th:not(:first-child){background:#edf2ee;border-right:2px solid #fff}
+#calc tr:last-child td:nth-child(n+6){color:#225f9c}
+#act{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:1px;margin:7px 0 4px}
+#act span{background:#ebeeea;text-align:center;font:14px/32px Consolas,monospace;color:var(--muted);border-radius:2px}
+#act span.used{background:var(--light);color:var(--teal);font-weight:700}
+#act span.bad{background:var(--peach);color:var(--red)}
+#detail{display:flex;flex-direction:column;justify-content:space-between}
+.formula{display:flex;align-items:center;justify-content:space-between;margin:8px 0;gap:3px}
+.term{padding:6px 3px;text-align:center;flex:1}
+.term strong{font:600 25px/1.2 Consolas,monospace;display:block}
+.term small{display:block;margin-bottom:3px}.term.answer{color:var(--teal);background:var(--light);border-radius:5px}
+.term.wrong{color:var(--red);background:var(--peach)}.notice{font-size:13px;padding-top:8px;border-top:1px solid var(--line)}
+footer{display:flex;justify-content:space-between;gap:16px;padding:10px 0}
+#coreView{background:#fffefa;padding:12px;border:1px solid var(--line);border-radius:9px}
+#coreView svg{display:block;width:100%;height:auto;max-height:78vh}#coreView .spread{margin:0 6px 8px}
+[hidden]{display:none!important}
+@media(max-width:1030px){.layout{grid-template-columns:minmax(0,1fr)}.panel{min-width:0}main{padding:12px 17px}header,#controls{flex-wrap:wrap}#act span{font-size:12px}#coreView figure{overflow:auto}#coreView svg{min-width:945px;max-height:none}}
+@media(max-width:670px){main{padding:12px}table{min-width:325px}th,td{font-size:13px;padding:5px 1px}h1{font-size:22px}h2{font-size:15px}.brand{display:none}.spread,footer{flex-wrap:wrap}header{align-items:flex-start}.panel{padding:12px}#stage{padding:12px}#controls{align-items:flex-start}#act{grid-template-columns:repeat(8,1fr)}#pc{font-size:13px}#timeline{min-width:795px}#timeline b{background:var(--navy);position:sticky;left:0;z-index:1;box-shadow:5px 0 var(--navy)}.term strong{font-size:20px}.switch button{padding:5px 8px}.row{gap:6px}#coreView{padding:8px}}
+@media print{@page{size:A4 landscape;margin:8mm}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:0}.layout{grid-template-columns:1.65fr 1fr}nav,#previous,#next,#jump{display:none}#coreView svg{max-height:85vh}}
+</style></head><body><main>
+<header><div class="row"><b class="brand">GEMwhu</b><h1>四行八项点积与结果写回</h1></div>
+<nav aria-label="对照范围"><button id="unit" aria-pressed="true">点积单元</button><button id="core" aria-pressed="false">香山整核重发</button></nav></header>
+<section id="unitView">
+<section id="stage">
+ <div class="spread"><div><h2>连续发射八条指令</h2><small>SmolLM2 · 第 14 层 K 投影 · 第 2 号位置 · 第一个量化块</small></div><button id="jump">定位首次差异</button></div>
+ <div class="canvas"><div id="timeline"></div></div>
+</section>
+<section class="spread" id="controls">
+ <div class="row"><button id="previous" aria-label="上一拍">‹</button><button id="next" aria-label="下一拍">›</button><span id="pc"></span></div>
+ <div class="row">
+ <div class="switch" id="lanes" aria-label="输出行"></div>
+ <div class="switch"><button id="right">按指令选择</button><button id="err">选错半区</button></div></div>
+</section>
+<div class="layout">
+ <section class="panel"><div class="spread"><h2 id="inputs"></h2><small>低、高半字节各减去 8</small></div>
+ <div id="act"></div><div class="small" id="description"></div>
+ <div id="calc"></div></section>
+ <section class="panel" id="detail"><div class="spread"><h2 id="target"></h2><small id="timing"></small></div>
+ <div id="summary"></div><div class="notice" id="note" aria-live="polite"></div></section>
+</div>
+<footer><span>点积单元采用两级流水，连续两拍写不同目标寄存器。“/”两侧分别是前、后两个字节的贡献。</span><span>权重和输入均为原始整数 · 输出为四个 INT32</span></footer>
+</section>
+<section id="coreView" hidden><div class="spread"><h2>香山整核 · 提前唤醒与重发</h2><small>64 条 Q4 依赖指令的前两条</small></div><figure><svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780"><rect width="100%" height="100%" fill="#f6f8fc"/>
+<text x="42" y="55" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#142a46">Q4 累加重发时，哪一拍读错了旧目标？</text>
+<text x="43" y="95" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#142a46">昆明湖 V2     /     生产者 0x80000054     /     消费者 0x80000058     /     物理寄存器 57 → 58</text>
+<text x="44" y="143" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">核心周期</text>
+<text x="238" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4382</text>
+<path stroke="#dce3ed" d="M222 155v500"/>
+<text x="341" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4383</text>
+<path stroke="#dce3ed" d="M325 155v500"/>
+<text x="444" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4384</text>
+<path stroke="#dce3ed" d="M428 155v500"/>
+<text x="547" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4385</text>
+<path stroke="#dce3ed" d="M531 155v500"/>
+<text x="650" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4386</text>
+<path stroke="#dce3ed" d="M634 155v500"/>
+<text x="753" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4387</text>
+<path stroke="#dce3ed" d="M737 155v500"/>
+<text x="856" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4388</text>
+<path stroke="#dce3ed" d="M840 155v500"/>
+<text x="959" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4389</text>
+<path stroke="#dce3ed" d="M943 155v500"/>
+<text x="1062" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4390</text>
+<path stroke="#dce3ed" d="M1046 155v500"/>
+<text x="1165" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4391</text>
+<path stroke="#dce3ed" d="M1149 155v500"/>
+<text x="1268" y="143" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">4392</text>
+<path stroke="#dce3ed" d="M1252 155v500"/>
+<text x="43" y="182" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#b63830">修正前</text>
+<text x="235" y="182" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#b63830">第 4382 拍    VFEX2 唤醒有效 = 0    向量写使能 = 1</text>
+<text x="44" y="233" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">生产者 · 低半块</text>
+<rect x="225" y="207" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="238" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="637" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="650" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="740" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="946" y="207" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="959" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1049" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1062" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1152" y="207" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="233" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="289" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">消费者 · 高半块</text>
+<rect x="328" y="263" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="341" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="740" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="843" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="856" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="1049" y="263" width="96" height="38" rx="6" fill="#b63830"/>
+<text x="1062" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1152" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1255" y="263" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1268" y="289" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="345" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">消费者累加</text>
+<text x="236" y="345" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#b63830">bypass2      0x02020202  +  0x00000020  =  0x02020222</text>
+<text x="236" y="384" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">在 0x80000084 报告 v8 低字与 NEMU 不同。首次异常发生在这之前的唤醒阶段。</text>
+<text x="43" y="442" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#04776a">修正后</text>
+<text x="235" y="442" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#04776a">第 4382 拍    VFEX2 唤醒有效 = 0    向量写使能 = 0</text>
+<text x="44" y="493" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">生产者 · 低半块</text>
+<rect x="225" y="467" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="238" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="637" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="650" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="740" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="946" y="467" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="959" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1049" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1062" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1152" y="467" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="493" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="549" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#142a46">消费者 · 高半块</text>
+<rect x="328" y="523" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="341" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">受阻</text>
+<rect x="740" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="753" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">取源</text>
+<rect x="843" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="856" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">发射</text>
+<rect x="946" y="523" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="959" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">接收旧值</text>
+<rect x="1049" y="523" width="96" height="38" rx="6" fill="#04776a"/>
+<text x="1062" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">结果</text>
+<rect x="1152" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1165" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">写回</text>
+<rect x="1255" y="523" width="96" height="38" rx="6" fill="#395577"/>
+<text x="1268" y="549" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" fill="white">提交</text>
+<text x="44" y="605" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">消费者累加</text>
+<text x="236" y="605" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#04776a">late_vdot      0x00000010  +  0x00000020  =  0x00000030</text>
+<text x="236" y="644" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#142a46">使能随有效位撤销。三次整核对照均在 0x800001d8 正常结束。</text>
+<text x="44" y="726" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#435b73">复现来源     4649459 / 4653439     ·     同一 64 条 Q4 依赖链     ·     图中选取前两条指令，空白格表示未标注事件</text>
+</svg></figure></section>
+</main><script>
+'use strict';
+const rows=[{"info":{"issue":"1","pc":"0x80000164","instruction":"6280280b","op":"0x110","rd":"16","rw":"0","rx":"8","weight":"b9467b5a3fcb93807c98b578867a7a88","activation":"ea810bf2fd0decf523e8f0db030f0701","prior":"00000000000000000000000000000000","expected":"00000144fffffef8ffffffb10000004e"},"packed":[136,122,122,134,120,181,152,124,128,147,203,63,90,123,70,185],"weights":[[0,0,2,-1,2,-1,-2,0],[0,-1,-3,3,0,1,4,-1],[-8,0,-5,1,3,4,7,-5],[2,-3,3,-1,-2,-4,1,3]],"a":[1,7,15,3,-37,-16,-24,35,-11,-20,13,-3,-14,11,-127,-22],"paths":[{"start":0,"x":[1,-37,7,-16,15,-24,3,35],"products":[[0,0,14,16,30,24,-6,0],[0,37,-21,-48,0,-24,12,-35],[-8,0,-35,-16,45,-96,21,-175],[2,111,21,16,-30,96,3,105]],"pairs":[[30,48],[-32,-47],[-59,-205],[150,174]],"prior":[0,0,0,0],"y":[78,-79,-264,324],"op":"110"},{"start":0,"x":[1,-37,7,-16,15,-24,3,35],"products":[[0,0,14,16,30,24,-6,0],[0,37,-21,-48,0,-24,12,-35],[-8,0,-35,-16,45,-96,21,-175],[2,111,21,16,-30,96,3,105]],"pairs":[[30,48],[-32,-47],[-59,-205],[150,174]],"prior":[0,0,0,0],"y":[78,-79,-264,324],"op":"110"}]},{"info":{"issue":"2","pc":"0x80000168","instruction":"6282288b","op":"0x110","rd":"17","rw":"4","rx":"8","weight":"598a4946cc03499db864baa8a68c898a","activation":"ea810bf2fd0decf523e8f0db030f0701","prior":"00000000000000000000000000000000","expected":"0000009100000134fffffff100000085"},"packed":[138,137,140,166,168,186,100,184,157,73,3,204,70,73,138,89],"weights":[[2,0,1,0,4,0,-2,2],[0,2,2,3,-4,-2,0,3],[5,1,1,-4,-5,-8,4,4],[-2,-4,1,-4,2,0,1,-3]],"a":[1,7,15,3,-37,-16,-24,35,-11,-20,13,-3,-14,11,-127,-22],"paths":[{"start":0,"x":[1,-37,7,-16,15,-24,3,35],"products":[[2,0,7,0,60,0,-6,70],[0,-74,14,-48,-60,48,0,105],[5,-37,7,64,-75,192,12,140],[-2,148,7,64,30,0,3,-105]],"pairs":[[9,124],[-108,93],[39,269],[217,-72]],"prior":[0,0,0,0],"y":[133,-15,308,145],"op":"110"},{"start":0,"x":[1,-37,7,-16,15,-24,3,35],"products":[[2,0,7,0,60,0,-6,70],[0,-74,14,-48,-60,48,0,105],[5,-37,7,64,-75,192,12,140],[-2,148,7,64,30,0,3,-105]],"pairs":[[9,124],[-108,93],[39,269],[217,-72]],"prior":[0,0,0,0],"y":[133,-15,308,145],"op":"110"}]},{"info":{"issue":"3","pc":"0x8000016c","instruction":"6680a80b","op":"0x111","rd":"16","rw":"1","rx":"8","weight":"559fa47bcaa855a88208589a896a1988","activation":"ea810bf2fd0decf523e8f0db030f0701","prior":"00000144fffffef8ffffffb10000004e","expected":"000001befffffd9b0000037600000102"},"packed":[136,25,106,137,154,88,8,130,168,85,168,202,123,164,159,85],"weights":[[0,0,1,-7,2,-2,1,0],[2,1,0,-3,0,-8,-6,0],[0,2,-3,-3,0,2,2,4],[3,-1,-4,2,7,1,-3,-3]],"a":[1,7,15,3,-37,-16,-24,35,-11,-20,13,-3,-14,11,-127,-22],"paths":[{"start":8,"x":[-11,-14,-20,11,13,-127,-3,-22],"products":[[0,0,-20,-77,26,254,-3,0],[-22,-14,0,-33,0,1016,18,0],[0,-28,60,-33,0,-254,-6,-88],[-33,14,80,22,91,-127,9,66]],"pairs":[[-97,277],[-69,1034],[-1,-348],[83,39]],"prior":[78,-79,-264,324],"y":[258,886,-613,446],"op":"111"},{"start":8,"x":[-11,-14,-20,11,13,-127,-3,-22],"products":[[0,0,-20,-77,26,254,-3,0],[-22,-14,0,-33,0,1016,18,0],[0,-28,60,-33,0,-254,-6,-88],[-33,14,80,22,91,-127,9,66]],"pairs":[[-97,277],[-69,1034],[-1,-348],[83,39]],"prior":[78,-79,-264,324],"y":[258,886,-613,446],"op":"111"}]},{"info":{"issue":"4","pc":"0x80000170","instruction":"6682a88b","op":"0x111","rd":"17","rw":"5","rx":"8","weight":"9ca3996577685f7c213d097bb95e0c87","activation":"ea810bf2fd0decf523e8f0db030f0701","prior":"0000009100000134fffffff100000085","expected":"ffffff6400000180000002c70000016e"},"packed":[135,12,94,185,123,9,61,33,124,95,104,119,101,153,163,156],"weights":[[-1,0,4,-8,6,-3,1,3],[3,-1,1,-8,5,-5,-7,-6],[4,-1,7,-3,0,-2,-1,-1],[-3,-2,1,1,-5,2,4,1]],"a":[1,7,15,3,-37,-16,-24,35,-11,-20,13,-3,-14,11,-127,-22],"paths":[{"start":8,"x":[-11,-14,-20,11,13,-127,-3,-22],"products":[[11,0,-80,-88,78,381,-3,-66],[-33,14,-20,-88,65,635,21,132],[-44,14,-140,-33,0,254,3,22],[33,28,-20,11,-65,-254,-12,-22]],"pairs":[[-157,390],[-127,853],[-203,279],[52,-353]],"prior":[133,-15,308,145],"y":[366,711,384,-156],"op":"111"},{"start":8,"x":[-11,-14,-20,11,13,-127,-3,-22],"products":[[11,0,-80,-88,78,381,-3,-66],[-33,14,-20,-88,65,635,21,132],[-44,14,-140,-33,0,254,3,22],[33,28,-20,11,-65,-254,-12,-22]],"pairs":[[-157,390],[-127,853],[-203,279],[52,-353]],"prior":[133,-15,308,145],"y":[366,711,384,-156],"op":"111"}]},{"info":{"issue":"5","pc":"0x80000174","instruction":"6a91280b","op":"0x112","rd":"16","rw":"2","rx":"9","weight":"977577ec7b68bba75bbaaac9966568ca","activation":"d6f70afd21f7fee9ffd2f00516f10bf1","prior":"000001befffffd9b0000037600000102","expected":"000001e9fffffe440000030e00000174"},"packed":[202,104,101,150,201,170,186,91,167,187,104,123,236,119,117,151],"weights":[[2,4,0,-2,-3,-2,-2,1],[1,4,2,2,2,3,3,-3],[-1,2,3,3,0,-2,3,-1],[4,6,-1,-1,-3,-1,-1,1]],"a":[-15,11,-15,22,5,-16,-46,-1,-23,-2,-9,33,-3,10,-9,-42],"paths":[{"start":0,"x":[-15,5,11,-16,-15,-46,22,-1],"products":[[-30,20,0,32,45,92,-44,-1],[-15,20,22,-32,-30,-138,66,3],[15,10,33,-48,0,92,66,1],[-60,30,-11,16,45,46,-22,-1]],"pairs":[[22,92],[-5,-99],[10,159],[-25,68]],"prior":[258,886,-613,446],"y":[372,782,-444,489],"op":"112"},{"start":8,"x":[-23,-3,-2,10,-9,-9,33,-42],"products":[[-46,-12,0,-20,27,18,-66,-42],[-23,-12,-4,20,-18,-27,99,126],[23,-6,-6,30,0,18,99,42],[-92,-18,2,-10,27,9,-33,-42]],"pairs":[[-78,-63],[-19,180],[41,159],[-118,-39]],"prior":[258,886,-613,446],"y":[117,1047,-413,289],"op":"111"}]},{"info":{"issue":"6","pc":"0x80000178","instruction":"6a93288b","op":"0x112","rd":"17","rw":"6","rx":"9","weight":"469322096773537d57a38afba42489a7","activation":"d6f70afd21f7fee9ffd2f00516f10bf1","prior":"ffffff6400000180000002c70000016e","expected":"ffffff400000018e000002af00000288"},"packed":[167,137,36,164,251,138,163,87,125,83,115,103,9,34,147,70],"weights":[[-1,2,1,0,-4,-6,-4,2],[3,7,2,0,-5,2,-1,-3],[5,-1,-5,-3,-5,-1,-1,-2],[1,-8,-6,-6,-5,1,-2,-4]],"a":[-15,11,-15,22,5,-16,-46,-1,-23,-2,-9,33,-3,10,-9,-42],"paths":[{"start":0,"x":[-15,5,11,-16,-15,-46,22,-1],"products":[[15,10,11,0,60,276,-88,-2],[-45,35,22,0,75,-92,-22,3],[-75,-5,-55,48,75,46,-22,2],[-15,-40,-66,96,75,-46,-44,4]],"pairs":[[36,246],[12,-36],[-87,101],[-25,-11]],"prior":[366,711,384,-156],"y":[648,687,398,-192],"op":"112"},{"start":8,"x":[-23,-3,-2,10,-9,-9,33,-42],"products":[[23,-6,-2,0,36,54,-132,-84],[-69,-21,-4,0,45,-18,-33,126],[-115,3,10,-30,45,9,-33,84],[-23,24,12,-60,45,-9,-66,168]],"pairs":[[15,-126],[-94,120],[-132,105],[-47,138]],"prior":[366,711,384,-156],"y":[255,737,357,-65],"op":"111"}]},{"info":{"issue":"7","pc":"0x8000017c","instruction":"6691a80b","op":"0x111","rd":"16","rw":"3","rx":"9","weight":"6cb1974596dc66a954ca99378995a865","activation":"d6f70afd21f7fee9ffd2f00516f10bf1","prior":"000001e9fffffe440000030e00000174","expected":"00000342fffffd5a0000030000000206"},"packed":[101,168,149,137,55,153,202,84,169,102,220,150,69,151,177,108],"weights":[[-3,-2,0,2,-3,1,1,0],[-1,-5,1,1,2,4,-4,-3],[1,2,-2,-2,4,5,-2,1],[-3,-4,-1,1,-7,3,4,-2]],"a":[-15,11,-15,22,5,-16,-46,-1,-23,-2,-9,33,-3,10,-9,-42],"paths":[{"start":8,"x":[-23,-3,-2,10,-9,-9,33,-42],"products":[[69,6,0,20,27,-9,33,0],[23,15,-2,10,-18,-36,-132,126],[-23,-6,4,-20,-36,-45,-66,-42],[69,12,2,10,63,-27,132,84]],"pairs":[[95,51],[46,-60],[-45,-189],[93,252]],"prior":[372,782,-444,489],"y":[518,768,-678,834],"op":"111"},{"start":8,"x":[-23,-3,-2,10,-9,-9,33,-42],"products":[[69,6,0,20,27,-9,33,0],[23,15,-2,10,-18,-36,-132,126],[-23,-6,4,-20,-36,-45,-66,-42],[69,12,2,10,63,-27,132,84]],"pairs":[[95,51],[46,-60],[-45,-189],[93,252]],"prior":[117,1047,-413,289],"y":[263,1033,-647,634],"op":"111"}]},{"info":{"issue":"8","pc":"0x80000180","instruction":"6693a88b","op":"0x111","rd":"17","rw":"7","rx":"9","weight":"8ec9c58ba897a928a9877465a6449998","activation":"d6f70afd21f7fee9ffd2f00516f10bf1","prior":"ffffff400000018e000002af00000288","expected":"ffffffc20000015e000002ce0000023f"},"packed":[152,153,68,166,101,116,135,169,40,169,151,168,139,197,201,142],"weights":[[0,1,1,1,-4,-4,-2,2],[-3,-2,-4,-1,-1,0,1,2],[0,-6,1,2,-1,1,0,2],[3,0,-3,4,1,4,6,0]],"a":[-15,11,-15,22,5,-16,-46,-1,-23,-2,-9,33,-3,10,-9,-42],"paths":[{"start":8,"x":[-23,-3,-2,10,-9,-9,33,-42],"products":[[0,-3,-2,10,36,36,-66,-84],[69,6,8,-10,9,0,33,-84],[0,18,-2,20,9,-9,0,-84],[-69,0,6,40,-9,-36,198,0]],"pairs":[[5,-78],[73,-42],[36,-84],[-23,153]],"prior":[648,687,398,-192],"y":[575,718,350,-62],"op":"111"},{"start":8,"x":[-23,-3,-2,10,-9,-9,33,-42],"products":[[0,-3,-2,10,36,36,-66,-84],[69,6,8,-10,9,0,33,-84],[0,18,-2,20,9,-9,0,-84],[-69,0,6,40,-9,-36,198,0]],"pairs":[[5,-78],[73,-42],[36,-84],[-23,153]],"prior":[255,737,357,-65],"y":[182,768,309,65],"op":"111"}]}],el=n=>document.getElementById(n);
+let now=4,lane=0,variant=0;
+const title=['低半区起算','高半区累加','低半区累加'], tags=['按指令选择','选错半区'];
+const pressed=(e,s)=>e.setAttribute('aria-pressed',String(s));
+function showCore(flag){
+ el('unitView').hidden=flag;el('coreView').hidden=!flag;pressed(el('core'),flag);pressed(el('unit'),!flag)
+}
+el('unit').onclick=()=>showCore(false);el('core').onclick=()=>showCore(true);
+el('lanes').innerHTML=[0,1,2,3].map(i=>'<button>行 '+i+'</button>').join('');
+Array.from(el('lanes').children).forEach((a,i)=>a.onclick=()=>{lane=i;update()});
+el('right').onclick=()=>{variant=0;update()};el('err').onclick=()=>{variant=1;update()};
+el('jump').onclick=()=>{lane=0;variant=1;choose(rows.findIndex(r=>r.paths[0].y[0]!==r.paths[1].y[0]))};
+el('previous').onclick=()=>choose(now-1);
+el('next').onclick=()=>choose(now+1);
+function choose(i){now=i;update();reveal()}
+function timeline(){
+ let html='<b>时钟周期</b>';
+ for(let i=0;i<8;i++)html+='<button aria-label="第 '+(i+1)+' 拍" class="'+(i===now?'selected ':'')+(i===4?'current':'')+'" data-i="'+i+'">'+(i+1)+'</button>';
+ html+='<em>9</em>';
+ const row=(tag,func,shift=0,alt=0)=>{
+  html+='<b>'+tag+'</b>';
+  for(let t=0;t<9;t++){
+   let i=t-shift;
+   if(i<0||i>7){html+='<span class="dim">·</span>';continue}
+   let a=rows[i],c=a.paths[0],b=a.paths[1],x=func(a,a.paths[alt]);
+   let differs=alt&&(func(a,c)!==x),sel=i===now;
+   let kind=sel?(shift?'written':'mark'):'';
+   if(differs)kind=sel?'altered':'fault';
+   html+='<span data-i="'+i+'" class="'+kind+'">'+x+'</span>'
+  }
+ };
+ row('源寄存器',a=>'v'+a.info.rw+' × v'+a.info.rx);
+ row('发射',a=>['起算','高半','低半'][parseInt(a.info.op,16)-272]+' → v'+a.info.rd);
+ row('正确部分和',(_,p)=>p.pairs[lane].join(' / '));
+ row('选错后',(_,p)=>p.pairs[lane].join(' / '),0,1);
+ row('正确写回',(r,p)=>'v'+r.info.rd+' · '+p.y[lane],1);
+ row('选错后写回',(r,p)=>'v'+r.info.rd+' · '+p.y[lane],1,1);
+ el('timeline').innerHTML=html;
+}
+el('timeline').onclick=e=>{let a=e.target.closest('[data-i]');if(a)choose(+a.dataset.i)};
+function update(){
+ const o=rows[now],r=o.info,q=o.paths[variant],u=o.paths[0],v=o.paths[1];
+ pressed(el('right'),!variant);pressed(el('err'),variant);
+ Array.from(el('lanes').children).forEach((a,i)=>pressed(a,lane===i));
+ el('previous').disabled=now===0;el('next').disabled=now===7;
+ timeline();
+ el('pc').textContent=r.pc+' · '+r.instruction.toUpperCase()+' · '+title[parseInt(r.op,16)-272];
+ el('inputs').textContent='激活 v'+r.rx+' 与权重 v'+r.rw;
+ el('act').innerHTML=o.a.map((n,j)=>'<span class="'+(j>=q.start&&j<q.start+8?'used'+(q.start!==u.start?' bad':''):'')+'">'+n+'</span>').join('');
+ el('description').textContent='取第 '+q.start+' 至 '+(q.start+7)+' 项激活。按同一字节内的低位、高位排列。';
+ const block=o.packed.slice(lane*4,lane*4+4);
+ const line=(name,values)=>'<tr><th>'+name+'</th>'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+ el('calc').innerHTML='<table><thead><tr><th>字节</th>'+block.map(n=>'<th colspan="2">0x'+n.toString(16).toUpperCase().padStart(2,'0')+'</th>').join('')+'</tr></thead><tbody>'+line('权重',o.weights[lane])+line('激活',q.x)+line('乘积',q.products[lane])+'</tbody></table>';
+ el('target').textContent='写回 v'+r.rd+' · 行 '+lane;
+ el('timing').textContent='第 '+(now+1)+' 拍发射，第 '+(now+2)+' 拍写回';
+ function view(i){
+  let z=o.paths[i],attr=i&&z.y[lane]!==u.y[lane]?' wrong':'';
+  let term=(name,n,cl='')=>'<div class="term '+cl+'"><small>'+name+'</small><strong>'+n+'</strong></div>';
+  return '<div class="formula">'+term('旧值',z.prior[lane])+'＋'+term('前两字节',z.pairs[lane][0])+'＋'+term('后两字节',z.pairs[lane][1])+'＝'+term(tags[i],z.y[lane],'answer'+attr)+'</div>'
+ }
+ el('summary').innerHTML=view(0)+view(1);
+ el('note').textContent=now<4?'前四拍两条路径取相同输入，写回相同。比较电路仅将低半区累加改为高半区累加。':now<6?'比较电路把 0x112 改为 0x111，读到第 8 至 15 项。旧值相同，本拍部分和已不同。恢复原选择位即可得到正确结果。':'这一拍两条路径的乘积相同。前一次写回不同，偏差随旧值参与下一次累加。';
+}
+update();
+const canvas=document.querySelector('.canvas');
+function reveal(){let cell=el('timeline').querySelector('.selected');canvas.scrollLeft+=cell.getBoundingClientRect().left-canvas.getBoundingClientRect().left-119}
+reveal();
+window.addEventListener('resize',reveal);
+</script></body></html>

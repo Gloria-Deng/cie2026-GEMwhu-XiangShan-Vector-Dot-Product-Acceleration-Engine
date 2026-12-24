@@ -1,0 +1,336 @@
+[dependent_w1_vdot_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800000fc
+Core-0 instrCnt = 5541, cycleCnt = 10000, IPC = 0.554100
+[dependent_w1_rvv_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000010c
+Core-0 instrCnt = 5541, cycleCnt = 10000, IPC = 0.554100
+[dependent_w1_rvv_opt1_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000118
+Core-0 instrCnt = 5546, cycleCnt = 10000, IPC = 0.554600
+[dependent_w1_vdot_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000168
+Core-0 instrCnt = 13516, cycleCnt = 18000, IPC = 0.750889
+[dependent_w1_rvv_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000032c
+Core-0 instrCnt = 12906, cycleCnt = 18000, IPC = 0.717000
+[dependent_w1_rvv_opt1_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000398
+Core-0 instrCnt = 12722, cycleCnt = 18000, IPC = 0.706778
+[dependent_w1_vdot_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000288
+Core-0 instrCnt = 34520, cycleCnt = 39000, IPC = 0.885128
+[dependent_w1_rvv_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000098c
+Core-0 instrCnt = 31962, cycleCnt = 39000, IPC = 0.819538
+[dependent_w1_rvv_opt1_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000b18
+Core-0 instrCnt = 31201, cycleCnt = 39000, IPC = 0.800026
+[dependent_w1_vdot_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000708
+Core-0 instrCnt = 47496, cycleCnt = 52000, IPC = 0.913385
+[dependent_w1_rvv_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000230c
+Core-0 instrCnt = 37282, cycleCnt = 52000, IPC = 0.716962
+[dependent_w1_rvv_opt1_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80002918
+Core-0 instrCnt = 34217, cycleCnt = 52000, IPC = 0.658019
+[independent_w16_vdot_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000440
+Core-0 instrCnt = 5556, cycleCnt = 10000, IPC = 0.555600
+[independent_w16_rvv_opt2_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800004a8
+Core-0 instrCnt = 5558, cycleCnt = 10000, IPC = 0.555800
+[independent_w16_rvv_opt1_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000508
+Core-0 instrCnt = 5558, cycleCnt = 10000, IPC = 0.555800
+[independent_w16_rvv_n0 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000540
+Core-0 instrCnt = 5556, cycleCnt = 10000, IPC = 0.555600
+[independent_w16_vdot_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000550
+Core-0 instrCnt = 14163, cycleCnt = 18000, IPC = 0.786833
+[independent_w16_rvv_opt2_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000cf8
+Core-0 instrCnt = 12116, cycleCnt = 18000, IPC = 0.673111
+[independent_w16_rvv_opt1_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000d80
+Core-0 instrCnt = 13571, cycleCnt = 18000, IPC = 0.753944
+[independent_w16_rvv_n64 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000f64
+Core-0 instrCnt = 13593, cycleCnt = 18000, IPC = 0.755167
+[independent_w16_vdot_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000850
+Core-0 instrCnt = 37067, cycleCnt = 39000, IPC = 0.950436
+[independent_w16_rvv_opt2_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800024f8
+Core-0 instrCnt = 28892, cycleCnt = 39000, IPC = 0.740821
+[independent_w16_rvv_opt1_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800025e0
+Core-0 instrCnt = 34760, cycleCnt = 39000, IPC = 0.891282
+[independent_w16_rvv_n256 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80002d84
+Core-0 instrCnt = 34916, cycleCnt = 39000, IPC = 0.895282
+[independent_w16_vdot_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80001450
+Core-0 instrCnt = 120747, cycleCnt = 115000, IPC = 1.049974
+[independent_w16_rvv_opt2_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800084f8
+Core-0 instrCnt = 87996, cycleCnt = 115000, IPC = 0.765183
+[independent_w16_rvv_opt1_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80008760
+Core-0 instrCnt = 111528, cycleCnt = 115000, IPC = 0.969809
+[independent_w16_rvv_n1024 0]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000a604
+Core-0 instrCnt = 112196, cycleCnt = 115000, IPC = 0.975617
+[dependent_w1_vdot_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800000fc
+Core-0 instrCnt = 5541, cycleCnt = 10000, IPC = 0.554100
+[dependent_w1_rvv_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000010c
+Core-0 instrCnt = 5541, cycleCnt = 10000, IPC = 0.554100
+[dependent_w1_rvv_opt1_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000118
+Core-0 instrCnt = 5546, cycleCnt = 10000, IPC = 0.554600
+[dependent_w1_vdot_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000168
+Core-0 instrCnt = 13516, cycleCnt = 18000, IPC = 0.750889
+[dependent_w1_rvv_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000032c
+Core-0 instrCnt = 12906, cycleCnt = 18000, IPC = 0.717000
+[dependent_w1_rvv_opt1_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000398
+Core-0 instrCnt = 12722, cycleCnt = 18000, IPC = 0.706778
+[dependent_w1_vdot_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000288
+Core-0 instrCnt = 34520, cycleCnt = 39000, IPC = 0.885128
+[dependent_w1_rvv_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000098c
+Core-0 instrCnt = 31962, cycleCnt = 39000, IPC = 0.819538
+[dependent_w1_rvv_opt1_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000b18
+Core-0 instrCnt = 31201, cycleCnt = 39000, IPC = 0.800026
+[dependent_w1_vdot_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000708
+Core-0 instrCnt = 47496, cycleCnt = 52000, IPC = 0.913385
+[dependent_w1_rvv_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000230c
+Core-0 instrCnt = 37282, cycleCnt = 52000, IPC = 0.716962
+[dependent_w1_rvv_opt1_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80002918
+Core-0 instrCnt = 34217, cycleCnt = 52000, IPC = 0.658019
+[independent_w16_vdot_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000440
+Core-0 instrCnt = 5556, cycleCnt = 10000, IPC = 0.555600
+[independent_w16_rvv_opt2_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800004a8
+Core-0 instrCnt = 5558, cycleCnt = 10000, IPC = 0.555800
+[independent_w16_rvv_opt1_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000508
+Core-0 instrCnt = 5558, cycleCnt = 10000, IPC = 0.555800
+[independent_w16_rvv_n0 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000540
+Core-0 instrCnt = 5556, cycleCnt = 10000, IPC = 0.555600
+[independent_w16_vdot_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000550
+Core-0 instrCnt = 14163, cycleCnt = 18000, IPC = 0.786833
+[independent_w16_rvv_opt2_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000cf8
+Core-0 instrCnt = 12116, cycleCnt = 18000, IPC = 0.673111
+[independent_w16_rvv_opt1_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000d80
+Core-0 instrCnt = 13571, cycleCnt = 18000, IPC = 0.753944
+[independent_w16_rvv_n64 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000f64
+Core-0 instrCnt = 13593, cycleCnt = 18000, IPC = 0.755167
+[independent_w16_vdot_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000850
+Core-0 instrCnt = 37067, cycleCnt = 39000, IPC = 0.950436
+[independent_w16_rvv_opt2_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800024f8
+Core-0 instrCnt = 28892, cycleCnt = 39000, IPC = 0.740821
+[independent_w16_rvv_opt1_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800025e0
+Core-0 instrCnt = 34760, cycleCnt = 39000, IPC = 0.891282
+[independent_w16_rvv_n256 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80002d84
+Core-0 instrCnt = 34916, cycleCnt = 39000, IPC = 0.895282
+[independent_w16_vdot_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80001450
+Core-0 instrCnt = 120747, cycleCnt = 115000, IPC = 1.049974
+[independent_w16_rvv_opt2_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800084f8
+Core-0 instrCnt = 87996, cycleCnt = 115000, IPC = 0.765183
+[independent_w16_rvv_opt1_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80008760
+Core-0 instrCnt = 111528, cycleCnt = 115000, IPC = 0.969809
+[independent_w16_rvv_n1024 1]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000a604
+Core-0 instrCnt = 112196, cycleCnt = 115000, IPC = 0.975617
+[dependent_w1_vdot_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800000fc
+Core-0 instrCnt = 5541, cycleCnt = 10000, IPC = 0.554100
+[dependent_w1_rvv_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000010c
+Core-0 instrCnt = 5541, cycleCnt = 10000, IPC = 0.554100
+[dependent_w1_rvv_opt1_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000118
+Core-0 instrCnt = 5546, cycleCnt = 10000, IPC = 0.554600
+[dependent_w1_vdot_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000168
+Core-0 instrCnt = 13516, cycleCnt = 18000, IPC = 0.750889
+[dependent_w1_rvv_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000032c
+Core-0 instrCnt = 12906, cycleCnt = 18000, IPC = 0.717000
+[dependent_w1_rvv_opt1_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000398
+Core-0 instrCnt = 12722, cycleCnt = 18000, IPC = 0.706778
+[dependent_w1_vdot_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000288
+Core-0 instrCnt = 34520, cycleCnt = 39000, IPC = 0.885128
+[dependent_w1_rvv_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000098c
+Core-0 instrCnt = 31962, cycleCnt = 39000, IPC = 0.819538
+[dependent_w1_rvv_opt1_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000b18
+Core-0 instrCnt = 31201, cycleCnt = 39000, IPC = 0.800026
+[dependent_w1_vdot_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000708
+Core-0 instrCnt = 47496, cycleCnt = 52000, IPC = 0.913385
+[dependent_w1_rvv_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000230c
+Core-0 instrCnt = 37282, cycleCnt = 52000, IPC = 0.716962
+[dependent_w1_rvv_opt1_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80002918
+Core-0 instrCnt = 34217, cycleCnt = 52000, IPC = 0.658019
+[independent_w16_vdot_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000440
+Core-0 instrCnt = 5556, cycleCnt = 10000, IPC = 0.555600
+[independent_w16_rvv_opt2_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800004a8
+Core-0 instrCnt = 5558, cycleCnt = 10000, IPC = 0.555800
+[independent_w16_rvv_opt1_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000508
+Core-0 instrCnt = 5558, cycleCnt = 10000, IPC = 0.555800
+[independent_w16_rvv_n0 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000540
+Core-0 instrCnt = 5556, cycleCnt = 10000, IPC = 0.555600
+[independent_w16_vdot_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000550
+Core-0 instrCnt = 14163, cycleCnt = 18000, IPC = 0.786833
+[independent_w16_rvv_opt2_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000cf8
+Core-0 instrCnt = 12116, cycleCnt = 18000, IPC = 0.673111
+[independent_w16_rvv_opt1_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000d80
+Core-0 instrCnt = 13571, cycleCnt = 18000, IPC = 0.753944
+[independent_w16_rvv_n64 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000f64
+Core-0 instrCnt = 13593, cycleCnt = 18000, IPC = 0.755167
+[independent_w16_vdot_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80000850
+Core-0 instrCnt = 37067, cycleCnt = 39000, IPC = 0.950436
+[independent_w16_rvv_opt2_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800024f8
+Core-0 instrCnt = 28892, cycleCnt = 39000, IPC = 0.740821
+[independent_w16_rvv_opt1_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800025e0
+Core-0 instrCnt = 34760, cycleCnt = 39000, IPC = 0.891282
+[independent_w16_rvv_n256 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80002d84
+Core-0 instrCnt = 34916, cycleCnt = 39000, IPC = 0.895282
+[independent_w16_vdot_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80001450
+Core-0 instrCnt = 120747, cycleCnt = 115000, IPC = 1.049974
+[independent_w16_rvv_opt2_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x800084f8
+Core-0 instrCnt = 87996, cycleCnt = 115000, IPC = 0.765183
+[independent_w16_rvv_opt1_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x80008760
+Core-0 instrCnt = 111528, cycleCnt = 115000, IPC = 0.969809
+[independent_w16_rvv_n1024 2]
+The first instruction of core 0 has commited. Difftest enabled.
+Core 0: EXCEEDING CYCLE/INSTR LIMIT at pc = 0x8000a604
+Core-0 instrCnt = 112196, cycleCnt = 115000, IPC = 0.975617

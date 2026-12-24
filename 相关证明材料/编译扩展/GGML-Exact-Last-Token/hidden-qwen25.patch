@@ -1,0 +1,12 @@
+--- a/src/models/qwen2.cpp
++++ b/src/models/qwen2.cpp
+@@ -131,6 +131,9 @@
+ 
+     cb(cur, "result_norm", -1);
+     res->t_embd = cur;
++    if (cparams.llama_hidden_only) {
++        return;
++    }
+ 
+     // lm_head
+     cur = build_lora_mm(model.output, cur, model.output_s);

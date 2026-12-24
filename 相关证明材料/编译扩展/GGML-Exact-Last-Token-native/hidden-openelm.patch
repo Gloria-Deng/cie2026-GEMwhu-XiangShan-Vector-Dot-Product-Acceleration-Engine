@@ -1,0 +1,12 @@
+--- a/src/models/openelm.cpp
++++ b/src/models/openelm.cpp
+@@ -152,6 +152,9 @@
+ 
+     cb(cur, "result_norm", -1);
+     res->t_embd = cur;
++    if (cparams.llama_hidden_only) {
++        return;
++    }
+ 
+     cur = build_lora_mm(model.output, cur, model.output_s);
+ 

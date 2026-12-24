@@ -1,0 +1,6 @@
+model,index,k,prompt,matched_tokens,output,token_ids
+openelm,center4,1,Once upon a time,8,"Once upon a time, there was a man named John.",29892 727 471 263 767 4257 2259 29889
+qwen,center4,1,23 加 19 等于多少？只写结果。,3,42,19 17 151645
+openelm,rotate4,5,A small boat drifted toward the shore. The first person to see it was,16,"A small boat drifted toward the shore. The first person to see it was the young man who had seen the boat drifting in the first place.
+",278 4123 767 1058 750 3595 278 13006 4192 24377 297 278 937 2058 29889 13
+qwen,rotate4,5,简述向量点积的用途。,32,向量点积是一种向量运算，通常用于计算两个向量的内积。内积是一种向量空间中两个向量之间的内积,69041 32757 27442 99263 101158 69041 32757 118274 3837 102119 100751 100768 100369 69041 32757 9370 31843 99263 1773 31843 99263 101158 69041 32757 101054 15946 100369 69041 32757 104186 31843 99263

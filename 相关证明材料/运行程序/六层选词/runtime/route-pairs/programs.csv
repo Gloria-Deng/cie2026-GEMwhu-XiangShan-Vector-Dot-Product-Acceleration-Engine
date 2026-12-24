@@ -1,0 +1,2 @@
+name,image,ok_pc,bad_pc,cache,method,context,batch,generate,dump_address,stack_top,ram_bytes,story_separator
+f32_dot,f32_dot.bin,0x800000cc,0x80001dc8,f32,dot,79,4,16,0x8000dd68,0x80e11950,14752080,1

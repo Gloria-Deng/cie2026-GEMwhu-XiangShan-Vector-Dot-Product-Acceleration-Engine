@@ -1,0 +1,2 @@
+method,vdot_sites,OK_TRAP,BAD_TRAP,_compact_stack_top,weight_image,compact_result,keys,values,activation,logits
+rvv,0,0x800000d4,0x800002d0,0x80fe21d0,0x80039a40,0x800205e0,0x80037ce0,0x800361e0,0x80020608,0x800011e0

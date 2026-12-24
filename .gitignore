@@ -1,0 +1,82 @@
+# 仅同步 相关证明材料（核心代码、RTL、测试、汇总数据与说明）到 GitHub
+# 排除技术文档、答辩 PPT、演示视频、赛题要求、本地配置及大体积二进制/原始波形/模型权重
+
+/*
+!/.gitignore
+!/README.md
+!/相关证明材料/
+
+# 缓存与临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# 排除相关证明材料内的本机工具、超大物理设计、原始输入与模型权重
+/相关证明材料/工具/
+/相关证明材料/物理设计/
+/相关证明材料/环境构建/
+/相关证明材料/模型推理/输入/
+/相关证明材料/模型推理/模型权重/
+
+# 排除对照实验中的大体积输入、波形、网表与仿真器二进制
+/相关证明材料/**/对照实验/输入与测试/
+/相关证明材料/**/对照实验/波形与网表/
+/相关证明材料/**/对照实验/波形/
+/相关证明材料/**/对照实验/仿真程序/
+
+# 排除超大网表、活动采集与特定大文件
+/相关证明材料/模型推理/算子扩展/外积运算/代码与脚本/mapped-openroad*.v
+/相关证明材料/模型推理/算子扩展/外积运算/输入与测试/sta-activity
+/相关证明材料/处理器/results/vdot_full_core_20261102/discovery/hierarchy.csv
+/相关证明材料/处理器/results/vdot_full_core_20261102/emu.txt
+emu
+gemwhu-rvv
+riscv64-spike-so
+riscv64-nemu-interpreter-dual-debug-so
+
+# 排除压缩包、波形、物理设计库、模型权重与编译产物
+*.vcd
+*.fst
+*.ghw
+*.saif
+*.spef
+*.odb
+*.def
+*.lef
+*.gds
+*.guide
+*.lib
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.npz
+*.npy
+*.idx
+*.reference
+*.dual
+*.a
+*.u32
+*.q
+*.img
+*.gz
+*.xz
+*.zst
+*.tar
+*.tgz
+*.zip
+*.rar
+*.7z
+*.bin
+*.dis
+*.elf
+*.o
+*.log
+*.so
+*.so.*
+*.asm

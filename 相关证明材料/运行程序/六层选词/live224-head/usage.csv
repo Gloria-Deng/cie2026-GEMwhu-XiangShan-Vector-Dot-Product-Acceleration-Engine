@@ -1,0 +1,9 @@
+task,seconds,peak_kib
+recover,1.90,53204
+rv-compare,113.65,63888
+ggml,0.52,43884
+scores,6.57,27340
+bos,0.36,32376
+john,0.33,32740
+opening,0.41,33276
+long,0.35,33324

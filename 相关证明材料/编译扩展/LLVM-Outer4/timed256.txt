@@ -1,0 +1,104 @@
+fixed16
+Difftest enabled
+V23=000063eb
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 51631, cycleCnt = 32057,
+191.41 151072
+
+four_hint
+Difftest enabled
+V23=00014300
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 42594, cycleCnt = 89152,
+1707.77 150456
+
+four_rows
+Difftest enabled
+V23=000176c9
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 41336, cycleCnt = 102424,
+433.64 151152
+
+group
+Difftest enabled
+V23=0000dfa2
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 41570, cycleCnt = 63714,
+379.90 151240
+
+group_plain
+Difftest enabled
+V23=0000ffc9
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 40312, cycleCnt = 71927,
+459.68 151448
+
+noslp
+Difftest enabled
+V23=0000cc4b
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 44386, cycleCnt = 58800,
+325.40 151240
+
+outer4-block
+Difftest enabled
+V23=00005854
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 17011, cycleCnt = 29158,
+708.37 150064
+
+outer4-hand
+Difftest enabled
+V23=000052bc
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 12485, cycleCnt = 27726,
+442.06 150808
+
+outer4-hoist
+Difftest enabled
+V23=00005237
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 12343, cycleCnt = 27700,
+604.57 149700
+
+outer4
+Difftest enabled
+V23=00006371
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 26610, cycleCnt = 31912,
+688.59 150028
+
+pair
+Difftest enabled
+V23=00010610
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 43042, cycleCnt = 73540,
+469.96 151976
+
+single_row
+Difftest enabled
+V23=00018729
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 61880, cycleCnt = 106605,
+448.85 151360
+
+standard1
+Difftest enabled
+V23=00018cbd
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 57779, cycleCnt = 108026,
+609.36 151128
+
+standard4
+Difftest enabled
+V23=0001503a
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 45874, cycleCnt = 92545,
+527.95 150644
+
+standard8
+Difftest enabled
+V23=00015559
+HIT GOOD TRAP at pc = 0x80000020
+Core-0 instrCnt = 43204, cycleCnt = 93853,
+537.90 151632
